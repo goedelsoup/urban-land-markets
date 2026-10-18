@@ -1,7 +1,8 @@
 ---
 name: doi-10-1016-j-regsciurbeco-2016-09-004
+description: Ding, Hwang and Divringi 2016, RSUE — gentrification and residential mobility in Philadelphia, from credit-panel data 2002–2014.
 type: paper
-obtained: false
+obtained: true
 ttl_days: 365
 location:
   - kind: identifier
@@ -27,39 +28,60 @@ artifacts:
 
 ## What it is
 
-<!-- Authors, journal or venue, volume and pages. Peer-reviewed article, preprint, or
-proceedings paper — and, for a preprint, whether a published version exists. -->
+Lei Ding, Jackelyn Hwang and Eileen Divringi, "Gentrification and residential mobility in
+Philadelphia", *Regional Science and Urban Economics* 61, 38–51, November 2016. A
+peer-reviewed article. Location 1 is the Federal Reserve Bank of Philadelphia Working Paper
+15-36/R, revised September 2016.
 
 ## What was read
 
-<!-- Which parts — abstract, methods, results, supplementary material — of which version.
-The `pmc:` location is Europe PMC's open-access full text when there is one; the
-`doi:` and `arxiv:` locations are metadata only. Nothing is read until someone reads it. -->
+- The Crossref record (artifact 0). It carries no abstract.
+- From the working paper (artifact 1): the abstract, introduction, data and definition
+  sections, and the residential-mobility results with Table 4.
+- Not the robustness sections in full, and not the journal version.
 
 ## What it establishes
 
-<!-- The findings, with the sample, design and effect sizes the paper itself reports. -->
+Per the working paper:
+- **Data.** FRBNY Consumer Credit Panel/Equifax records for adult Philadelphia residents,
+  June 2002 to June 2014, followed quarterly.
+- **Sample of tracts.** 56 of 184 tracts that were gentrifiable in 2000 are classed as
+  gentrifying over 2000–2013.
+- **Design.** Linear probability models with pooled years 2003–2004 and 2006–2014. Controls
+  include risk score, age, household size, mortgage status, delinquency, distance to City
+  Hall and universities, year dummies, and neighbourhood indicators. Table 4 has 209,989
+  observations for the move regressions and 20,120 for destination among movers.
+- **Exit.** Low-score residents (score below 580 or no score) in gentrifying tracts are
+  0.7 percentage points *less* likely to move than similar residents in non-gentrifying
+  tracts (−0.007, significant at 0.01).
+- **Destination.** Low-score movers from gentrifying tracts are 2.4 percentage points more
+  likely to move to a lower-income tract (0.024, significant at 0.05). That is about 14.4%
+  above the 16.7% base rate among movers from non-gentrifying tracts.
+- **Who moves more.** Residents without mortgages, whom the authors take to be more
+  advantaged renters, move 0.7 points more often in gentrifying tracts.
 
 ## What it does not establish
 
-<!-- What the abstract or a citing paper suggests, and the results do not support:
-populations not sampled, outcomes not measured, causal claims from observational data. -->
+- Causation. The gentrifying and non-gentrifying tracts are compared with controls; there
+  is no exogenous variation.
+- Tenure. It is inferred from mortgage status, and households are not observed directly.
+- Anything outside Philadelphia.
+- Whether the journal version changes these coefficients. Not checked.
 
 ## What else it holds, unread
 
-<!-- Supplementary tables, data availability statements, appendices. -->
+The robustness checks by gentrification intensity (Table 5 onwards), the cohort analysis,
+and the appendix.
 
 ## Defects
 
-<!-- Errata, corrections, expressions of concern, retractions. Crossref's `update-to` and
-Retraction Watch are where these show up first. -->
+Crossref's record carries no `update-to`. Retraction Watch was not checked.
 
 ## Access constraints
 
-<!-- Licence (CC BY, CC BY-NC, all rights reserved), embargo, paywall. Crossref's `license`
-field names it; the full text says it again. -->
+Crossref lists the Elsevier TDM licence; the journal copy is paywalled. The working paper is
+freely available from the Philadelphia Fed.
 
 ## Currency
 
-<!-- A paper does not change, but its standing does: a later replication, correction or
-retraction makes this entry stale. -->
+Retrieved 2026-10-18. Crossref counts 295 citing works.

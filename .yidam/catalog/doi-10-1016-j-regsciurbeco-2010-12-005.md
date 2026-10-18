@@ -1,7 +1,8 @@
 ---
 name: doi-10-1016-j-regsciurbeco-2010-12-005
+description: Ellen and O'Regan 2011, RSUE — entry, exit and enhancement in low-income neighbourhoods; metadata only.
 type: paper
-obtained: false
+obtained: true
 ttl_days: 365
 location:
   - kind: identifier
@@ -19,39 +20,36 @@ artifacts:
 
 ## What it is
 
-<!-- Authors, journal or venue, volume and pages. Peer-reviewed article, preprint, or
-proceedings paper — and, for a preprint, whether a published version exists. -->
+Ingrid Gould Ellen and Katherine M. O'Regan, "How low income neighborhoods change: Entry,
+exit, and enhancement", *Regional Science and Urban Economics* 41(2), 89–97, March 2011. A
+peer-reviewed article.
 
 ## What was read
 
-<!-- Which parts — abstract, methods, results, supplementary material — of which version.
-The `pmc:` location is Europe PMC's open-access full text when there is one; the
-`doi:` and `arxiv:` locations are metadata only. Nothing is read until someone reads it. -->
+Only the Crossref record (artifact 0), which carries no abstract. Nothing of the paper
+itself was read.
 
 ## What it establishes
 
-<!-- The findings, with the sample, design and effect sizes the paper itself reports. -->
+Nothing yet. The title names three channels of neighbourhood change: entry, exit and
+enhancement. Which of them the paper finds to carry the change is unread.
 
 ## What it does not establish
 
-<!-- What the abstract or a citing paper suggests, and the results do not support:
-populations not sampled, outcomes not measured, causal claims from observational data. -->
+Everything beyond its bibliographic facts, until it is read.
 
 ## What else it holds, unread
 
-<!-- Supplementary tables, data availability statements, appendices. -->
+All of it. An SSRN version (abstract 1687759) is believed to exist. It was not probed.
 
 ## Defects
 
-<!-- Errata, corrections, expressions of concern, retractions. Crossref's `update-to` and
-Retraction Watch are where these show up first. -->
+Crossref's record carries no `update-to`. Retraction Watch was not checked.
 
 ## Access constraints
 
-<!-- Licence (CC BY, CC BY-NC, all rights reserved), embargo, paywall. Crossref's `license`
-field names it; the full text says it again. -->
+Crossref lists the Elsevier TDM licence. The journal copy is paywalled.
 
 ## Currency
 
-<!-- A paper does not change, but its standing does: a later replication, correction or
-retraction makes this entry stale. -->
+Retrieved 2026-10-18. Crossref counts 190 citing works.
