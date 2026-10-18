@@ -1,0 +1,20 @@
+class: market-agent
+label: Residential Landlords
+description: |
+  Owners of existing housing who let it to tenants. They decide whether a unit stays in the
+  rental market, is sold to an owner-occupier, or is redeveloped. [inference] This is a supply
+  decision about the existing stock, separate from the developers' decision to build.
+  [inference] The Diamond, McQuade and Qian landlords were owners of buildings treated by San
+  Francisco's 1994 law change. Whether small landlords and large ones respond differently is
+  [open].
+properties:
+  bearer_kind: firm
+  decision_kind: supply
+  segment: |
+    Owners of rental housing, individuals and companies alike. They are held as firms because
+    the decision is about what to supply. There is no split yet by portfolio size.
+links:
+  - target: ../supply-response/rental-withdrawal.yml
+    relationship: makes
+  - target: ../market-agent.ont.yml
+    relationship: instance-of
