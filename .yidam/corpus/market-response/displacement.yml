@@ -3,23 +3,34 @@ label: Displacement
 description: |
   The pathway by which rising rents in a neighbourhood force existing low-income renter
   households to leave it involuntarily. [inference] It is the most contested pathway in the
-  corpus, and the evidence held so far splits along two questions rather than one.
-  [inference] On whether vulnerable residents leave gentrifying neighbourhoods at higher
-  rates, five findings say no: Freeman and Braconi in 1990s New York, Freeman 2005 across US
-  neighbourhoods, McKinnish, Walsh and White with 1990–2000 tract data, Ding, Hwang and
-  Divringi in Philadelphia 2002–2014, and Dragan, Ellen and Glied in New York Medicaid data
-  2009–2015. One says yes, modestly: Brummet and Reed find 4–6 points more out-migration
-  among less-educated renters, on baselines of 70–80%. Every one of the six is descriptive
-  with controls; none has exogenous variation in gentrification. [inference] On how those
-  who do leave fare, the findings disagree. Ding et al. find low-score movers from
-  gentrifying tracts more likely to land in lower-income tracts, and Dragan et al. find
-  modest evidence of lower-quality buildings, while Brummet and Reed find movers no worse
-  off. [inference] The rent-control evidence (Diamond, McQuade and Qian) bears from the
-  other side: it shows that protection lowers exit from San Francisco among covered tenants,
-  which implies exit is rent-sensitive for some households even where these studies find no
-  aggregate rise. Whether a higher exit rate exists as a general pathway is [open], and
-  leaning against it. Whether the households who leave are made worse off is [open], and is
-  now the sharper question.
+  corpus. The evidence held now answers three questions, and they do not point the same way.
+  [inference] Does exit respond to local rent at all? Yes, in the two designs with outside
+  variation. In Diamond, McQuade and Qian, rent control lowers exit from San Francisco among
+  covered tenants. In Pennington, rents falling near fire-located new construction cut
+  renters' moves to poorer zipcodes by 17% and evictions at rent-controlled units by 31%.
+  Neither shock is gentrification.
+  [inference] Do vulnerable residents leave gentrifying neighbourhoods at higher rates? Six
+  descriptive findings say no:
+  - Freeman and Braconi (New York, 1990s)
+  - Freeman 2005
+  - McKinnish, Walsh and White (64 metros, 1990–2000)
+  - Ellen and O'Regan (AHS, 1991–2001)
+  - Ding, Hwang and Divringi (Philadelphia, 2002–2014)
+  - Dragan, Ellen and Glied (New York Medicaid, 2009–2015)
+  Two say yes. Brummet and Reed find 4–6 points more out-migration on baselines of 70–80%.
+  Qiang, Timmins and Wang find renters more likely than owners to leave gentrifying Los
+  Angeles tracts. None has outside variation in gentrification. Ellen and O'Regan find no
+  extra exit even though rents and rent burdens rose faster in the gaining tracts.
+  [inference] How do those who leave fare? The findings split. Ding et al. find movers more
+  likely to land in poorer tracts, Dragan et al. in worse buildings, and Qiang et al. in
+  worse-school, higher-crime tracts than owners. Brummet and Reed find movers no worse off.
+  [inference] The first two answers can be reconciled: a real but small rent push is hard to
+  see against baseline mobility of 45–80%. It is offset by amenity gains residents value
+  (Ellen and O'Regan's satisfaction result), damped by rent regulation in the New York
+  samples, and measured against poor comparison neighbourhoods whose rents also rose. That
+  reconciliation is untested.
+  Whether gentrification raises exit as a general pathway is [open], and the descriptive
+  evidence leans against it. Whether the households who leave are made worse off is [open].
   It affects low-income renter households by definition: they are the segment whose
   involuntary moves the pathway names. [open]
 properties:
