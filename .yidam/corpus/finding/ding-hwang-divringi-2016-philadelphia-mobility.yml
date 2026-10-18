@@ -1,0 +1,34 @@
+class: finding
+label: Ding, Hwang and Divringi 2016 — Gentrification and Residential Mobility in Philadelphia
+description: |
+  Ding, Hwang and Divringi (2016, Regional Science and Urban Economics; Philadelphia Fed WP
+  15-36/R) followed adult Philadelphia residents quarterly in the FRBNY Consumer Credit
+  Panel/Equifax from 2002 to 2014. [verified] Residents with low or no credit scores in
+  gentrifying tracts were 0.7 percentage points less likely to move than similar residents
+  in non-gentrifying tracts (significant at 0.01). [verified] When they did move, they were
+  2.4 points more likely to move to a lower-income tract, about 14% above a 16.7% base
+  (significant at 0.05). [verified] Higher overall mobility in gentrifying tracts comes from
+  residents without mortgages, whom the authors take to be more advantaged renters.
+  [inference] The result is evidence against a higher exit rate for vulnerable residents,
+  and evidence that those who do leave fare worse. The exit-rate account of displacement is
+  what it contradicts; the harm-to-movers account it partly supports.
+properties:
+  identification: panel-descriptive
+  effect_value: -0.7
+  effect_unit: percentage-point difference in probability of moving (years pooled), low-score residents, gentrifying against non-gentrifying tracts
+  place: Philadelphia, 184 tracts gentrifiable in 2000, 56 of them gentrifying over 2000–2013
+  conditions: |
+    The models are linear probability models with individual and neighbourhood controls,
+    year dummies and pooled years 2003–2004 and 2006–2014; there is no exogenous variation.
+    Low score means an Equifax risk score below 580 or none. Tenure is proxied by mortgage
+    status. The coefficients are the working paper's; the journal version was not checked.
+  standing: inference
+links:
+  - target: ../market-response/displacement.yml
+    relationship: contradicts
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2016-09-004.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

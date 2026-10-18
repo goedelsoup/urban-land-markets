@@ -3,11 +3,23 @@ label: Displacement
 description: |
   The pathway by which rising rents in a neighbourhood force existing low-income renter
   households to leave it involuntarily. [inference] It is the most contested pathway in the
-  corpus: studies in New York City in the 1990s and elsewhere find low-income residents of
-  gentrifying neighbourhoods no more likely to move than those of other poor neighbourhoods,
-  while others find a modest increase in moves among renters. [inference] Whether those who do
-  move are made worse off is a separate question, and is [open]. The size of the effect, and
-  whether it exists at all as a general pathway, is [open].
+  corpus, and the evidence held so far splits along two questions rather than one.
+  [inference] On whether vulnerable residents leave gentrifying neighbourhoods at higher
+  rates, five findings say no: Freeman and Braconi in 1990s New York, Freeman 2005 across US
+  neighbourhoods, McKinnish, Walsh and White with 1990–2000 tract data, Ding, Hwang and
+  Divringi in Philadelphia 2002–2014, and Dragan, Ellen and Glied in New York Medicaid data
+  2009–2015. One says yes, modestly: Brummet and Reed find 4–6 points more out-migration
+  among less-educated renters, on baselines of 70–80%. Every one of the six is descriptive
+  with controls; none has exogenous variation in gentrification. [inference] On how those
+  who do leave fare, the findings disagree. Ding et al. find low-score movers from
+  gentrifying tracts more likely to land in lower-income tracts, and Dragan et al. find
+  modest evidence of lower-quality buildings, while Brummet and Reed find movers no worse
+  off. [inference] The rent-control evidence (Diamond, McQuade and Qian) bears from the
+  other side: it shows that protection lowers exit from San Francisco among covered tenants,
+  which implies exit is rent-sensitive for some households even where these studies find no
+  aggregate rise. Whether a higher exit rate exists as a general pathway is [open], and
+  leaning against it. Whether the households who leave are made worse off is [open], and is
+  now the sharper question.
   It affects low-income renter households by definition: they are the segment whose
   involuntary moves the pathway names. [open]
 properties:
@@ -21,7 +33,10 @@ properties:
     Retention: improving services and safety offset the higher rent, and low-income residents
     stay at the same or lower rates. Replacement: departures are at normal rates, but those who
     leave are replaced by higher-income households, so the composition changes without any
-    rise in exit — a change that the pathway's name hides.
+    rise in exit — a change that the pathway's name hides. Harm to movers: exit rates do not
+    rise, but those who leave a gentrifying neighbourhood move to poorer tracts or worse
+    housing than they otherwise would — the welfare sense of displacement without the
+    rate sense.
   effect_sign: ambiguous
   effect_standing: open
   standing: open

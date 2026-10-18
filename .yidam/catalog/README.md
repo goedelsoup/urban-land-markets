@@ -18,12 +18,17 @@ Sorted by: type, then slug.
 |---|---|---|---|---|---|---|
 | [bls-cpi-u-all-items.md](bls-cpi-u-all-items.md) | dataset | BLS Consumer Price Index, All Items flat file — CPI-U and related series, monthly and annual averages, 1913 on. | yes | 1 | 0 | 0 |
 | [doi-10-1016-j-jue-2007-04-004.md](doi-10-1016-j-jue-2007-04-004.md) | paper | Combes, Duranton and Gobillon 2008, JUE — spatial wage disparities and worker sorting. | yes | 1 | 1 | 0 |
+| [doi-10-1016-j-jue-2009-08-003.md](doi-10-1016-j-jue-2009-08-003.md) | paper | McKinnish, Walsh and White 2010, JUE — who gentrifies low-income neighbourhoods, from confidential 1990/2000 Census long-form data. | yes | 2 | 1 | 0 |
 | [doi-10-1016-j-jue-2020-103267.md](doi-10-1016-j-jue-2020-103267.md) | paper | Couture and Handbury 2020, JUE — urban revival among young college graduates. | yes | 2 | 1 | 0 |
+| [doi-10-1016-j-regsciurbeco-2010-12-005.md](doi-10-1016-j-regsciurbeco-2010-12-005.md) | paper | Ellen and O'Regan 2011, RSUE — entry, exit and enhancement in low-income neighbourhoods; metadata only. | yes | 1 | 0 | 0 |
+| [doi-10-1016-j-regsciurbeco-2016-09-004.md](doi-10-1016-j-regsciurbeco-2016-09-004.md) | paper | Ding, Hwang and Divringi 2016, RSUE — gentrification and residential mobility in Philadelphia, from credit-panel data 2002–2014. | yes | 2 | 1 | 0 |
+| [doi-10-1016-j-regsciurbeco-2019-103481.md](doi-10-1016-j-regsciurbeco-2019-103481.md) | paper | Dragan, Ellen and Glied 2020, RSUE — gentrification and mobility of low-income children in New York City Medicaid data 2009–2015. | yes | 2 | 1 | 0 |
 | [doi-10-1016-j-regsciurbeco-2021-103758.md](doi-10-1016-j-regsciurbeco-2021-103758.md) | paper | Liu, McManus and Yannopoulos 2022, RSUE — variation in filtering rates. | yes | 1 | 1 | 0 |
 | [doi-10-1080-01944360408976337.md](doi-10-1080-01944360408976337.md) | paper | Freeman and Braconi 2004, JAPA — gentrification and displacement in 1990s New York City. | yes | 1 | 1 | 0 |
 | [doi-10-1162-003355399556070.md](doi-10-1162-003355399556070.md) | paper | Black 1999, QJE — school quality capitalized into house prices at attendance-zone boundaries. | yes | 1 | 1 | 0 |
 | [doi-10-1162-qjec-2010-125-3-1253.md](doi-10-1162-qjec-2010-125-3-1253.md) | paper | Saiz 2010, QJE — geographic determinants of housing supply elasticity in US metros. | yes | 1 | 1 | 0 |
 | [doi-10-1162-rest-a-01055.md](doi-10-1162-rest-a-01055.md) | paper | Asquith, Mast and Reed 2023, REStat — new market-rate buildings lower nearby rents. | yes | 1 | 1 | 0 |
+| [doi-10-1177-1078087404273341.md](doi-10-1177-1078087404273341.md) | paper | Freeman 2005, Urban Affairs Review — mobility and displacement in gentrifying vs similar non-gentrifying US neighbourhoods. | yes | 1 | 1 | 0 |
 | [doi-10-1257-aer-104-2-687.md](doi-10-1257-aer-104-2-687.md) | paper | Rosenthal 2014, AER — filtering rates from a repeat-income model of the AHS panel. | yes | 1 | 1 | 0 |
 | [doi-10-1257-aer-20181289.md](doi-10-1257-aer-20181289.md) | paper | Diamond, McQuade and Qian 2019, AER — effects of San Francisco's 1994 rent control expansion on tenants and landlords. | yes | 1 | 4 | 0 |
 | [doi-10-21799-frbp-wp-2019-30.md](doi-10-21799-frbp-wp-2019-30.md) | paper | Brummet and Reed 2019, Philadelphia Fed WP 19-30 — gentrification's effects on original residents. | yes | 2 | 1 | 0 |

@@ -1,0 +1,29 @@
+class: finding
+label: McKinnish, Walsh and White 2010 — Who Gentrifies Low-Income Neighborhoods?
+description: |
+  McKinnish, Walsh and White (2010, Journal of Urban Economics; NBER w14036) used confidential
+  1990 and 2000 Census Long Form data at census-tract level, with closely matched comparison
+  tracts, to decompose gentrification in the 1990s by race, education, age and family
+  structure. [verified] The working-paper abstract reports "no evidence of displacement of
+  low-income non-white households", and attributes most of the rise in average family income
+  to the retention and income gains of black high-school graduates and the in-migration of
+  white college graduates. [inference] Change by entry and by incumbent upgrading, not by
+  exit, is what the abstract describes; the effect sizes and the journal version are unread.
+properties:
+  identification: panel-descriptive
+  effect_unit: change in tract composition by demographic group, gentrifying against matched low-income tracts
+  place: Low-income urban census tracts in the United States, 1990 to 2000
+  conditions: |
+    Decennial cross-sections, so moves within the decade are inferred from changes in
+    composition rather than observed per household. The no-displacement result is stated for
+    low-income non-white households; for others it is [open] from what was read.
+  standing: inference
+links:
+  - target: ../market-response/displacement.yml
+    relationship: contradicts
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2009-08-003.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

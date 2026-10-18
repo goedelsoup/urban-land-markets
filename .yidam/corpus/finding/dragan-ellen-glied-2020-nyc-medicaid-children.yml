@@ -1,0 +1,31 @@
+class: finding
+label: Dragan, Ellen and Glied 2020 — Does Gentrification Displace Poor Children? NYC Medicaid
+description: |
+  Dragan, Ellen and Glied (2020, Regional Science and Urban Economics; NBER w25809) followed
+  a cohort of low-income children in New York City Medicaid records from 2009 to 2015,
+  separating market-rate from subsidised housing with building-level data. [verified] The
+  working-paper abstract reports no evidence that gentrification is associated with
+  meaningful changes in mobility rates, and slightly longer-distance moves. [verified]
+  Children starting in gentrifying areas see larger improvements in some aspects of their
+  residential environment, driven by families who stay; movers show few destination
+  differences but "modest evidence" of moving to lower-quality buildings. [inference] It is
+  evidence against higher exit, with the same pattern as Ding et al.: harm, if any, falls on
+  the minority who move. Effect sizes are unread.
+properties:
+  identification: panel-descriptive
+  effect_unit: difference in seven-year mobility rate, children starting in gentrifying against persistently low-SES areas
+  place: New York City, low-income children enrolled in Medicaid, 2009–2015
+  conditions: |
+    The sample is families with Medicaid-enrolled children, and New York's rent-stabilised
+    and subsidised stock is large. Whether the result holds for childless low-income
+    households or in less regulated markets is [open].
+  standing: inference
+links:
+  - target: ../market-response/displacement.yml
+    relationship: contradicts
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2019-103481.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
