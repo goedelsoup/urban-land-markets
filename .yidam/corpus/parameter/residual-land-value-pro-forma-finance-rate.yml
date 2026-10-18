@@ -1,0 +1,18 @@
+class: parameter
+label: Pro Forma — Finance Rate
+description: |
+  No source gives a value for the finance rate at which outflows and inflows are discounted
+  over the build period; its value is [open]. The formulation names finance cost in words and
+  gives no symbol. The old parameter list wrote its dimension as an annual interest rate. No
+  catalog entry is cited; none is held.
+properties:
+  symbol: finance_rate
+  unit: unstated
+  distribution: unset
+  basis: unset
+  standing: open
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../parameter.ont.yml
+    relationship: instance-of

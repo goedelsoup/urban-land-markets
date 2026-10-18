@@ -1,0 +1,18 @@
+class: parameter
+label: Bid-Rent Model — Commuting Cost per Unit Distance (t)
+description: |
+  No source gives a value for t, the commuting cost per unit of distance; it has not been
+  calibrated for any place, and its value is [open]. The old parameter list wrote its dimension
+  as currency per km per year. It includes the time cost of travel, which travel-demand owns.
+  [inference] No catalog entry is cited; none is held.
+properties:
+  symbol: t
+  unit: unstated
+  distribution: unset
+  basis: unset
+  standing: open
+links:
+  - target: ../model/alonso-muth-mills-bid-rent.yml
+    relationship: parameter-of
+  - target: ../parameter.ont.yml
+    relationship: instance-of

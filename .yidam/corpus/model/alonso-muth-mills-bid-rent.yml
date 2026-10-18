@@ -16,19 +16,6 @@ properties:
     r'(x) = −t / q(x): rent falls with distance at a rate equal to marginal commuting cost per
     unit of land. The city edge is where r(x) falls to the agricultural rent.
   standing: inference
-parameters:
-  - name: commuting_cost_per_km
-    value: null
-    unit: currency per km per year
-    basis: "[open] Not yet calibrated for any place; includes the time cost of travel, which travel-demand owns."
-  - name: household_income
-    value: null
-    unit: currency per year
-    basis: "[open] Taken per market-agent segment when calibrated."
-  - name: agricultural_rent
-    value: null
-    unit: currency per hectare per year
-    basis: "[open] Sets the city edge; no source held."
 links:
   - target: ../market-response/capitalization.yml
     relationship: formalizes

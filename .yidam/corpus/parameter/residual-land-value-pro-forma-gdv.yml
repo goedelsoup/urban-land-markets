@@ -1,0 +1,18 @@
+class: parameter
+label: Pro Forma — Gross Development Value (GDV)
+description: |
+  No source gives a value for GDV, the value of the completed scheme; its value is [open]. It
+  would be read from sale prices of comparable new homes in the place, and no such market is
+  held. [inference] The old parameter list wrote its dimension as currency per square metre of
+  saleable floor space. No catalog entry is cited; none is held.
+properties:
+  symbol: GDV
+  unit: unstated
+  distribution: unset
+  basis: unset
+  standing: open
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -3,7 +3,8 @@
 This corpus covers urban land markets at the level of causal pathways — how prices, land values,
 location choices and housing supply respond to accessibility, amenity and policy — together with
 the models that formalize those pathways and the findings for and against them. Why it has
-these eleven classes, aligned to BFO, is recorded in [ontology](../decisions/ontology.yml).
+these twelve classes, aligned to BFO, is recorded in [ontology](../decisions/ontology.yml); the twelfth,
+`parameter`, in [parameter-class](../decisions/parameter-class.yml).
 
 Each file is one node. Nodes are small and focused — one concept, one relation, one artifact,
 or one open question. Every node must have at least one outgoing link.

@@ -1,0 +1,17 @@
+class: parameter
+label: Pro Forma — Build Period
+description: |
+  No source gives a value for the build period; its value is [open]. It varies with scheme
+  size. [inference] The old parameter list wrote its dimension in years. No catalog entry is
+  cited; none is held.
+properties:
+  symbol: build_period
+  unit: unstated
+  distribution: unset
+  basis: unset
+  standing: open
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../parameter.ont.yml
+    relationship: instance-of
