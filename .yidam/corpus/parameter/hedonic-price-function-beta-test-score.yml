@@ -1,0 +1,29 @@
+class: parameter
+label: Hedonic Price Function — Coefficient on Elementary Test Score (β_test)
+description: |
+  In suburban Boston sales of 1993–1995, within .15 mile of attendance-zone boundaries, log house
+  price rises by .015 per point of 4th-grade reading-plus-mathematics score, standard error .007.
+  [verified] That is Table 3 of the 1997 working-paper version of Black 1999, held at
+  ../../catalog/doi-10-1162-003355399556070.md, location 1; the published article was not read
+  and its estimate is [open]. Reading the standard error as the spread of a normal sampling
+  distribution is the conventional reading, not one the source states. [inference] The same
+  table gives .016 within .35 mile and .013 within .20 mile; the author takes .015 as headline.
+  [verified] It is β_k of the hedonic function for one characteristic, k = school test score,
+  in one place and period; it does not transfer to other places without assumption. [inference]
+properties:
+  symbol: beta_test_score
+  value: 0.015
+  spread: 0.007
+  unit: log house price per point of 4th-grade MEAP reading-plus-mathematics score
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/hedonic-price-function.yml
+    relationship: parameter-of
+  - target: ../finding/black-1999-school-boundary-premium.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-1162-003355399556070.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
