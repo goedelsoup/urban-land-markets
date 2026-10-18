@@ -1,0 +1,50 @@
+id: parameter-class
+summary: model parameters become nodes of a `parameter` class; the untyped `parameters:` list is retired
+decision: |
+  Each model parameter is a node of a new class, `parameter` (BFO generically dependent
+  continuant), in `.yidam/corpus/parameter/`, named `<model-stem>-<symbol>.yml`. It carries
+  symbol, unit, distribution, basis and standing as typed properties, and value, lower, upper
+  and spread when a source states them. It links out to its model by `parameter-of`, to any
+  finding that estimates it by `estimated-by`, and to its source by `cites`. The top-level
+  `parameters:` list is removed from every model node in the same phase; a model's
+  `formulation` stays its prose of record. This supersedes
+  [structured-parameters](structured-parameters.yml), which asked for exactly this migration
+  once a typed home existed.
+
+  Extracted: all nine list entries, one node each — three for the bid-rent model, one for the
+  hedonic price function, five for the residual land value pro forma. Not extracted: any value.
+  Every entry was `value: null`, no model node cites a source, and the formulations state
+  symbols only, no numbers, so no node carries value, lower, upper or spread, and none has a
+  `cites` link. Black 1999 is linked as `estimated-by` from the hedonic coefficient, because
+  the list said that coefficient is held on findings; its 2.5% is not copied, since it is
+  recalled rather than read, stated per 5% of test score rather than in the coefficient's unit,
+  and already held on the finding.
+
+  Two closed vocabularies gained a value each. `distribution` and `basis` both take `unset`,
+  meaning the model names the parameter and no source yet gives it a value. None of the nine
+  has a value, so none fits point, normal, uniform, swept or observed-range, nor fitted,
+  chosen, standard or derived; forcing one would assert a provenance that does not exist.
+  `unit` holds `unstated` for eight nodes and `dimensionless` for one, developer profit, which
+  is a share of GDV whatever source later states it; the dimension the old
+  list wrote for each is kept in its description as prose, not as a unit, since no source
+  stated it. Where the formulation gives a parameter a symbol (t, y, β_k, GDV) that is the
+  symbol; where it names the quantity only in words, the old list's name is used rather than
+  inventing notation. No `parameter_set` is set. No `expresses` edge is declared: this corpus
+  has `market-agent`, a role, and no population or segment class, and none was created for it.
+context: |
+  structured-parameters held parameters as an untyped top-level list because the `.ont.yml`
+  contract has no list-of-records type. Before migrating, the gate was checked on main:
+  `yidam lint` reported nothing about any model's `parameters:` entries — its only findings on
+  model nodes were "nothing links to this node" for two of them — and `mise run ci` failed
+  only on a stale PRACTICE.md block left by the previous merge, not on the list. The gate does
+  not read inside the list, as structured-parameters recorded from a scratch test, so a
+  malformed entry there could never fail a build. A class makes each parameter a node the gate
+  types and the graph can walk: `yidam query 'parameter -parameter-of-> model'` answers what
+  a model needs, and an empty `estimated-by` says which parameters no evidence reaches.
+rationale: |
+  A node per parameter puts standing, unit and provenance where `lint` checks them and where a
+  finding can link to them, which a list entry could not. Nine nodes without values is the
+  honest yield: the list held placeholders, and the migration moves them, it does not fill them.
+  Filling them is a later Investigation, and the `unset` value makes those nodes queryable as
+  the gap. The cost is nine more small files and nine nodes nothing links into; that is the
+  same cost every out-linking class here pays.
