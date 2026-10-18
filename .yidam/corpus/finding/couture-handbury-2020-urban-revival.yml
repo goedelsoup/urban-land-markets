@@ -1,16 +1,19 @@
 class: finding
 label: Couture and Handbury 2020 — Urban Revival in America
 description: |
-  Couture and Handbury (2020, Journal of Urban Economics) documented the movement of young
-  college graduates into US downtowns since 2000 and estimated what drove it. [inference] They
-  attribute much of it to the value those households place on proximity to non-tradable
-  services such as restaurants and bars, rather than to changes in jobs downtown. [inference] How
-  much of the rise in demand for those services is itself caused by the in-movers is [open].
-  Not yet catalogued.
+  Couture and Handbury (2020, Journal of Urban Economics) documented the movement of college
+  graduates toward US city centres since 2000. [inference] Per the abstract of the earlier NBER
+  version (w24084, 2017), the movement is driven almost entirely by younger graduates in larger
+  cities, and in a residential choice model their rising taste for non-tradable service
+  amenities such as restaurants and nightlife accounts for more than 40 percent of it.
+  [verified] That the published version reports the same share is [inference]. The abstract
+  quantifies jobs and house prices as well but gives no share for them, so the claim that jobs
+  matter less is [inference]. How much of the rise in demand for those services is itself caused
+  by the in-movers is [open].
 properties:
   identification: structural
   effect_unit: share of the rise in downtown population of young graduates attributed to amenity preference
-  place: Downtowns of large US metropolitan areas, 2000–2010
+  place: Central areas of large US cities, 2000–2010 (per the working paper's title and abstract)
   conditions: |
     Combines Census data with establishment counts; amenity preferences are estimated from a
     location choice model, so the attribution rests on that model's specification.
@@ -20,5 +23,7 @@ links:
     relationship: supports
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2020-103267.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

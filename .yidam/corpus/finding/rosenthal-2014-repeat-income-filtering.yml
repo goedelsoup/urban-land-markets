@@ -3,22 +3,26 @@ label: Rosenthal 2014 — Filtering Measured by a Repeat-Income Model
 description: |
   Rosenthal (2014, American Economic Review) followed the same dwellings across waves of the
   American Housing Survey and measured how the income of their occupants changes as they age.
-  [inference] It reports that housing filters down, with occupant income falling as homes age,
-  and that this occurs faster for rental housing than for owner-occupied. [inference] The paper's
-  annual filtering rate is not held here and is [open] until it is catalogued.
+  [inference] Per the abstract, using 1985–2011 panel data, real annual filtering rates are 2.5%
+  for rental and 0.5% for owner-occupied housing; rates vary inversely with the income elasticity
+  of demand and with house price inflation, are sensitive to tenure transitions, and for most
+  locations filtering is robust. [verified] Which locations are the exceptions is not in the
+  abstract and is [open]; it bears on the rival account in which homes filter up.
 properties:
   identification: panel-descriptive
-  effect_unit: percent change in real occupant income per year of dwelling age
+  effect_value: 2.5
+  effect_unit: real annual filtering rate, percent, rental housing (0.5 for owner-occupied)
   place: US dwellings sampled in the American Housing Survey national panel
   conditions: |
-    National panel of dwellings from the mid-1980s on; occupant income measured at each visit.
-    The paper also reports slower filtering where house prices rise faster, which bears on the
-    rival account in which homes filter up.
+    American Housing Survey national panel, 1985–2011; occupant income measured at each visit.
+    Filtering is slower where house prices rise faster.
   standing: inference
 links:
   - target: ../supply-response/filtering.yml
     relationship: supports
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../../catalog/doi-10-1257-aer-104-2-687.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

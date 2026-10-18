@@ -6,7 +6,7 @@ description: |
   neighbourhoods in the 1990s. [inference] It reports that poor households in gentrifying
   neighbourhoods were less likely to move than poor households elsewhere. [inference] The
   authors suggest that improving services made residents more willing to stay despite higher
-  rents; that explanation is [open]. Not yet catalogued.
+  rents; that explanation is [open]. Catalogued from metadata only; unread.
 properties:
   identification: panel-descriptive
   effect_unit: probability that a poor household moves, gentrifying against non-gentrifying neighbourhoods
@@ -20,5 +20,7 @@ links:
     relationship: contradicts
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../../catalog/doi-10-1080-01944360408976337.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

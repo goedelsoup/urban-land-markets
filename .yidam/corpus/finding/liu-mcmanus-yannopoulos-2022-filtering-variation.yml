@@ -6,7 +6,8 @@ description: |
   filtering rates vary widely, and that in supply-constrained, high-price markets homes can
   filter up rather than down. [open] If that holds, filtering is not a general source of
   low-income housing in exactly the markets where it is most needed. [inference] The finding is
-  held [open] because the paper has not been read for this corpus; it is seeded because the
+  held [open] because the paper has not been read for this corpus — it is catalogued from its
+  Crossref record only; it is seeded because the
   filtering pathway needs a contrary finding on record, and this is the nearest one known.
 properties:
   identification: panel-descriptive
@@ -21,5 +22,7 @@ links:
     relationship: contradicts
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2021-103758.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

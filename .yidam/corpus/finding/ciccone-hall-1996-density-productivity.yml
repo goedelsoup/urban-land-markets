@@ -1,25 +1,30 @@
 class: finding
 label: Ciccone and Hall 1996 — Productivity and the Density of Economic Activity
 description: |
-  Ciccone and Hall (1996, American Economic Review) related labour productivity across US
-  states to the density of employment in their counties, instrumenting density with historical
-  variables. [inference] They report that doubling employment density raises average labour
-  productivity by about six percent. [inference] Their estimate does not separate agglomeration
-  from sorting of more productive workers into dense places; how much of the six percent is
-  sorting is [open]. Not yet catalogued.
+  Ciccone and Hall (1996, American Economic Review; catalogued through its 1993 NBER working
+  paper, w4313) related labour productivity across US states to the density of employment in
+  their counties. [inference] Per the working-paper abstract, on US gross state output
+  agglomeration more than offsets congestion in denser areas; the elasticity of productivity
+  with respect to density is small, but explains more than 50% of observed state productivity
+  differences. [verified] The figure of about six percent per doubling of density is recalled
+  from the published version, which has not been read, and holds [inference]. The estimate does
+  not separate agglomeration from sorting of more productive workers into dense places; how much
+  is sorting is [open].
 properties:
   identification: instrumental-variables
   effect_value: 6
   effect_unit: percent labour productivity per doubling of employment density
   place: US states, with density measured at county level
   conditions: |
-    Cross-section of states for 1988; instruments include historical population and the
-    presence of a railroad in the 19th century.
+    Cross-section of US states. The year of data and the historical instruments are recalled
+    from the published version, not read, and are [inference].
   standing: inference
 links:
   - target: ../market-response/agglomeration.yml
     relationship: supports
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../../catalog/doi-10-3386-w4313.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
