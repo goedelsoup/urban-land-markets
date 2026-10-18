@@ -23,7 +23,7 @@ Sorted by: kind, then alphabetically.
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
 | [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 5 | 1v / 2i / 2o | — | 30 |
-| [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 6 | 0v / 3i / 0o | — | 33 |
+| [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 6 | 2v / 1i / 1o | — | 39 |
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 4 | 1v / 3i / 1o | — | 30 |
 | [combes-duranton-gobillon-2008-sorting.yml](finding/combes-duranton-gobillon-2008-sorting.yml) | finding | Combes, Duranton and Gobillon 2008 — Spatial Wage Disparities and Sorting | 3 | 0v / 3i / 0o | — | 25 |
@@ -62,7 +62,8 @@ Sorted by: kind, then alphabetically.
 | [alonso-muth-mills-bid-rent-agricultural-rent.yml](parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml) | parameter | Bid-Rent Model — Agricultural Rent | 2 | 0v / 0i / 1o | — | 17 |
 | [alonso-muth-mills-bid-rent-t.yml](parameter/alonso-muth-mills-bid-rent-t.yml) | parameter | Bid-Rent Model — Commuting Cost per Unit Distance (t) | 2 | 0v / 1i / 1o | — | 18 |
 | [alonso-muth-mills-bid-rent-y.yml](parameter/alonso-muth-mills-bid-rent-y.yml) | parameter | Bid-Rent Model — Household Income (y) | 2 | 0v / 1i / 1o | — | 17 |
-| [hedonic-price-function-beta-k.yml](parameter/hedonic-price-function-beta-k.yml) | parameter | Hedonic Price Function — Implicit Price Coefficient (β_k) | 3 | 0v / 2i / 1o | — | 23 |
+| [hedonic-price-function-beta-k.yml](parameter/hedonic-price-function-beta-k.yml) | parameter | Hedonic Price Function — Implicit Price Coefficient (β_k) | 2 | 0v / 1i / 1o | — | 20 |
+| [hedonic-price-function-beta-test-score.yml](parameter/hedonic-price-function-beta-test-score.yml) | parameter | Hedonic Price Function — Coefficient on Elementary Test Score (β_test) | 4 | 2v / 2i / 1o | — | 29 |
 | [residual-land-value-pro-forma-build-period.yml](parameter/residual-land-value-pro-forma-build-period.yml) | parameter | Pro Forma — Build Period | 2 | 0v / 1i / 1o | — | 17 |
 | [residual-land-value-pro-forma-construction-cost.yml](parameter/residual-land-value-pro-forma-construction-cost.yml) | parameter | Pro Forma — Construction Cost | 2 | 0v / 0i / 1o | — | 18 |
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 2 | 0v / 1i / 1o | — | 18 |
