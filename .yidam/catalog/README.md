@@ -16,6 +16,7 @@ Sorted by: type, then slug.
 -->
 | Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
 |---|---|---|---|---|---|---|
+| [bls-cpi-u-all-items.md](bls-cpi-u-all-items.md) | dataset | BLS Consumer Price Index, All Items flat file — CPI-U and related series, monthly and annual averages, 1913 on. | yes | 1 | 0 | 0 |
 | [doi-10-1016-j-jue-2007-04-004.md](doi-10-1016-j-jue-2007-04-004.md) | paper | Combes, Duranton and Gobillon 2008, JUE — spatial wage disparities and worker sorting. | yes | 1 | 1 | 0 |
 | [doi-10-1016-j-jue-2020-103267.md](doi-10-1016-j-jue-2020-103267.md) | paper | Couture and Handbury 2020, JUE — urban revival among young college graduates. | yes | 2 | 1 | 0 |
 | [doi-10-1016-j-regsciurbeco-2021-103758.md](doi-10-1016-j-regsciurbeco-2021-103758.md) | paper | Liu, McManus and Yannopoulos 2022, RSUE — variation in filtering rates. | yes | 1 | 1 | 0 |

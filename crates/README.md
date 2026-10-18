@@ -30,7 +30,7 @@ something can invoke it, and this column is what tells the two apart.
 | Crate | Capability | Description |
 |---|---|---|
 | [house-price-index](house-price-index/) | — | Connector stub: house price and rent index series by place (FHFA HPI, HM Land Registry, OECD RHPI) |
-| [price-deflator](price-deflator/) | — | Connector stub: national consumer price index series (BLS CPI-U, ONS CPIH, OECD) for restating prices across price-years |
+| [price-deflator](price-deflator/) | — | Connector: annual CPI series for restating prices across price-years — BLS CPI-U built; ONS CPIH and OECD declared |
 <!-- /REGEN -->
 
 ## Index status
