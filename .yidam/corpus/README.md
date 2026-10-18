@@ -60,7 +60,7 @@ Sorted by: kind, then alphabetically.
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 3 | 0v / 2i / 1o | — | 25 |
 | [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 3 | 1v / 2i / 1o | — | 26 |
 | [alonso-muth-mills-bid-rent-agricultural-rent.yml](parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml) | parameter | Bid-Rent Model — Agricultural Rent | 2 | 0v / 0i / 1o | — | 17 |
-| [alonso-muth-mills-bid-rent-t.yml](parameter/alonso-muth-mills-bid-rent-t.yml) | parameter | Bid-Rent Model — Commuting Cost per Unit Distance (t) | 2 | 0v / 1i / 1o | — | 18 |
+| [alonso-muth-mills-bid-rent-t.yml](parameter/alonso-muth-mills-bid-rent-t.yml) | parameter | Bid-Rent Model — Commuting Cost per Unit Distance (t) | 3 | 1v / 3i / 1o | — | 27 |
 | [alonso-muth-mills-bid-rent-y.yml](parameter/alonso-muth-mills-bid-rent-y.yml) | parameter | Bid-Rent Model — Household Income (y) | 2 | 0v / 1i / 1o | — | 17 |
 | [hedonic-price-function-beta-k.yml](parameter/hedonic-price-function-beta-k.yml) | parameter | Hedonic Price Function — Implicit Price Coefficient (β_k) | 2 | 0v / 1i / 1o | — | 20 |
 | [hedonic-price-function-beta-test-score.yml](parameter/hedonic-price-function-beta-test-score.yml) | parameter | Hedonic Price Function — Coefficient on Elementary Test Score (β_test) | 4 | 2v / 2i / 1o | — | 29 |
