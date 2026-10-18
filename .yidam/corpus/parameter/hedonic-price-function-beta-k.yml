@@ -1,13 +1,12 @@
 class: parameter
 label: Hedonic Price Function — Implicit Price Coefficient (β_k)
 description: |
-  The model holds no value for β_k, the coefficient on characteristic k: it is estimated per
-  characteristic per place, and those estimates are held on findings, not here. [inference]
-  Its value for any one characteristic is [open] on this node. Black 1999 estimates it for
-  elementary test scores at attendance-zone boundaries, stated as about 2.5% of price per 5%
-  of test score — a different unit from β_k's, and recalled, not read. [inference] The old
-  parameter list wrote its dimension as log price per unit of characteristic. No catalog entry
-  is cited here; the finding cites its own.
+  The model holds no single value for β_k, the coefficient on characteristic k: it is estimated
+  per characteristic per place, and each estimate is held as its own parameter node with the
+  finding that produced it. [inference] A value for β_k in general is [open], and may not
+  exist. The one estimate held so far is the coefficient on elementary test score in suburban
+  Boston, hedonic-price-function-beta-test-score.yml. The old parameter list wrote β_k's
+  dimension as log price per unit of characteristic. No catalog entry is cited here.
 properties:
   symbol: beta_k
   unit: unstated
@@ -17,7 +16,5 @@ properties:
 links:
   - target: ../model/hedonic-price-function.yml
     relationship: parameter-of
-  - target: ../finding/black-1999-school-boundary-premium.yml
-    relationship: estimated-by
   - target: ../parameter.ont.yml
     relationship: instance-of
