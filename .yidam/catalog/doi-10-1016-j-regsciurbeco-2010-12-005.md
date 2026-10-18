@@ -17,6 +17,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-10-18
     from: 0
+  - sha256: a5b76dc0318372b16e6e0c4ee2edd3bd95417d5176684f6b95c44d1df99a8203
+    bytes: 79040
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 1
 ---
 
 # doi:10.1016/j.regsciurbeco.2010.12.005
