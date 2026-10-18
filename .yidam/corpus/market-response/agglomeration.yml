@@ -1,0 +1,30 @@
+class: market-response
+label: Agglomeration
+description: |
+  The pathway by which the density of economic activity raises the productivity of the firms and
+  workers in it, and through wages raises the rent of land where activity concentrates.
+  [inference] Its existence is not much disputed; its size is, because more productive workers
+  also choose denser places, and part of the wage gap between dense and sparse places is sorting
+  rather than agglomeration. [inference] How much of the urban wage premium survives once
+  sorting is controlled for is [open].
+properties:
+  pathway: |
+    1. Firms and workers locate near one another.
+    2. Sharing (inputs, infrastructure), matching (larger labour markets) and learning (the
+       spread of knowledge) raise output per worker.
+    3. Higher productivity is paid out as higher wages and profits.
+    4. Workers and firms bid for sites within reach of the concentration, and land rents rise.
+  rival_accounts: |
+    Agglomeration: density causes the productivity gap. Sorting: workers who are more productive
+    for other reasons choose dense places, so the gap mostly reflects who lives there.
+    Natural advantage: some places were productive first and drew density to them.
+  effect_sign: raises
+  effect_magnitude: 6
+  effect_unit: percent labour productivity per doubling of employment density (US states, 1988)
+  effect_standing: inference
+  standing: inference
+links:
+  - target: ../land-value/us-metropolitan-residential-land-value.yml
+    relationship: changes
+  - target: ../market-response.ont.yml
+    relationship: instance-of

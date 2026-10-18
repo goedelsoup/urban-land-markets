@@ -1,0 +1,25 @@
+class: market-driver
+label: Market Driver
+foundational_type:
+  ontology: bfo
+  type: quality
+  iri: http://purl.obolibrary.org/obo/BFO_0000019
+description: |
+  A condition of a place produced by another system — its accessibility, an amenity or a
+  disamenity — as the land market sees it; the input end of a market response that this
+  corpus does not itself model.
+properties:
+  - name: driver_kind
+    type: string
+    values: [accessibility, amenity, disamenity]
+    description: Which kind of condition the market is responding to.
+  - name: owning_corpus
+    type: string
+    values: [travel-demand, urban-environment-health, land-use-activity, unsettled]
+    description: The sibling corpus that owns the condition itself; `unsettled` where ownership is an open question.
+edge_policy: characteristic
+edges:
+  - relationship: drives
+    target: market-response
+    direction: out
+    description: A market response this condition sets off.

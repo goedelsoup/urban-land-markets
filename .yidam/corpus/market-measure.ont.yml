@@ -1,0 +1,26 @@
+class: market-measure
+label: Market Measure
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  An observable statistic of a land or housing market — a sale price, a rent, a vacancy rate,
+  a price-to-income ratio, an absorption rate — the output that findings report and models predict.
+properties:
+  - name: measure_kind
+    type: string
+    values: [price, rent, rate, ratio, quantity]
+    description: What sort of statistic it is.
+  - name: unit
+    type: string
+    description: The unit it is stated in.
+  - name: indexing
+    type: text
+    description: How a value of this measure carries its place and price-year.
+edge_policy: characteristic
+edges:
+  - relationship: proxies
+    target: land-value
+    direction: out
+    description: A land value this statistic is evidence about without being it.

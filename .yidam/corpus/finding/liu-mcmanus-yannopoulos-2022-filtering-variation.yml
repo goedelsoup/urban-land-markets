@@ -1,0 +1,25 @@
+class: finding
+label: Liu, McManus and Yannopoulos 2022 — Variation in Filtering Rates
+description: |
+  Liu, McManus and Yannopoulos (2022, Regional Science and Urban Economics) estimated filtering
+  rates across US metropolitan areas and over time. [open] They are reported to find that
+  filtering rates vary widely, and that in supply-constrained, high-price markets homes can
+  filter up rather than down. [open] If that holds, filtering is not a general source of
+  low-income housing in exactly the markets where it is most needed. [inference] The finding is
+  held [open] because the paper has not been read for this corpus; it is seeded because the
+  filtering pathway needs a contrary finding on record, and this is the nearest one known.
+properties:
+  identification: panel-descriptive
+  effect_unit: filtering rate by metropolitan area and period
+  place: US metropolitan areas sampled in the American Housing Survey
+  conditions: |
+    Extends the repeat-income approach of Rosenthal (2014) to estimate rates separately by
+    market and period. Details of sample and specification [open] until catalogued.
+  standing: open
+links:
+  - target: ../supply-response/filtering.yml
+    relationship: contradicts
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

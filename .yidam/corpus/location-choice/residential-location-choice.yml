@@ -1,0 +1,25 @@
+class: location-choice
+label: Residential Location Choice
+description: |
+  A household's choice of where to live within a metropolitan area. [inference] In the
+  monocentric account, the household trades housing space against commuting cost, and land rent
+  falls with distance from the centre until the two balance; in amenity accounts, it also trades
+  rent against local services, schools and neighbours. [inference] Which of those trade-offs
+  dominates for which household segment is [open], and the gentrification and displacement
+  pathways disagree about it.
+properties:
+  trade_off: |
+    More floor space and lower rent per unit farther out, against longer commutes and, for some
+    households, fewer local amenities. Households also weigh moving costs and ties to place, which
+    weigh most on those who rent with low incomes.
+  choice_set: |
+    Neighbourhoods (tracts or zones) within one metropolitan housing market, and for some studies
+    the choice to leave the metropolitan area.
+  standing: inference
+links:
+  - target: ../market-agent/low-income-renter-households.yml
+    relationship: made-by
+  - target: ../market-agent/young-college-educated-households.yml
+    relationship: made-by
+  - target: ../location-choice.ont.yml
+    relationship: instance-of

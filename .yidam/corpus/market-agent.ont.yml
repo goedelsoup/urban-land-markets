@@ -1,0 +1,33 @@
+class: market-agent
+label: Market Agent
+foundational_type:
+  ontology: bfo
+  type: role
+  iri: http://purl.obolibrary.org/obo/BFO_0000023
+description: |
+  A segment of households or firms in the role it plays in a land market — renter, owner,
+  developer, landlord, firm by sector — a role its bearers gain and lose, distinct from the
+  bearers themselves.
+properties:
+  - name: bearer_kind
+    type: string
+    values: [household, firm]
+    description: What kind of entity bears the role.
+  - name: decision_kind
+    type: string
+    values: [location, supply, both]
+    description: Whether the segment's market decisions are about where to be, what stock to provide, or both.
+  - name: segment
+    type: text
+    prose: true
+    description: How the segment is delimited — tenure, income band, sector — as the evidence delimits it.
+edge_policy: characteristic
+edges:
+  - relationship: makes
+    target: location-choice
+    direction: out
+    description: Inverse of made-by — a location decision this segment makes.
+  - relationship: makes
+    target: supply-response
+    direction: out
+    description: Inverse of made-by — a supply pathway this segment's decisions carry.

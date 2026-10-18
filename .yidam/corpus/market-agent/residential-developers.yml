@@ -1,0 +1,18 @@
+class: market-agent
+label: Residential Developers
+description: |
+  Firms that acquire land, obtain permission and build housing for sale or rent — the segment
+  whose decisions turn a price signal into new floor space. [inference] A developer builds when
+  the expected value of the completed project exceeds construction cost, required profit and the
+  price of the land; this is the decision the residual land value pro forma represents.
+  [inference] How far developers' required margins differ between markets is [open].
+properties:
+  bearer_kind: firm
+  decision_kind: supply
+  segment: |
+    Firms building residential floor space for sale or rent, of any size; no split by scale yet.
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: makes
+  - target: ../market-agent.ont.yml
+    relationship: instance-of

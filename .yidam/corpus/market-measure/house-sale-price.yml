@@ -1,0 +1,16 @@
+class: market-measure
+label: House Sale Price
+description: |
+  The price at which a dwelling changes hands in an arm's-length sale. [inference] It bundles the
+  value of the structure with the value of the land under it, so it is evidence about land value
+  without being land value. [inference] A sale price is held only with its place and the year of
+  sale; a hedonic or repeat-sales adjustment is needed before two sales can be compared. [inference]
+properties:
+  measure_kind: price
+  unit: currency per dwelling (or per square metre of floor space)
+  indexing: Place of the dwelling and the calendar year of sale, which is its price-year.
+links:
+  - target: ../land-value/us-metropolitan-residential-land-value.yml
+    relationship: proxies
+  - target: ../market-measure.ont.yml
+    relationship: instance-of

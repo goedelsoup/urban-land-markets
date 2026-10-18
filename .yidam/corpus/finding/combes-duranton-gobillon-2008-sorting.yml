@@ -1,0 +1,23 @@
+class: finding
+label: Combes, Duranton and Gobillon 2008 — Spatial Wage Disparities and Sorting
+description: |
+  Combes, Duranton and Gobillon (2008, Journal of Urban Economics) used a large panel of French
+  workers who moved between employment areas to separate the effect of a place on wages from the
+  effect of who works there. [inference] They report that sorting of workers by skill accounts
+  for a large share of wage differences between areas, so that estimates of agglomeration which
+  do not control for it are overstated. [inference] This bears against the size of the
+  agglomeration effect, not its existence. [inference] Not yet catalogued; France is held as a
+  place in prose because no French jurisdiction node exists yet.
+properties:
+  identification: panel-descriptive
+  effect_unit: share of spatial wage variance explained by worker characteristics
+  place: Employment areas of mainland France
+  conditions: |
+    Worker fixed effects estimated from movers between areas; assumes moves are not driven by
+    unobserved match-specific productivity.
+  standing: inference
+links:
+  - target: ../market-response/agglomeration.yml
+    relationship: contradicts
+  - target: ../finding.ont.yml
+    relationship: instance-of

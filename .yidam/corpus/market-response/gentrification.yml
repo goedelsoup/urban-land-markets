@@ -1,0 +1,33 @@
+class: market-response
+label: Gentrification
+description: |
+  The pathway by which higher-income households move into a lower-income neighbourhood and rents
+  and prices there rise. [inference] In US central cities since 2000 the in-movers have mostly
+  been young college graduates, and their move is associated with rising demand for proximity to
+  consumption amenities. [inference] Gentrification is held separately from displacement: whether
+  the arrival of higher-income households forces out existing low-income residents is a
+  different claim with different evidence. [inference] Whether new market-rate building in a
+  low-income area sets off gentrification or relieves it is contested, and held [open] here.
+properties:
+  pathway: |
+    1. A neighbourhood near the centre gains amenity or access, or its relative price falls far
+       enough to attract new buyers.
+    2. Higher-income households move in.
+    3. Local services that serve them open, which raises the neighbourhood's appeal to similar
+       households.
+    4. Demand rises faster than supply, and rents and prices rise.
+  rival_accounts: |
+    Amenity-led: changes in what young graduates value pull them downtown. Supply-induced: new
+    market-rate buildings signal a neighbourhood's change and raise nearby rents. Supply-relief:
+    new buildings absorb high-income demand that would otherwise bid for existing homes, lowering
+    nearby rents. The second and third are rivals over the same observation.
+  effect_sign: raises
+  effect_standing: inference
+  standing: open
+links:
+  - target: ../market-measure/residential-rent.yml
+    relationship: changes
+  - target: ../location-choice/residential-location-choice.yml
+    relationship: shifts
+  - target: ../market-response.ont.yml
+    relationship: instance-of

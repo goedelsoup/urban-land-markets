@@ -1,0 +1,40 @@
+class: model
+label: Model
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  An analytical or computational method that formalizes a market or supply pathway — bid-rent,
+  hedonic pricing, a development pro forma — a pathway made computable.
+properties:
+  - name: model_family
+    type: string
+    required: true
+    values: [equilibrium-analytical, hedonic-regression, spatial-equilibrium, discrete-choice, pro-forma, land-use-transport-simulation, agent-based]
+    description: The modelling tradition the method belongs to.
+  - name: formulation
+    type: text
+    prose: true
+    description: The model's core equations or rules, in words or notation.
+  - name: standing
+    type: claim
+    description: The evidence standing of the node's account of the model.
+edge_policy: characteristic
+edges:
+  - relationship: formalizes
+    target: market-response
+    direction: out
+    description: A price or location pathway the model encodes.
+  - relationship: formalizes
+    target: supply-response
+    direction: out
+    description: A supply pathway the model encodes.
+  - relationship: represents
+    target: location-choice
+    direction: out
+    description: A location decision the model represents.
+  - relationship: outputs
+    target: market-measure
+    direction: out
+    description: A market statistic the model predicts.

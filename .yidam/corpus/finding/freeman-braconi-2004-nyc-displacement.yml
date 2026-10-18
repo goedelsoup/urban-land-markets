@@ -1,0 +1,24 @@
+class: finding
+label: Freeman and Braconi 2004 — Gentrification and Displacement in New York City
+description: |
+  Freeman and Braconi (2004, Journal of the American Planning Association) used the New York
+  City Housing and Vacancy Survey to compare moves by poor households in gentrifying and other
+  neighbourhoods in the 1990s. [inference] It reports that poor households in gentrifying
+  neighbourhoods were less likely to move than poor households elsewhere. [inference] The
+  authors suggest that improving services made residents more willing to stay despite higher
+  rents; that explanation is [open]. Not yet catalogued.
+properties:
+  identification: panel-descriptive
+  effect_unit: probability that a poor household moves, gentrifying against non-gentrifying neighbourhoods
+  place: New York City sub-borough areas classed as gentrifying in the 1990s
+  conditions: |
+    1990s New York, where much of the low-income rental stock was rent-stabilised, which may
+    have damped moves; how far the result carries to markets without such protection is [open].
+  standing: inference
+links:
+  - target: ../market-response/displacement.yml
+    relationship: contradicts
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

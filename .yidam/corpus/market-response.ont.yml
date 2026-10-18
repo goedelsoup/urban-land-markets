@@ -1,0 +1,54 @@
+class: market-response
+label: Market Response
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  A causal pathway by which a change in accessibility, amenity, regulation or tax moves a
+  price, a land value or a location decision — capitalization, gentrification, displacement,
+  agglomeration — the hub of the corpus, because a city's growth and decline are made of
+  these responses.
+properties:
+  - name: pathway
+    type: text
+    prose: true
+    description: The causal chain, step by step, from the condition acted on to the price or location outcome.
+  - name: rival_accounts
+    type: text
+    prose: true
+    description: The competing explanations of this pathway, each named, held side by side rather than resolved.
+  - name: effect_sign
+    type: string
+    values: [raises, lowers, ambiguous]
+    description: The sign of the effect on the outcome the pathway changes.
+  - name: effect_magnitude
+    type: number
+    description: A central estimate of the effect size, where the corpus holds one.
+  - name: effect_unit
+    type: string
+    description: What `effect_magnitude` is expressed in, including place and price-year where it is a price.
+  - name: effect_standing
+    type: claim
+    description: The evidence standing of the structured effect (sign and magnitude).
+  - name: standing
+    type: claim
+    description: The evidence standing of the pathway as a whole.
+edge_policy: characteristic
+edges:
+  - relationship: changes
+    target: market-measure
+    direction: out
+    description: An observable market statistic the pathway moves.
+  - relationship: changes
+    target: land-value
+    direction: out
+    description: A land value the pathway moves.
+  - relationship: shifts
+    target: location-choice
+    direction: out
+    description: A location decision whose outcome the pathway changes.
+  - relationship: triggers
+    target: supply-response
+    direction: out
+    description: A supply pathway set off by the price change this pathway produces.

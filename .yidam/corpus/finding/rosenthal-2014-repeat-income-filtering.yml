@@ -1,0 +1,24 @@
+class: finding
+label: Rosenthal 2014 — Filtering Measured by a Repeat-Income Model
+description: |
+  Rosenthal (2014, American Economic Review) followed the same dwellings across waves of the
+  American Housing Survey and measured how the income of their occupants changes as they age.
+  [inference] It reports that housing filters down, with occupant income falling as homes age,
+  and that this occurs faster for rental housing than for owner-occupied. [inference] The paper's
+  annual filtering rate is not held here and is [open] until it is catalogued.
+properties:
+  identification: panel-descriptive
+  effect_unit: percent change in real occupant income per year of dwelling age
+  place: US dwellings sampled in the American Housing Survey national panel
+  conditions: |
+    National panel of dwellings from the mid-1980s on; occupant income measured at each visit.
+    The paper also reports slower filtering where house prices rise faster, which bears on the
+    rival account in which homes filter up.
+  standing: inference
+links:
+  - target: ../supply-response/filtering.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,25 @@
+class: finding
+label: Ciccone and Hall 1996 — Productivity and the Density of Economic Activity
+description: |
+  Ciccone and Hall (1996, American Economic Review) related labour productivity across US
+  states to the density of employment in their counties, instrumenting density with historical
+  variables. [inference] They report that doubling employment density raises average labour
+  productivity by about six percent. [inference] Their estimate does not separate agglomeration
+  from sorting of more productive workers into dense places; how much of the six percent is
+  sorting is [open]. Not yet catalogued.
+properties:
+  identification: instrumental-variables
+  effect_value: 6
+  effect_unit: percent labour productivity per doubling of employment density
+  place: US states, with density measured at county level
+  conditions: |
+    Cross-section of states for 1988; instruments include historical population and the
+    presence of a railroad in the 19th century.
+  standing: inference
+links:
+  - target: ../market-response/agglomeration.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,24 @@
+class: jurisdiction
+label: Jurisdiction
+foundational_type:
+  ontology: bfo
+  type: site
+  iri: http://purl.obolibrary.org/obo/BFO_0000029
+description: |
+  A place under a common government — a country, metropolitan area or city — where an
+  instrument is in force or a price or finding was observed, so that every price carries its
+  place.
+properties:
+  - name: level
+    type: string
+    values: [supranational, national, subnational, metropolitan, municipal]
+    description: The tier of government.
+  - name: currency
+    type: string
+    description: The ISO 4217 code prices observed here are stated in.
+edge_policy: characteristic
+edges:
+  - relationship: enacts
+    target: policy-instrument
+    direction: out
+    description: Inverse of enacted-in — an instrument that has been in force here.

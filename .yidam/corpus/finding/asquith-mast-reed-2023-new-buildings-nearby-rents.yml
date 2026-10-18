@@ -1,0 +1,26 @@
+class: finding
+label: Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents
+description: |
+  Asquith, Mast and Reed (2023, Review of Economics and Statistics) studied large new market-rate
+  apartment buildings completed in low-income neighbourhoods of US cities. [inference] They report
+  that rents in nearby existing buildings fell relative to slightly more distant ones, by roughly
+  five to seven percent, and that in-migration from low-income neighbourhoods rose. [inference]
+  This contradicts the supply-induced account of gentrification, in which new building raises
+  nearby rents; it does not bear on the amenity-led account. [inference] Not yet catalogued.
+properties:
+  identification: difference-in-differences
+  effect_unit: percent change in rents of existing units within 250 m of a new building
+  place: Low-income neighbourhoods near downtown in eleven large US cities
+  conditions: |
+    Compares buildings within a short distance of each new building with those somewhat
+    farther away, before and after completion. Listing rents, not contract rents.
+  standing: inference
+links:
+  - target: ../market-response/gentrification.yml
+    relationship: contradicts
+  - target: ../market-measure/residential-rent.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

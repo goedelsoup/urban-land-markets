@@ -1,0 +1,21 @@
+id: structured-parameters
+summary: model parameters held as a top-level `parameters:` list, each carrying its standing inline
+decision: |
+  A model instance carries its parameters as a top-level `parameters:` list beside
+  `properties:`, one entry per parameter: name, value, unit, and a `basis:` text field that
+  opens with the parameter's claim tag ([inference] or [open]) followed by where the value
+  comes from. Structured effects on market-response and elasticities on supply-response are
+  flattened into scalar properties instead (sign, value, unit, standing), because each node
+  holds one effect and the class contract can type it.
+context: |
+  The samudaya hint asked for structured model parameters from genesis so city-engine can read
+  them. The `.ont.yml` contract types scalars only (string, text, date, number, ref, claim,
+  quotation); it has no list-of-records type. A scratch test under yidam 0.19.0 showed that a
+  top-level `parameters:` list passes `graph-check` and `lint`, untyped; a nested
+  `claim_tag:` inside it is not read as a claim (INFO claim-property-undeclared), while a tag
+  in a text value is counted by the whole-file claim counter.
+rationale: |
+  The list keeps parameters machine-readable without inventing a gate the tooling does not
+  run, and the inline tag keeps each value's standing visible to the claim counter. The cost
+  is that the gate does not check the list's shape; any reader must. If yidam gains a
+  structured property type, migrate to it and retire this record — worth raising upstream.

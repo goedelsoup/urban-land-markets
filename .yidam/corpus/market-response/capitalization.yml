@@ -1,0 +1,36 @@
+class: market-response
+label: Capitalization
+description: |
+  The pathway by which the value of a site's access, amenities and tax burden is built into the
+  price of the land, so that buyers pay up front for what the location will deliver. [inference]
+  It is the central pathway of the corpus: accessibility, school quality and policy reach prices
+  through it, and every other market response in the corpus either assumes it or qualifies it.
+  [inference] How fully a change is capitalized depends on how elastic supply is in that place —
+  where new housing can be built, more of the change shows up as quantity and less as price.
+  [inference] The degree of capitalization for any particular amenity in any particular place is
+  [open] until a finding for that place is held.
+properties:
+  pathway: |
+    1. A condition of a site improves (better school, new rail station, lower tax).
+    2. More households want to live there at the old price.
+    3. If supply cannot expand quickly, competition among bidders raises the price.
+    4. The price rises until the premium equals the present value of the improvement to the
+       marginal buyer; the land, not the structure, carries the premium.
+    5. New buyers pay for the improvement; owners at the time of the change receive it as a gain.
+  rival_accounts: |
+    Full capitalization (the premium equals the full value of the improvement) against partial
+    capitalization (elastic supply, heterogeneous buyers and imperfect information leave part of
+    it unpriced). A further account holds that what is capitalized is partly the neighbours the
+    amenity attracts, not the amenity alone.
+  effect_sign: raises
+  effect_standing: inference
+  standing: inference
+links:
+  - target: ../market-measure/house-sale-price.yml
+    relationship: changes
+  - target: ../land-value/us-metropolitan-residential-land-value.yml
+    relationship: changes
+  - target: ../supply-response/new-construction.yml
+    relationship: triggers
+  - target: ../market-response.ont.yml
+    relationship: instance-of

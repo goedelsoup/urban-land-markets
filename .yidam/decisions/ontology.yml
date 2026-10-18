@@ -1,0 +1,102 @@
+id: ontology
+summary: urban land markets — 11 classes around a market-response hub, aligned to BFO; single-elector
+corpus_depth: 28              # user asked for ~25–30, weighted toward the hub, never padded
+governance: single-elector
+electors: [goedelsoup]
+context: |
+  Ten samudaya seeds framed the dialogue. Axioms: land-value, location-choice, market-response
+  (the hub). Constraints: this is one of six sibling corpora under goedelsoup/ feeding
+  city-engine and owns one question — how rents, land values and household and firm locations
+  respond to accessibility, amenity and policy; activity belongs to land-use-activity and
+  infrastructure cost to civic-infrastructure; every price carries its place and price-year;
+  engine output is never evidence. Hints: hold agglomeration and displacement as contested;
+  align shared classes (jurisdiction) by gather rather than shared schema; seams to four
+  siblings; give models structured parameters from genesis.
+
+  A first sketch of six classes (market-response, land-value, location-choice, market-driver,
+  model, finding) was revised on five questions:
+  - policy instruments split from market-driver: a driver is the output of another system
+    (accessibility from travel-demand, amenity from urban-environment-health) seen by the
+    market; an instrument is set directly by a government or the player — the same split
+    traffic-design draws between control-scheme and context.
+  - market-agent made a class of segments (households by tenure and income, firms by sector,
+    developers, landlords), because evidence is organised by agent type and because
+    developers and landlords make supply decisions, which a property on location-choice
+    could not hold. Parallels road-user-type in traffic-design.
+  - jurisdiction made a class so the place-and-price-year constraint is a checkable edge;
+    submarket held as a property, since each study defines it differently.
+  - supply-response added as a fourth axiom-level concept — without it the engine cannot
+    decide whether anything is built. Filtering is a pathway under it.
+  - market-measure added (rent, price, vacancy, price-to-income, absorption) as the outputs
+    findings and models point at, parallel to performance-measure in traffic-design.
+  Capitalization and developer feasibility were each proposed as classes and declined:
+  capitalization is the first market-response pathway; feasibility is a model (residual land
+  value pro forma).
+
+  Alignment options were explained with jurisdiction (BFO site / UFO kind), market-agent
+  (BFO role / UFO role) and policy-instrument (BFO generically dependent continuant / UFO
+  relator).
+decision: |
+  Classes (11) and BFO types, IRIs checked against bfo.owl versionIRI 2019-08-26:
+    market-response    process                            BFO_0000015  (hub)
+    supply-response    process                            BFO_0000015
+    location-choice    process                            BFO_0000015
+    land-value         quality (inhering in a site)       BFO_0000019
+    market-driver      quality                            BFO_0000019
+    market-agent       role                               BFO_0000023
+    jurisdiction       site                               BFO_0000029
+    policy-instrument  generically dependent continuant   BFO_0000031
+    model              generically dependent continuant   BFO_0000031
+    finding            generically dependent continuant   BFO_0000031
+    market-measure     generically dependent continuant   BFO_0000031
+
+  Edges:
+    market-driver -drives-> market-response
+    policy-instrument -drives-> market-response
+    policy-instrument -constrains-> supply-response
+    policy-instrument -enacted-in-> jurisdiction
+    market-response -changes-> market-measure
+    market-response -changes-> land-value
+    market-response -shifts-> location-choice
+    market-response -triggers-> supply-response
+    supply-response -moderates-> market-response
+    location-choice -made-by-> market-agent
+    supply-response -made-by-> market-agent
+    market-measure -proxies-> land-value
+    model -formalizes-> market-response
+    model -formalizes-> supply-response
+    model -represents-> location-choice
+    model -outputs-> market-measure
+    finding -supports|contradicts-> market-response
+    finding -supports|contradicts-> supply-response
+    finding -estimates-> model
+    finding -measures-> market-measure
+    finding -observed-in-> jurisdiction
+
+  Foundational ontology: bfo.
+  Governance: single-elector; goedelsoup is the sole elector, with agents acting on their
+  behalf. Phases run on phase/<name> branches off main and settle by a written merge. The
+  domain's schools (rival accounts of agglomeration, filtering, displacement) are corpus
+  content — findings for and against a pathway, [open] claims — not electors.
+  Seed: ~28, weighted to the hub — capitalization, filtering, gentrification, displacement,
+  agglomeration as market-response pathways plus supply pathways; every contested pathway
+  gets a finding for and a finding against; every other class at least one instance. No
+  [verified] claims at genesis, since nothing is catalogued.
+rationale: |
+  BFO over UFO: traffic-design aligned all 21 of its classes to BFO, and matching it keeps
+  gather correspondences across the family direct. UFO was considered — its roles and
+  relators fit an institutional domain where the same household is renter then owner and
+  rent control mediates landlord and tenant — and declined because BFO's role (a realizable
+  entity gained and lost by its bearer) carries the renter-then-owner case, and mixing
+  alignments across siblings costs more than UFO would gain here. If relational instruments
+  (rent control, zoning) strain the BFO typing, revisit at an Assessment phase; do not mix.
+
+  land-value and market-measure are kept separate (one concept per class): a land value is a
+  quality of a site; a sale price is an observable statistic that proxies it.
+  market-driver typed as quality following traffic-design's context; a driver's change over
+  time is carried by the market-response it drives, not by the driver.
+
+  Ownership left [open] at genesis rather than settled by scaffolding: zoning's overlap with
+  land-use-activity (which owns what a zone permits and produces — this corpus holds only the
+  market response to it), and tax's overlap with civic-infrastructure's revenue-instrument
+  (which owns what a tax raises — this corpus holds incidence and capitalization).

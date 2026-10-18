@@ -1,0 +1,19 @@
+class: market-agent
+label: Low-Income Renter Households
+description: |
+  Households that rent and fall in the lower part of their metropolitan area's income
+  distribution — the segment whose welfare the displacement debate is about. [inference] The
+  segment is delimited differently by each study: below-median income, below poverty, Medicaid
+  enrolment, or no college degree as a proxy. [inference] Because they rent, a rise in local
+  rents reaches them as a cost, where it reaches an owner as a gain in wealth. [inference]
+properties:
+  bearer_kind: household
+  decision_kind: location
+  segment: |
+    Renter tenure; income below the area median or a poverty line, varying by study. Education
+    is sometimes used as a stand-in for income where income is not observed.
+links:
+  - target: ../location-choice/residential-location-choice.yml
+    relationship: makes
+  - target: ../market-agent.ont.yml
+    relationship: instance-of

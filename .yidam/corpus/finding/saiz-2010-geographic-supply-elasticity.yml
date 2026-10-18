@@ -1,0 +1,24 @@
+class: finding
+label: Saiz 2010 — Geographic Determinants of Housing Supply
+description: |
+  Saiz (2010, Quarterly Journal of Economics) estimated housing supply elasticities for US
+  metropolitan areas from satellite-derived measures of land lost to steep slopes and water,
+  together with an index of local land-use regulation. [inference] It reports supply as least
+  elastic in coastal, geographically constrained metropolitan areas, and regulation as more
+  restrictive where land is scarce. [inference] Its per-metropolitan elasticities are not held
+  here; which ones city-engine should take is [open]. Not yet catalogued.
+properties:
+  identification: instrumental-variables
+  effect_unit: elasticity of housing supply with respect to price, by metropolitan area
+  place: US metropolitan areas with population over 500,000
+  conditions: |
+    Cross-section of metropolitan areas; geography is treated as exogenous, regulation as
+    endogenous and instrumented. Elasticities describe long-run responses over decades.
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

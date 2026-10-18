@@ -1,0 +1,27 @@
+class: location-choice
+label: Location Choice
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  A decision in which a household or firm chooses where to locate among alternatives, and
+  what it trades off in doing so; what this corpus hands to the activity a city's form produces.
+properties:
+  - name: trade_off
+    type: text
+    prose: true
+    description: What the chooser gives up against what it gains — space against access, rent against amenity.
+  - name: choice_set
+    type: text
+    prose: true
+    description: The alternatives the decision ranges over, as the evidence frames them.
+  - name: standing
+    type: claim
+    description: The evidence standing of the node's account of the choice.
+edge_policy: characteristic
+edges:
+  - relationship: made-by
+    target: market-agent
+    direction: out
+    description: The agent segment that makes this choice.

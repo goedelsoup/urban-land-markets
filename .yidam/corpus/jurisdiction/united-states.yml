@@ -1,0 +1,18 @@
+class: jurisdiction
+label: United States
+description: |
+  The United States, where most of the seeded findings were observed — Boston-area suburbs,
+  New York City, metropolitan samples from the American Housing Survey and the Census.
+  [inference] Land-use regulation here is set mostly by municipalities and counties under state
+  enabling law, so "enacted in the United States" records the country in which a family of
+  local rules is in force, not a national rule. [inference] Prices observed here are stated in
+  US dollars; each finding carries its own price-year. Whether metropolitan areas should be
+  promoted to jurisdictions of their own is [open] until several findings share one.
+properties:
+  level: national
+  currency: USD
+links:
+  - target: ../policy-instrument/land-use-regulation.yml
+    relationship: enacts
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

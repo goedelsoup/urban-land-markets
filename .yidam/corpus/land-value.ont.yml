@@ -1,0 +1,24 @@
+class: land-value
+label: Land Value
+foundational_type:
+  ontology: bfo
+  type: quality
+  iri: http://purl.obolibrary.org/obo/BFO_0000019
+description: |
+  What a site is worth as land — site value, residual land value, assessed value — and its
+  bid-rent relation to accessibility, amenity and permitted use; both an outcome of the
+  market and, through the tax base, an input to the city that sets it.
+properties:
+  - name: valuation_basis
+    type: string
+    values: [market, residual, administrative]
+    description: Whether the value is read from transactions, derived as what is left after development cost, or set by an assessor.
+  - name: standing
+    type: claim
+    description: The evidence standing of the node's account of this value.
+edge_policy: characteristic
+edges:
+  - relationship: proxied-by
+    target: market-measure
+    direction: out
+    description: Inverse of proxies — an observable statistic that stands in for this value.

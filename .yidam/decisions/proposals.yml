@@ -1,0 +1,34 @@
+id: proposals
+summary: six implied edges, four connectors (two by pack), three calculators — all approved as presented
+context: |
+  Implied edges:
+    land-value -inheres-in-> jurisdiction        a BFO quality needs a bearer; makes place-indexing checkable on land values
+    market-response -affects-> market-agent      gentrification and displacement are defined by who is moved
+    market-response -rivals-> market-response    contested accounts compete; makes rival_accounts queryable
+    supply-response -changes-> market-measure    vacancy and absorption move with supply
+    policy-instrument -taxes-> land-value        land value tax and the land share of property tax act on the value itself
+    model -calibrated-in-> jurisdiction          a parameter set holds somewhere; city-engine needs where
+  Connectors:
+    papers            Crossref / arXiv / Europe PMC by DOI      finding, model                 pack scholarly
+    archived-reports  Wayback snapshots, pinned GitHub files   finding, policy-instrument     pack archive
+    price-deflator    national CPI series (BLS, ONS, OECD)      finding, market-measure        crate
+    house-price-index FHFA HPI, UK Land Registry, OECD RHPI     market-measure                 crate
+  Calculators:
+    price-rebase         price restated to a common price-year and currency      —
+    evidence-balance     for/against counts and mean/variance of effects per pathway and unit   statistics
+    residual-land-value  pro-forma residual, discounted over the build period   finance
+decision: |
+  Approved as presented, item by item: all six implied edges; all four connectors (papers and
+  archived-reports through packs, price-deflator and house-price-index as crate stubs);
+  all three calculators.
+prelude_domains: [statistics, finance]
+prelude_sources: [scholarly@^0.1, archive@^0.2]
+rationale: |
+  The user confirmed the report without amendment.
+  statistics: evidence-balance calls mean and variance over effect_value across findings
+  sharing a pathway and unit. finance: residual-land-value calls present_value to discount
+  the pro-forma residual. economics declined — price_elasticity takes percentage changes the
+  corpus does not hold; causal and graph-metrics declined — no calculator calls them.
+  scholarly replaces a paper-fetching crate for findings and models; archive replaces one for
+  agency reports and ordinances without DOIs. price-deflator and house-price-index have no
+  pack whose scheme matches, so they need crates.

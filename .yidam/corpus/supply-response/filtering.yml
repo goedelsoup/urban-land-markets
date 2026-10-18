@@ -1,0 +1,25 @@
+class: supply-response
+label: Filtering
+description: |
+  The pathway by which housing passes down the income distribution as it ages, so that homes
+  built for higher-income households become affordable to lower-income ones. [inference] It is the
+  mechanism by which new building at the top of the market is claimed to supply low-income
+  housing without subsidy. [inference] Whether filtering is fast enough to matter, and whether in
+  supply-constrained high-price markets homes filter up rather than down, is contested and held
+  [open] here.
+properties:
+  pathway: |
+    1. New housing is built mostly for higher-income households.
+    2. As homes age and their quality relative to new stock declines, their relative price falls.
+    3. Lower-income households move into them.
+    4. Where demand for older homes from higher-income households is strong, this reverses —
+       homes are renovated and filter up.
+  time_horizon: long-run
+  elasticity_sign: ambiguous
+  elasticity_standing: open
+  standing: open
+links:
+  - target: ../market-response/displacement.yml
+    relationship: moderates
+  - target: ../supply-response.ont.yml
+    relationship: instance-of

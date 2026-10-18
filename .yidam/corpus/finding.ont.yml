@@ -1,0 +1,64 @@
+class: finding
+label: Finding
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One empirical result about a land market, with its value, place, price-year and
+  identification strategy — the unit of evidence for or against a pathway.
+properties:
+  - name: identification
+    type: string
+    required: true
+    values: [hedonic, difference-in-differences, instrumental-variables, regression-discontinuity, structural, panel-descriptive, meta-analysis]
+    description: The identification strategy the result rests on.
+  - name: effect_value
+    type: number
+    description: The headline estimate.
+  - name: effect_unit
+    type: string
+    description: What `effect_value` is expressed in.
+  - name: price_year
+    type: date
+    description: The year prices in the result are stated in, where the result is a price.
+  - name: place
+    type: text
+    description: The area as the study defines it — a submarket, a corridor, a metropolitan sample.
+  - name: conditions
+    type: text
+    prose: true
+    description: The setting, sample, period and limits under which the result holds.
+  - name: standing
+    type: claim
+    description: The evidence standing of the finding.
+edge_policy: characteristic
+edges:
+  - relationship: supports
+    target: market-response
+    direction: out
+    description: A price or location pathway the result is evidence for.
+  - relationship: contradicts
+    target: market-response
+    direction: out
+    description: A price or location pathway the result is evidence against.
+  - relationship: supports
+    target: supply-response
+    direction: out
+    description: A supply pathway the result is evidence for.
+  - relationship: contradicts
+    target: supply-response
+    direction: out
+    description: A supply pathway the result is evidence against.
+  - relationship: estimates
+    target: model
+    direction: out
+    description: A model whose parameters the result estimates or tests.
+  - relationship: measures
+    target: market-measure
+    direction: out
+    description: The market statistic the result is stated in.
+  - relationship: observed-in
+    target: jurisdiction
+    direction: out
+    description: Where the result was obtained.

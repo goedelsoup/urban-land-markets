@@ -1,0 +1,19 @@
+class: land-value
+label: Residential Land Value, US Metropolitan Areas
+description: |
+  The market value of residential land, as distinct from the structures on it, in US metropolitan
+  areas. [inference] It is not observed directly in most places: it is inferred from sale prices
+  by subtracting a depreciated replacement cost of the structure, which is how residual estimates
+  of land's share of house value are built. [inference] Land's share of residential value is
+  reported to have risen since the 1980s and to vary more across metropolitan areas than the
+  structure's share does; this corpus does not yet hold the estimate. [open] Most of the variation
+  in house prices between expensive and cheap metropolitan areas is variation in land value.
+  [inference]
+properties:
+  valuation_basis: residual
+  standing: inference
+links:
+  - target: ../market-measure/house-sale-price.yml
+    relationship: proxied-by
+  - target: ../land-value.ont.yml
+    relationship: instance-of

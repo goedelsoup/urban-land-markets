@@ -1,0 +1,38 @@
+class: model
+label: Alonso–Muth–Mills Bid-Rent Model
+description: |
+  The monocentric city model of Alonso (1964), Muth (1969) and Mills (1967): all jobs are at a
+  single centre, households commute to it, and in equilibrium land rent falls with distance by
+  exactly enough to offset the extra commuting cost. [inference] It is the analytical form of
+  capitalization of access, and the basis of every bid-rent curve in the urban economics
+  literature. [inference] Its single-centre assumption fails for most present-day metropolitan
+  areas; how far its predictions survive that failure is [open].
+properties:
+  model_family: equilibrium-analytical
+  formulation: |
+    A household at distance x from the centre with income y pays commuting cost t·x and rent r(x)
+    per unit of land, and chooses land q and other goods to maximise utility. Spatial equilibrium
+    requires equal utility at every occupied x, which gives the bid-rent gradient
+    r'(x) = −t / q(x): rent falls with distance at a rate equal to marginal commuting cost per
+    unit of land. The city edge is where r(x) falls to the agricultural rent.
+  standing: inference
+parameters:
+  - name: commuting_cost_per_km
+    value: null
+    unit: currency per km per year
+    basis: "[open] Not yet calibrated for any place; includes the time cost of travel, which travel-demand owns."
+  - name: household_income
+    value: null
+    unit: currency per year
+    basis: "[open] Taken per market-agent segment when calibrated."
+  - name: agricultural_rent
+    value: null
+    unit: currency per hectare per year
+    basis: "[open] Sets the city edge; no source held."
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: formalizes
+  - target: ../location-choice/residential-location-choice.yml
+    relationship: represents
+  - target: ../model.ont.yml
+    relationship: instance-of

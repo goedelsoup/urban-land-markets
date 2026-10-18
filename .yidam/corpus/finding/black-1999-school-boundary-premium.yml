@@ -1,0 +1,30 @@
+class: finding
+label: Black 1999 — School Quality Premium at Attendance-Zone Boundaries
+description: |
+  Black (1999, Quarterly Journal of Economics) compared house prices on either side of
+  elementary-school attendance-zone boundaries in suburbs of Boston, so that homes differing in
+  assigned school but sharing a neighbourhood could be compared. [inference] The paper reports
+  that parents paid about 2.5% more for a home whose school scored 5% higher on test scores, an
+  effect about half the size of a naive hedonic estimate. [inference] The paper is not yet
+  catalogued; the figures are as recalled from its abstract and hold [inference] until it is.
+properties:
+  identification: regression-discontinuity
+  effect_value: 2.5
+  effect_unit: percent house price per 5 percent higher mean elementary test score
+  place: Suburbs of Boston, Massachusetts — homes near elementary attendance-zone boundaries
+  conditions: |
+    Sales in the early-to-mid 1990s in suburban school districts; boundary fixed effects absorb
+    neighbourhood differences common to both sides. Assumes nothing but the assigned school
+    changes discontinuously at the boundary, which the design cannot fully test.
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../model/hedonic-price-function.yml
+    relationship: estimates
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

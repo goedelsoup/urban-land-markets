@@ -1,0 +1,12 @@
+id: kuten
+summary: kuten inquiry adopted at genesis, revision 2 vendored
+kuten: inquiry
+revision: 2
+decision: |
+  The inquiry profile is adopted. Its gloss: "the corpus grows through sustained inquiry —
+  questions opened, and settled". The corpus is aimed at opening and settling questions about
+  how prices and locations respond to accessibility, amenity and policy, rather than at
+  accreting a reference collection.
+rationale: |
+  Stated as a confirmation; inquiry was the only profile the template shipped. The user
+  confirmed it without amendment.

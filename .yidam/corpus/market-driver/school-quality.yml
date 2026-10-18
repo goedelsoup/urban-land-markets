@@ -1,0 +1,16 @@
+class: market-driver
+label: Public School Quality
+description: |
+  The quality of the public school a home's address assigns its children to, usually read from
+  the school's mean test scores. [inference] Where assignment is by attendance zone, school quality
+  is a condition of the site, and the land market prices it like any other amenity. [inference]
+  The school system that produces it belongs to no sibling corpus yet; which corpus should own
+  it is [open].
+properties:
+  driver_kind: amenity
+  owning_corpus: unsettled
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: drives
+  - target: ../market-driver.ont.yml
+    relationship: instance-of

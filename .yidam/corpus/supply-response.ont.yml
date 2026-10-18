@@ -1,0 +1,45 @@
+class: supply-response
+label: Supply Response
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  A pathway by which the quantity of floor space or housing in a place changes in response to
+  price, under regulatory and geographic constraint — new construction, filtering, withdrawal
+  of rental stock — without which nothing in a city gets built or lost.
+properties:
+  - name: pathway
+    type: text
+    prose: true
+    description: The chain from a price signal to a change in the quantity or quality of stock.
+  - name: time_horizon
+    type: string
+    values: [short-run, medium-run, long-run]
+    description: The horizon over which the response is described.
+  - name: elasticity_sign
+    type: string
+    values: [positive, negative, ambiguous]
+    description: The sign of the quantity response to price.
+  - name: elasticity_value
+    type: number
+    description: A central estimate of the supply elasticity, where the corpus holds one.
+  - name: elasticity_unit
+    type: string
+    description: What `elasticity_value` measures — which quantity, against which price, over what horizon.
+  - name: elasticity_standing
+    type: claim
+    description: The evidence standing of the structured elasticity.
+  - name: standing
+    type: claim
+    description: The evidence standing of the pathway as a whole.
+edge_policy: characteristic
+edges:
+  - relationship: moderates
+    target: market-response
+    direction: out
+    description: A price or location pathway whose effect this supply response dampens or amplifies.
+  - relationship: made-by
+    target: market-agent
+    direction: out
+    description: The agent segment whose decisions carry the supply response.

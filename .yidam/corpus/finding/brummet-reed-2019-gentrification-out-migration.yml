@@ -1,0 +1,24 @@
+class: finding
+label: Brummet and Reed 2019 — Gentrification and Moves by Original Residents
+description: |
+  Brummet and Reed (2019, Federal Reserve Bank of Philadelphia working paper) followed original
+  residents of low-income central-city tracts using linked Census and survey records.
+  [inference] They are reported to find that gentrification modestly raises out-migration among
+  less-educated renters, while those who move are not made worse off on the measures observed,
+  and those who stay benefit from lower poverty nearby. [inference] The size of the rise in
+  moves is not held here and is [open]. Not yet catalogued.
+properties:
+  identification: difference-in-differences
+  effect_unit: percentage-point change in probability of moving out of the tract, less-educated renters
+  place: Low-income tracts near the centre of the 100 largest US metropolitan areas, 2000–2014
+  conditions: |
+    Compares tracts that gentrified with low-income central tracts that did not. Gentrification is
+    defined by a rise in college-educated share; the result depends on that definition.
+  standing: inference
+links:
+  - target: ../market-response/displacement.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

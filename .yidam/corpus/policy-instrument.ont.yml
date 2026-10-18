@@ -1,0 +1,37 @@
+class: policy-instrument
+label: Policy Instrument
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A rule a government sets directly — a zoning limit, a land value tax, a rent control
+  ordinance — taken on its market-facing side only: how prices, locations and supply respond
+  to it.
+properties:
+  - name: instrument_kind
+    type: string
+    values: [zoning, land-value-tax, property-tax, rent-regulation, inclusionary-requirement, transfer-tax, value-capture, subsidy]
+    description: The family of rule.
+  - name: lever
+    type: text
+    prose: true
+    description: What the setter actually chooses — a rate, a cap, a permitted density — the quantity a player would move.
+  - name: boundary
+    type: text
+    prose: true
+    description: Which part of the instrument a sibling corpus owns and which part this corpus holds.
+edge_policy: characteristic
+edges:
+  - relationship: drives
+    target: market-response
+    direction: out
+    description: A price or location pathway the instrument sets off.
+  - relationship: constrains
+    target: supply-response
+    direction: out
+    description: A supply pathway the instrument limits or redirects.
+  - relationship: enacted-in
+    target: jurisdiction
+    direction: out
+    description: A place where the instrument has been in force.

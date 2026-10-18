@@ -1,0 +1,27 @@
+class: policy-instrument
+label: Restrictive Land-Use Regulation
+description: |
+  Local rules that limit what can be built on a site — minimum lot sizes, height and density
+  caps, single-family-only zoning, discretionary approval and long permitting delays. [inference]
+  On the market side, such rules restrict how much supply responds to a price rise, so more of a
+  rise in demand shows up as price and less as new housing. [inference] Their effect on prices is
+  read as the gap between the sale price of housing and its construction cost, a gap these rules
+  are claimed to widen. [inference]
+properties:
+  instrument_kind: zoning
+  lever: |
+    Permitted dwellings per site or per hectare, minimum lot size, maximum height and floor-area
+    ratio, and the time and discretion in obtaining a permit.
+  boundary: |
+    What a zone permits and the activity it produces belong to land-use-activity; this corpus holds
+    only how prices, locations and supply respond to the rule. Where that line falls for density
+    bonuses and inclusionary requirements is [open].
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: drives
+  - target: ../supply-response/new-construction.yml
+    relationship: constrains
+  - target: ../jurisdiction/united-states.yml
+    relationship: enacted-in
+  - target: ../policy-instrument.ont.yml
+    relationship: instance-of

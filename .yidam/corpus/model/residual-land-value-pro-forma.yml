@@ -1,0 +1,43 @@
+class: model
+label: Residual Land Value Pro Forma
+description: |
+  The developer's feasibility calculation: the most a developer can pay for a site is the value
+  of the completed scheme minus the costs of building it and the profit required to do so.
+  [inference] It is how the market for land is connected to the decision to build — a site is
+  developed when its residual exceeds its value in current use. [inference] It is used in
+  practice, for example in UK planning viability assessments, more than it is tested as an
+  account of when building happens; how well it predicts actual construction is [open].
+properties:
+  model_family: pro-forma
+  formulation: |
+    RLV = GDV − (construction cost + professional fees + finance cost + developer profit),
+    with each outflow and inflow discounted to the date of land purchase over the build period.
+    Development proceeds when RLV exceeds the site's existing-use value plus a premium the
+    landowner requires to sell.
+  standing: inference
+parameters:
+  - name: gross_development_value
+    value: null
+    unit: currency per square metre of saleable floor space
+    basis: "[open] Read from sale prices of comparable new homes in the place; no market held."
+  - name: construction_cost
+    value: null
+    unit: currency per square metre of gross floor space
+    basis: "[open] No cost index held."
+  - name: developer_profit
+    value: null
+    unit: share of gross development value
+    basis: "[inference] Conventionally set as a share of GDV in viability practice; the share used varies by place and is not yet sourced."
+  - name: finance_rate
+    value: null
+    unit: annual interest rate
+    basis: "[open] No source held."
+  - name: build_period
+    value: null
+    unit: years
+    basis: "[open] Varies with scheme size; no source held."
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: formalizes
+  - target: ../model.ont.yml
+    relationship: instance-of

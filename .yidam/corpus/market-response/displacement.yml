@@ -1,0 +1,30 @@
+class: market-response
+label: Displacement
+description: |
+  The pathway by which rising rents in a neighbourhood force existing low-income renter
+  households to leave it involuntarily. [inference] It is the most contested pathway in the
+  corpus: studies in New York City in the 1990s and elsewhere find low-income residents of
+  gentrifying neighbourhoods no more likely to move than those of other poor neighbourhoods,
+  while others find a modest increase in moves among renters. [inference] Whether those who do
+  move are made worse off is a separate question, and is [open]. The size of the effect, and
+  whether it exists at all as a general pathway, is [open].
+properties:
+  pathway: |
+    1. Rents in a neighbourhood rise (gentrification, capitalization of a new amenity).
+    2. Renter households on low incomes face higher rents on renewal or are not renewed.
+    3. Some move to cheaper neighbourhoods, often farther from the centre; the move would not
+       have happened without the rent rise.
+  rival_accounts: |
+    Displacement: the rent rise raises out-moves of low-income renters above their baseline.
+    Retention: improving services and safety offset the higher rent, and low-income residents
+    stay at the same or lower rates. Replacement: departures are at normal rates, but those who
+    leave are replaced by higher-income households, so the composition changes without any
+    rise in exit — a change that the pathway's name hides.
+  effect_sign: ambiguous
+  effect_standing: open
+  standing: open
+links:
+  - target: ../location-choice/residential-location-choice.yml
+    relationship: shifts
+  - target: ../market-response.ont.yml
+    relationship: instance-of

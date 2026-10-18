@@ -1,0 +1,24 @@
+class: finding
+label: Couture and Handbury 2020 — Urban Revival in America
+description: |
+  Couture and Handbury (2020, Journal of Urban Economics) documented the movement of young
+  college graduates into US downtowns since 2000 and estimated what drove it. [inference] They
+  attribute much of it to the value those households place on proximity to non-tradable
+  services such as restaurants and bars, rather than to changes in jobs downtown. [inference] How
+  much of the rise in demand for those services is itself caused by the in-movers is [open].
+  Not yet catalogued.
+properties:
+  identification: structural
+  effect_unit: share of the rise in downtown population of young graduates attributed to amenity preference
+  place: Downtowns of large US metropolitan areas, 2000–2010
+  conditions: |
+    Combines Census data with establishment counts; amenity preferences are estimated from a
+    location choice model, so the attribution rests on that model's specification.
+  standing: inference
+links:
+  - target: ../market-response/gentrification.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

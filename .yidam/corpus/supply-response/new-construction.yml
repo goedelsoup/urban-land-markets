@@ -1,0 +1,27 @@
+class: supply-response
+label: New Construction
+description: |
+  The pathway by which a rise in house prices above construction cost leads developers to build
+  new housing. [inference] How strongly supply responds varies a great deal between US
+  metropolitan areas: it is weakest where steep terrain and water leave little developable land,
+  and where land-use regulation is restrictive. [inference] Where supply is inelastic, a demand
+  shock shows up mostly as higher prices; where it is elastic, mostly as more housing.
+  [inference] Its elasticity for any one metropolitan area is [open] in this corpus until
+  a finding for that area is catalogued.
+properties:
+  pathway: |
+    1. Prices rise above the cost of building (land, construction, financing and required profit).
+    2. Developers acquire sites and seek permission.
+    3. Where land is available and rules permit, new units are completed after a lag of years.
+    4. The new stock eases the price rise; where land or permission is short, it does not.
+  time_horizon: long-run
+  elasticity_sign: positive
+  elasticity_standing: inference
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: moderates
+  - target: ../market-agent/residential-developers.yml
+    relationship: made-by
+  - target: ../supply-response.ont.yml
+    relationship: instance-of

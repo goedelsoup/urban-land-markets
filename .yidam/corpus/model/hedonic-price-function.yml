@@ -1,0 +1,30 @@
+class: model
+label: Hedonic Price Function
+description: |
+  The model, following Rosen (1974), in which the price of a home is a function of its
+  characteristics — floor space, age, school, access, neighbourhood — and the partial
+  derivative of price with respect to a characteristic is its implicit price. [inference] It is
+  the method by which most capitalization estimates are made, and the comparison it rests on is
+  only as good as the omitted characteristics allow; boundary and difference-in-differences
+  designs exist to address that. [inference] Whether an implicit price measures willingness to
+  pay for the marginal buyer or for any buyer is [open] without further assumptions.
+properties:
+  model_family: hedonic-regression
+  formulation: |
+    ln P_i = α + Σ_k β_k z_ik + ε_i, where P_i is the sale price of home i and z_ik its
+    characteristics. β_k is the percentage change in price for a unit change in characteristic
+    k, read as the market's implicit price for it. Boundary designs add fixed effects for each
+    boundary so that homes on either side of an attendance-zone line are compared.
+  standing: inference
+parameters:
+  - name: implicit_price_coefficient
+    value: null
+    unit: log price per unit of characteristic
+    basis: "[open] Estimated per characteristic per place; held on findings, not here."
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: formalizes
+  - target: ../market-measure/house-sale-price.yml
+    relationship: outputs
+  - target: ../model.ont.yml
+    relationship: instance-of

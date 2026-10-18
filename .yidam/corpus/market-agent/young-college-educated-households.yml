@@ -1,0 +1,19 @@
+class: market-agent
+label: Young College-Educated Households
+description: |
+  Households headed by adults under about 35 with a four-year degree — the in-movers in most
+  accounts of central-city gentrification in the United States since 1980. [inference] They are
+  treated as a segment because they are observed to value proximity to restaurants, bars and
+  other non-tradable services more than older or less-educated households do. [inference] Whether
+  that preference is stable or a cohort effect is [open].
+properties:
+  bearer_kind: household
+  decision_kind: location
+  segment: |
+    Head of household aged roughly 25–35 with at least a bachelor's degree; tenure mostly renting
+    at the time of the move.
+links:
+  - target: ../location-choice/residential-location-choice.yml
+    relationship: makes
+  - target: ../market-agent.ont.yml
+    relationship: instance-of

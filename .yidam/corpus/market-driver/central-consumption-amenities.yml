@@ -1,0 +1,17 @@
+class: market-driver
+label: Central Consumption Amenities
+description: |
+  The density of restaurants, bars, cafés, theatres and other non-tradable services near a
+  home, highest in and around downtowns. [inference] Unlike a park or a school, these amenities
+  are themselves produced by who lives nearby, so they both draw in-movers and follow them.
+  [inference] That two-way causation makes the amenity's effect on prices hard to separate from
+  the effect of the in-movers' incomes. [open] The land use that produces them is
+  land-use-activity's; the market's response to them is this corpus's.
+properties:
+  driver_kind: amenity
+  owning_corpus: land-use-activity
+links:
+  - target: ../market-response/gentrification.yml
+    relationship: drives
+  - target: ../market-driver.ont.yml
+    relationship: instance-of
