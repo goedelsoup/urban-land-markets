@@ -13,9 +13,9 @@ price-year, and `house-price-index` reads rent and price series by place (FHFA H
 Registry, OECD RHPI) for market measures. Papers and archived reports come through the
 `scholarly` and `archive` source packs and need no crate. The calculators are price-rebase,
 evidence-balance (which calls the vendored `statistics` domain) and residual-land-value (which
-calls `finance`). They are declared in `.yidam/capabilities.toml` and not yet built. The first
-crate needed is `price-deflator`: until it exists, no two prices from different years can be
-compared, and price-rebase has nothing to read. No semantic index is planned at genesis.
+calls `finance`). They are declared in `.yidam/capabilities.toml` and not yet built. `price-deflator`
+is built for the United States; it is what lets two prices from different years be compared,
+and what price-rebase will read. `house-price-index` is a stub outside the Cargo workspace. No semantic index is planned at genesis.
 
 ## Crates
 

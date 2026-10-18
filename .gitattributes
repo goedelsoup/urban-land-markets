@@ -24,3 +24,8 @@
 #
 #   # The lobbying register serves CRLF. Same reasoning.
 #   crates/ohio-lobbying/data/*.html -text
+
+# BLS serves the LABSTAT flat files with CRLF line endings, and this excerpt is a
+# verbatim record of cu.data.1.AllItems. Normalizing it would delete the property
+# `the_fixture_keeps_the_crlf_bls_serves` pins.
+crates/price-deflator/fixtures/*.excerpt -text

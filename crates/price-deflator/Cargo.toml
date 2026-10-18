@@ -3,6 +3,6 @@ name = "price-deflator"
 version = "0.0.0"
 edition = "2021"
 publish = false
-description = "Connector stub: national consumer price index series (BLS CPI-U, ONS CPIH, OECD) for restating prices across price-years"
+description = "Connector: annual CPI series for restating prices across price-years — BLS CPI-U built; ONS CPIH and OECD declared"
 
 [dependencies]
