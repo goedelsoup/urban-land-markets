@@ -1,0 +1,33 @@
+class: policy-instrument
+label: San Francisco Rent Control
+description: |
+  San Francisco's cap on rent increases for sitting tenants, whose coverage a 1994 law change
+  expanded. [verified] Recalled, and not yet read: the expansion brought small multi-family
+  buildings built before 1980 under control, and the allowed annual increase follows
+  inflation. [inference] On the market side, it lowers moves by covered tenants. It also
+  pushes landlords to take units out of the rental market, so rental supply shrinks.
+  [verified] The authors believe the shrinkage raised market rents for everyone else; that is
+  [inference].
+properties:
+  instrument_kind: rent-regulation
+  lever: |
+    Which buildings are covered (by construction date and size), and the permitted annual rent
+    increase for a sitting tenant. The vacancy rule and the eviction grounds allowed are part
+    of the lever too, and their settings are [open] until the article is read.
+  boundary: |
+    This corpus holds the instrument whole. No revenue is raised, so civic-infrastructure owns
+    no part of it. Condominium conversion rules sit near land-use-activity's ground; where that
+    line falls is [open].
+links:
+  - target: ../market-response/displacement.yml
+    relationship: drives
+    claim_tag: open
+  - target: ../supply-response/rental-withdrawal.yml
+    relationship: constrains
+    claim_tag: inference
+  - target: ../jurisdiction/san-francisco.yml
+    relationship: enacted-in
+  - target: ../../catalog/doi-10-1257-aer-20181289.md
+    relationship: cites
+  - target: ../policy-instrument.ont.yml
+    relationship: instance-of

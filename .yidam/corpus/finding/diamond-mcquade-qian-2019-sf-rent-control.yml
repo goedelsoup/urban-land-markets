@@ -1,0 +1,30 @@
+class: finding
+label: Diamond, McQuade and Qian 2019 — Rent Control Expansion in San Francisco
+description: |
+  Diamond, McQuade and Qian (2019, American Economic Review) used a 1994 law change that
+  brought more San Francisco rental housing under rent control. [verified] Per the abstract,
+  rent control limits renters' mobility by 20 percent and lowers displacement from San
+  Francisco. Landlords treated by rent control cut rental housing supply by 15 percent by
+  selling to owner-occupants and redeveloping. [verified] The authors conclude that the lost
+  supply likely drove up market rents in the long run; the abstract marks that as their
+  inference, and it is held [inference] here. Only the abstract has been read.
+properties:
+  identification: difference-in-differences
+  effect_value: -15
+  effect_unit: percent change in rental housing supply of landlords treated by the 1994 expansion (renter mobility -20 percent)
+  place: San Francisco, California; rental buildings covered and not covered by the 1994 law change
+  conditions: |
+    The abstract says only "quasi-experimental variation in the assignment of rent control".
+    Recalled, and not read: the comparison is between buildings built just before and just
+    after the 1980 cutoff, followed over time. That is why the finding is classed as
+    difference-in-differences; the classification is [inference] until the article is read.
+  standing: inference
+links:
+  - target: ../supply-response/rental-withdrawal.yml
+    relationship: supports
+  - target: ../jurisdiction/san-francisco.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-aer-20181289.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

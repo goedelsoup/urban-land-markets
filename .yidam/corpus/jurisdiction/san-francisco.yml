@@ -1,0 +1,18 @@
+class: jurisdiction
+label: San Francisco
+description: |
+  The City and County of San Francisco, California, where Diamond, McQuade and Qian observed the
+  1994 expansion of rent control. [verified] It is the first municipal jurisdiction in the
+  corpus, promoted because an instrument is enacted here rather than in a family of local rules
+  across the country. [inference] It lies within the United States; this corpus has no edge for
+  nesting jurisdictions, so the containment is held in prose. Whether one is needed is [open].
+properties:
+  level: municipal
+  currency: USD
+links:
+  - target: ../policy-instrument/san-francisco-rent-control.yml
+    relationship: enacts
+  - target: ../../catalog/doi-10-1257-aer-20181289.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

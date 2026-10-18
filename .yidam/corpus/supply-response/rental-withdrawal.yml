@@ -1,0 +1,34 @@
+class: supply-response
+label: Rental Withdrawal
+description: |
+  The pathway by which existing rental housing leaves the rental market. Landlords sell to
+  owner-occupiers, convert units to condominiums, or redevelop. [inference] In San Francisco,
+  landlords whose buildings came under rent control cut their rental supply by 15 percent this
+  way. [verified] Where the regulated rent falls below what the unit would earn in another use,
+  withdrawal is the landlord's response. The lost rental supply is claimed to raise market
+  rents for tenants who are not covered. [inference] How large withdrawal is outside rent
+  control, for example when market rents fall relative to sale prices, is [open].
+properties:
+  pathway: |
+    1. The rent a landlord may charge falls below what the unit would fetch sold or
+       redeveloped. Rent control is one cause; a rise in sale prices against rents is another.
+    2. The landlord sells to an owner-occupier, converts to condominiums, or redevelops.
+    3. The rental stock shrinks while the housing stock need not.
+    4. Rents rise for tenants still searching the rental market.
+  time_horizon: medium-run
+  elasticity_sign: positive
+  elasticity_standing: inference
+  standing: inference
+links:
+  - target: ../market-response/displacement.yml
+    relationship: moderates
+    claim_tag: open
+  - target: ../market-measure/residential-rent.yml
+    relationship: changes
+    claim_tag: inference
+  - target: ../market-agent/residential-landlords.yml
+    relationship: made-by
+  - target: ../../catalog/doi-10-1257-aer-20181289.md
+    relationship: cites
+  - target: ../supply-response.ont.yml
+    relationship: instance-of

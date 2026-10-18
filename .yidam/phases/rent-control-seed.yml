@@ -1,0 +1,9 @@
+format_version: 1
+phase: rent-control-seed
+type: Extraction
+input:
+  commit: 3d53bf10ec7eb744d3eddf634093e6116c519f77
+  manifest_sha256: 294e89e5794686827b6c21eee15113863ff2809efb4bf1f86061b34926408510
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
