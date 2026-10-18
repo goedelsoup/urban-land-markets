@@ -36,8 +36,8 @@ properties:
   - name: distribution
     type: string
     required: true
-    values: [point, normal, uniform, swept, observed-range, unset]
-    description: How the value is held — a single value, a distribution, a range swept or observed — or `unset` where no source yet gives a value.
+    values: [point, normal, uniform, swept, observed-range, stated-range, unset]
+    description: How the value is held — a single value, a distribution, a range swept or observed, a band a source prescribes — or `unset` where no source yet gives a value.
   - name: basis
     type: string
     required: true

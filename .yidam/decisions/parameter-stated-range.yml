@@ -1,0 +1,19 @@
+id: parameter-stated-range
+summary: a parameter's `distribution` gains `stated-range`, for a band a source prescribes rather than observes
+decision: |
+  `distribution` on the parameter class takes a seventh value, `stated-range`: the source states
+  a lower and an upper bound within which a value is acceptable or conventional, and says nothing
+  about how values inside it are distributed. It is held with `lower` and `upper` and no `value`.
+  Its first use is developer return in the residual land value pro forma, 15–20% of GDV, from
+  UK Planning Practice Guidance on viability.
+context: |
+  The guidance says a return of 15–20% of GDV "may be considered" suitable for plan making. None
+  of the six values parameter-class settled fits it. `observed-range` would say the band was
+  measured, and it was prescribed. `uniform` would give every value in it equal probability, a
+  density the source does not state. `swept` describes what a modeller does with a range, not
+  what the source says. `point` would need a central value the guidance does not give.
+rationale: |
+  The closed vocabulary exists so that a reader can tell how a value is known without reading
+  the prose; forcing a prescribed band into a measured or probabilistic slot defeats that. A
+  standard-setter's band is a common form for a value whose basis is `standard`, so the case
+  will recur. This extends parameter-class rather than revising it.
