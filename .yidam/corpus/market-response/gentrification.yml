@@ -8,6 +8,8 @@ description: |
   the arrival of higher-income households forces out existing low-income residents is a
   different claim with different evidence. [inference] Whether new market-rate building in a
   low-income area sets off gentrification or relieves it is contested, and held [open] here.
+  It affects young college-educated households as the in-movers, and low-income renter
+  households as the residents who face the higher rents. [inference]
 properties:
   pathway: |
     1. A neighbourhood near the centre gains amenity or access, or its relative price falls far
@@ -29,5 +31,11 @@ links:
     relationship: changes
   - target: ../location-choice/residential-location-choice.yml
     relationship: shifts
+  - target: ../market-agent/young-college-educated-households.yml
+    relationship: affects
+    claim_tag: inference
+  - target: ../market-agent/low-income-renter-households.yml
+    relationship: affects
+    claim_tag: inference
   - target: ../market-response.ont.yml
     relationship: instance-of

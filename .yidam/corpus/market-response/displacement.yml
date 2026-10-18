@@ -8,6 +8,8 @@ description: |
   while others find a modest increase in moves among renters. [inference] Whether those who do
   move are made worse off is a separate question, and is [open]. The size of the effect, and
   whether it exists at all as a general pathway, is [open].
+  It affects low-income renter households by definition: they are the segment whose
+  involuntary moves the pathway names. [inference]
 properties:
   pathway: |
     1. Rents in a neighbourhood rise (gentrification, capitalization of a new amenity).
@@ -26,5 +28,8 @@ properties:
 links:
   - target: ../location-choice/residential-location-choice.yml
     relationship: shifts
+  - target: ../market-agent/low-income-renter-households.yml
+    relationship: affects
+    claim_tag: inference
   - target: ../market-response.ont.yml
     relationship: instance-of

@@ -9,11 +9,16 @@ description: |
   structure's share does; this corpus does not yet hold the estimate. [open] Most of the variation
   in house prices between expensive and cheap metropolitan areas is variation in land value.
   [inference]
+  It inheres in the United States because it is the value of US land, located there and
+  stated in US dollars. [inference]
 properties:
   valuation_basis: residual
   standing: inference
 links:
   - target: ../market-measure/house-sale-price.yml
     relationship: proxied-by
+  - target: ../jurisdiction/united-states.yml
+    relationship: inheres-in
+    claim_tag: inference
   - target: ../land-value.ont.yml
     relationship: instance-of

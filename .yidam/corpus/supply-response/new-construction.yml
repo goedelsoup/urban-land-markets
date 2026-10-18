@@ -8,6 +8,9 @@ description: |
   shock shows up mostly as higher prices; where it is elastic, mostly as more housing.
   [inference] Its elasticity for any one metropolitan area is [open] in this corpus until
   a finding for that area is catalogued.
+  It changes residential rent: added units absorb demand that would otherwise bid for
+  existing homes, which is what Asquith, Mast and Reed (2023) report near new buildings.
+  [inference]
 properties:
   pathway: |
     1. Prices rise above the cost of building (land, construction, financing and required profit).
@@ -23,5 +26,8 @@ links:
     relationship: moderates
   - target: ../market-agent/residential-developers.yml
     relationship: made-by
+  - target: ../market-measure/residential-rent.yml
+    relationship: changes
+    claim_tag: inference
   - target: ../supply-response.ont.yml
     relationship: instance-of
