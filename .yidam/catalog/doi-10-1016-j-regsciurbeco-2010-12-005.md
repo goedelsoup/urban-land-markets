@@ -8,6 +8,9 @@ location:
   - kind: identifier
     value: doi:10.1016/j.regsciurbeco.2010.12.005
     description: the identifier this entry was added by
+  - kind: url
+    value: https://www2.census.gov/ces/wp/2010/CES-WP-10-19.pdf
+    description: US Census Bureau Center for Economic Studies working paper CES 10-19 (September 2010), full text
 artifacts:
   - sha256: 6ecc065a5c855462768f6829ba1f8615f6809a0c6628eec51622e510c4bc0056
     bytes: 7274
