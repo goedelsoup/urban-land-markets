@@ -1,22 +1,28 @@
 class: finding
 label: Black 1999 — School Quality Premium at Attendance-Zone Boundaries
 description: |
-  Black (1999, Quarterly Journal of Economics) compared house prices on either side of
-  elementary-school attendance-zone boundaries in suburbs of Boston, so that homes differing in
-  assigned school but sharing a neighbourhood could be compared. [inference] The paper reports
-  that parents paid about 2.5% more for a home whose school scored 5% higher on test scores, an
-  effect about half the size of a naive hedonic estimate. [inference] The paper is catalogued
-  from its Crossref record only and has not been read; the figures are as recalled and hold
-  [inference] until it is.
+  Within .15 mile of elementary attendance-zone boundaries in suburban Boston, a 5% (one standard
+  deviation) higher school test score raises house prices by 2.1%, against 4.5% from a
+  cross-district hedonic regression on the same sales. [verified] Those figures are from the 1997
+  working-paper version; its own abstract says 2.5%, and so does the published article as
+  reported secondarily, so the published estimate is [open] until the article is read. The
+  boundary estimate is stable across .35, .20 and .15 mile, survives dropping road and rail
+  boundaries and adding census controls, and is near zero in a pseudo-boundary inside each zone
+  and for one- and two-bedroom homes. [verified] That parents pay for the school rather than for
+  something else that changes at the boundary is the design's assumption, which those checks
+  support and cannot prove. [inference]
 properties:
   identification: regression-discontinuity
-  effect_value: 2.5
-  effect_unit: percent house price per 5 percent higher mean elementary test score
-  place: Suburbs of Boston, Massachusetts — homes near elementary attendance-zone boundaries
+  effect_value: 2.1
+  effect_unit: percent house price per 5 percent higher mean elementary test score (one standard deviation, 1.4 points)
+  place: Middlesex, Essex and Norfolk counties, Massachusetts — single-family homes within .15 mile of 172 elementary attendance-zone boundaries in 39 school districts
   conditions: |
-    Sales in the early-to-mid 1990s in suburban school districts; boundary fixed effects absorb
-    neighbourhood differences common to both sides. Assumes nothing but the assigned school
-    changes discontinuously at the boundary, which the design cannot fully test.
+    Sales 1993–1995, 4,594 in the .15-mile sample out of 22,679; prices in 1993 dollars, adjusted
+    for capitalized property tax. School quality is the 4th-grade MEAP reading plus mathematics
+    score averaged over 1988, 1990 and 1992. Boundary fixed effects absorb what both sides share;
+    districts with intra-district choice and boundaries along rivers, parks and large tracts are
+    excluded. The coefficient is .015 log points per test-score point, standard error .007,
+    clustered by attendance district. The design cannot tell peers, teachers and parents apart.
   standing: inference
 links:
   - target: ../market-response/capitalization.yml
