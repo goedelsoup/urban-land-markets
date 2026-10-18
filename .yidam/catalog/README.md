@@ -14,7 +14,20 @@ Fields per entry: slug, source type (paper/dataset/API/database/other), descript
                   corpus citation count (used-by).
 Sorted by: type, then slug.
 -->
-_No catalog entries yet._
+| Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
+|---|---|---|---|---|---|---|
+| [doi-10-1016-j-jue-2007-04-004.md](doi-10-1016-j-jue-2007-04-004.md) | paper | Combes, Duranton and Gobillon 2008, JUE — spatial wage disparities and worker sorting. | yes | 1 | 1 | 0 |
+| [doi-10-1016-j-jue-2020-103267.md](doi-10-1016-j-jue-2020-103267.md) | paper | Couture and Handbury 2020, JUE — urban revival among young college graduates. | yes | 2 | 1 | 0 |
+| [doi-10-1016-j-regsciurbeco-2021-103758.md](doi-10-1016-j-regsciurbeco-2021-103758.md) | paper | Liu, McManus and Yannopoulos 2022, RSUE — variation in filtering rates. | yes | 1 | 1 | 0 |
+| [doi-10-1080-01944360408976337.md](doi-10-1080-01944360408976337.md) | paper | Freeman and Braconi 2004, JAPA — gentrification and displacement in 1990s New York City. | yes | 1 | 1 | 0 |
+| [doi-10-1162-003355399556070.md](doi-10-1162-003355399556070.md) | paper | Black 1999, QJE — school quality capitalized into house prices at attendance-zone boundaries. | yes | 1 | 1 | 0 |
+| [doi-10-1162-qjec-2010-125-3-1253.md](doi-10-1162-qjec-2010-125-3-1253.md) | paper | Saiz 2010, QJE — geographic determinants of housing supply elasticity in US metros. | yes | 1 | 1 | 0 |
+| [doi-10-1162-rest-a-01055.md](doi-10-1162-rest-a-01055.md) | paper | Asquith, Mast and Reed 2023, REStat — new market-rate buildings lower nearby rents. | yes | 1 | 1 | 0 |
+| [doi-10-1257-aer-104-2-687.md](doi-10-1257-aer-104-2-687.md) | paper | Rosenthal 2014, AER — filtering rates from a repeat-income model of the AHS panel. | yes | 1 | 1 | 0 |
+| [doi-10-21799-frbp-wp-2019-30.md](doi-10-21799-frbp-wp-2019-30.md) | paper | Brummet and Reed 2019, Philadelphia Fed WP 19-30 — gentrification's effects on original residents. | yes | 2 | 1 | 0 |
+| [doi-10-3386-w4313.md](doi-10-3386-w4313.md) | paper | Ciccone and Hall, NBER w4313 (1993) — productivity and the density of economic activity. | yes | 2 | 1 | 0 |
+
+**Nodes** counts corpus instances that cite this entry, by a link, an edge `source:` or a quotation's `of:` — the number every gate reads, and what `catalog-uncited` means by *no corpus node draws on this source*. **Elsewhere** counts other files under `.yidam/corpus/` that link here: class definitions and README prose. They are kept apart rather than summed, because a claim resting on a source and a page linking to one are different things. **Artifacts** counts what an entry records having obtained, by content address, and how many of those records name bytes — `1 of 2` is an entry that recorded two and gave a digest for one. It says nothing about whether the bytes are present or correct: that is a fact about the machine asking, and `yidam vault verify` is where it is answered.
 <!-- /REGEN -->
 
 ## Adding a source
