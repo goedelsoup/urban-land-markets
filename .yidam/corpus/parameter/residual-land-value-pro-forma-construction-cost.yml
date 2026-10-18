@@ -1,10 +1,13 @@
 class: parameter
 label: Pro Forma — Construction Cost
 description: |
-  No source gives a value for construction cost; its value is [open], and no cost index is
-  held. The formulation names it in words and gives it no symbol. The old parameter list wrote
-  its dimension as currency per square metre of gross floor space. No catalog entry is cited;
-  none is held.
+  No source held gives a value for construction cost; its value is [open]. UK Planning Practice
+  Guidance on viability says build costs should rest on appropriate data and names the Building
+  Cost Information Service as an example, without giving a figure (paragraph 012,
+  10-012-20180724, at ../../catalog/uk-ppg-viability.md). [verified] BCIS is a subscription
+  service and is not held. [inference] The formulation names construction cost in words and
+  gives it no symbol; the old parameter list wrote its dimension as currency per square metre
+  of gross floor space.
 properties:
   symbol: construction_cost
   unit: unstated
@@ -14,5 +17,7 @@ properties:
 links:
   - target: ../model/residual-land-value-pro-forma.yml
     relationship: parameter-of
+  - target: ../../catalog/uk-ppg-viability.md
+    relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of

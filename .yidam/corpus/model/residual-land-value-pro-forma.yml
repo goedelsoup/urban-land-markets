@@ -4,9 +4,11 @@ description: |
   The developer's feasibility calculation: the most a developer can pay for a site is the value
   of the completed scheme minus the costs of building it and the profit required to do so.
   [inference] It is how the market for land is connected to the decision to build — a site is
-  developed when its residual exceeds its value in current use. [inference] It is used in
-  practice, for example in UK planning viability assessments, more than it is tested as an
-  account of when building happens; how well it predicts actual construction is [open].
+  developed when its residual exceeds its value in current use. [inference] Planning guidance in
+  England prescribes this comparison for viability assessment, setting the benchmark at existing
+  use value plus a premium to the landowner, and gives developer return as 15–20% of GDV for plan
+  making. [verified] The model is used in practice more than it is tested as an account of when
+  building happens; how well it predicts actual construction is [open].
 properties:
   model_family: pro-forma
   formulation: |
@@ -16,6 +18,8 @@ properties:
     landowner requires to sell.
   standing: inference
 links:
+  - target: ../../catalog/uk-ppg-viability.md
+    relationship: cites
   - target: ../supply-response/new-construction.yml
     relationship: formalizes
   - target: ../model.ont.yml

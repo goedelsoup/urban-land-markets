@@ -1,18 +1,25 @@
 class: parameter
 label: Pro Forma — Developer Profit
 description: |
-  No source gives a value for developer profit. In viability practice it is conventionally set
-  as a share of gross development value, and the share used varies by place. [inference] Which
-  share any place uses is [open]. The formulation names it in words and gives it no symbol. No
-  catalog entry is cited; the convention is not yet sourced.
+  For plan making in England, a developer return of 15–20% of gross development value may be
+  considered suitable, with other figures where evidence supports them and a lower one for
+  affordable housing sold at a known value. [verified] Source: UK Planning Practice Guidance on
+  viability, ../../catalog/uk-ppg-viability.md, location 0, paragraph 018 (10-018-20190509).
+  The band is prescribed for testing plan policies, not observed: what return developers earn or
+  require is [open]. It gives no central value, and nothing in it says values inside the band
+  are equally likely. [inference]
 properties:
   symbol: developer_profit
-  unit: dimensionless
-  distribution: unset
-  basis: unset
-  standing: inference
+  lower: 15
+  upper: 20
+  unit: percent of gross development value
+  distribution: stated-range
+  basis: standard
+  standing: verified
 links:
   - target: ../model/residual-land-value-pro-forma.yml
     relationship: parameter-of
+  - target: ../../catalog/uk-ppg-viability.md
+    relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
