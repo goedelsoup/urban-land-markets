@@ -1,0 +1,5 @@
+[workspace]
+resolver = "2"
+members = ["price-deflator"]
+# Declared and not built: a stub until its source is catalogued and parsed.
+exclude = ["house-price-index"]

@@ -1,10 +1,12 @@
-# What may run in this repository. Every entry is declared and not built: none has a `run`,
+# What may run in this repository. No entry has a `run` yet,
 # so `yidam run` refuses each by name until one is written. Approved at bootstrap in
 # .yidam/decisions/proposals.yml.
 
-# ── connectors (stubs in crates/) ─────────────────────────────────────────────
+# ── connectors (crates/) ─────────────────────────────────────────────────────
 
-# National CPI series → an annual index by country, the input price-rebase needs.
+# National CPI series → an annual index by country, the input price-rebase needs. Built for the
+# US as a library over the BLS flat file that `yidam catalog-fetch` retrieves; no `run`, since
+# `yidam run` invokes calculators only.
 [capability.price-deflator]
 kind   = "connector"
 reads  = ["crates/price-deflator/**"]

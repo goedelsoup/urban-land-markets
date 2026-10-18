@@ -50,9 +50,8 @@ _.path = [".yidam/bin"]
 # step; it is derived from the one in .yidam.toml, by the one writer.
 #
 # Edit anything you like outside those markers. Nothing reads it.
-# No toolchains at genesis: this repository has no crates/, packages/ or web/ code yet.
-# Uncomment Rust the day crates/ gains a Cargo workspace.
-# rust = { version = "1.88.0", components = "rustfmt,clippy" }
+# Rust, since crates/ gained a Cargo workspace with price-deflator.
+rust = { version = "1.88.0", components = "rustfmt,clippy" }
 
 # ── hooks ─────────────────────────────────────────────────────────────────
 # `mise install` provisions toolchains and stops. It does not fetch the corpora
