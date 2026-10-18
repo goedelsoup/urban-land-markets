@@ -56,9 +56,18 @@ Sorted by: kind, then alphabetically.
 | [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 4 | 0v / 3i / 1o | — | 36 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 61 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 0v / 3i / 2o | 0v / 0i / 2o | 41 |
-| [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 3 | 0v / 2i / 4o | — | 38 |
-| [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 3 | 0v / 2i / 2o | — | 30 |
-| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 2 | 0v / 3i / 5o | — | 43 |
+| [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 3 | 0v / 2i / 1o | — | 25 |
+| [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 3 | 0v / 2i / 1o | — | 25 |
+| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 2 | 0v / 2i / 1o | — | 22 |
+| [alonso-muth-mills-bid-rent-agricultural-rent.yml](parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml) | parameter | Bid-Rent Model — Agricultural Rent | 2 | 0v / 0i / 1o | — | 17 |
+| [alonso-muth-mills-bid-rent-t.yml](parameter/alonso-muth-mills-bid-rent-t.yml) | parameter | Bid-Rent Model — Commuting Cost per Unit Distance (t) | 2 | 0v / 1i / 1o | — | 18 |
+| [alonso-muth-mills-bid-rent-y.yml](parameter/alonso-muth-mills-bid-rent-y.yml) | parameter | Bid-Rent Model — Household Income (y) | 2 | 0v / 1i / 1o | — | 17 |
+| [hedonic-price-function-beta-k.yml](parameter/hedonic-price-function-beta-k.yml) | parameter | Hedonic Price Function — Implicit Price Coefficient (β_k) | 3 | 0v / 2i / 1o | — | 23 |
+| [residual-land-value-pro-forma-build-period.yml](parameter/residual-land-value-pro-forma-build-period.yml) | parameter | Pro Forma — Build Period | 2 | 0v / 1i / 1o | — | 17 |
+| [residual-land-value-pro-forma-construction-cost.yml](parameter/residual-land-value-pro-forma-construction-cost.yml) | parameter | Pro Forma — Construction Cost | 2 | 0v / 0i / 1o | — | 18 |
+| [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 2 | 0v / 1i / 1o | — | 18 |
+| [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
+| [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
 | [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 4 | 0v / 3i / 1o | — | 27 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 5 | 2v / 2i / 2o | 0v / 1i / 1o | 33 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 0v / 2i / 1o | — | 25 |
