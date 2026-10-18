@@ -1,0 +1,42 @@
+class: finding
+label: Pennington 2025 — Rents, Movers, and Stayers in San Francisco
+description: |
+  Pennington (2025 working paper) used serious building fires as a source of quasi-random
+  variation in where new housing is built in San Francisco, 2003–2017. It combines Infutor
+  address histories of renters with archived Craigslist rents. [verified] Within 500 m of a
+  new market-rate project, rents fall about 1.2–2.3% relative to trend, and renters' moves to
+  poorer zipcodes fall by 17%. Moves to richer zipcodes and moves overall do not change.
+  [verified] Eviction notices at nearby rent-controlled units fall by 0.77 percentage points
+  (31%). Parcels within 100 m are 2.5 points more likely to gentrify. Affordable projects
+  show none of these effects. [inference] For displacement, this is the first quasi-
+  experimental evidence held that exit to poorer places responds to local rent. It runs
+  through a rent *fall* from added supply, not a rise from demand, so it supports the
+  mechanism the pathway names without showing that gentrification sets it off.
+  [verified] The paper is a working paper and has not been peer-reviewed.
+properties:
+  identification: difference-in-differences
+  effect_value: -17
+  effect_unit: percent change in probability that a renter moves to a poorer zipcode, per additional nearby market-rate project
+  place: San Francisco, renters near fire-induced new market-rate construction, 2003–2017
+  conditions: |
+    Fires locate construction but cannot time it, so the design compares households by
+    distance to exogenously located projects over time. The 17% effect is placed within
+    500 m in the introduction and within 100 m in Section 5.1; the paper does not reconcile
+    them. A move to a poorer zipcode is a proxy for displacement, as the paper says. Rent
+    control and just-cause eviction law shape the eviction margin.
+  standing: inference
+links:
+  - target: ../market-response/displacement.yml
+    relationship: supports
+  - target: ../market-response/gentrification.yml
+    relationship: supports
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../market-measure/residential-rent.yml
+    relationship: measures
+  - target: ../jurisdiction/san-francisco.yml
+    relationship: observed-in
+  - target: ../../catalog/pennington-2025-sf-construction-spillovers.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
