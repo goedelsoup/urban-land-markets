@@ -1,0 +1,58 @@
+class: parameter
+label: Parameter
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One quantity a model takes as given — a commuting cost, a coefficient, a finance rate — with
+  its value where a source states one, the unit and spread the source states it in, and how the
+  value was arrived at. A parameter belongs to one model; a finding that estimates it is linked,
+  not copied.
+properties:
+  - name: symbol
+    type: string
+    required: true
+    description: The symbol the model's formulation uses, or the quantity's name where the formulation gives none.
+  - name: parameter_set
+    type: string
+    description: The named calibration this value belongs to, where a source groups values into one.
+  - name: value
+    type: number
+    description: The central value, in `unit`, as the source states it.
+  - name: lower
+    type: number
+    description: The lower bound of a stated range or interval.
+  - name: upper
+    type: number
+    description: The upper bound of a stated range or interval.
+  - name: spread
+    type: number
+    description: A stated standard deviation or standard error, in `unit`.
+  - name: unit
+    type: string
+    required: true
+    description: The unit the source states the value in, unconverted; `dimensionless`, or `unstated` where no source states one.
+  - name: distribution
+    type: string
+    required: true
+    values: [point, normal, uniform, swept, observed-range, unset]
+    description: How the value is held — a single value, a distribution, a range swept or observed — or `unset` where no source yet gives a value.
+  - name: basis
+    type: string
+    required: true
+    values: [fitted, chosen, standard, derived, unset]
+    description: How the value was arrived at — estimated, chosen by a modeller, a conventional value, or derived from others — or `unset` where there is no value.
+  - name: standing
+    type: claim
+    description: The evidence standing of the value.
+edge_policy: characteristic
+edges:
+  - relationship: parameter-of
+    target: model
+    direction: out
+    description: The model that takes this parameter.
+  - relationship: estimated-by
+    target: finding
+    direction: out
+    description: A finding whose result estimates this parameter.

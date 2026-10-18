@@ -1,0 +1,17 @@
+class: parameter
+label: Bid-Rent Model — Household Income (y)
+description: |
+  No source gives a value for y, household income; its value is [open]. The old parameter list
+  wrote its dimension as currency per year and said it would be taken per market-agent segment
+  when calibrated. [inference] No catalog entry is cited; none is held.
+properties:
+  symbol: y
+  unit: unstated
+  distribution: unset
+  basis: unset
+  standing: open
+links:
+  - target: ../model/alonso-muth-mills-bid-rent.yml
+    relationship: parameter-of
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -16,11 +16,6 @@ properties:
     k, read as the market's implicit price for it. Boundary designs add fixed effects for each
     boundary so that homes on either side of an attendance-zone line are compared.
   standing: inference
-parameters:
-  - name: implicit_price_coefficient
-    value: null
-    unit: log price per unit of characteristic
-    basis: "[open] Estimated per characteristic per place; held on findings, not here."
 links:
   - target: ../market-response/capitalization.yml
     relationship: formalizes
