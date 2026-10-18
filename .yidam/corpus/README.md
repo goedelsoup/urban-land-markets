@@ -29,11 +29,14 @@ Sorted by: kind, then alphabetically.
 | [couture-handbury-2020-urban-revival.yml](finding/couture-handbury-2020-urban-revival.yml) | finding | Couture and Handbury 2020 — Urban Revival in America | 4 | 1v / 3i / 1o | — | 29 |
 | [diamond-mcquade-qian-2019-sf-rent-control.yml](finding/diamond-mcquade-qian-2019-sf-rent-control.yml) | finding | Diamond, McQuade and Qian 2019 — Rent Control Expansion in San Francisco | 4 | 2v / 2i / 0o | — | 30 |
 | [ding-hwang-divringi-2016-philadelphia-mobility.yml](finding/ding-hwang-divringi-2016-philadelphia-mobility.yml) | finding | Ding, Hwang and Divringi 2016 — Gentrification and Residential Mobility in Philadelphia | 4 | 3v / 1i / 0o | — | 34 |
-| [dragan-ellen-glied-2020-nyc-medicaid-children.yml](finding/dragan-ellen-glied-2020-nyc-medicaid-children.yml) | finding | Dragan, Ellen and Glied 2020 — Does Gentrification Displace Poor Children? NYC Medicaid | 4 | 2v / 1i / 1o | — | 31 |
+| [dragan-ellen-glied-2020-nyc-medicaid-children.yml](finding/dragan-ellen-glied-2020-nyc-medicaid-children.yml) | finding | Dragan, Ellen and Glied 2020 — Does Gentrification Displace Poor Children? NYC Medicaid | 4 | 4v / 1i / 1o | — | 37 |
+| [ellen-oregan-2011-entry-exit-enhancement.yml](finding/ellen-oregan-2011-entry-exit-enhancement.yml) | finding | Ellen and O'Regan 2011 — How Low Income Neighborhoods Change: Entry, Exit, and Enhancement | 4 | 3v / 1i / 0o | — | 35 |
 | [freeman-2005-displacement-or-succession.yml](finding/freeman-2005-displacement-or-succession.yml) | finding | Freeman 2005 — Displacement or Succession? Residential Mobility in Gentrifying Neighborhoods | 4 | 1v / 1i / 0o | — | 28 |
 | [freeman-braconi-2004-nyc-displacement.yml](finding/freeman-braconi-2004-nyc-displacement.yml) | finding | Freeman and Braconi 2004 — Gentrification and Displacement in New York City | 4 | 0v / 2i / 2o | — | 26 |
 | [liu-mcmanus-yannopoulos-2022-filtering-variation.yml](finding/liu-mcmanus-yannopoulos-2022-filtering-variation.yml) | finding | Liu, McManus and Yannopoulos 2022 — Variation in Filtering Rates | 4 | 0v / 1i / 4o | — | 28 |
-| [mckinnish-walsh-white-2010-who-gentrifies.yml](finding/mckinnish-walsh-white-2010-who-gentrifies.yml) | finding | McKinnish, Walsh and White 2010 — Who Gentrifies Low-Income Neighborhoods? | 4 | 1v / 1i / 1o | — | 29 |
+| [mckinnish-walsh-white-2010-who-gentrifies.yml](finding/mckinnish-walsh-white-2010-who-gentrifies.yml) | finding | McKinnish, Walsh and White 2010 — Who Gentrifies Low-Income Neighborhoods? | 4 | 3v / 1i / 0o | — | 35 |
+| [pennington-2025-sf-construction-spillovers.yml](finding/pennington-2025-sf-construction-spillovers.yml) | finding | Pennington 2025 — Rents, Movers, and Stayers in San Francisco | 7 | 3v / 1i / 0o | — | 42 |
+| [qiang-timmins-wang-2021-la-environmental-gentrification.yml](finding/qiang-timmins-wang-2021-la-environmental-gentrification.yml) | finding | Qiang, Timmins and Wang 2021 — Displacement and the Consequences of Gentrification, Los Angeles | 4 | 3v / 1i / 0o | — | 38 |
 | [rosenthal-2014-repeat-income-filtering.yml](finding/rosenthal-2014-repeat-income-filtering.yml) | finding | Rosenthal 2014 — Filtering Measured by a Repeat-Income Model | 4 | 1v / 1i / 1o | — | 28 |
 | [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 4 | 0v / 2i / 1o | — | 27 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
@@ -50,7 +53,7 @@ Sorted by: kind, then alphabetically.
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 2 | 0v / 2i / 1o | — | 30 |
 | [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 4 | 0v / 3i / 1o | — | 36 |
-| [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 4i / 3o | 0v / 0i / 1o | 50 |
+| [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 61 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 0v / 3i / 2o | 0v / 0i / 2o | 41 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 3 | 0v / 2i / 4o | — | 38 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 3 | 0v / 2i / 2o | — | 30 |

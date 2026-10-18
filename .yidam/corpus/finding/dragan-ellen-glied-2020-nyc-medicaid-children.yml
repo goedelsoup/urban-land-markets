@@ -2,23 +2,29 @@ class: finding
 label: Dragan, Ellen and Glied 2020 — Does Gentrification Displace Poor Children? NYC Medicaid
 description: |
   Dragan, Ellen and Glied (2020, Regional Science and Urban Economics; NBER w25809) followed
-  a cohort of low-income children in New York City Medicaid records from 2009 to 2015,
-  separating market-rate from subsidised housing with building-level data. [verified] The
-  working-paper abstract reports no evidence that gentrification is associated with
-  meaningful changes in mobility rates, and slightly longer-distance moves. [verified]
-  Children starting in gentrifying areas see larger improvements in some aspects of their
-  residential environment, driven by families who stay; movers show few destination
-  differences but "modest evidence" of moving to lower-quality buildings. [inference] It is
-  evidence against higher exit, with the same pattern as Ding et al.: harm, if any, falls on
-  the minority who move. Effect sizes are unread.
+  44,356 low-income New York City children in Medicaid from 2009 to 2015. Building-level
+  data separate market-rate from subsidised housing. [verified] Starting in a rapidly
+  gentrifying tract rather than a persistently low-SES one changes the probability of moving
+  by 0.54 percentage points (s.e. 1.45), or 0.71 (1.59) in market-rate housing. Neither is
+  significant, against raw seven-year move rates of 46–48%. [verified] Movers go farther:
+  they are 6.9 points more likely to change borough, and no more likely to leave the city.
+  [verified] Children who stay see tract poverty fall 4.8 points more than in persistently
+  low-SES tracts. Children who move see no significant poverty difference, and serious
+  housing violations 0.53 per 10 units higher in their buildings.
+  [inference] The pattern matches Ding et al.: no higher exit, and the costs, if any, fall on
+  those who move. [verified] The authors say "This is not to say that no households are
+  displaced", and that the result cannot be generalised beyond New York City.
 properties:
   identification: panel-descriptive
-  effect_unit: difference in seven-year mobility rate, children starting in gentrifying against persistently low-SES areas
+  effect_value: 0.54
+  effect_unit: percentage-point difference in probability of one or more moves 2009–2015, rapidly gentrifying against persistently low-SES tract (not significant)
   place: New York City, low-income children enrolled in Medicaid, 2009–2015
   conditions: |
-    The sample is families with Medicaid-enrolled children, and New York's rent-stabilised
-    and subsidised stock is large. Whether the result holds for childless low-income
-    households or in less regulated markets is [open].
+    The sample is families with Medicaid-enrolled children, attrition is 41–43%, and about
+    half of the city's rental stock is rent-stabilised. The working paper's text and tables
+    are not fully consistent: the poverty effect is given as both 2.5 and about 3 points, and
+    the Table 6 group sizes do not sum to Table 5's. Whether the result holds for childless
+    households or less regulated markets is [open].
   standing: inference
 links:
   - target: ../market-response/displacement.yml

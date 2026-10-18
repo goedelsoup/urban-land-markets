@@ -1,0 +1,35 @@
+class: finding
+label: "Ellen and O'Regan 2011 — How Low Income Neighborhoods Change: Entry, Exit, and Enhancement"
+description: |
+  Ellen and O'Regan (2011, Regional Science and Urban Economics; Census CES 10-19) followed
+  housing units in the internal American Housing Survey across six two-year windows from
+  1991 to 2001. The units are in metropolitan tracts in the bottom two quintiles of relative
+  income, and "gaining" tracts are those whose relative income rose. [verified] Units in
+  gaining tracts were slightly less likely to be vacated than units in non-gaining tracts.
+  This holds overall, for units first occupied by poor households, and for cohorts of
+  original residents. Rental exit was "consistently lower" in large-gain tracts.
+  Multivariate exit models find "no statistically significant difference". [verified] Rents
+  and rent burdens nonetheless rose more in gaining tracts, so the absence of extra exit is
+  not explained by stable rents. [verified] Per the abstract, original residents reported
+  larger gains in neighbourhood satisfaction. [inference] This is the most direct evidence
+  held for the Retention account: residents faced higher rents and stayed. Exit is measured
+  from the housing unit, not the neighbourhood, and the reason for a move is not observed.
+properties:
+  identification: panel-descriptive
+  effect_unit: difference in two-year housing-unit exit rate, gaining against non-gaining low-income tracts (no single headline estimate read; tables' numbers unread)
+  place: Low-income metropolitan census tracts in the American Housing Survey sample, United States, 1991–2001
+  conditions: |
+    "Gaining" means any rise in tract-to-metro income ratio, which is broader than
+    gentrification, so results are replicated on tracts with gains of five points or more.
+    Non-owner-occupied units all count as rental in Table 2. The text was read but not the
+    tables' figures; the journal version was not checked.
+  standing: inference
+links:
+  - target: ../market-response/displacement.yml
+    relationship: contradicts
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2010-12-005.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

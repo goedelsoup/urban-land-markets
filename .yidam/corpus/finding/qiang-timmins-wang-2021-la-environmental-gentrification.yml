@@ -1,0 +1,38 @@
+class: finding
+label: Qiang, Timmins and Wang 2021 — Displacement and the Consequences of Gentrification, Los Angeles
+description: |
+  Qiang, Timmins and Wang (2021 working paper) studied gentrification in Los Angeles County
+  after the 2000 electricity crisis forced power plants to install abatement equipment. It
+  uses the Los Angeles Family and Neighborhood Survey, 2000–01 and 2006–08. [verified] In a
+  probit of moving among 1,618 lower-income households, the gentrification × renter
+  coefficient is 0.50 (s.e. 0.19) and gentrification alone is −0.34 (0.16): renters are more
+  likely than owners to leave gentrifying tracts. [verified] Among 997 movers, renters
+  leaving gentrifying tracts land in tracts with worse schools (−4.23, s.e. 1.99) and more
+  crime (3.16, s.e. 1.70) relative to owners. [inference] It is the only finding held that
+  reports higher exit together with harm to movers. Two caveats limit it. First, the
+  comparison that is significant is renters against owners; renters against renters in
+  non-gentrifying tracts (+0.16 on the probit index) is not tested. Second, the instrument
+  the paper describes (toxicity reduction 2000–2002) is not shown to be applied to the
+  reported exit estimate. [verified] The paper is a working paper and has not been
+  peer-reviewed.
+properties:
+  identification: panel-descriptive
+  effect_value: 0.5
+  effect_unit: probit coefficient on gentrification × renter for moving to another tract, lower-income households (housing-appreciation measure)
+  place: Los Angeles County census tracts, gentrifying by 2000–2005 housing appreciation, households surveyed 2000–01 and 2006–08
+  conditions: |
+    The environmental shock frames the setting, and an instrumental-variables strategy is
+    described for movers. The exit probit's notes describe gentrification as a dummy and do
+    not say it was instrumented, so the classification here is panel-descriptive; if a
+    later version shows the IV estimate, revise. Every exit by a lower-income renter counts
+    as displacement, which the authors acknowledge overstates it.
+  standing: inference
+links:
+  - target: ../market-response/displacement.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/qiang-timmins-wang-2021-displacement.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
