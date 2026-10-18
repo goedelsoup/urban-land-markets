@@ -24,6 +24,7 @@ Sorted by: type, then slug.
 | [doi-10-1162-qjec-2010-125-3-1253.md](doi-10-1162-qjec-2010-125-3-1253.md) | paper | Saiz 2010, QJE — geographic determinants of housing supply elasticity in US metros. | yes | 1 | 1 | 0 |
 | [doi-10-1162-rest-a-01055.md](doi-10-1162-rest-a-01055.md) | paper | Asquith, Mast and Reed 2023, REStat — new market-rate buildings lower nearby rents. | yes | 1 | 1 | 0 |
 | [doi-10-1257-aer-104-2-687.md](doi-10-1257-aer-104-2-687.md) | paper | Rosenthal 2014, AER — filtering rates from a repeat-income model of the AHS panel. | yes | 1 | 1 | 0 |
+| [doi-10-1257-aer-20181289.md](doi-10-1257-aer-20181289.md) | paper | Diamond, McQuade and Qian 2019, AER — effects of San Francisco's 1994 rent control expansion on tenants and landlords. | yes | 1 | 4 | 0 |
 | [doi-10-21799-frbp-wp-2019-30.md](doi-10-21799-frbp-wp-2019-30.md) | paper | Brummet and Reed 2019, Philadelphia Fed WP 19-30 — gentrification's effects on original residents. | yes | 2 | 1 | 0 |
 | [doi-10-3386-w4313.md](doi-10-3386-w4313.md) | paper | Ciccone and Hall, NBER w4313 (1993) — productivity and the density of economic activity. | yes | 2 | 1 | 0 |
 
