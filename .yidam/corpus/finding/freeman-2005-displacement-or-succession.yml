@@ -1,0 +1,28 @@
+class: finding
+label: Freeman 2005 — Displacement or Succession? Residential Mobility in Gentrifying Neighborhoods
+description: |
+  Freeman (2005, Urban Affairs Review) compared mobility and displacement in gentrifying US
+  neighbourhoods with similar neighbourhoods that did not gentrify. [verified] The abstract
+  reports that displacement and higher mobility "play minor if any roles" in gentrifying
+  neighbourhoods, and attributes the demographic change to lower intra-neighbourhood mobility
+  and the relative affluence of in-movers. [inference] Read from the abstract alone, it is
+  evidence against a higher exit rate as the mechanism of change; effect sizes, data and the
+  gentrification definition are unread.
+properties:
+  identification: panel-descriptive
+  effect_unit: difference in mobility and displacement rates, gentrifying against similar non-gentrifying neighbourhoods
+  place: Gentrifying and comparison neighbourhoods in the United States, as the paper defines them (unread)
+  conditions: |
+    The data source, period and gentrification criteria are not in the abstract. A citing
+    paper reports that the definition requires a central-city location; that is not
+    verified from this paper.
+  standing: inference
+links:
+  - target: ../market-response/displacement.yml
+    relationship: contradicts
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1177-1078087404273341.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
