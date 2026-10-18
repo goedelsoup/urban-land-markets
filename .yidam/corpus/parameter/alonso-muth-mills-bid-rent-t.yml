@@ -1,10 +1,17 @@
 class: parameter
 label: Bid-Rent Model — Commuting Cost per Unit Distance (t)
 description: |
-  No source gives a value for t, the commuting cost per unit of distance; it has not been
-  calibrated for any place, and its value is [open]. The old parameter list wrote its dimension
-  as currency per km per year. It includes the time cost of travel, which travel-demand owns.
-  [inference] No catalog entry is cited; none is held.
+  No source held gives a value for t, the commuting cost per unit of distance; it has not been
+  calibrated for any place, and its value is [open]. IRS Notice 2026-10 sets 2026 US standard
+  mileage rates. The business rate is 72.5 cents per mile, of which 35 cents is depreciation.
+  The medical and moving rate is 20.5 cents per mile. A contractor's study of fixed and variable
+  operating costs determines both. The notice does not separate variable from fixed cost beyond
+  depreciation (../../catalog/irs-notice-2026-10.md). [verified] Neither rate is the money cost
+  of one more mile driven, so neither is taken as t's money component. [inference] The time cost
+  of travel is also part of t; travel-demand owns it, and that repository is not a declared
+  dependency here. [inference] The old parameter list wrote t's dimension as currency per km per
+  year. Applying a per-mile rate would need trips per year, a mode share and a unit conversion,
+  none of which is held. [inference]
 properties:
   symbol: t
   unit: unstated
@@ -14,5 +21,7 @@ properties:
 links:
   - target: ../model/alonso-muth-mills-bid-rent.yml
     relationship: parameter-of
+  - target: ../../catalog/irs-notice-2026-10.md
+    relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
