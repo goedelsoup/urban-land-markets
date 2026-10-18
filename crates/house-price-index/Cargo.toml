@@ -1,0 +1,8 @@
+[package]
+name = "house-price-index"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: house price and rent index series by place (FHFA HPI, HM Land Registry, OECD RHPI)"
+
+[dependencies]

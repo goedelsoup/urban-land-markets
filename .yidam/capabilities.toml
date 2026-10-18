@@ -1,0 +1,47 @@
+# What may run in this repository. Every entry is declared and not built: none has a `run`,
+# so `yidam run` refuses each by name until one is written. Approved at bootstrap in
+# .yidam/decisions/proposals.yml.
+
+# ── connectors (stubs in crates/) ─────────────────────────────────────────────
+
+# National CPI series → an annual index by country, the input price-rebase needs.
+[capability.price-deflator]
+kind   = "connector"
+reads  = ["crates/price-deflator/**"]
+writes = [".yidam/computed/**"]
+verb   = "extract"
+
+# FHFA / Land Registry / OECD price and rent indices → series for market measures by place.
+[capability.house-price-index]
+kind   = "connector"
+reads  = ["crates/house-price-index/**"]
+writes = [".yidam/computed/**"]
+verb   = "extract"
+
+# ── calculators ───────────────────────────────────────────────────────────────
+
+# A finding's price restated in a common price-year and currency, with the source year and
+# index kept → rebased values per finding. Needs price-deflator; no seeded finding carries a
+# price_year yet, so there is nothing to rebase.
+[capability.price-rebase]
+kind   = "calculator"
+reads  = [".yidam/corpus/finding/**", ".yidam/corpus/jurisdiction/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# For each market or supply pathway: findings for and against, and the mean and variance of
+# effect estimates that share a unit (the statistics domain) → counts and moments per pathway.
+[capability.evidence-balance]
+kind   = "calculator"
+reads  = [".yidam/corpus/finding/**", ".yidam/corpus/market-response/**", ".yidam/corpus/supply-response/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Residual land value from a pro forma model's parameters: gross development value less
+# costs and profit, discounted over the build period (finance::present_value) → a value per
+# site with its parameters' standing. Every parameter is [open] at seed.
+[capability.residual-land-value]
+kind   = "calculator"
+reads  = [".yidam/corpus/model/residual-land-value-pro-forma.yml"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
