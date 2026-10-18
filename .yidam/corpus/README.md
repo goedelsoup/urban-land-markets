@@ -43,8 +43,8 @@ Sorted by: kind, then alphabetically.
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 2 | 0v / 2i / 1o | — | 30 |
 | [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 4 | 0v / 3i / 1o | — | 36 |
-| [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 3i / 2o | 0v / 1i / 0o | 35 |
-| [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 0v / 4i / 1o | 0v / 2i / 0o | 41 |
+| [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 2i / 3o | 0v / 0i / 1o | 35 |
+| [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 0v / 3i / 2o | 0v / 0i / 2o | 41 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 3 | 0v / 2i / 4o | — | 38 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 3 | 0v / 2i / 2o | — | 30 |
 | [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 2 | 0v / 3i / 5o | — | 43 |
