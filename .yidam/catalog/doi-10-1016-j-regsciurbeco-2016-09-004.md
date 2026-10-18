@@ -7,6 +7,9 @@ location:
   - kind: identifier
     value: doi:10.1016/j.regsciurbeco.2016.09.004
     description: the identifier this entry was added by
+  - kind: url
+    value: https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2015/wp15-36r.pdf
+    description: Federal Reserve Bank of Philadelphia working paper 15-36R (revised September 2016), full text
 artifacts:
   - sha256: ccbf3779bffdf04b101e6cccf6b9b95b4f6f69de4b2f4b3a7bffd5a920eaca81
     bytes: 12954
