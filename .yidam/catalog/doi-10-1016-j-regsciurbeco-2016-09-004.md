@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: doi:10.1016/j.regsciurbeco.2016.09.004
     description: the identifier this entry was added by
+artifacts:
+  - sha256: ccbf3779bffdf04b101e6cccf6b9b95b4f6f69de4b2f4b3a7bffd5a920eaca81
+    bytes: 12954
+    media_type: application/json
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # doi:10.1016/j.regsciurbeco.2016.09.004
