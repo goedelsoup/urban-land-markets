@@ -9,7 +9,7 @@ description: |
   move are made worse off is a separate question, and is [open]. The size of the effect, and
   whether it exists at all as a general pathway, is [open].
   It affects low-income renter households by definition: they are the segment whose
-  involuntary moves the pathway names. [inference]
+  involuntary moves the pathway names. [open]
 properties:
   pathway: |
     1. Rents in a neighbourhood rise (gentrification, capitalization of a new amenity).
@@ -30,6 +30,6 @@ links:
     relationship: shifts
   - target: ../market-agent/low-income-renter-households.yml
     relationship: affects
-    claim_tag: inference
+    claim_tag: open
   - target: ../market-response.ont.yml
     relationship: instance-of

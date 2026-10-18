@@ -2,7 +2,8 @@
 
 This corpus covers urban land markets at the level of causal pathways — how prices, land values,
 location choices and housing supply respond to accessibility, amenity and policy — together with
-the models that formalize those pathways and the findings for and against them.
+the models that formalize those pathways and the findings for and against them. Why it has
+these eleven classes, aligned to BFO, is recorded in [ontology](../decisions/ontology.yml).
 
 Each file is one node. Nodes are small and focused — one concept, one relation, one artifact,
 or one open question. Every node must have at least one outgoing link.
@@ -18,7 +19,38 @@ Fields per node: filename, title, kind (concept/relation/artifact/question/hypot
                  outgoing link count, incoming link count, line count, last commit date.
 Sorted by: kind, then alphabetically.
 -->
-_Run `yidam corpus-index` to populate._
+| Instance | Class | Label | Links out | Claims | Edges | Lines |
+|---|---|---|---|---|---|---|
+| [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 4 | 0v / 3i / 0o | — | 26 |
+| [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 5 | 0v / 3i / 0o | — | 30 |
+| [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 3 | 0v / 2i / 1o | — | 24 |
+| [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 3 | 0v / 2i / 1o | — | 25 |
+| [combes-duranton-gobillon-2008-sorting.yml](finding/combes-duranton-gobillon-2008-sorting.yml) | finding | Combes, Duranton and Gobillon 2008 — Spatial Wage Disparities and Sorting | 2 | 0v / 3i / 0o | — | 23 |
+| [couture-handbury-2020-urban-revival.yml](finding/couture-handbury-2020-urban-revival.yml) | finding | Couture and Handbury 2020 — Urban Revival in America | 3 | 0v / 2i / 1o | — | 24 |
+| [freeman-braconi-2004-nyc-displacement.yml](finding/freeman-braconi-2004-nyc-displacement.yml) | finding | Freeman and Braconi 2004 — Gentrification and Displacement in New York City | 3 | 0v / 2i / 2o | — | 24 |
+| [liu-mcmanus-yannopoulos-2022-filtering-variation.yml](finding/liu-mcmanus-yannopoulos-2022-filtering-variation.yml) | finding | Liu, McManus and Yannopoulos 2022 — Variation in Filtering Rates | 3 | 0v / 1i / 4o | — | 25 |
+| [rosenthal-2014-repeat-income-filtering.yml](finding/rosenthal-2014-repeat-income-filtering.yml) | finding | Rosenthal 2014 — Filtering Measured by a Repeat-Income Model | 3 | 0v / 2i / 1o | — | 24 |
+| [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 3 | 0v / 2i / 1o | — | 24 |
+| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 2 | 0v / 2i / 1o | — | 18 |
+| [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 3 | 0v / 4i / 1o | 0v / 1i / 0o | 24 |
+| [residential-location-choice.yml](location-choice/residential-location-choice.yml) | location-choice | Residential Location Choice | 3 | 0v / 2i / 1o | — | 25 |
+| [low-income-renter-households.yml](market-agent/low-income-renter-households.yml) | market-agent | Low-Income Renter Households | 2 | 0v / 3i / 0o | — | 19 |
+| [residential-developers.yml](market-agent/residential-developers.yml) | market-agent | Residential Developers | 2 | 0v / 2i / 1o | — | 18 |
+| [young-college-educated-households.yml](market-agent/young-college-educated-households.yml) | market-agent | Young College-Educated Households | 2 | 0v / 2i / 1o | — | 19 |
+| [central-consumption-amenities.yml](market-driver/central-consumption-amenities.yml) | market-driver | Central Consumption Amenities | 2 | 0v / 2i / 1o | — | 17 |
+| [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
+| [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
+| [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
+| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 2 | 0v / 2i / 1o | — | 30 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 4 | 0v / 3i / 1o | — | 36 |
+| [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 3i / 2o | 0v / 1i / 0o | 35 |
+| [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 0v / 4i / 1o | 0v / 2i / 0o | 41 |
+| [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 3 | 0v / 2i / 4o | — | 38 |
+| [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 3 | 0v / 2i / 2o | — | 30 |
+| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 2 | 0v / 3i / 5o | — | 43 |
+| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 4 | 0v / 3i / 1o | — | 27 |
+| [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 0v / 2i / 1o | — | 25 |
+| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 4 | 0v / 4i / 1o | 0v / 1i / 0o | 33 |
 <!-- /REGEN -->
 
 ## Semantic index status
@@ -30,5 +62,5 @@ Holds: a pointer, and deliberately. The index is a build artifact in no commit, 
        and gated by `yidam regen --check`. Run `yidam index-status` or `yidam doctor` for
        this machine's answer (#895).
 -->
-_Run `yidam regen` to populate._
+_The vector index is a build artifact and is in no commit — whether one exists, and how stale it is, is a fact about a working tree rather than about this revision. Run `yidam index-status` for this machine's answer, or `yidam doctor` for it alongside the rest._
 <!-- /REGEN -->
