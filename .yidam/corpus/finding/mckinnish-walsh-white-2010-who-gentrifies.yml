@@ -2,21 +2,27 @@ class: finding
 label: McKinnish, Walsh and White 2010 — Who Gentrifies Low-Income Neighborhoods?
 description: |
   McKinnish, Walsh and White (2010, Journal of Urban Economics; NBER w14036) used confidential
-  1990 and 2000 Census Long Form data at census-tract level, with closely matched comparison
-  tracts, to decompose gentrification in the 1990s by race, education, age and family
-  structure. [verified] The working-paper abstract reports "no evidence of displacement of
-  low-income non-white households", and attributes most of the rise in average family income
-  to the retention and income gains of black high-school graduates and the in-migration of
-  white college graduates. [inference] Change by entry and by incumbent upgrading, not by
-  exit, is what the abstract describes; the effect sizes and the journal version are unread.
+  1990 and 2000 Census Long Form data on 15,040 tracts in 64 large metropolitan areas.
+  Gentrifying tracts are bottom-quintile tracts whose average family income rose by $10,000
+  or more over the decade. [verified] In synthetic cohorts by age, race and education, the
+  gentrification coefficients on cohort population change are "statistically insignificant,
+  very small in magnitude, and equally likely to be negative or positive". The one
+  significant coefficient shows retention of black high-school graduates aged 40–49 (0.056,
+  s.e. 0.029), and none is significantly negative. [verified] Descriptively, there is
+  "modestly higher exit of low-education households". [verified] Black high-school graduates
+  contribute 33% of the $16,901 income gain and white college graduates 20%.
+  [inference] Change comes through in-migration and incumbent gains rather than exit. The
+  authors cannot rule out that stayers' income gains reflect selective exit of lower earners
+  within a cohort, and those who left are not observed.
 properties:
   identification: panel-descriptive
-  effect_unit: change in tract composition by demographic group, gentrifying against matched low-income tracts
-  place: Low-income urban census tracts in the United States, 1990 to 2000
+  effect_unit: gentrification coefficient on synthetic-cohort percent population change, 1990–2000; no single headline estimate is reported (coefficients by cohort, insignificant and centred on zero)
+  place: Low-income urban census tracts in 64 US CMSAs, 1990 to 2000
   conditions: |
-    Decennial cross-sections, so moves within the decade are inferred from changes in
-    composition rather than observed per household. The no-displacement result is stated for
-    low-income non-white households; for others it is [open] from what was read.
+    Decennial cross-sections, so exit is inferred from synthetic-cohort counts rather than
+    observed per household. Measurement error may attenuate the estimates. About 40% of
+    tract cohorts are empty in 2000. The coefficients are the working paper's; the journal
+    version was not checked.
   standing: inference
 links:
   - target: ../market-response/displacement.yml
