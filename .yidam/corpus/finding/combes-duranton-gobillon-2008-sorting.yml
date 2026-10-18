@@ -6,7 +6,7 @@ description: |
   effect of who works there. [inference] They report that sorting of workers by skill accounts
   for a large share of wage differences between areas, so that estimates of agglomeration which
   do not control for it are overstated. [inference] This bears against the size of the
-  agglomeration effect, not its existence. [inference] Not yet catalogued; France is held as a
+  agglomeration effect, not its existence. [inference] Catalogued from metadata only, unread; France is held as a
   place in prose because no French jurisdiction node exists yet.
 properties:
   identification: panel-descriptive
@@ -19,5 +19,7 @@ properties:
 links:
   - target: ../market-response/agglomeration.yml
     relationship: contradicts
+  - target: ../../catalog/doi-10-1016-j-jue-2007-04-004.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

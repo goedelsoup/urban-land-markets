@@ -6,7 +6,8 @@ description: |
   together with an index of local land-use regulation. [inference] It reports supply as least
   elastic in coastal, geographically constrained metropolitan areas, and regulation as more
   restrictive where land is scarce. [inference] Its per-metropolitan elasticities are not held
-  here; which ones city-engine should take is [open]. Not yet catalogued.
+  here; which ones city-engine should take is [open]. Catalogued from metadata
+  only; unread.
 properties:
   identification: instrumental-variables
   effect_unit: elasticity of housing supply with respect to price, by metropolitan area
@@ -20,5 +21,7 @@ links:
     relationship: supports
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../../catalog/doi-10-1162-qjec-2010-125-3-1253.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

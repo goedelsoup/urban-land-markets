@@ -1,24 +1,35 @@
 class: finding
 label: Brummet and Reed 2019 — Gentrification and Moves by Original Residents
 description: |
-  Brummet and Reed (2019, Federal Reserve Bank of Philadelphia working paper) followed original
-  residents of low-income central-city tracts using linked Census and survey records.
-  [inference] They are reported to find that gentrification modestly raises out-migration among
-  less-educated renters, while those who move are not made worse off on the measures observed,
-  and those who stay benefit from lower poverty nearby. [inference] The size of the rise in
-  moves is not held here and is [open]. Not yet catalogued.
+  Brummet and Reed (2019, Federal Reserve Bank of Philadelphia Working Paper 19-30) linked
+  Census 2000 to ACS 2010–2014 records to follow original residents of low-income central-city
+  tracts. [verified] Gentrification raises out-migration to any other tract by 4 to 6 percentage
+  points for less-educated renters, and slightly less for other groups, against baseline move
+  rates of 70–80% for renters and about 40% for owners. [verified] Movers are not observed to
+  move to worse neighbourhoods or to lose employment, income or commute; stayers' exposure to
+  poverty falls; rents rise for more-educated renters but not for less-educated ones. [verified]
+  The paper names the unobserved cost of leaving as the remaining channel of harm and does not
+  measure it, so whether the rise in moves is displacement in the welfare sense is [open].
+  [verified] The paper is a working paper and has not been peer-reviewed.
 properties:
   identification: difference-in-differences
   effect_unit: percentage-point change in probability of moving out of the tract, less-educated renters
-  place: Low-income tracts near the centre of the 100 largest US metropolitan areas, 2000–2014
+  place: Tracts with below-median income in their CBSA, in the largest principal city of the 100 most populous US CBSAs; 2000 to 2010–2014
   conditions: |
-    Compares tracts that gentrified with low-income central tracts that did not. Gentrification is
-    defined by a rise in college-educated share; the result depends on that definition.
+    Gentrification is the 2000 to 2010–14 change in residents aged 25+ with a bachelor's
+    degree, over the 2000 population aged 25+; the preferred specification is a top-decile
+    indicator. The design is OLS with individual, household and neighbourhood controls and
+    pre-trends, bounded by Oster coefficient-stability and spatial first differences. The
+    paper presents the last as a spatial analogue of the difference-in-differences parallel
+    trends assumption, which is why it is classed here. The class's identification list has
+    no value for selection on observables; whether it needs one is [open].
   standing: inference
 links:
   - target: ../market-response/displacement.yml
     relationship: supports
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../../catalog/doi-10-21799-frbp-wp-2019-30.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

@@ -1,19 +1,21 @@
 class: finding
 label: Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents
 description: |
-  Asquith, Mast and Reed (2023, Review of Economics and Statistics) studied large new market-rate
-  apartment buildings completed in low-income neighbourhoods of US cities. [inference] They report
-  that rents in nearby existing buildings fell relative to slightly more distant ones, by roughly
-  five to seven percent, and that in-migration from low-income neighbourhoods rose. [inference]
-  This contradicts the supply-induced account of gentrification, in which new building raises
-  nearby rents; it does not bear on the amenity-led account. [inference] Not yet catalogued.
+  Asquith, Mast and Reed (2023, Review of Economics and Statistics) studied large new apartment
+  buildings in low-income areas. [inference] Per the abstract, new buildings decrease rents in
+  nearby units by about 6% relative to units slightly farther away or near sites developed later,
+  and increase in-migration from low-income areas; they absorb many high-income households, and
+  any amenity effect is not large enough to raise nearby rents. [verified] This contradicts the
+  supply-induced account of gentrification, in which new building raises nearby rents; it does
+  not bear on the amenity-led account. [inference] Only the abstract has been read.
 properties:
   identification: difference-in-differences
-  effect_unit: percent change in rents of existing units within 250 m of a new building
-  place: Low-income neighbourhoods near downtown in eleven large US cities
+  effect_value: -6
+  effect_unit: percent change in rents of nearby units, against units slightly farther away or near later-developed sites
+  place: Low-income areas of US cities; which cities is [open] until the article is read
   conditions: |
-    Compares buildings within a short distance of each new building with those somewhat
-    farther away, before and after completion. Listing rents, not contract rents.
+    Compares nearby units with units slightly farther away, or near sites developed later.
+    The distance bands, cities and rent source are not in the abstract and are [open].
   standing: inference
 links:
   - target: ../market-response/gentrification.yml
@@ -22,5 +24,7 @@ links:
     relationship: measures
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-01055.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

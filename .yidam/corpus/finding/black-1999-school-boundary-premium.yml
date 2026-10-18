@@ -5,8 +5,9 @@ description: |
   elementary-school attendance-zone boundaries in suburbs of Boston, so that homes differing in
   assigned school but sharing a neighbourhood could be compared. [inference] The paper reports
   that parents paid about 2.5% more for a home whose school scored 5% higher on test scores, an
-  effect about half the size of a naive hedonic estimate. [inference] The paper is not yet
-  catalogued; the figures are as recalled from its abstract and hold [inference] until it is.
+  effect about half the size of a naive hedonic estimate. [inference] The paper is catalogued
+  from its Crossref record only and has not been read; the figures are as recalled and hold
+  [inference] until it is.
 properties:
   identification: regression-discontinuity
   effect_value: 2.5
@@ -26,5 +27,7 @@ links:
     relationship: measures
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../../catalog/doi-10-1162-003355399556070.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
