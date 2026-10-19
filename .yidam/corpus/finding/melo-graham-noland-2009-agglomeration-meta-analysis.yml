@@ -1,0 +1,39 @@
+class: finding
+label: Melo, Graham and Noland 2009 — Meta-Analysis of Urban Agglomeration Elasticities
+description: |
+  Across 729 estimates from 34 studies with data from 1965 to 2002, the elasticity of
+  productivity or wages with respect to urban size, density or market potential averages
+  0.058, with median 0.041 and an interquartile range of 0.068. [verified] The 184 US estimates
+  average 0.036. [verified] Study design moves the estimate by as much as its mean. Studies
+  that control for workers' human capital report about 0.05 to 0.06 less. Service industries
+  report about 0.08 more than the whole economy. Panel data, area fixed effects and a separate
+  localization measure each take off a further 0.01 to 0.03. [verified] In the full sample,
+  instrumenting for reverse causality makes no significant difference; in one
+  production-function column it lowers the estimate by 0.008. [verified] The authors read their
+  tests on preferred estimates as a bias towards publishing larger positive values, and
+  conclude that an estimate from one country, sector or design need not hold in another.
+  [verified] So the sorting that Combes, Duranton and Gobillon find in France is a general
+  pattern in this literature, and estimates without controls for worker skill likely overstate
+  agglomeration. [inference] The mean weights studies by how many estimates each reports, and
+  230 of the 254 UK estimates come from studies by one of the authors. [verified] Every
+  elasticity is of productivity or wages, not of land rent; how much reaches land is [open].
+properties:
+  identification: meta-analysis
+  effect_value: 0.058
+  effect_unit: unweighted mean elasticity of productivity or wages with respect to urban size, employment density or market potential, over 729 estimates from 34 studies
+  place: 34 studies of the US, Canada, Brazil, France, Italy, the UK, Sweden, Japan, China, India and multi-country European regions
+  conditions: |
+    Studies collected to October 2008, data years 1965–2002. Output, labour-productivity and
+    wage elasticities of urbanization, from production functions and wage equations; all
+    estimates per study are kept. Meta-regressions by OLS and with study random effects,
+    standard errors adjusted for within-study dependence, against a predicted elasticity of
+    about 0.06. Publication bias tested on 187 preferred estimates from 27 studies. Estimates
+    are from the authors' accepted manuscript. [verified]
+  standing: inference
+links:
+  - target: ../market-response/agglomeration.yml
+    relationship: supports
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2008-12-002.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
