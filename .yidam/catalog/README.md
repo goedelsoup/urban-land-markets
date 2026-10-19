@@ -26,7 +26,8 @@ Sorted by: type, then slug.
 | [doi-10-1016-j-regsciurbeco-2019-103481.md](doi-10-1016-j-regsciurbeco-2019-103481.md) | paper | Dragan, Ellen and Glied 2020, RSUE — gentrification and mobility of low-income children in New York City Medicaid data 2009–2015. | yes | 3 | 1 | 0 |
 | [doi-10-1016-j-regsciurbeco-2021-103758.md](doi-10-1016-j-regsciurbeco-2021-103758.md) | paper | Liu, McManus and Yannopoulos 2022, RSUE — variation in filtering rates. | yes | 2 | 1 | 0 |
 | [doi-10-1080-01944360408976337.md](doi-10-1080-01944360408976337.md) | paper | Freeman and Braconi 2004, JAPA — gentrification and displacement in 1990s New York City. | yes | 1 | 1 | 0 |
-| [doi-10-1162-003355399556070.md](doi-10-1162-003355399556070.md) | paper | Black 1999, QJE — school quality capitalized into house prices at attendance-zone boundaries. | yes | 3 | 2 | 0 |
+| [doi-10-1086-522381.md](doi-10-1086-522381.md) | paper | Bayer, Ferreira and McMillan 2007, JPE — household preferences for schools and neighbourhoods, from a boundary discontinuity design inside a sorting model. | not yet | 2 | 1 | 0 |
+| [doi-10-1162-003355399556070.md](doi-10-1162-003355399556070.md) | paper | Black 1999, QJE — school quality capitalized into house prices at attendance-zone boundaries. | yes | 4 | 2 | 0 |
 | [doi-10-1162-qjec-2010-125-3-1253.md](doi-10-1162-qjec-2010-125-3-1253.md) | paper | Saiz 2010, QJE — geographic determinants of housing supply elasticity in US metros. | yes | 1 | 1 | 0 |
 | [doi-10-1162-rest-a-01055.md](doi-10-1162-rest-a-01055.md) | paper | Asquith, Mast and Reed 2023, REStat — new market-rate buildings lower nearby rents. | yes | 2 | 1 | 0 |
 | [doi-10-1177-1078087404273341.md](doi-10-1177-1078087404273341.md) | paper | Freeman 2005, Urban Affairs Review — mobility and displacement in gentrifying vs similar non-gentrifying US neighbourhoods. | yes | 1 | 1 | 0 |
