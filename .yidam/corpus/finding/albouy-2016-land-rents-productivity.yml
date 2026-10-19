@@ -1,0 +1,49 @@
+class: finding
+label: Albouy 2016 — Land Rents, Local Productivity and the Total Value of Amenities
+description: |
+  Across 325 US metropolitan and non-metropolitan areas in 2000, local productivity in traded
+  goods is inferred from wages and housing costs and rises 0.036 per log point of metro
+  population, close to the wage elasticity of 0.038. [verified] Inferred land rent rises by
+  0.013 of local income per log point, and the total value of amenities by 0.022, so that
+  doubling population adds about 1.5% of income in value, three-fifths to land and two-fifths to
+  federal taxes. [verified] With a longer list of controls, in a table marked not for
+  publication, the population coefficients nearly double: 0.059 for productivity and 0.025 for
+  land rent. [verified] Divided by land's 0.10 share of income, these put the elasticity of
+  inferred land rent with respect to population at about 0.13 in the main table and 0.25 with
+  more controls; that division is done here, not in the paper. [inference]
+  In the paper's calibration, land rents capture 0.66 of each dollar of trade-productivity and
+  federal taxes 0.34, while wages move 1.27, so a wage-only measure of productivity overstates
+  it. [verified] Trade-productivity accounts for more of the variance of wages, housing costs
+  and total amenity value than quality of life does; quality of life accounts for slightly more
+  of inferred land rents. [verified] So productivity, including what agglomeration supplies, is
+  a larger source of metropolitan land-value differences than amenities to households, and a
+  third of what productivity adds to land is diverted to federal taxes. [inference] Land rents
+  are inferred on the assumption that housing is equally cheap to produce everywhere. The paper
+  itself reports that Albouy and Ehrlich's land-sales data find housing cheaper to produce where
+  land values are low, so inferred rents in expensive cities may be too high. Its regressions are
+  cross-sectional, and it calls population endogenous. [verified] How much of the population gradient in land
+  rent is caused by agglomeration is [open].
+properties:
+  identification: structural
+  effect_value: 0.013
+  effect_unit: change in inferred land rent, as a share of local income, per log point of metro population (Table 5, column 5); 0.025 with the extended controls of Table A4
+  place: 325 US areas (276 metropolitan areas with CMSAs taken whole, and 49 state non-metropolitan remainders); 282 with complete amenity data
+  conditions: |
+    2000 Census 5% IPUMS. Wage and housing-cost differentials are city effects from individual
+    regressions with worker and housing controls. Land rent, quality of life, trade-productivity
+    and total value are inferred from them by a calibrated Rosen–Roback model with home goods
+    and federal taxes, assuming home-productivity equal across cities. Amenity regressions are
+    cross-sectional with robust standard errors, weighted by income-adjusted population.
+    Estimates are from NBER Working Paper 14981, revised March 2015. [verified]
+  standing: inference
+links:
+  - target: ../market-response/agglomeration.yml
+    relationship: supports
+  - target: ../model/rosen-roback-spatial-equilibrium.yml
+    relationship: estimates
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-00550.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
