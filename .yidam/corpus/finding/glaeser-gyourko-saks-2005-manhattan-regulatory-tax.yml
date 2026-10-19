@@ -1,0 +1,46 @@
+class: finding
+label: Glaeser, Gyourko and Saks 2005 — Manhattan's Regulatory Tax
+description: |
+  From 1984 to 2002, Manhattan condominiums sold for more than an upper-bound cost of adding a
+  floor, $300 per square foot in 2002 dollars, in every year. The mean ratio of price to that
+  cost was never below 1.17, exceeded 1.5 in 10 of 19 years and exceeded 2 from 2001; prices
+  are not adjusted for depreciation, which biases the ratio down. [verified] Because adding a
+  floor needs no more land, the gap measures what keeps buildings from rising, which the
+  authors call a regulatory tax. [verified] Permits tracked the previous year's price change in
+  1955–79 and did not in the 1980s and 1990s, while the share of new units in buildings over 20
+  stories fell from 80% to 44%; office buildings, whose tenants want supply, sold closer to
+  cost and were built in response. [verified] Across 21 metros in 1998–99, the share of house
+  value not explained by structure cost and a hedonic price of lot size is zero or under 10% in
+  12, about a fifth in Boston and Washington, and 0.32–0.53 in Los Angeles and the Bay Area; it
+  correlates 0.74 with subdivision-approval delay across 20 of them. [verified] The paper's
+  generous estimates of blocked views (about 12.5% of value) and congestion (about 5%) fall far
+  short of the Manhattan gap. [verified] So in Manhattan, and in a few coastal metros, supply
+  does not respond to price above cost, and the cause is a restriction on building rather than
+  the cost of building. [inference] The gap is a residual: it includes any fixed cost of
+  building, and the paper does not attribute it to any one rule. [verified] How much of it
+  regulation causes is [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 2
+  effect_unit: mean ratio of Manhattan condominium sale price per square foot to an upper-bound marginal construction cost of $300 per square foot, stated as above 2 in 2001–2002
+  place: Manhattan (New York County), New York; and 21 US metropolitan areas in the American Housing Survey metropolitan files
+  conditions: |
+    23,060 Manhattan condominium sales from deed records, 1984–2002, in 2002 dollars by the CPI,
+    against construction costs from R. S. Means, Marshall & Swift and Zaxon, scaled from gross
+    to net floor area. Prices not adjusted for depreciation. Metro comparison: single-unit
+    owner-occupied homes on lots under two acres, 1998–99 AHS, self-reported values adjusted for
+    over-reporting and depreciation; Means structure costs; land priced by within-metro hedonic
+    regressions on lot size. Regulation measured only by the 1989 Wharton Land Use Control
+    Survey's approval delay. Estimates are from the published article. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1086-429979.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
