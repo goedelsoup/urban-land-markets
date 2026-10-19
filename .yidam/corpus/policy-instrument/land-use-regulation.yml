@@ -6,7 +6,13 @@ description: |
   On the market side, such rules restrict how much supply responds to a price rise, so more of a
   rise in demand shows up as price and less as new housing. [inference] Their effect on prices is
   read as the gap between the sale price of housing and its construction cost, a gap these rules
-  are claimed to widen. [inference]
+  are claimed to widen. [inference] Within one metropolitan area the effect can also be read in
+  land prices directly, and there its sign is not settled. In the Bay Area, vacant land sells
+  for more in cities requiring more reviews for a permit or a zoning change. In Florida cities,
+  Ihlanfeldt finds more regulation goes with lower land prices. [verified] Kok, Monkkonen and
+  Quigley read the difference as regulation adding an amenity where a city has no close
+  substitute, and removing development value where it has one. [inference] Whether that account
+  holds is [open].
 properties:
   instrument_kind: zoning
   lever: |
@@ -23,5 +29,7 @@ links:
     relationship: constrains
   - target: ../jurisdiction/united-states.yml
     relationship: enacted-in
+  - target: ../../catalog/doi-10-1016-j-jue-2014-03-004.md
+    relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of

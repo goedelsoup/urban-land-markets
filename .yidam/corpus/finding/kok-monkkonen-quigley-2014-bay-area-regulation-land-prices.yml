@@ -1,0 +1,48 @@
+class: finding
+label: Kok, Monkkonen and Quigley 2014 — Land-Use Regulation and Land Prices in the Bay Area
+description: |
+  In the nine-county San Francisco Bay Area, 1990–2010, vacant land in cities that require more
+  independent reviews for a building permit sells for more per square foot. One standard
+  deviation more reviews, about three, goes with log land price 0.074 higher (SE 0.011), holding
+  geography, topography, 1990 tract demographics, parcel condition, intended use and quarter
+  fixed effects constant. [verified] More reviews for a zoning change (+0.040) and a more
+  restrictive 1992 index (+0.030) also go with higher land prices. A more hospitable city goes
+  with slightly lower ones (−0.010). [verified] With political and historical instruments the
+  permit-review coefficient is +0.162; the zoning-review one loses significance. [verified]
+  The OLS estimates assume regulation is exogenous, which the authors call contentious, so the
+  finding is held as an association. [inference] The authors read it as regulation adding an
+  amenity in jurisdictions with no close substitute. Ihlanfeldt (2007) finds the opposite sign
+  in Florida cities, which they read as cities there being close substitutes. [verified] Which
+  account holds, and so whether regulation raises or lowers land prices within a metropolitan
+  area in general, is [open]. In the Bay Area it is evidence that local regulation is
+  capitalized into land. [inference]
+  By the authors' measure land is about 32% of the average Bay Area house price over 1990–2010,
+  rising from 31% to 43%. [verified] The Bay Area is held as a place in prose; it spans nine
+  counties, five MSAs and 110 jurisdictions with no common government. [verified]
+properties:
+  identification: hedonic
+  effect_value: 0.074
+  effect_unit: log points of vacant-land sale price per square foot per one-standard-deviation more independent reviews required for a building permit
+  place: Nine-county San Francisco Bay Area, California — vacant-land and teardown sales in cities with at least ten sales
+  conditions: |
+    7,358 CoStar land sales, 1990–2010; the regulation regressions use 6,298 matched to the 2007
+    Berkeley survey. Regulation is measured by city and normalised to mean zero and standard
+    deviation one. Controls are lot size, job gravity, elevation, hilliness, fault distance,
+    park and water shares, city area, 1990 tract education, Black and Hispanic shares, parcel
+    condition, intended use, an unincorporated-area dummy and quarter fixed effects. Robust
+    standard errors. Prices are nominal; the effect is a proportion, so no price-year applies.
+    [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../model/hedonic-price-function.yml
+    relationship: estimates
+  - target: ../market-measure/land-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2014-03-004.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
