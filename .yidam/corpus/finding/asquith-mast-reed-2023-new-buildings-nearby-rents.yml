@@ -1,25 +1,41 @@
 class: finding
 label: Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents
 description: |
-  Asquith, Mast and Reed (2023, Review of Economics and Statistics) studied large new apartment
-  buildings in low-income areas. [inference] Per the abstract, new buildings decrease rents in
-  nearby units by about 6% relative to units slightly farther away or near sites developed later,
-  and increase in-migration from low-income areas; they absorb many high-income households, and
-  any amenity effect is not large enough to raise nearby rents. [verified] This contradicts the
-  supply-induced account of gentrification, in which new building raises nearby rents; it does
-  not bear on the amenity-led account. [inference] Only the abstract has been read.
+  Asquith, Mast and Reed (2023, Review of Economics and Statistics) studied large market-rate
+  rental buildings completed in low-income tracts of 11 US central cities. [verified] The
+  published abstract puts the fall in nearby rents at about 6%. The working-paper version
+  (Philadelphia Fed WP 20-07, 2020) estimates log-rent effects of −0.049 (near against far),
+  −0.062 (near against later-built sites) and −0.071 (triple difference), with no pretrend.
+  Over the same period, in-movers from tracts below two-thirds of the metropolitan median rose
+  by 3.4 points, about 15%. [verified] Tracts that received buildings were already gaining
+  income and college graduates faster than low-income tracts that did not, and the authors read
+  new building as following neighbourhood change rather than starting it. [inference] This
+  contradicts the supply-induced account of gentrification, in which new building raises
+  nearby rents, and supports the supply-relief account. It does not bear on the amenity-led
+  account. [inference] The figures above are the working paper's; the published article's
+  text has not been read.
 properties:
   identification: difference-in-differences
   effect_value: -6
-  effect_unit: percent change in rents of nearby units, against units slightly farther away or near later-developed sites
-  place: Low-income areas of US cities; which cities is [open] until the article is read
+  effect_unit: percent change in rents of nearby units, against units slightly farther away or near later-developed sites (published abstract)
+  place: |
+    Low-income principal-city tracts of Atlanta, Austin, Brooklyn, Chicago, Denver, Los Angeles,
+    Philadelphia, Portland, San Francisco, Seattle and Washington, D.C.; buildings completed
+    2015–2016, rents 2013–2018
   conditions: |
-    Compares nearby units with units slightly farther away, or near sites developed later.
-    The distance bands, cities and rent source are not in the abstract and are [open].
+    Buildings of 50 or more market-rate rental units, isolated from other new buildings within
+    250 m; 92 buildings in the working paper's rent sample. Rents are Zillow listings in
+    buildings of 50 units or fewer, which skew toward higher-end units. Treatment is within
+    250 m; the controls are listings 250–600 m away, or within 250 m of buildings completed in
+    2019. The working paper finds no rent effect when high-income tracts are included, a
+    smaller and insignificant near-near effect with a 400 m ring, and no rise at 250–800 m.
+    Effects are observed for three years after completion.
   standing: inference
 links:
   - target: ../market-response/gentrification.yml
     relationship: contradicts
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
   - target: ../market-measure/residential-rent.yml
     relationship: measures
   - target: ../jurisdiction/united-states.yml
