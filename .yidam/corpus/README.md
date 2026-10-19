@@ -28,6 +28,7 @@ Sorted by: kind, then alphabetically.
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 4 | 4v / 1i / 2o | — | 44 |
 | [combes-duranton-gobillon-2008-sorting.yml](finding/combes-duranton-gobillon-2008-sorting.yml) | finding | Combes, Duranton and Gobillon 2008 — Spatial Wage Disparities and Sorting | 3 | 3v / 1i / 1o | — | 37 |
 | [couture-handbury-2020-urban-revival.yml](finding/couture-handbury-2020-urban-revival.yml) | finding | Couture and Handbury 2020 — Urban Revival in America | 4 | 3v / 2i / 2o | — | 40 |
+| [davis-palumbo-2008-residential-land-share.yml](finding/davis-palumbo-2008-residential-land-share.yml) | finding | Davis and Palumbo 2008 — The Price of Residential Land in Large US Cities | 4 | 6v / 1i / 1o | — | 43 |
 | [diamond-mcquade-qian-2019-sf-rent-control.yml](finding/diamond-mcquade-qian-2019-sf-rent-control.yml) | finding | Diamond, McQuade and Qian 2019 — Rent Control Expansion in San Francisco | 5 | 3v / 3i / 1o | — | 42 |
 | [ding-hwang-divringi-2016-philadelphia-mobility.yml](finding/ding-hwang-divringi-2016-philadelphia-mobility.yml) | finding | Ding, Hwang and Divringi 2016 — Gentrification and Residential Mobility in Philadelphia | 4 | 3v / 1i / 0o | — | 34 |
 | [dragan-ellen-glied-2020-nyc-medicaid-children.yml](finding/dragan-ellen-glied-2020-nyc-medicaid-children.yml) | finding | Dragan, Ellen and Glied 2020 — Does Gentrification Displace Poor Children? NYC Medicaid | 4 | 4v / 1i / 1o | — | 37 |
@@ -42,7 +43,7 @@ Sorted by: kind, then alphabetically.
 | [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 5 | 1v / 3i / 2o | — | 45 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 2 | 0v / 2i / 1o | — | 18 |
-| [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 3 | 0v / 4i / 1o | 0v / 1i / 0o | 24 |
+| [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 3 | 2v / 4i / 0o | 0v / 1i / 0o | 26 |
 | [residential-location-choice.yml](location-choice/residential-location-choice.yml) | location-choice | Residential Location Choice | 3 | 0v / 2i / 1o | — | 25 |
 | [low-income-renter-households.yml](market-agent/low-income-renter-households.yml) | market-agent | Low-Income Renter Households | 2 | 0v / 3i / 0o | — | 19 |
 | [residential-developers.yml](market-agent/residential-developers.yml) | market-agent | Residential Developers | 2 | 0v / 2i / 1o | — | 18 |
