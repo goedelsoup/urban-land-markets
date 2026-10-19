@@ -1,0 +1,9 @@
+format_version: 1
+phase: ciccone-hall-1995-revision
+type: Investigation
+input:
+  commit: a69d6643b988a9e96527b058a312fdb7346c8fa7
+  manifest_sha256: da3bfc7916c5f6763ec77b922ad857d27d90b63de44075be488390a890f8701f
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2

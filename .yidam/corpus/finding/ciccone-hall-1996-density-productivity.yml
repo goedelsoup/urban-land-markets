@@ -15,8 +15,17 @@ description: |
   SE .40). Its one instrument, whether a state has a deep-water port, is valid only if ports
   matter today solely through the density they once drew, which is asserted, not tested.
   [inference] How much is sorting is [open]. A figure of about six percent per doubling of
-  density, recalled from the published version, is not in the working paper. [verified]
-  Whether the AER version's estimates, data and instruments differ is [open].
+  density, recalled from the published version, is not in the 1993 working paper. [verified]
+  It is in the authors' May 1995 revision (UPF Economics Working Paper 120), which the UPF
+  page records as the paper published in the AER. That revision uses 1988 alone, 46 states and
+  D.C., and four historical instruments in place of the port: a railroad in 1860, population in
+  1850, population density in 1880 and distance from the eastern seaboard. With all four, θ is
+  1.06 (SE .01), which it reads as about 6% more output per worker per doubling of county
+  density, and γ is about 1.04. Each instrument alone gives θ between 1.051 and 1.061. In the
+  revision New York County is 22% more productive than New York State. [verified] So the
+  estimate of returns to density barely moves between the two versions, while the sample, the
+  instruments and the headline framing change. [inference] Whether the AER text's estimates,
+  data and instruments match the 1995 revision is [open].
 properties:
   identification: instrumental-variables
   effect_value: 0.04
@@ -39,6 +48,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../../catalog/doi-10-3386-w4313.md
+    relationship: cites
+  - target: ../../catalog/upf-wp-120-ciccone-hall-1995.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
