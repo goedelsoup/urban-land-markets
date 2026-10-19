@@ -22,7 +22,7 @@ properties:
   identification: regression-discontinuity
   effect_value: 17.3
   effect_unit: dollars of monthly user cost of housing per one-standard-deviation (74-point) higher school average test score
-  price_year: 1990
+  price_year: "1990"
   place: Alameda, Contra Costa, Marin, San Mateo, San Francisco and Santa Clara counties, California — housing units within 0.20 mile of attendance-zone boundaries of 195 elementary schools
   conditions: |
     Restricted-access 1990 Census long form; 27,548 owner- and renter-occupied units within 0.20
