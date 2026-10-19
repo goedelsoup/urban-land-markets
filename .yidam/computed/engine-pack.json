@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "f8fdaaa4c3c4aaf8ec25d562a7896aaa779649e7",
+  "corpus_commit": "740b53bcdcdf56299ecf02e49e252a57d616ebdd",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
@@ -32,7 +32,7 @@
               "source": {
                 "node": "parameter/ciccone-hall-density-production-gamma.yml",
                 "span": "value: 1.036",
-                "tier_span": "θ = 1.052. [verified]"
+                "tier_span": "The working paper puts γ at 1.036, corresponding to its IV estimate θ = 1.052. [verified]"
               }
             },
             {
