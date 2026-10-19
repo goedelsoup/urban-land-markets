@@ -7,8 +7,14 @@ description: |
   through it, and every other market response in the corpus either assumes it or qualifies it.
   [inference] How fully a change is capitalized depends on how elastic supply is in that place —
   where new housing can be built, more of the change shows up as quantity and less as price.
-  [inference] The degree of capitalization for any particular amenity in any particular place is
-  [open] until a finding for that place is held.
+  [inference] Across US cities, federal income taxes change what land captures. In Albouy's
+  calibrated Rosen–Roback model, land rents capture about 1.17 of each dollar of quality of life,
+  because amenities households value lower wages and so taxes, but only 0.66 of each dollar of
+  productivity, because higher wages raise federal taxes. [verified] So between cities, land
+  over-capitalizes amenities to households and under-capitalizes amenities to firms, which
+  matters for any land value built up from productivity. [inference] The degree of
+  capitalization for any particular amenity in any particular place is [open] until a finding
+  for that place is held.
 properties:
   pathway: |
     1. A condition of a site improves (better school, new rail station, lower tax).
