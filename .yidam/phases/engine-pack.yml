@@ -1,0 +1,9 @@
+format_version: 1
+phase: engine-pack
+type: Synthesis
+input:
+  commit: 85f6ca3009e28e8074d347de545e23f1e386f1bd
+  manifest_sha256: ac99ff71d3bdef268a2fd4cb47633afa91fd0e2e0d5ccf736f24d1511246e872
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
