@@ -60,7 +60,7 @@ Sorted by: kind, then alphabetically.
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 3 | 0v / 2i / 1o | — | 28 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
-| [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 3 | 0v / 2i / 1o | — | 25 |
+| [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 4 | 1v / 3i / 1o | — | 35 |
 | [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 3 | 1v / 2i / 1o | — | 26 |
 | [alonso-muth-mills-bid-rent-agricultural-rent.yml](parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml) | parameter | Bid-Rent Model — Agricultural Rent | 2 | 0v / 0i / 1o | — | 17 |
 | [alonso-muth-mills-bid-rent-t-money.yml](parameter/alonso-muth-mills-bid-rent-t-money.yml) | parameter | Bid-Rent Model — Money Cost of Commuting per Unit Distance (t_m) | 5 | 2v / 4i / 1o | — | 41 |
