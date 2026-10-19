@@ -25,7 +25,7 @@ Sorted by: kind, then alphabetically.
 | [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 6 | 2v / 2i / 0o | — | 46 |
 | [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 6 | 2v / 1i / 1o | — | 39 |
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
-| [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 4 | 1v / 3i / 1o | — | 30 |
+| [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 4 | 4v / 1i / 2o | — | 44 |
 | [combes-duranton-gobillon-2008-sorting.yml](finding/combes-duranton-gobillon-2008-sorting.yml) | finding | Combes, Duranton and Gobillon 2008 — Spatial Wage Disparities and Sorting | 3 | 3v / 1i / 1o | — | 37 |
 | [couture-handbury-2020-urban-revival.yml](finding/couture-handbury-2020-urban-revival.yml) | finding | Couture and Handbury 2020 — Urban Revival in America | 4 | 3v / 2i / 2o | — | 40 |
 | [diamond-mcquade-qian-2019-sf-rent-control.yml](finding/diamond-mcquade-qian-2019-sf-rent-control.yml) | finding | Diamond, McQuade and Qian 2019 — Rent Control Expansion in San Francisco | 5 | 3v / 3i / 1o | — | 42 |
@@ -52,7 +52,7 @@ Sorted by: kind, then alphabetically.
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
-| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 2 | 1v / 2i / 1o | — | 32 |
+| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 2 | 2v / 2i / 1o | — | 34 |
 | [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 4 | 0v / 3i / 1o | — | 36 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 61 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |

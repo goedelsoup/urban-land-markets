@@ -5,7 +5,9 @@ description: |
   workers in it, and through wages raises the rent of land where activity concentrates.
   [inference] Its existence is not much disputed; its size is, because more productive workers
   also choose denser places, and part of the wage gap between dense and sparse places is sorting
-  rather than agglomeration. [inference] In France, controlling for worker fixed effects roughly
+  rather than agglomeration. [inference] Across US states in 1988–1989, Ciccone and Hall's working
+  paper puts the elasticity of output per worker with respect to county employment density at
+  about 0.04. Its only control for worker quality is average schooling. [verified] In France, controlling for worker fixed effects roughly
   halves the elasticity of wages to employment density, to 0.030, per Combes, Duranton and
   Gobillon's 2006 draft. [verified] How much survives elsewhere, and in the published estimate,
   is [open].
@@ -21,8 +23,8 @@ properties:
     for other reasons choose dense places, so the gap mostly reflects who lives there.
     Natural advantage: some places were productive first and drew density to them.
   effect_sign: raises
-  effect_magnitude: 6
-  effect_unit: percent labour productivity per doubling of employment density (US states, 1988)
+  effect_magnitude: 0.04
+  effect_unit: elasticity of output per worker with respect to employment density (US states, 1988–1989; Ciccone and Hall working paper)
   effect_standing: inference
   standing: inference
 links:
