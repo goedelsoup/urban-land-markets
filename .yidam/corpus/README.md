@@ -23,6 +23,7 @@ Sorted by: kind, then alphabetically.
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
 | [albouy-2016-land-rents-productivity.yml](finding/albouy-2016-land-rents-productivity.yml) | finding | Albouy 2016 — Land Rents, Local Productivity and the Total Value of Amenities | 5 | 7v / 2i / 1o | — | 49 |
+| [albouy-ehrlich-2018-housing-productivity.yml](finding/albouy-ehrlich-2018-housing-productivity.yml) | finding | Albouy and Ehrlich 2018 — Housing Productivity and the Social Cost of Land-Use Restrictions | 8 | 9v / 1i / 1o | — | 58 |
 | [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 6 | 2v / 2i / 0o | — | 46 |
 | [bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml](finding/bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml) | finding | Bayer, Ferreira and McMillan 2007 — School Quality Premium at Bay Area Attendance-Zone Boundaries | 7 | 3v / 3i / 1o | — | 51 |
 | [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 8 | 5v / 2i / 1o | — | 50 |
@@ -48,7 +49,7 @@ Sorted by: kind, then alphabetically.
 | [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 6 | 9v / 2i / 1o | — | 54 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 4 | 1v / 3i / 1o | — | 25 |
-| [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 7 | 5v / 5i / 2o | 0v / 1i / 0o | 51 |
+| [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 8 | 7v / 6i / 3o | 0v / 1i / 0o | 62 |
 | [residential-location-choice.yml](location-choice/residential-location-choice.yml) | location-choice | Residential Location Choice | 3 | 0v / 2i / 1o | — | 25 |
 | [low-income-renter-households.yml](market-agent/low-income-renter-households.yml) | market-agent | Low-Income Renter Households | 2 | 0v / 3i / 0o | — | 19 |
 | [residential-developers.yml](market-agent/residential-developers.yml) | market-agent | Residential Developers | 2 | 0v / 2i / 1o | — | 18 |
@@ -59,7 +60,7 @@ Sorted by: kind, then alphabetically.
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 4 | 2v / 3i / 0o | — | 26 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
-| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 6 | 4v / 4i / 1o | — | 56 |
+| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 7 | 6v / 5i / 1o | — | 65 |
 | [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 5 | 1v / 5i / 1o | — | 46 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
@@ -67,7 +68,7 @@ Sorted by: kind, then alphabetically.
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 4 | 1v / 3i / 1o | — | 35 |
 | [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 3 | 1v / 2i / 1o | — | 26 |
-| [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 5 | 6v / 2i / 1o | — | 46 |
+| [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 6 | 7v / 3i / 1o | — | 55 |
 | [alonso-muth-mills-bid-rent-agricultural-rent.yml](parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml) | parameter | Bid-Rent Model — Agricultural Rent | 2 | 0v / 0i / 1o | — | 17 |
 | [alonso-muth-mills-bid-rent-t-money.yml](parameter/alonso-muth-mills-bid-rent-t-money.yml) | parameter | Bid-Rent Model — Money Cost of Commuting per Unit Distance (t_m) | 5 | 2v / 4i / 1o | — | 41 |
 | [alonso-muth-mills-bid-rent-t-time.yml](parameter/alonso-muth-mills-bid-rent-t-time.yml) | parameter | Bid-Rent Model — Time Cost of Commuting per Unit Distance (t_v) | 2 | 0v / 1i / 1o | — | 19 |
@@ -82,10 +83,10 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 25 |
 | [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
-| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 7 | 4v / 5i / 3o | — | 51 |
+| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 8 | 7v / 5i / 4o | — | 64 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 6 | 5v / 1i / 1o | 0v / 1i / 1o | 46 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
-| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 5 | 1v / 3i / 1o | 0v / 1i / 0o | 40 |
+| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 6 | 2v / 4i / 1o | 0v / 1i / 0o | 48 |
 | [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 5 | 1v / 3i / 1o | 0v / 1i / 1o | 35 |
 <!-- /REGEN -->
 

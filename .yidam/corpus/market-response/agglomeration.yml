@@ -22,9 +22,16 @@ description: |
   land keeps about two-thirds of each dollar productivity adds and federal taxes take the rest.
   [verified] So part of agglomeration does reach land, at a land-rent elasticity with respect to
   population of roughly 0.13 to 0.25, but that is a cross-sectional association with population,
-  not density, and the rents are inferred rather than observed. [inference] What the elasticity
-  is net of sorting in any one place, and how much of the land-rent gradient agglomeration
-  causes, are [open].
+  not density, and the rents are inferred rather than observed. [inference]
+  With observed land prices for 2005–2010, Albouy and Ehrlich (2018) find the other side of the
+  ledger: housing becomes costlier to produce as metros grow, by 0.063 per log point of
+  population against 0.052 for trade productivity. Weighted by expenditure shares, total
+  productivity still rises, 0.023 per log point against 0.033 from trade alone, and regulation
+  that rises with size accounts for about 0.004 of that gap. [verified] So size raises
+  productivity net of dearer housing by about seven-tenths of what the traded-goods measure alone
+  suggests. [inference] Their regressions are cross-sectional too. [verified]
+  What the elasticity is net of sorting in any one place, and how much of the land-rent gradient
+  agglomeration causes, are [open].
 properties:
   pathway: |
     1. Firms and workers locate near one another.
@@ -51,6 +58,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-regsciurbeco-2008-12-002.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-00550.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

@@ -11,7 +11,14 @@ description: |
   carry a multiplier, and federal taxes take part of what productivity adds to land. [verified]
   It is the link between the corpus's agglomeration pathway and land value: productivity is paid
   out partly in wages, and what the wage does not absorb, and taxes do not take, is paid to land.
-  [inference] Its prices are equilibrium conditions, so they measure attribute values but not
+  [inference] Albouy and Ehrlich (2018) test the assumption that home-productivity is equal
+  everywhere, which inferring land rent from housing costs requires. With observed land prices
+  and construction costs for 230 metros in 2005–2010, it is not: housing productivity has a
+  population-weighted standard deviation of 0.226 and falls 1.55 for each unit of trade
+  productivity. In their system land values capitalize housing productivity while housing
+  prices, in an open city, do not. [verified] Land rents inferred under equal home-productivity
+  will therefore be too high where housing is dear to produce. [inference]
+  Its prices are equilibrium conditions, so they measure attribute values but not
   what would follow from changing an attribute, because population responds and may change the
   attribute in turn. [verified] Whether its first-order, single-household-type form holds for
   US metropolitan areas outside 2000 is [open].
@@ -41,6 +48,8 @@ links:
   - target: ../location-choice/residential-location-choice.yml
     relationship: represents
   - target: ../../catalog/doi-10-1162-rest-a-00550.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

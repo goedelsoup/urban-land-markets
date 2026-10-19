@@ -1,0 +1,58 @@
+class: finding
+label: Albouy and Ehrlich 2018 — Housing Productivity and the Social Cost of Land-Use Restrictions
+description: |
+  Across 230 US metropolitan areas in 2005–2010, observed residential land prices and
+  construction costs explain most of the variation in housing prices. Land's cost share is
+  about 0.35, and the elasticity of substitution between land and other inputs is about a third,
+  imprecisely estimated. [verified] Holding input prices fixed, a one-standard-deviation
+  increase in the Wharton regulatory index raises housing prices by 0.081 log points, and in
+  Saiz's geographic unavailability by 0.093. [verified] Instrumenting land values and regulation
+  raises the regulation effect to 0.135–0.169, but the paper's tests reject the OLS
+  specification in every column and the instruments' exogeneity in half; the authors still
+  prefer OLS. [verified] State political and court involvement raise costs most of the
+  regulatory subindices. [verified] The implied supply elasticity runs from 0.5 to 3.0 across
+  metros and tracks Saiz's, one point predicting 1.05 of his. [verified] Housing productivity,
+  the residual, falls with metro population by 0.063 per log point while trade productivity
+  rises by 0.052, and the two are negatively correlated across metros. Weighted by expenditure
+  shares, total productivity still rises with size, 0.023 against 0.033 from trade alone; a
+  regulatory cost index that rises with size accounts for about 0.004 of that 0.010 gap. [verified]
+  With natural and artificial amenities controlled, the regulatory cost index shows no
+  quality-of-life benefit, and the paper puts the cost of moving from the 5th percentile of
+  regulation to the mean at about 2.3% of income. [verified] Regulation is therefore a cost, not only a capitalized
+  amenity, and part of the urban productivity advantage is offset by dearer housing.
+  [inference] Housing productivity is a residual that also absorbs unmeasured quality and
+  mark-ups, the design is cross-sectional, and benefits valued only by incumbents are outside
+  the welfare measure. [verified] Whether regulation causes the cost, rather than marking
+  places where housing is dear for other reasons, is [open].
+properties:
+  identification: structural
+  effect_value: 0.081
+  effect_unit: log points of housing price, holding land and construction prices fixed, per standard deviation of the Wharton Residential Land Use Regulatory Index (Table 2, column 5)
+  place: 230 US metropolitan areas (PMSAs and MSAs) with at least 10 residential land sales, 1,103 metro-years
+  conditions: |
+    2005–2010. Housing-price and wage indices from ACS 1% samples, owner-occupied units, with
+    hedonic and worker controls; a residential land-value index from CoStar transactions, shrunk
+    for sampling error and weighted by housing units; the RS Means construction-cost index;
+    WRLURI from a single mid-2000s survey of municipalities; Saiz's unavailability index. A
+    constrained translog cost function estimated by OLS, weighted by housing units, standard
+    errors clustered by CMSA; IV and calibrated alternatives as robustness. Welfare from a
+    Roback-type open-city system with a housing share of 0.16. Estimates are from NBER Working
+    Paper 18110, revised August 2018. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../market-response/agglomeration.yml
+    relationship: supports
+  - target: ../model/rosen-roback-spatial-equilibrium.yml
+    relationship: estimates
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../market-measure/land-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
