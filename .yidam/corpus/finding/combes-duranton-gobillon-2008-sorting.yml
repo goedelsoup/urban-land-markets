@@ -6,8 +6,12 @@ description: |
   instrumented with 1831–1921 urban population. [verified] The same exercise without worker
   fixed effects gives 0.056 to 0.063. [verified] Skills explain 40–50% of spatial wage
   disparities, and the areas with the most productive workers also pay more for a given worker
-  (correlation 0.29). [verified] These figures are from the January 2006 draft; the published
-  article is unread and may differ. [open]
+  (correlation 0.29). [verified] These figures are in both the January 2006 draft and the
+  authors' manuscript headed "Final version February 2007", whose density tables match the
+  draft's in every coefficient and standard error. [verified] The two texts differ in how they
+  word the bias: without worker fixed effects, density's coefficient is overestimated "by more
+  than 80%" in the draft and "by nearly 100%" in the manuscript. [verified] Whether the typeset
+  article prints the same figures is unread. [open]
   The result is held as support for the agglomeration pathway: density still raises wages, and
   it is the largest of the place effects measured. It also bears out the sorting account in
   the pathway's rival accounts, since roughly half of the density premium in data without
