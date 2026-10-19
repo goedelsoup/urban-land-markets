@@ -16,6 +16,15 @@ description: |
   estimates vary with the number of cities in a county: the land effect is negative in counties
   of intermediate fragmentation and, on its point estimates, positive in the most fragmented.
   [inference] Whether either account holds is [open].
+  Across US metropolitan areas, regulation is itself stricter where more land is lost to slopes
+  and water, where population grew faster and where prices were higher, so its association with
+  inelastic supply is partly reverse causation. [verified] Saiz (2010) instruments it; in his
+  preferred specification the regulation coefficient is only about 8% smaller than when it is
+  treated as given, and a move across its interquartile range takes a million-person metro's
+  supply elasticity from 1.76 to 1.38. [verified] The Florida metros with the most fragmented
+  counties — Miami (0.60), Fort Lauderdale (0.65) and West Palm Beach (0.83) — are among his
+  least elastic. [verified] Whether Ihlanfeldt's positive point estimates in the most fragmented
+  counties reflects fragmentation or inelastic supply is [open].
 properties:
   instrument_kind: zoning
   lever: |
@@ -35,6 +44,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2014-03-004.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2006-09-003.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-qjec-2010-125-3-1253.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
