@@ -14,8 +14,17 @@ properties:
   lever: |
     Which buildings are covered (by construction date and size), and the permitted annual rent
     increase for a sitting tenant (60% of CPI since 1992). Rents reset freely between tenancies.
-    The eviction grounds allowed are part of the lever too; owner move-in and the state Ellis
-    Act are the grounds the source names, and the full list is [open].
+    The eviction grounds allowed are part of the lever too. The Rent Ordinance, §37.9(a), allows
+    a landlord to seek possession on 17 grounds only. Eight turn on the tenant: nonpayment or
+    late rent, an uncured breach, nuisance or damage, illegal use, refusing a like renewal,
+    refusing access, an unapproved subtenant, and expired Good Samaritan status. Nine turn on
+    the landlord's use of the property: owner or relative move-in, condominium conversion,
+    demolition or permanent removal of units, temporary removal for capital work, substantial
+    rehabilitation, withdrawal of a whole building under §37.9A and the state Ellis Act, lead
+    remediation, removal under a development agreement, and a demolition under Planning Code
+    §317. Tenants of a year or more evicted for owner move-in, removal of units, capital work or
+    substantial rehabilitation are owed relocation payments (§37.9C). [verified] This is the Rent
+    Board's compilation of June 2026, not the official code. [verified]
   boundary: |
     This corpus holds the instrument whole. No revenue is raised, so civic-infrastructure owns
     no part of it. Condominium conversion rules sit near land-use-activity's ground; where that
@@ -30,6 +39,8 @@ links:
   - target: ../jurisdiction/san-francisco.yml
     relationship: enacted-in
   - target: ../../catalog/doi-10-1257-aer-20181289.md
+    relationship: cites
+  - target: ../../catalog/sf-rent-ordinance-chapter-37.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
