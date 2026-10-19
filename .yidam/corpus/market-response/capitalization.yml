@@ -21,7 +21,9 @@ properties:
     Full capitalization (the premium equals the full value of the improvement) against partial
     capitalization (elastic supply, heterogeneous buyers and imperfect information leave part of
     it unpriced). A further account holds that what is capitalized is partly the neighbours the
-    amenity attracts, not the amenity alone.
+    amenity attracts, not the amenity alone. At Bay Area attendance-zone boundaries, the school
+    premium halves once the neighbours' race, education and income are controlled, which
+    supports this account for school quality there. [inference]
   effect_sign: raises
   effect_standing: inference
   standing: inference

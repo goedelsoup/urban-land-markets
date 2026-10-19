@@ -1,0 +1,51 @@
+class: finding
+label: Bayer, Ferreira and McMillan 2007 — School Quality Premium at Bay Area Attendance-Zone Boundaries
+description: |
+  In the San Francisco Bay Area in 1990, within 0.20 mile of elementary attendance-zone
+  boundaries, a one-standard-deviation higher school test score raises the monthly user cost of
+  housing by $33.1 with boundary fixed effects. That is down from $123.7 without them. Adding
+  the neighbours' race, education and income lowers it to $17.3 (SE 5.9). [verified] The authors
+  prefer $17.3: about 1.8% of the average monthly user cost, or about $4,500 of house value.
+  [verified] With boundary fixed effects and neighbourhood controls, owner-reported values alone
+  give about $9,400 per standard deviation, twice the preferred estimate. 1992–1996 sale prices
+  give about $9,000, controlling for neighbours' average income only. [verified]
+  The abstract's "less than 1 percent" of house price per 5 percent better school performance is
+  the 1.8% scaled down. In the full sample a standard deviation is 74 points on a mean of 527,
+  about 14% of the mean, so 5% is about a third of one. [inference] Per standard deviation, the
+  estimate is close to Black's 2.1% in suburban Boston. Per 5% of score it is a third as large,
+  because the two places' test scores are spread differently. [inference] Which scaling compares
+  school quality fairly is [open]. Half the boundary premium goes once neighbours are
+  controlled. That supports the account that part of what a school premium capitalizes is the
+  neighbours a school draws. [inference] The Bay Area is held as a place in prose, because the
+  corpus has no node for it.
+properties:
+  identification: regression-discontinuity
+  effect_value: 17.3
+  effect_unit: dollars of monthly user cost of housing per one-standard-deviation (74-point) higher school average test score
+  price_year: "1990"
+  place: Alameda, Contra Costa, Marin, San Mateo, San Francisco and Santa Clara counties, California — housing units within 0.20 mile of attendance-zone boundaries of 195 elementary schools
+  conditions: |
+    Restricted-access 1990 Census long form; 27,548 owner- and renter-occupied units within 0.20
+    mile of a boundary. Owner-reported values are put on a monthly basis by value-to-rent ratios
+    fitted in 45 subregions (average 264.1). School quality is the school's average 4th-grade
+    mathematics and reading score over two years. Boundaries coinciding with district or city
+    lines or large roads are excluded. Controls include rooms, building age, elevation,
+    population density, crime and land use; standard errors are clustered by school. The
+    preferred estimate assumes unobserved housing quality does not jump at the boundary, and
+    that the neighbourhood measures capture sorting across it.
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../model/hedonic-price-function.yml
+    relationship: estimates
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../market-measure/residential-rent.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1086-522381.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
