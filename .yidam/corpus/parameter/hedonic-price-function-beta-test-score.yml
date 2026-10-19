@@ -6,7 +6,8 @@ description: |
   [verified] That is Table 3 of the 1997 working-paper version of Black 1999, held at
   ../../catalog/doi-10-1162-003355399556070.md, location 1. Two summaries of the published
   article give the same 2.1% per standard deviation that .015 implies, which points to the
-  coefficient being unchanged. [inference] The published tables were not read, and their estimate
+  coefficient being unchanged. [inference] The author's 1998 Economic Policy Review article
+  also uses .015 as her estimate, citing the working paper. [verified] The published tables were not read, and their estimate
   is [open]. Reading the standard error as the spread of a normal sampling
   distribution is the conventional reading, not one the source states. [inference] The same
   table gives .016 within .35 mile and .013 within .20 mile; the author takes .015 as headline.
@@ -26,6 +27,8 @@ links:
   - target: ../finding/black-1999-school-boundary-premium.yml
     relationship: estimated-by
   - target: ../../catalog/doi-10-1162-003355399556070.md
+    relationship: cites
+  - target: ../../catalog/frbny-epr-1998-black-better-schools.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
