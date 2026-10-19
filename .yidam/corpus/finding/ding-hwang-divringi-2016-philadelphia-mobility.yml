@@ -1,14 +1,19 @@
 class: finding
 label: Ding, Hwang and Divringi 2016 — Gentrification and Residential Mobility in Philadelphia
 description: |
-  Ding, Hwang and Divringi (2016, Regional Science and Urban Economics; Philadelphia Fed WP
-  15-36/R) followed adult Philadelphia residents quarterly in the FRBNY Consumer Credit
+  Ding, Hwang and Divringi (2016, Regional Science and Urban Economics; read through its PMC
+  author manuscript and Philadelphia Fed WP 15-36/R, which agree) followed adult Philadelphia residents quarterly in the FRBNY Consumer Credit
   Panel/Equifax from 2002 to 2014. [verified] Residents with low or no credit scores in
   gentrifying tracts were 0.7 percentage points less likely to move than similar residents
   in non-gentrifying tracts (significant at 0.01). [verified] When they did move, they were
   2.4 points more likely to move to a lower-income tract, about 14% above a 16.7% base
   (significant at 0.05). [verified] Higher overall mobility in gentrifying tracts comes from
   residents without mortgages, whom the authors take to be more advantaged renters.
+  [verified] The downward-move risk grows with the intensity of gentrification. For low-score
+  movers without mortgages it is 2.9 points under moderate, 4.4 under intense and 4.8 under
+  long-running gentrification, and insignificant under weak. By period it is significant only
+  in 2011–2014. Among people with at least two credit accounts, whose addresses are updated
+  more reliably, both results shrink and the downward-move result loses significance.
   [inference] The result is evidence against a higher exit rate for vulnerable residents,
   and evidence that those who do leave fare worse. The exit-rate account of displacement is
   what it contradicts; the harm-to-movers account it partly supports.
@@ -21,7 +26,8 @@ properties:
     The models are linear probability models with individual and neighbourhood controls,
     year dummies and pooled years 2003–2004 and 2006–2014; there is no exogenous variation.
     Low score means an Equifax risk score below 580 or none. Tenure is proxied by mortgage
-    status. The coefficients are the working paper's; the journal version was not checked.
+    status. The journal's accepted manuscript and the working paper carry the same
+    coefficients.
   standing: inference
 links:
   - target: ../market-response/displacement.yml
