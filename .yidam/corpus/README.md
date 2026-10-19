@@ -59,8 +59,8 @@ Sorted by: kind, then alphabetically.
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 4 | 2v / 3i / 0o | — | 26 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
-| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 2 | 4v / 4i / 1o | — | 48 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 4 | 1v / 5i / 1o | — | 44 |
+| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 6 | 4v / 4i / 1o | — | 56 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 5 | 1v / 5i / 1o | — | 46 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 5 | 2v / 3i / 1o | — | 46 |
