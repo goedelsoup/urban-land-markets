@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: f8d71d1d1b465f5e4d07e0acc952cc20656666e9
+input_commit: ea0ecdb47f0ca28cd83b3b48b4b5985b6a78edf2
 exported:
   models: 1
   parameter_sets: 1
@@ -8,6 +8,8 @@ exported:
   scenarios: 0
   fixtures: 0
   effects: 4
+  effect_magnitudes: 1
+  source_terms: 0
 models:
   - model: model/ciccone-hall-density-production.yml
     sets: [nonlinear-iv-1988-1989]
@@ -43,3 +45,10 @@ omitted_parameters:
     reason: "standing is open"
   - node: parameter/residual-land-value-pro-forma-gdv.yml
     reason: "standing is open"
+omitted_effect_magnitudes:
+  - effect: school-quality-raises-sale-price
+    reason: "2.1% per standard deviation of test score is the working paper's text; its abstract and the published abstract say 2.5%, and which the published tables carry is [open]"
+  - effect: rent-control-withdrawal-raises-rent
+    reason: "the 5.1% city-wide rise is a model result, not an observed one"
+  - effect: regulation-raises-sale-price
+    reason: "the node states no size"

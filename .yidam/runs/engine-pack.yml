@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: e98c24a69973ddd8984cb7fb091a3466546eb741877710ce9445471da521ef71
+input_state: a47a87566a26b0df04f9cde1d5e7c7147971b4b9ac3ade351546e9ceeb844fe1
 input:
-  commit: f8d71d1d1b465f5e4d07e0acc952cc20656666e9
+  commit: ea0ecdb47f0ca28cd83b3b48b4b5985b6a78edf2
   manifest_sha256: da3bfc7916c5f6763ec77b922ad857d27d90b63de44075be488390a890f8701f
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -26,7 +26,7 @@ input:
   - .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: ac75c39f113ba379a3ac287a633cbff266c93d8f6a7a5e4c94237cfe0a7bceac
+    sha256: 226e236346283cfb27df2710f5a7571b29f69df5bf22316f18f7c93dc72ec44f
   - path: .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
     sha256: 5c5a1e6f0f5ec2e065f6714c89bec16f809360f1906d1bc2f49d3d8f57326ab2
   - path: .yidam/corpus/finding/black-1999-school-boundary-premium.yml
@@ -97,6 +97,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 3ede03c91ef91c1b0a89567dc6027211557a8f5591135e3911f1caa2311d56c9
+  sha256: 870d9074b843361e9d70937f8a033ffdc30da2565bb89137f810194060cd0a6f
 - path: .yidam/computed/engine-pack.json
-  sha256: 95fa2e170d01e313e77f31b10f07293be72a7e066785f5f5c45ebffb1d27bc93
+  sha256: fe3f0873d0038e6e3aa4df4f58e10640634d7810ced46b8b3b03731425606227

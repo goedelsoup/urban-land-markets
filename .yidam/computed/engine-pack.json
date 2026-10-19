@@ -1,11 +1,11 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "f8d71d1d1b465f5e4d07e0acc952cc20656666e9",
+  "corpus_commit": "ea0ecdb47f0ca28cd83b3b48b4b5985b6a78edf2",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
-    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because no model has an exported parameter set. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because the one exported model has no observed target the engine's scenarios can express. The corpus holds no source terms. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
   },
   "models": [
     {
@@ -111,6 +111,12 @@
         "span": "published abstract puts the fall in nearby rents at about 6%. The working-paper version",
         "tier_span": "by 3.4 points, about 15%. [verified]",
         "note": "Within 250 m of large market-rate buildings in low-income tracts of 11 US central cities, against listings 250–600 m away or near buildings completed later. Cause and mechanism are the same node because the corpus holds the building and the pathway together."
+      },
+      "magnitude": {
+        "value": -6,
+        "unit": "%",
+        "relative": true,
+        "basis": "Rents of listings within 250 m of the new building, against listings 250–600 m away or near later-built sites; about 6%, per the published abstract."
       }
     }
   ],
