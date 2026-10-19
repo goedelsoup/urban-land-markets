@@ -24,8 +24,12 @@ description: |
   density, and γ is about 1.04. Each instrument alone gives θ between 1.051 and 1.061. In the
   revision New York County is 22% more productive than New York State. [verified] So the
   estimate of returns to density barely moves between the two versions, while the sample, the
-  instruments and the headline framing change. [inference] Whether the AER text's estimates,
-  data and instruments match the 1995 revision is [open].
+  instruments and the headline framing change. [inference] Melo, Graham and Noland's 2009
+  meta-analysis records the AER article as eight estimates on 1988 data alone, averaging 0.053
+  and ranging from 0.035 to 0.084. [verified] A 1988-only sample agrees with the 1995 revision
+  and not with the 1993 working paper, which corroborates that the revision is what was
+  published. [inference] Whether the AER text's estimates, data and instruments match the 1995
+  revision is still [open].
 properties:
   identification: instrumental-variables
   effect_value: 0.04
@@ -45,11 +49,15 @@ properties:
 links:
   - target: ../market-response/agglomeration.yml
     relationship: supports
+  - target: ../model/ciccone-hall-density-production.yml
+    relationship: estimates
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../../catalog/doi-10-3386-w4313.md
     relationship: cites
   - target: ../../catalog/upf-wp-120-ciccone-hall-1995.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2008-12-002.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

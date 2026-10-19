@@ -5,12 +5,19 @@ description: |
   workers in it, and through wages raises the rent of land where activity concentrates.
   [inference] Its existence is not much disputed; its size is, because more productive workers
   also choose denser places, and part of the wage gap between dense and sparse places is sorting
-  rather than agglomeration. [inference] Across US states in 1988–1989, Ciccone and Hall's working
-  paper puts the elasticity of output per worker with respect to county employment density at
-  about 0.04. Its only control for worker quality is average schooling. [verified] In France, controlling for worker fixed effects roughly
-  halves the elasticity of wages to employment density, to 0.030, per Combes, Duranton and
-  Gobillon's 2006 draft and their February 2007 manuscript, which agree. [verified] How much
-  survives elsewhere, and whether the typeset article prints the same estimate, is [open].
+  rather than agglomeration. [inference] Across US states in 1988–1989, Ciccone and Hall's
+  working paper puts the elasticity of output per worker with respect to county employment
+  density at about 0.04. Its only control for worker quality is average schooling. [verified]
+  In France, controlling for worker fixed effects roughly halves the elasticity of wages to
+  employment density, to 0.030, per Combes, Duranton and Gobillon's 2006 draft and their
+  February 2007 manuscript, which agree. [verified] Across 729 estimates from 34 studies in
+  several countries, Melo, Graham and Noland (2009) find a mean of 0.058 and a median of 0.041;
+  the 184 US estimates average 0.036. Studies that control for workers' human capital report
+  about 0.05 to 0.06 less, and country, sector and design shift estimates as much as their mean.
+  [verified] So 0.04 sits near the middle of the literature, and the halving found in France is
+  the direction of the literature as a whole, not a French peculiarity. [inference] What the
+  elasticity is net of sorting in any one place, and how much of it reaches land rent rather
+  than wages, are [open].
 properties:
   pathway: |
     1. Firms and workers locate near one another.
