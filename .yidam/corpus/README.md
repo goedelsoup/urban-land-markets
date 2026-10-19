@@ -76,7 +76,7 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
 | [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 4 | 0v / 3i / 1o | — | 27 |
-| [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 5 | 3v / 1i / 2o | 0v / 1i / 1o | 35 |
+| [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 6 | 5v / 1i / 1o | 0v / 1i / 1o | 46 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
 | [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 4 | 0v / 4i / 1o | 0v / 1i / 0o | 33 |
 | [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 5 | 1v / 3i / 1o | 0v / 1i / 1o | 35 |
