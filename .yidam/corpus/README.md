@@ -39,7 +39,7 @@ Sorted by: kind, then alphabetically.
 | [pennington-2025-sf-construction-spillovers.yml](finding/pennington-2025-sf-construction-spillovers.yml) | finding | Pennington 2025 — Rents, Movers, and Stayers in San Francisco | 7 | 3v / 1i / 0o | — | 42 |
 | [qiang-timmins-wang-2021-la-environmental-gentrification.yml](finding/qiang-timmins-wang-2021-la-environmental-gentrification.yml) | finding | Qiang, Timmins and Wang 2021 — Displacement and the Consequences of Gentrification, Los Angeles | 4 | 3v / 1i / 0o | — | 38 |
 | [rosenthal-2014-repeat-income-filtering.yml](finding/rosenthal-2014-repeat-income-filtering.yml) | finding | Rosenthal 2014 — Filtering Measured by a Repeat-Income Model | 4 | 1v / 1i / 1o | — | 28 |
-| [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 4 | 0v / 2i / 1o | — | 27 |
+| [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 5 | 1v / 3i / 2o | — | 45 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 2 | 0v / 2i / 1o | — | 18 |
 | [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 3 | 0v / 4i / 1o | 0v / 1i / 0o | 24 |

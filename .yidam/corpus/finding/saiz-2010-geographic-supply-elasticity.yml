@@ -3,18 +3,34 @@ label: Saiz 2010 — Geographic Determinants of Housing Supply
 description: |
   Saiz (2010, Quarterly Journal of Economics) estimated housing supply elasticities for US
   metropolitan areas from satellite-derived measures of land lost to steep slopes and water,
-  together with an index of local land-use regulation. [inference] It reports supply as least
-  elastic in coastal, geographically constrained metropolitan areas, and regulation as more
-  restrictive where land is scarce. [inference] Its per-metropolitan elasticities are not held
-  here; which ones city-engine should take is [open]. Catalogued from metadata
-  only; unread.
+  together with an index of local land-use regulation. [inference] The article has not been read
+  here; that description, and its method, rest on recall.
+
+  The author's lab publishes the elasticities as a file citing the article
+  (../../catalog/mit-uel-saiz-2010-supply-elasticities.md). It covers 269 metropolitan areas
+  under 1999 definitions, with 2000 population, the Wharton regulation index and the share of
+  land within 50 km unavailable for development. Among the 95 areas over 500,000 people, the
+  elasticity runs from 0.595 in Miami to 5.453 in Wichita, with a median of 1.645, and 20 are
+  below 1. The lowest are Miami, Los Angeles–Long Beach, Fort Lauderdale, San Francisco, San
+  Diego and Oakland, all between 0.595 and 0.704. [verified]
+
+  Across the 269 areas, elasticity correlates at about −0.63 with the share of land unavailable
+  and about −0.64 with the regulation index; those two measures correlate at about 0.33 with
+  each other. Weighted by 2000 population, the mean elasticity is about 1.76. These figures are
+  computed here from the file, not stated by it. [inference] So in the file, supply is least
+  elastic where land is geographically scarce and regulation is tight, and the two go together
+  only loosely. Whether the article draws that conclusion, and whether its headline figures use
+  the same 269 areas, is [open] until it is read. Which elasticities city-engine should take is
+  [open].
 properties:
   identification: instrumental-variables
   effect_unit: elasticity of housing supply with respect to price, by metropolitan area
-  place: US metropolitan areas with population over 500,000
+  place: 269 US MSAs, PMSAs and NECMAs (1999 definitions) in the lab's file; 95 of them had 2000 population over 500,000
   conditions: |
     Cross-section of metropolitan areas; geography is treated as exogenous, regulation as
-    endogenous and instrumented. Elasticities describe long-run responses over decades.
+    endogenous and instrumented. Elasticities describe long-run responses over decades. That
+    design is recalled, not read. [inference] The file gives point values only, with no
+    standard errors and no estimation period.
   standing: inference
 links:
   - target: ../supply-response/new-construction.yml
@@ -22,6 +38,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../../catalog/doi-10-1162-qjec-2010-125-3-1253.md
+    relationship: cites
+  - target: ../../catalog/mit-uel-saiz-2010-supply-elasticities.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

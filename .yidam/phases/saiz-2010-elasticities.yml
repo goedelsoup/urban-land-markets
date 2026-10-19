@@ -1,0 +1,9 @@
+format_version: 1
+phase: saiz-2010-elasticities
+type: Investigation
+input:
+  commit: b4c3065a565d8305df42dd3f276147d7739c1daf
+  manifest_sha256: ac99ff71d3bdef268a2fd4cb47633afa91fd0e2e0d5ccf736f24d1511246e872
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
