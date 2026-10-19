@@ -18,7 +18,7 @@ properties:
   identification: panel-descriptive
   effect_value: 51
   effect_unit: percent of single-family home value attributed to land, unweighted average across 46 large US metropolitan areas, year-end 2004
-  price_year: 2004
+  price_year: "2004"
   place: |
     46 large US metropolitan areas, 1984–2004, quarterly. Home values are those of owner-occupied
     single-family detached homes.
