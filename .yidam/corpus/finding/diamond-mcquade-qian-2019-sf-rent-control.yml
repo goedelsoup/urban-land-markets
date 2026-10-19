@@ -1,26 +1,38 @@
 class: finding
 label: Diamond, McQuade and Qian 2019 — Rent Control Expansion in San Francisco
 description: |
-  Diamond, McQuade and Qian (2019, American Economic Review) used a 1994 law change that
-  brought more San Francisco rental housing under rent control. [verified] Per the abstract,
-  rent control limits renters' mobility by 20 percent and lowers displacement from San
-  Francisco. Landlords treated by rent control cut rental housing supply by 15 percent by
-  selling to owner-occupants and redeveloping. [verified] The authors conclude that the lost
-  supply likely drove up market rents in the long run; the abstract marks that as their
-  inference, and it is held [inference] here. Only the abstract has been read.
+  A 1994 ballot initiative brought San Francisco's 2–4-unit rental buildings built in 1979 or
+  earlier under rent control, leaving those built 1980 or later uncontrolled. [verified]
+  Renters in the newly covered buildings were 3.54 points more likely to remain at their 1993
+  address in 2000–2004, on a control mean of 18.3%, and 4.51 points more likely to remain in San
+  Francisco. [verified] Their landlords converted to condominiums and tenancies in common, and
+  redeveloped. Renters in treated buildings fell about 20% against 1990–1994 levels relative to
+  controls, which the authors summarise as a 15% cut in rental supply. [verified] Recent movers
+  in fast-appreciating zipcodes were less likely to stay, which the authors read as landlords
+  buying out or evicting tenants where the rent gap was largest. [inference] The paper's model
+  puts the city-wide rent increase from lost supply at 5.1%. That is a structural result from
+  the working paper, and the published abstract says only "likely". [inference] All figures are
+  from NBER Working Paper 24181; the published article is unread. [open]
+  The finding supports two pathways. It supports rental withdrawal directly. It supports
+  displacement because covered tenants leave less, so exit responds to the rent a tenant faces.
+  [inference] It is not evidence about gentrification as such.
 properties:
   identification: difference-in-differences
   effect_value: -15
-  effect_unit: percent change in rental housing supply of landlords treated by the 1994 expansion (renter mobility -20 percent)
-  place: San Francisco, California; rental buildings covered and not covered by the 1994 law change
+  effect_unit: percent change in rental housing supplied by landlords of buildings brought under rent control in 1994 (the authors' summary of the parcel results)
+  place: San Francisco, California; 2–4-unit rental buildings built 1900–1979 (treated) and 1980–1990 (control)
   conditions: |
-    The abstract says only "quasi-experimental variation in the assignment of rent control".
-    Recalled, and not read: the comparison is between buildings built just before and just
-    after the 1980 cutoff, followed over time. That is why the finding is classed as
-    difference-in-differences; the classification is [inference] until the article is read.
+    Renters aged 20–65 at their 31 December 1993 address, followed to 2016 in Infutor address
+    histories matched to DataQuick property records: 44,502 treated and 1,861 control persons,
+    25,925 treated and 892 control parcels. Individual, zipcode-by-year and
+    move-in-year-by-year fixed effects; standard errors clustered by person. The renter-count
+    effects are read from the text, not the figures. The model's welfare and rent results
+    depend on a dynamic discrete-choice model whose estimation was not read.
   standing: inference
 links:
   - target: ../supply-response/rental-withdrawal.yml
+    relationship: supports
+  - target: ../market-response/displacement.yml
     relationship: supports
   - target: ../jurisdiction/san-francisco.yml
     relationship: observed-in

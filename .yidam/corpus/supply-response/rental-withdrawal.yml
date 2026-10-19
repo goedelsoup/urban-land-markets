@@ -6,7 +6,8 @@ description: |
   landlords whose buildings came under rent control cut their rental supply by 15 percent this
   way. [verified] Where the regulated rent falls below what the unit would earn in another use,
   withdrawal is the landlord's response. The lost rental supply is claimed to raise market
-  rents for tenants who are not covered. [inference] How large withdrawal is outside rent
+  rents for tenants who are not covered. [inference] The source's model puts that city-wide
+  increase at 5.1% for San Francisco; it is a model result, not an observed one. [inference] How large withdrawal is outside rent
   control, for example when market rents fall relative to sale prices, is [open].
 properties:
   pathway: |
