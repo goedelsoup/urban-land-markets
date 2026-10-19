@@ -11,6 +11,9 @@ location:
   - kind: url
     value: https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2015/wp15-36r.pdf
     description: Federal Reserve Bank of Philadelphia working paper 15-36R (revised September 2016), full text
+  - kind: url
+    value: https://pmc.ncbi.nlm.nih.gov/articles/PMC5450830/
+    description: NIH author manuscript of the journal article (PMC5450830), accepted and unedited, full text with tables
 artifacts:
   - sha256: ccbf3779bffdf04b101e6cccf6b9b95b4f6f69de4b2f4b3a7bffd5a920eaca81
     bytes: 12954
