@@ -8,11 +8,14 @@ description: |
   read as the gap between the sale price of housing and its construction cost, a gap these rules
   are claimed to widen. [inference] Within one metropolitan area the effect can also be read in
   land prices directly, and there its sign is not settled. In the Bay Area, vacant land sells
-  for more in cities requiring more reviews for a permit or a zoning change. In Florida cities,
-  Ihlanfeldt finds more regulation goes with lower land prices. [verified] Kok, Monkkonen and
+  for more in cities requiring more reviews for a permit or a zoning change. In Florida in
+  2000–2002, with regulation instrumented, vacant land sells for about 6% less per acre for each
+  added regulatory technique, while houses sell for about 3% more. [verified] Kok, Monkkonen and
   Quigley read the difference as regulation adding an amenity where a city has no close
-  substitute, and removing development value where it has one. [inference] Whether that account
-  holds is [open].
+  substitute, and removing development value where it has one. [inference] Ihlanfeldt's own
+  estimates vary with the number of cities in a county: the land effect is negative in counties
+  of intermediate fragmentation and, on its point estimates, positive in the most fragmented.
+  [inference] Whether either account holds is [open].
 properties:
   instrument_kind: zoning
   lever: |
@@ -30,6 +33,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: enacted-in
   - target: ../../catalog/doi-10-1016-j-jue-2014-03-004.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2006-09-003.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of

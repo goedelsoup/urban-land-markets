@@ -1,0 +1,53 @@
+class: finding
+label: Ihlanfeldt 2007 — Land-Use Regulation and House and Land Prices in Florida
+description: |
+  Across Florida jurisdictions in 2000–2002, vacant residential land sells for less per acre
+  where the jurisdiction uses more land-use management techniques. With the index instrumented,
+  one more technique of 13 goes with log land price 0.065 lower (SE 0.0098), while house prices
+  are 0.031 higher (SE 0.0037). Treated as exogenous the index gives −0.026 for land and nothing
+  for houses. [verified] The author reads the land result as regulation raising developers' costs
+  by more than it raises what houses sell for, so the excess falls on landowners. [inference]
+  That reading supports the account that regulation constrains new construction through cost. It
+  also shows capitalization of a cost into land, the opposite sign to the amenity premium Kok,
+  Monkkonen and Quigley find in the Bay Area. [inference]
+  The average hides a U-shape in the number of cities in the county. The text reports the land
+  effect significantly negative for counties with more than 3 and fewer than 17 cities. [verified]
+  On the interacted coefficients it is negative only between about 2 and 17 cities and positive
+  outside that range. [inference] Broward, Palm Beach and Miami-Dade have more than 30 cities
+  each. [verified] On those coefficients they lie on the positive side, so Kok, Monkkonen and
+  Quigley's reading of Florida's negative sign as cities there being close substitutes fits only
+  the middle of the range. [inference] Whether the positive values are significant is not reported, and whether the
+  published tables match the 2005 working paper held here is [open].
+properties:
+  identification: instrumental-variables
+  effect_value: -0.065
+  effect_unit: log points of vacant residential land sale price per acre per one more land-use management technique (of 13) in the jurisdiction's restrictiveness index
+  place: Florida — 92 jurisdictions in 24 counties with digitized parcel maps (land sales); 105 jurisdictions for home sales
+  conditions: |
+    57,343 arm's-length vacant residential land sales and 63,085 single-family home sales,
+    2000–2002, from county tax rolls. The index counts techniques reported in a 2001 chief
+    planners' survey. It is instrumented with 1990 Census jurisdiction characteristics on the
+    argument that 1985 Growth Management Act plans set current restrictiveness; public spending
+    and the millage rate are also instrumented. Controls are log lot size, tract income and
+    race, jurisdiction characteristics, sale-year and county dummies, and county-specific
+    distance to the CBD and the coast. Robust standard errors. Prices are nominal; the effect
+    is a proportion, so no price-year applies. Estimates are from the November 2005 working
+    paper. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../model/hedonic-price-function.yml
+    relationship: estimates
+  - target: ../market-measure/land-sale-price.yml
+    relationship: measures
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2006-09-003.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
