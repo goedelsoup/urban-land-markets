@@ -1,24 +1,36 @@
 class: finding
 label: Combes, Duranton and Gobillon 2008 — Spatial Wage Disparities and Sorting
 description: |
-  Combes, Duranton and Gobillon (2008, Journal of Urban Economics) used a large panel of French
-  workers who moved between employment areas to separate the effect of a place on wages from the
-  effect of who works there. [inference] They report that sorting of workers by skill accounts
-  for a large share of wage differences between areas, so that estimates of agglomeration which
-  do not control for it are overstated. [inference] This bears against the size of the
-  agglomeration effect, not its existence. [inference] Catalogued from metadata only, unread; France is held as a
-  place in prose because no French jurisdiction node exists yet.
+  Across the 341 employment areas of continental France, the elasticity of wages with respect to
+  employment density is 0.030 once worker fixed effects absorb skill and density is
+  instrumented with 1831–1921 urban population. [verified] The same exercise without worker
+  fixed effects gives 0.056 to 0.063. [verified] Skills explain 40–50% of spatial wage
+  disparities, and the areas with the most productive workers also pay more for a given worker
+  (correlation 0.29). [verified] These figures are from the January 2006 draft; the published
+  article is unread and may differ. [open]
+  The result is held as support for the agglomeration pathway: density still raises wages, and
+  it is the largest of the place effects measured. It also bears out the sorting account in
+  the pathway's rival accounts, since roughly half of the density premium in data without
+  worker fixed effects is sorting. [inference] France is held as a place in prose because no
+  French jurisdiction node exists yet.
 properties:
-  identification: panel-descriptive
-  effect_unit: share of spatial wage variance explained by worker characteristics
-  place: Employment areas of mainland France
+  identification: instrumental-variables
+  effect_value: 0.0302
+  effect_unit: elasticity of the area wage (net of worker and industry effects) with respect to employment density
+  place: The 341 employment areas (zones d'emploi) of continental France
   conditions: |
-    Worker fixed effects estimated from movers between areas; assumes moves are not driven by
-    unobserved match-specific productivity.
+    DADS employer declarations for private-sector employees in manufacturing and services born
+    in October of even-numbered years; 1976, 1980, 1984, 1988, 1992 and 1996; 653,169 workers
+    seen at least twice, 2,221,156 observations. The wage is real total labour cost per
+    full-time day. First stage: worker, area-year and industry fixed effects, identified by
+    movers. Second stage: 2,046 area-year effects on density, land area, diversity and market
+    potential, instrumented by 1831, 1861, 1891 and 1921 urban population density, 1831 market
+    potential and peripherality; SE .0063. Assumes moves are not driven by the exact wage a
+    worker would earn in each area.
   standing: inference
 links:
   - target: ../market-response/agglomeration.yml
-    relationship: contradicts
+    relationship: supports
   - target: ../../catalog/doi-10-1016-j-jue-2007-04-004.md
     relationship: cites
   - target: ../finding.ont.yml
