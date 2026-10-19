@@ -5,7 +5,11 @@ description: |
   deviation) higher school test score raises house prices by 2.1%, against 4.5% from a
   cross-district hedonic regression on the same sales. [verified] Those figures are from the 1997
   working-paper version. Its own abstract says 2.5%, and so does the published article's
-  abstract. [verified] Whether the published tables carry 2.5% or 2.1% is [open]. The
+  abstract. [verified] Two summaries of the published article, the University of Bristol CMPO's
+  evidence review and a footnote in Bayer, Ferreira and McMillan's 2007 JPE article, both give
+  2.1% within boundaries and 4.9% across districts. The working paper's cross-district figure is
+  4.5%. [verified] So the published article most likely keeps 2.1% and revised the comparison
+  estimate. [inference] Its tables are unread, and whether they carry 2.5% or 2.1% is [open]. The
   boundary estimate is stable across .35, .20 and .15 mile, survives dropping road and rail
   boundaries and adding census controls, and is near zero in a pseudo-boundary inside each zone
   and for one- and two-bedroom homes. [verified] That parents pay for the school rather than for
@@ -34,6 +38,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../../catalog/doi-10-1162-003355399556070.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1086-522381.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
