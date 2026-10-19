@@ -11,6 +11,17 @@ location:
   - kind: url
     value: https://spiral.imperial.ac.uk/bitstreams/2373717d-3585-4207-92dc-748edb3b05b9/download
     description: the authors' accepted manuscript in Imperial College London's Spiral repository (record 10044/1/14133), with Elsevier's author-version notice
+artifacts:
+  - sha256: 9c88710677b7f6903741893bf73f00cd6afec27662fcf0e33bc76adf68ace303
+    bytes: 12924
+    media_type: application/json
+    retrieved: 2026-10-19
+    from: 0
+  - sha256: 7d8cfa623ab20dc913e59b6285c62aa06cca813247e6fb0d019edd10fa30361c
+    bytes: 322142
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 1
 ---
 
 # doi:10.1016/j.regsciurbeco.2008.12.002
