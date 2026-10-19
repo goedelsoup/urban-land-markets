@@ -23,7 +23,7 @@ Sorted by: type, then slug.
 | [doi-10-1016-j-regsciurbeco-2010-12-005.md](doi-10-1016-j-regsciurbeco-2010-12-005.md) | paper | Ellen and O'Regan 2011, RSUE — entry, exit and enhancement in low-income neighbourhoods; Census CES working paper read in part. | yes | 2 | 1 | 0 |
 | [doi-10-1016-j-regsciurbeco-2016-09-004.md](doi-10-1016-j-regsciurbeco-2016-09-004.md) | paper | Ding, Hwang and Divringi 2016, RSUE — gentrification and residential mobility in Philadelphia, from credit-panel data 2002–2014. | yes | 2 | 1 | 0 |
 | [doi-10-1016-j-regsciurbeco-2019-103481.md](doi-10-1016-j-regsciurbeco-2019-103481.md) | paper | Dragan, Ellen and Glied 2020, RSUE — gentrification and mobility of low-income children in New York City Medicaid data 2009–2015. | yes | 3 | 1 | 0 |
-| [doi-10-1016-j-regsciurbeco-2021-103758.md](doi-10-1016-j-regsciurbeco-2021-103758.md) | paper | Liu, McManus and Yannopoulos 2022, RSUE — variation in filtering rates. | yes | 1 | 1 | 0 |
+| [doi-10-1016-j-regsciurbeco-2021-103758.md](doi-10-1016-j-regsciurbeco-2021-103758.md) | paper | Liu, McManus and Yannopoulos 2022, RSUE — variation in filtering rates. | yes | 2 | 1 | 0 |
 | [doi-10-1080-01944360408976337.md](doi-10-1080-01944360408976337.md) | paper | Freeman and Braconi 2004, JAPA — gentrification and displacement in 1990s New York City. | yes | 1 | 1 | 0 |
 | [doi-10-1162-003355399556070.md](doi-10-1162-003355399556070.md) | paper | Black 1999, QJE — school quality capitalized into house prices at attendance-zone boundaries. | yes | 2 | 2 | 0 |
 | [doi-10-1162-qjec-2010-125-3-1253.md](doi-10-1162-qjec-2010-125-3-1253.md) | paper | Saiz 2010, QJE — geographic determinants of housing supply elasticity in US metros. | yes | 1 | 1 | 0 |

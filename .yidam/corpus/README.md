@@ -34,7 +34,7 @@ Sorted by: kind, then alphabetically.
 | [ellen-oregan-2011-entry-exit-enhancement.yml](finding/ellen-oregan-2011-entry-exit-enhancement.yml) | finding | Ellen and O'Regan 2011 — How Low Income Neighborhoods Change: Entry, Exit, and Enhancement | 4 | 3v / 1i / 0o | — | 35 |
 | [freeman-2005-displacement-or-succession.yml](finding/freeman-2005-displacement-or-succession.yml) | finding | Freeman 2005 — Displacement or Succession? Residential Mobility in Gentrifying Neighborhoods | 4 | 1v / 1i / 0o | — | 28 |
 | [freeman-braconi-2004-nyc-displacement.yml](finding/freeman-braconi-2004-nyc-displacement.yml) | finding | Freeman and Braconi 2004 — Gentrification and Displacement in New York City | 4 | 0v / 2i / 2o | — | 26 |
-| [liu-mcmanus-yannopoulos-2022-filtering-variation.yml](finding/liu-mcmanus-yannopoulos-2022-filtering-variation.yml) | finding | Liu, McManus and Yannopoulos 2022 — Variation in Filtering Rates | 4 | 0v / 1i / 4o | — | 28 |
+| [liu-mcmanus-yannopoulos-2022-filtering-variation.yml](finding/liu-mcmanus-yannopoulos-2022-filtering-variation.yml) | finding | Liu, McManus and Yannopoulos 2022 — Variation in Filtering Rates | 4 | 3v / 1i / 2o | — | 40 |
 | [mckinnish-walsh-white-2010-who-gentrifies.yml](finding/mckinnish-walsh-white-2010-who-gentrifies.yml) | finding | McKinnish, Walsh and White 2010 — Who Gentrifies Low-Income Neighborhoods? | 4 | 3v / 1i / 0o | — | 35 |
 | [pennington-2025-sf-construction-spillovers.yml](finding/pennington-2025-sf-construction-spillovers.yml) | finding | Pennington 2025 — Rents, Movers, and Stayers in San Francisco | 7 | 3v / 1i / 0o | — | 42 |
 | [qiang-timmins-wang-2021-la-environmental-gentrification.yml](finding/qiang-timmins-wang-2021-la-environmental-gentrification.yml) | finding | Qiang, Timmins and Wang 2021 — Displacement and the Consequences of Gentrification, Los Angeles | 4 | 3v / 1i / 0o | — | 38 |
@@ -73,7 +73,7 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
 | [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 4 | 0v / 3i / 1o | — | 27 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 5 | 2v / 2i / 2o | 0v / 1i / 1o | 33 |
-| [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 0v / 2i / 1o | — | 25 |
+| [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
 | [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 4 | 0v / 4i / 1o | 0v / 1i / 0o | 33 |
 | [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 5 | 1v / 2i / 1o | 0v / 1i / 1o | 34 |
 <!-- /REGEN -->
