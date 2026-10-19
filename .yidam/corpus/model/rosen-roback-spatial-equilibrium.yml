@@ -1,0 +1,46 @@
+class: model
+label: Rosen–Roback Spatial Equilibrium
+description: |
+  The model of a system of cities in which households and capital move freely and land does not,
+  so that each city's wage, housing cost and land rent adjust until households are indifferent
+  between cities and firms break even in each. [inference] Prices then measure what a city's
+  attributes are worth: high rents with low wages mark a place households value, high rents with
+  high wages a place firms value. [verified] Albouy (2016) extends it with a non-traded home
+  good made from local land and labour, and with federal income taxes, read here from his March
+  2015 NBER revision. With those additions, land rent no longer equals housing cost, local wages
+  carry a multiplier, and federal taxes take part of what productivity adds to land. [verified]
+  It is the link between the corpus's agglomeration pathway and land value: productivity is paid
+  out partly in wages, and what the wage does not absorb, and taxes do not take, is paid to land.
+  [inference] Its prices are equilibrium conditions, so they measure attribute values but not
+  what would follow from changing an attribute, because population responds and may change the
+  attribute in turn. [verified] Whether its first-order, single-household-type form holds for
+  US metropolitan areas outside 2000 is [open].
+properties:
+  model_family: spatial-equilibrium
+  formulation: |
+    Each city j has three prices, wage w, home-good price p and land rent r, and three attributes,
+    quality of life Q, trade-productivity A_X and home-productivity A_Y. Mobile households
+    require equal utility everywhere: e(p, u, Q) = w + R + I − τ(w + R + I), where R and I are
+    land and capital income received nationally and τ the federal income tax. Firms in each
+    sector make zero profit: c_X(r, w, ι)/A_X = 1 and c_Y(r, w, ι)/A_Y = p, with capital at a
+    national price ι. [verified] Log-linearized around the national average, with sw the labour
+    share of income, sy the home-good expenditure share, θ and φ the cost shares of land (L) and
+    labour (N) in traded and home goods, and τ′ the marginal tax rate:
+      sw(1 − τ′)ŵ + sy·p̂ = Q̂
+      θL·r̂ + θN·ŵ = Â_X
+      φL·r̂ + φN·ŵ − p̂ = Â_Y   [verified]
+    With three prices observed, all three attributes are identified; with wages and housing costs
+    only, land rent is inferred as r̂ = (p̂ − φN·ŵ + Â_Y)/φL, assuming Â_Y = 0. Roback's (1982)
+    reduced form sets φL = 1 and φN = 0, so that housing cost is land rent. [verified]
+  standing: inference
+links:
+  - target: ../market-response/agglomeration.yml
+    relationship: formalizes
+  - target: ../market-response/capitalization.yml
+    relationship: formalizes
+  - target: ../location-choice/residential-location-choice.yml
+    relationship: represents
+  - target: ../../catalog/doi-10-1162-rest-a-00550.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

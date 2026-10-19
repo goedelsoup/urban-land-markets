@@ -15,9 +15,16 @@ description: |
   the 184 US estimates average 0.036. Studies that control for workers' human capital report
   about 0.05 to 0.06 less, and country, sector and design shift estimates as much as their mean.
   [verified] So 0.04 sits near the middle of the literature, and the halving found in France is
-  the direction of the literature as a whole, not a French peculiarity. [inference] What the
-  elasticity is net of sorting in any one place, and how much of it reaches land rent rather
-  than wages, are [open].
+  the direction of the literature as a whole, not a French peculiarity. [inference] Albouy
+  (2016) takes the pathway's last step across US areas in 2000: productivity in traded goods,
+  inferred from wages and housing costs, rises 0.036 per log point of metro population, and
+  inferred land rent by 0.013 of local income, or 0.025 with more controls. In his calibration
+  land keeps about two-thirds of each dollar productivity adds and federal taxes take the rest.
+  [verified] So part of agglomeration does reach land, at a land-rent elasticity with respect to
+  population of roughly 0.13 to 0.25, but that is a cross-sectional association with population,
+  not density, and the rents are inferred rather than observed. [inference] What the elasticity
+  is net of sorting in any one place, and how much of the land-rent gradient agglomeration
+  causes, are [open].
 properties:
   pathway: |
     1. Firms and workers locate near one another.
@@ -37,5 +44,13 @@ properties:
 links:
   - target: ../land-value/us-metropolitan-residential-land-value.yml
     relationship: changes
+  - target: ../../catalog/doi-10-3386-w4313.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2007-04-004.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2008-12-002.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00550.md
+    relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

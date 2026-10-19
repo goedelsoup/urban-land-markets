@@ -18,6 +18,16 @@ description: |
   residual share for the city of San Francisco. Their estimates differ in place (nine counties
   against one city) and in method (land sales against a residual that also takes in every
   location premium). [inference] How much of the gap each difference explains is [open].
+  Where neither sales nor residuals are at hand, land rent can be inferred from wages and housing
+  costs by a spatial-equilibrium model: what housing costs above the local cost of building
+  labour, divided by land's cost share. Albouy does this for 325 US areas in 2000. Inferred land
+  rents vary far more than housing costs, with a population-weighted standard deviation of 1.00
+  log points against 0.30, from 2.78 above average in San Francisco–Oakland–San Jose to 1.86 below
+  in McAllen. [verified] The inference assumes housing is equally cheap to produce everywhere,
+  which the paper's own report of land-sales data contradicts, and a second-order version puts
+  San Francisco at 2.25 and McAllen at 2.64 below. [verified] The approximation moves levels at
+  the extremes by up to two-fifths without reordering areas; unequal housing productivity could
+  reorder them, and whether it does is [open].
   It inheres in the United States because it is the value of US land, located there and
   stated in US dollars. [inference]
 properties:
@@ -31,6 +41,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2007-02-003.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2014-03-004.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00550.md
     relationship: cites
   - target: ../jurisdiction/united-states.yml
     relationship: inheres-in
