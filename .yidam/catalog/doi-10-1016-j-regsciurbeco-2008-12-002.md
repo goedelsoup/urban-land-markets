@@ -50,8 +50,8 @@ Per the accepted manuscript:
   deviation 0.115, 5th and 95th percentiles −0.090 and 0.292, interquartile range 0.068.
   Averaged by study, from −0.088 to 0.194, mean 0.043, median 0.037 (Table 2).
 - **By country.** US: 184 estimates, mean 0.036, median 0.036. France 54, mean 0.039. Italy 43,
-  mean 0.041. Japan 115, mean 0.048. UK/GB 254, mean 0.102, median 0.083 — mostly from one author's
-  studies of services. By sector: services 134, mean 0.148; manufacturing 427, mean 0.040; whole
+  mean 0.041. Japan 115, mean 0.048. UK/GB 254, mean 0.102, median 0.083; 230 of those come from
+  six studies by Graham, one of the meta-analysis's authors (Table 1). By sector: services 134, mean 0.148; manufacturing 427, mean 0.040; whole
   economy 168, mean 0.031. By measure: density 158, mean 0.030; total size 292, mean 0.032; market
   potential or distance bands 279, mean 0.101 (Table 2).
 - **Ciccone and Hall (1996).** Table 1 lists the AER article as 8 estimates, 1988 data only,
