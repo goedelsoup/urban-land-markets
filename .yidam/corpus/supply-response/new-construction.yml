@@ -11,6 +11,12 @@ description: |
   more housing. [inference] The corpus now holds a value for each of 269 US metropolitan areas.
   Each value is fitted from that area's land share, regulation index and population, not
   estimated for the area alone, so any one area's elasticity remains [open].
+  A second route to the same elasticities runs through land's cost share: the more of a home's
+  cost is land, the less supply responds. From observed land prices in 2005–2010, land's share of
+  housing cost runs from 6% in Jamestown, NY to 50% in New York City, and the implied supply
+  elasticity from 0.5 to 3.0 between the 1st and 99th percentiles of metros; a one-point rise in
+  it predicts a 1.05-point rise in Saiz's (Albouy and Ehrlich 2018). [verified] Two methods with
+  different data agree on which metros supply housing readily. [inference]
   It changes residential rent: added units absorb demand that would otherwise bid for
   existing homes, which is what Asquith, Mast and Reed (2023) report near new buildings.
   [inference]
@@ -35,6 +41,8 @@ links:
     relationship: changes
     claim_tag: inference
   - target: ../../catalog/doi-10-1162-qjec-2010-125-3-1253.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
     relationship: cites
   - target: ../supply-response.ont.yml
     relationship: instance-of

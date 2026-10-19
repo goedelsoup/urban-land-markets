@@ -28,6 +28,15 @@ description: |
   San Francisco at 2.25 and McAllen at 2.64 below. [verified] The approximation moves levels at
   the extremes by up to two-fifths without reordering areas; unequal housing productivity could
   reorder them, and whether it does is [open].
+  Albouy and Ehrlich (2018) build a residential land index from CoStar land sales for 2005–2010,
+  shrunk for sampling error, and find housing productivity is not equal: its
+  population-weighted standard deviation is 0.226, and it falls as trade productivity rises across
+  metros. [verified] Their index puts the New York PMSA at 1.99 and San Francisco at 1.74, while
+  Albouy's inferred 2000 rents put San Francisco–Oakland–San Jose at 2.78 and New York at 1.18.
+  Their housing productivity is −0.53 in San Francisco and +0.08 in New York. [verified] The
+  reversal is what unequal housing productivity predicts. [inference] The two differ in geography
+  (PMSA against CMSA), years and method, so whether housing productivity reorders the inferred
+  rents like for like is still [open].
   It inheres in the United States because it is the value of US land, located there and
   stated in US dollars. [inference]
 properties:
@@ -43,6 +52,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2014-03-004.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-00550.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
     relationship: cites
   - target: ../jurisdiction/united-states.yml
     relationship: inheres-in
