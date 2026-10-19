@@ -1,0 +1,43 @@
+class: finding
+label: Davis and Palumbo 2008 — The Price of Residential Land in Large US Cities
+description: |
+  Davis and Palumbo (2008, Journal of Urban Economics; read through its May 2006 Federal Reserve
+  working paper, FEDS 2006-25) split the value of owner-occupied single-family homes in 46 large
+  US metropolitan areas into a structure, valued at depreciated replacement cost, and a residual
+  they call land. [verified] Averaged across the 46 areas without weights, land's share of home
+  value was 32% at year-end 1984, 40% in 1998 and 51% in 2004. [verified] By region in 2004 it
+  was 36% in the Midwest, 42% in the Southeast, 38% in the Southwest, 64% on the East Coast and
+  74% on the West Coast, and it ran from about 25% in Oklahoma City to nearly 90% in San
+  Francisco. [verified] Structure values differed little across regions ($106,000–$131,000 in
+  2004 dollars) while land values ran from $73,000 to $440,000. [verified] So most of the gap in
+  home value between expensive and cheap metropolitan areas is land, in this residual sense.
+  [inference] The working paper takes no stand on why land values rose; it leaves the weight of
+  zoning, interest rates and local income opportunities to future research. [verified] Whether
+  the published article's figures differ from the working paper's is [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 51
+  effect_unit: percent of single-family home value attributed to land, unweighted average across 46 large US metropolitan areas, year-end 2004
+  price_year: "2004"
+  place: |
+    46 large US metropolitan areas, 1984–2004, quarterly. Home values are those of owner-occupied
+    single-family detached homes.
+  conditions: |
+    The structure's share is benchmarked to Metropolitan American Housing Survey micro data
+    (self-reported value against R.S. Means replacement cost, depreciated at 1.5% a year) and
+    carried forward with Freddie Mac's repeat-sales index and R.S. Means construction-cost
+    indexes. Land is the residual, so it includes every location and amenity premium and any
+    change in builders' margins the cost indexes miss; it is not a price per acre. The
+    depreciation rate and the share of structures in new housing are set, not estimated. Where
+    the method gives a land share near zero, in a few Midwest cities early on, it is set to 5%.
+    [verified]
+  standing: verified
+links:
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2007-02-003.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
