@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 5f8de9020376da45732122c2d2c494396c1b5c71ce84f86b478ce520d25cde52
+input_state: e98c24a69973ddd8984cb7fb091a3466546eb741877710ce9445471da521ef71
 input:
-  commit: 740b53bcdcdf56299ecf02e49e252a57d616ebdd
+  commit: f8d71d1d1b465f5e4d07e0acc952cc20656666e9
   manifest_sha256: da3bfc7916c5f6763ec77b922ad857d27d90b63de44075be488390a890f8701f
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -30,7 +30,7 @@ input:
   - path: .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
     sha256: 5c5a1e6f0f5ec2e065f6714c89bec16f809360f1906d1bc2f49d3d8f57326ab2
   - path: .yidam/corpus/finding/black-1999-school-boundary-premium.yml
-    sha256: f590083b777ee055b92cb4cd0c6e682443f55f1ab5eb390107b8a22a2c5711a7
+    sha256: b0014b9f8bef667dd3e7b5f974a3a962937a0530f312b9092e4c15a3a3d0d0f8
   - path: .yidam/corpus/market-driver/school-quality.yml
     sha256: 58a0efcb8b26576f021eff06567af39669cef378e07a42d4c25709f6ee8d51df
   - path: .yidam/corpus/market-measure/house-sale-price.yml
@@ -97,6 +97,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 3731c8b2634f92e826fab1c2c367ff353e723cc1cef6980ccfc209356d486a17
+  sha256: 3ede03c91ef91c1b0a89567dc6027211557a8f5591135e3911f1caa2311d56c9
 - path: .yidam/computed/engine-pack.json
-  sha256: cef15c9c86e059f002e342afe22bb2b2a969f138ca95b9457f9510d61a908682
+  sha256: 95fa2e170d01e313e77f31b10f07293be72a7e066785f5f5c45ebffb1d27bc93
