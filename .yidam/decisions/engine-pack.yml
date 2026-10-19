@@ -1,0 +1,106 @@
+id: engine-pack
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating parameters from the parameter class and holding every quoted span to the corpus before it writes; at this commit it exports four effects and nothing else
+context: |
+  city-engine lists urban-land-markets among its corpora and checks every span a pack quotes
+  against the corpus at the pack's commit. traffic-design already publishes its pack through an
+  `engine-pack` calculator; this corpus had none.
+
+  The corpus is not yet ready to yield a runnable model. Its parameter class holds twelve
+  nodes, and none can be exported. Ten stand at [open] with their unit unstated: the
+  bid-rent model's agricultural rent, money and time transport cost, total transport cost and
+  income; the hedonic model's characteristic coefficient; and the pro forma's build period,
+  construction cost, finance rate and gross development value. The two that are measured or
+  prescribed carry units the engine has no slot for. Black's test-score coefficient is in log
+  house price per test-score point. The pro forma's developer return is in percent of gross
+  development value. The engine's units are physical (m, s, m/s, veh, persons, …) and
+  dimensionless; it has no currency, price index or log price.
+
+  The corpus states its directions of effect in prose, in findings and in pathway nodes, so
+  effects are what it can give the engine.
+
+  Scenario concepts the engine lacks, from city-engine's schema and README at this date. Its
+  scenarios set parameters, geometry and seeds for traffic and pedestrian models; none of these
+  can be expressed in it:
+  - school attendance zones, and a school-quality score per site;
+  - a sale price per dwelling, and rent per unit, as state or outcome;
+  - a rental stock divided by tenure and by regulation status (covered or not by rent control),
+    and conversion out of it;
+  - a land-use rule limiting how much floor space a site may hold;
+  - county employment density, and output per worker by state;
+  - distance rings around a new building (within 250 m, 250–600 m) for comparing rents.
+
+  Gaps the corpus would need to close before a model can join the pack. These are candidates
+  for [open] questions, not settled ones, and no node was edited for them:
+  - Agglomeration has a magnitude (Ciccone and Hall's density elasticity, about 0.04;
+    returns to density γ = 1.036) but no model node. A production model q/a = (n/a)^γ
+    would carry γ as a dimensionless parameter the engine could take. The corpus also
+    holds no density cause node and no productivity measure node for an effect to name.
+  - Black's coefficient (.015 log points per test-score point, SE .007) would export only in a
+    form the engine reads as a proportion, which needs a unit decision this capability does not
+    make.
+  - The 5.1% city-wide rent rise in rental-withdrawal is a model result, so no fixture can
+    take it as an observed target.
+  - Every bid-rent and pro forma parameter is [open]; until one is calibrated from a source,
+    neither model can join the pack.
+decision: |
+  Build `engine-pack`, a calculator, writing `.yidam/computed/engine-pack.json` and
+  `.yidam/computed/engine-pack-omissions.yml`. The pack is pack_format 1, with corpus
+  `urban-land-markets`, `corpus_commit` the run's input commit and `produced_by.kind` capability.
+  The script is standard-library Python and its output is the same for the same input tree.
+  - **Generated: models and parameter sets.** This half follows traffic-design's capability.
+    A parameter node is exported when all of these hold:
+    - its standing is verified or inference;
+    - its unit is one of the schema's (1, m, s, m/s, km/h, m/s^2, 1/m^2, 1/(m*s), 1/s, veh,
+      persons), or `dimensionless`, which is taken as 1. Nothing is converted. A parameter in
+      any other unit is omitted, with the unit as the reason;
+    - its distribution has what the schema needs. Point gives a value, normal a mean and sd, and
+      uniform a min and max. Swept with a value gives that value. Anything else is omitted.
+    Its source span is its own value lines, governed by the first line carrying its tag within
+    600 bytes. Its set is its `parameter_set`, slugged. With none, the set is the cited catalog
+    entry's stem cut after its year. A model is exported when one of its parameters is, and
+    when a formulation line carries a tag. Fidelity follows `model_family`:
+    - macro for equilibrium-analytical, spatial-equilibrium and hedonic-regression, which
+      describe a market or a city as a whole;
+    - meso for land-use-transport-simulation, which works over zones;
+    - micro for discrete-choice, agent-based and pro-forma (one developer's decision on one
+      site).
+  - **Curated: effects only.** Each effect quotes the sentence it rests on and is held to it:
+    - school quality → capitalization → sale price, increase, verified. Black 1999: 2.1% per
+      standard deviation of test score at attendance-zone boundaries.
+    - San Francisco rent control → rental withdrawal → residential rent, increase, inference.
+      This is the node's claim about uncovered tenants' rents.
+    - land-use regulation → new construction → sale price, increase, inference. More of a
+      demand rise shows up as price.
+    - new construction → new construction → residential rent, decrease, verified. Asquith, Mast
+      and Reed 2023: about 6% lower nearby rents. Cause and mechanism are one node, because the
+      corpus holds the building and the pathway together.
+    No magnitude is attached. Each size is a percent of a price; the schema's relative magnitude
+    is a proportion, and restating one as the other is a conversion.
+  - **No scenarios, no fixtures.** A fixture runs a model in the pack, and there is none.
+  - **One rule for every source.** A span appears verbatim in its node. Text carrying the tier's
+    tag lies within 600 bytes of it. No span carries [open]. A curated entry that fails stops
+    the run, and a generated parameter that fails is omitted and listed. The models the pack
+    names, and their sets, are checked to exist before it is written.
+
+  At the commit this was decided on, the run exports 0 models, 0 parameter sets, 0 parameters,
+  0 scenarios, 0 fixtures and 4 effects. It omits all 12 parameter nodes:
+  - standing is open: 10;
+  - unit 'log house price per point of 4th-grade MEAP reading-plus-mathematics score': 1;
+  - unit 'percent of gross development value': 1.
+  It omits all 3 models (alonso-muth-mills-bid-rent, hedonic-price-function,
+  residual-land-value-pro-forma), each because no parameter of it is exported. The fixtures
+  written: none.
+rationale: |
+  A pack the engine can check is worth more small than large. Each entry it carries is a
+  sentence in the corpus at a named commit, so when the text moves, the run fails rather than
+  the engine quietly reading a figure the corpus no longer states. Exporting a parameter whose
+  unit the engine cannot read, or converting a percent into a proportion, would put a number in
+  the pack that no node states.
+
+  Generating the parameter half means the pack grows as the parameter class does, with no edit
+  here. The first calibrated bid-rent or pro forma value in a unit the engine has will bring its
+  model in. Effects are curated, because a direction of effect is stated in prose and choosing
+  which sentence carries it is a judgement.
+
+  Engine output is not evidence for this corpus. Nothing the engine computes from this pack
+  becomes a finding here.
