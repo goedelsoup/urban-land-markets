@@ -6,20 +6,30 @@ description: |
   derivative of price with respect to a characteristic is its implicit price. [inference] It is
   the method by which most capitalization estimates are made, and the comparison it rests on is
   only as good as the omitted characteristics allow; boundary and difference-in-differences
-  designs exist to address that. [inference] Whether an implicit price measures willingness to
-  pay for the marginal buyer or for any buyer is [open] without further assumptions.
+  designs exist to address that. [inference] Boundary studies do not share one functional form.
+  Bayer, Ferreira and McMillan regress the level of the monthly user cost of housing, not the log
+  of sale price, and add the neighbours' race, education and income to the boundary fixed
+  effects. [verified] So their coefficient is in dollars a month, and it can be set beside a
+  log-price coefficient only through an average price. [inference] Whether an implicit price
+  measures willingness to pay for the marginal buyer or for any buyer is [open] without further
+  assumptions.
 properties:
   model_family: hedonic-regression
   formulation: |
     ln P_i = α + Σ_k β_k z_ik + ε_i, where P_i is the sale price of home i and z_ik its
     characteristics. β_k is the percentage change in price for a unit change in characteristic
     k, read as the market's implicit price for it. Boundary designs add fixed effects for each
-    boundary so that homes on either side of an attendance-zone line are compared.
+    boundary so that homes on either side of an attendance-zone line are compared. Some estimate
+    it in levels of price or user cost, P_i = α + Σ_k β_k z_ik + ε_i, where β_k is in currency
+    per unit of k; some add the neighbours' characteristics to z, so that sorting across the
+    line is held fixed.
   standing: inference
 links:
   - target: ../market-response/capitalization.yml
     relationship: formalizes
   - target: ../market-measure/house-sale-price.yml
     relationship: outputs
+  - target: ../../catalog/doi-10-1086-522381.md
+    relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
