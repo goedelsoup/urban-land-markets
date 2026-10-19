@@ -11,6 +11,13 @@ description: |
   values differed little across regions while land values varied about sixfold. [verified] Most
   of the variation in house prices between expensive and cheap metropolitan areas is therefore
   variation in land value. [inference]
+  Where vacant land sells often enough it can be priced directly. Kok, Monkkonen and Quigley
+  predict land prices from Bay Area land sales and multiply by the average lot. They put land at
+  about 32% of the average single-family sale price across the nine counties over 1990–2010:
+  31% in 1990–1995 and 43% in 2005–2010. [verified] That is far below Davis and Palumbo's
+  residual share for the city of San Francisco. Their estimates differ in place (nine counties
+  against one city) and in method (land sales against a residual that also takes in every
+  location premium). [inference] How much of the gap each difference explains is [open].
   It inheres in the United States because it is the value of US land, located there and
   stated in US dollars. [inference]
 properties:
@@ -19,6 +26,10 @@ properties:
 links:
   - target: ../market-measure/house-sale-price.yml
     relationship: proxied-by
+  - target: ../market-measure/land-sale-price.yml
+    relationship: proxied-by
+  - target: ../../catalog/doi-10-1016-j-jue-2014-03-004.md
+    relationship: cites
   - target: ../jurisdiction/united-states.yml
     relationship: inheres-in
     claim_tag: inference
