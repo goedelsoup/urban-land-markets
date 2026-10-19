@@ -30,6 +30,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-10-19
     from: 2
+  - sha256: 3fd8dd71ce1549712d493ac91bbabdfa3aa2e1f4db2fd381264b55220078f1ca
+    bytes: 273970
+    media_type: text/html
+    retrieved: 2026-10-19
+    from: 2
 ---
 
 # doi:10.1016/j.regsciurbeco.2016.09.004
