@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating parameters from the parameter class and holding every quoted span to the corpus before it writes; at this commit it exports four effects and nothing else
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating parameters from the parameter class and holding every quoted span to the corpus before it writes; against city-engine 097b804 it exports one model, its two parameters and four effects, one with a magnitude
 context: |
   city-engine lists urban-land-markets among its corpora and checks every span a pack quotes
   against the corpus at the pack's commit. traffic-design already publishes its pack through an
@@ -12,8 +12,9 @@ context: |
   construction cost, finance rate and gross development value. The two that are measured or
   prescribed carry units the engine has no slot for. Black's test-score coefficient is in log
   house price per test-score point. The pro forma's developer return is in percent of gross
-  development value. The engine's units are physical (m, s, m/s, veh, persons, …) and
-  dimensionless; it has no currency, price index or log price.
+  development value. The engine's units are physical (m, s, m/s, veh, persons, …), a few
+  environmental ones (dB, ug/m^3, g/(veh*km)), percent and dimensionless; at city-engine 097b804
+  it has no currency, price index or log price.
 
   The corpus states its directions of effect in prose, in findings and in pathway nodes, so
   effects are what it can give the engine.
@@ -50,9 +51,13 @@ decision: |
   - **Generated: models and parameter sets.** This half follows traffic-design's capability.
     A parameter node is exported when all of these hold:
     - its standing is verified or inference;
-    - its unit is one of the schema's (1, m, s, m/s, km/h, m/s^2, 1/m^2, 1/(m*s), 1/s, veh,
-      persons), or `dimensionless`, which is taken as 1. Nothing is converted. A parameter in
-      any other unit is omitted, with the unit as the reason;
+    - its unit is one of the schema's (city-engine 097b804: 1, m, s, m/s, km/h, m/s^2, 1/m^2,
+      1/(m*s), 1/s, veh, persons, %, ft, mi, d, yr, degC, ug/m^3, dB, dB/degC, g/(veh*km),
+      min/week), or a spelling city-engine names for one of them (`dimensionless` for 1,
+      `percent` for %, `years` for yr, `°C` for degC, and so on). Only the unit field changes.
+      Nothing is converted, and a unit that merely contains a listed word, such as "percent of
+      gross development value", does not map. A parameter in any other unit is omitted, with the
+      unit as the reason;
     - its distribution has what the schema needs. Point gives a value, normal a mean and sd, and
       uniform a min and max. Swept with a value gives that value. Anything else is omitted.
     Its source span is its own value lines, governed by the first line carrying its tag within
@@ -74,22 +79,26 @@ decision: |
     - new construction → new construction → residential rent, decrease, verified. Asquith, Mast
       and Reed 2023: about 6% lower nearby rents. Cause and mechanism are one node, because the
       corpus holds the building and the pathway together.
-    No magnitude is attached. Each size is a percent of a price; the schema's relative magnitude
-    is a proportion, and restating one as the other is a conversion.
-  - **No scenarios, no fixtures.** A fixture runs a model in the pack, and there is none.
+    A magnitude is attached only where the node states an observed size in a schema unit. The
+    schema's `%` carries a percent as stated, so Asquith, Mast and Reed's about 6% goes in as
+    −6 %, relative. Black's 2.1% is left out because which figure the published tables carry,
+    2.1% or 2.5%, is [open]. The 5.1% rent rise is a model result. The regulation effect states no
+    size. Each of these is listed with its reason.
+  - **No scenarios, no fixtures, no source terms.** The one exported model has no observed
+    target the engine's scenarios can express. The corpus holds no emission or forcing term.
   - **One rule for every source.** A span appears verbatim in its node. Text carrying the tier's
     tag lies within 600 bytes of it. No span carries [open]. A curated entry that fails stops
     the run, and a generated parameter that fails is omitted and listed. The models the pack
     names, and their sets, are checked to exist before it is written.
 
-  At the commit this was decided on, the run exports 0 models, 0 parameter sets, 0 parameters,
-  0 scenarios, 0 fixtures and 4 effects. It omits all 12 parameter nodes:
+  Against city-engine 097b804, the run exports 1 model (Ciccone and Hall's density production
+  function), 1 parameter set, 2 parameters, 0 scenarios, 0 fixtures, 0 source terms and 4
+  effects, 1 with a magnitude. It omits 12 of the 14 parameter nodes:
   - standing is open: 10;
   - unit 'log house price per point of 4th-grade MEAP reading-plus-mathematics score': 1;
   - unit 'percent of gross development value': 1.
-  It omits all 3 models (alonso-muth-mills-bid-rent, hedonic-price-function,
-  residual-land-value-pro-forma), each because no parameter of it is exported. The fixtures
-  written: none.
+  It omits 3 models (alonso-muth-mills-bid-rent, hedonic-price-function,
+  residual-land-value-pro-forma), each because no parameter of it is exported.
 rationale: |
   A pack the engine can check is worth more small than large. Each entry it carries is a
   sentence in the corpus at a named commit, so when the text moves, the run fails rather than
