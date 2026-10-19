@@ -1,0 +1,9 @@
+format_version: 1
+phase: ciccone-1996-density-read
+type: Investigation
+input:
+  commit: f9b638dd3a9119878767464b31ef8858d83cebe3
+  manifest_sha256: ac99ff71d3bdef268a2fd4cb47633afa91fd0e2e0d5ccf736f24d1511246e872
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
