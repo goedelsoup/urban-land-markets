@@ -32,6 +32,7 @@ Sorted by: type, then slug.
 | [doi-10-1086-522381.md](doi-10-1086-522381.md) | paper | Bayer, Ferreira and McMillan 2007, JPE — household preferences for schools and neighbourhoods, from a boundary discontinuity design inside a sorting model. | yes | 2 | 4 | 0 |
 | [doi-10-1162-003355399556070.md](doi-10-1162-003355399556070.md) | paper | Black 1999, QJE — school quality capitalized into house prices at attendance-zone boundaries. | yes | 4 | 2 | 0 |
 | [doi-10-1162-qjec-2010-125-3-1253.md](doi-10-1162-qjec-2010-125-3-1253.md) | paper | Saiz 2010, QJE — US metropolitan housing supply elasticities as functions of land lost to slopes and water and of the Wharton regulation index, held from the author's accepted manuscript. | yes | 2 | 4 | 0 |
+| [doi-10-1162-rest-a-00550.md](doi-10-1162-rest-a-00550.md) | paper | Albouy 2016, REStat — land rents, local productivity and the total value of amenities across US metropolitan areas, read through its March 2015 NBER revision. | yes | 3 | 3 | 0 |
 | [doi-10-1162-rest-a-01055.md](doi-10-1162-rest-a-01055.md) | paper | Asquith, Mast and Reed 2023, REStat — new market-rate buildings lower nearby rents. | yes | 2 | 1 | 0 |
 | [doi-10-1177-1078087404273341.md](doi-10-1177-1078087404273341.md) | paper | Freeman 2005, Urban Affairs Review — mobility and displacement in gentrifying vs similar non-gentrifying US neighbourhoods. | yes | 1 | 1 | 0 |
 | [doi-10-1257-aer-104-2-687.md](doi-10-1257-aer-104-2-687.md) | paper | Rosenthal 2014, AER — filtering rates from a repeat-income model of the AHS panel. | yes | 1 | 1 | 0 |
