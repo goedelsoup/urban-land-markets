@@ -45,7 +45,7 @@ Sorted by: kind, then alphabetically.
 | [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 5 | 1v / 3i / 2o | — | 45 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 4 | 1v / 3i / 1o | — | 25 |
-| [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 5 | 3v / 5i / 1o | 0v / 1i / 0o | 37 |
+| [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 6 | 3v / 5i / 1o | 0v / 1i / 0o | 39 |
 | [residential-location-choice.yml](location-choice/residential-location-choice.yml) | location-choice | Residential Location Choice | 3 | 0v / 2i / 1o | — | 25 |
 | [low-income-renter-households.yml](market-agent/low-income-renter-households.yml) | market-agent | Low-Income Renter Households | 2 | 0v / 3i / 0o | — | 19 |
 | [residential-developers.yml](market-agent/residential-developers.yml) | market-agent | Residential Developers | 2 | 0v / 2i / 1o | — | 18 |

@@ -17,7 +17,7 @@ Sorted by: type, then slug.
 | Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
 |---|---|---|---|---|---|---|
 | [bls-cpi-u-all-items.md](bls-cpi-u-all-items.md) | dataset | BLS Consumer Price Index, All Items flat file — CPI-U and related series, monthly and annual averages, 1913 on. | yes | 1 | 0 | 0 |
-| [doi-10-1016-j-jue-2007-02-003.md](doi-10-1016-j-jue-2007-02-003.md) | paper | Davis and Palumbo 2008, JUE — the price and share of residential land in 46 large US metropolitan areas. | yes | 2 | 1 | 0 |
+| [doi-10-1016-j-jue-2007-02-003.md](doi-10-1016-j-jue-2007-02-003.md) | paper | Davis and Palumbo 2008, JUE — the price and share of residential land in 46 large US metropolitan areas. | yes | 2 | 2 | 0 |
 | [doi-10-1016-j-jue-2007-04-004.md](doi-10-1016-j-jue-2007-04-004.md) | paper | Combes, Duranton and Gobillon 2008, JUE — spatial wage disparities and worker sorting. | yes | 4 | 1 | 0 |
 | [doi-10-1016-j-jue-2009-08-003.md](doi-10-1016-j-jue-2009-08-003.md) | paper | McKinnish, Walsh and White 2010, JUE — who gentrifies low-income neighbourhoods, from confidential 1990/2000 Census long-form data. | yes | 5 | 1 | 0 |
 | [doi-10-1016-j-jue-2014-03-004.md](doi-10-1016-j-jue-2014-03-004.md) | paper | Kok, Monkkonen and Quigley 2014, JUE — vacant-land sale prices across the nine-county San Francisco Bay Area, related to local land-use regulation, topography and job access. | yes | 2 | 5 | 0 |
