@@ -1,28 +1,35 @@
 class: finding
 label: McKinnish, Walsh and White 2010 — Who Gentrifies Low-Income Neighborhoods?
 description: |
-  McKinnish, Walsh and White (2010, Journal of Urban Economics; NBER w14036) used confidential
-  1990 and 2000 Census Long Form data on 15,040 tracts in 64 large metropolitan areas.
-  Gentrifying tracts are bottom-quintile tracts whose average family income rose by $10,000
-  or more over the decade. [verified] In synthetic cohorts by age, race and education, the
-  gentrification coefficients on cohort population change are "statistically insignificant,
-  very small in magnitude, and equally likely to be negative or positive". The one
-  significant coefficient shows retention of black high-school graduates aged 40–49 (0.056,
-  s.e. 0.029), and none is significantly negative. [verified] Descriptively, there is
-  "modestly higher exit of low-education households". [verified] Black high-school graduates
-  contribute 33% of the $16,901 income gain and white college graduates 20%.
-  [inference] Change comes through in-migration and incumbent gains rather than exit. The
+  McKinnish, Walsh and White (2010, Journal of Urban Economics; read through its PMC author
+  manuscript and its NBER working paper, w14036) used confidential 1990 and 2000 Census Long
+  Form data on 15,040 tracts in 64 large metropolitan areas. Gentrifying tracts are
+  bottom-quintile tracts whose average family income rose by $10,000 or more over the decade.
+  [verified] In synthetic cohorts by age, race and education, "most of the coefficients are
+  statistically insignificant, very small in magnitude, and equally likely to be negative or
+  positive". In the article the only significant one is negative, for college-educated
+  Hispanic householders aged 50–59 in 1990 (−0.141, s.e. 0.067). The working paper's one
+  significant coefficient, retention of black high-school graduates aged 40–49 (0.056, s.e.
+  0.029), is not significant in the article (s.e. 0.031). [verified] Stratified by the 1990
+  racial make-up of the tract, black high-school graduates exit gentrifying tracts that were
+  not predominantly black at a higher rate (−0.060, s.e. 0.027). In predominantly black tracts
+  every coefficient for black householders is positive and none is significant. [verified]
+  Descriptively, there is "modestly higher exit of low-education households". [verified]
+  Black high-school graduates contribute 33% of the $16,901 income gain and white college
+  graduates 20%. [inference] On the whole, change comes through in-migration and incumbent
+  gains rather than exit, with displacement confined to one group in one kind of tract. The
   authors cannot rule out that stayers' income gains reflect selective exit of lower earners
   within a cohort, and those who left are not observed.
 properties:
   identification: panel-descriptive
-  effect_unit: gentrification coefficient on synthetic-cohort percent population change, 1990–2000; no single headline estimate is reported (coefficients by cohort, insignificant and centred on zero)
+  effect_unit: gentrification coefficient on synthetic-cohort percent population change, 1990–2000; no single headline estimate is reported (coefficients by cohort, mostly insignificant and centred on zero)
   place: Low-income urban census tracts in 64 US CMSAs, 1990 to 2000
   conditions: |
     Decennial cross-sections, so exit is inferred from synthetic-cohort counts rather than
     observed per household. Measurement error may attenuate the estimates. About 40% of
-    tract cohorts are empty in 2000. The coefficients are the working paper's; the journal
-    version was not checked.
+    tract cohorts are empty in 2000. Standard errors are clustered by tract. The coefficients
+    are the article's, from its author manuscript; where the working paper differs, the
+    description says so.
   standing: inference
 links:
   - target: ../market-response/displacement.yml
