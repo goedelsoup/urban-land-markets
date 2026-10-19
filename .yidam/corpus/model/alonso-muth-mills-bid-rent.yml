@@ -7,6 +7,13 @@ description: |
   capitalization of access, and the basis of every bid-rent curve in the urban economics
   literature. [inference] Its single-centre assumption fails for most present-day metropolitan
   areas; how far its predictions survive that failure is [open].
+  Saiz (2010) gives it a supply side: if only a share of the land around the centre can be
+  built on, the city must spread farther to house the same population, so its average house
+  value rises faster with population where less land is available. [verified] That makes the
+  supply elasticity fall with the unavailable share and, in his estimates, with metropolitan
+  size. [verified] His long-run estimates across 269 US metropolitan areas are the empirical
+  counterpart; they test the variant's prediction about supply, not the bid-rent gradient
+  itself. [inference]
 properties:
   model_family: equilibrium-analytical
   formulation: |
@@ -18,10 +25,21 @@ properties:
     unit distance is held in two parts, t = t_m + t_v: t_m is the money cost of travel per unit
     distance, and t_v the time cost, the value of travel time times travel time per unit
     distance, each over a period's commuting trips.
+
+    Land-availability variant (Saiz 2010): a circular city of radius Φ where only a sector, a
+    share Λ of the circle, can be built on, with H households and household lot size fixed. The
+    average house value is P = CC + (t / 3i)·√(γH / (Λπ)), where CC is construction cost including
+    builder's profit, t the money cost of commuting per unit distance, i the discount rate that
+    turns rent into value, and γ the land each household uses. Average value rises with
+    population faster the smaller Λ is, so the inverse supply elasticity rises as Λ falls.
   standing: inference
 links:
   - target: ../market-response/capitalization.yml
     relationship: formalizes
+  - target: ../supply-response/new-construction.yml
+    relationship: formalizes
+  - target: ../../catalog/doi-10-1162-qjec-2010-125-3-1253.md
+    relationship: cites
   - target: ../location-choice/residential-location-choice.yml
     relationship: represents
   - target: ../model.ont.yml

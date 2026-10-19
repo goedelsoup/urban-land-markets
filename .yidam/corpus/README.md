@@ -43,7 +43,7 @@ Sorted by: kind, then alphabetically.
 | [pennington-2025-sf-construction-spillovers.yml](finding/pennington-2025-sf-construction-spillovers.yml) | finding | Pennington 2025 — Rents, Movers, and Stayers in San Francisco | 7 | 3v / 1i / 0o | — | 42 |
 | [qiang-timmins-wang-2021-la-environmental-gentrification.yml](finding/qiang-timmins-wang-2021-la-environmental-gentrification.yml) | finding | Qiang, Timmins and Wang 2021 — Displacement and the Consequences of Gentrification, Los Angeles | 4 | 3v / 1i / 0o | — | 38 |
 | [rosenthal-2014-repeat-income-filtering.yml](finding/rosenthal-2014-repeat-income-filtering.yml) | finding | Rosenthal 2014 — Filtering Measured by a Repeat-Income Model | 4 | 1v / 1i / 1o | — | 28 |
-| [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 5 | 1v / 3i / 2o | — | 45 |
+| [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 6 | 9v / 2i / 1o | — | 54 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 4 | 1v / 3i / 1o | — | 25 |
 | [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 6 | 3v / 5i / 1o | 0v / 1i / 0o | 39 |
@@ -61,7 +61,7 @@ Sorted by: kind, then alphabetically.
 | [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 4 | 0v / 4i / 1o | — | 38 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
-| [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 3 | 0v / 2i / 1o | — | 28 |
+| [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 5 | 2v / 3i / 1o | — | 46 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 4 | 1v / 3i / 1o | — | 35 |
 | [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 3 | 1v / 2i / 1o | — | 26 |
@@ -79,10 +79,10 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 25 |
 | [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
-| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 6 | 1v / 5i / 2o | — | 40 |
+| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 7 | 4v / 5i / 3o | — | 51 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 6 | 5v / 1i / 1o | 0v / 1i / 1o | 46 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
-| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 4 | 0v / 4i / 1o | 0v / 1i / 0o | 33 |
+| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 5 | 1v / 3i / 1o | 0v / 1i / 0o | 40 |
 | [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 5 | 1v / 3i / 1o | 0v / 1i / 1o | 35 |
 <!-- /REGEN -->
 

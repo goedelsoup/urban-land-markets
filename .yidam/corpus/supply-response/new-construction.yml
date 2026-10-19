@@ -3,11 +3,14 @@ label: New Construction
 description: |
   The pathway by which a rise in house prices above construction cost leads developers to build
   new housing. [inference] How strongly supply responds varies a great deal between US
-  metropolitan areas: it is weakest where steep terrain and water leave little developable land,
-  and where land-use regulation is restrictive. [inference] Where supply is inelastic, a demand
-  shock shows up mostly as higher prices; where it is elastic, mostly as more housing.
-  [inference] Its elasticity for any one metropolitan area is [open] in this corpus until
-  a finding for that area is catalogued.
+  metropolitan areas. Over 1970–2000 it is weakest where slopes over 15%, water and wetlands
+  take much of the land within 50 km of the centre, and where land-use regulation is
+  restrictive. The long-run elasticity averages 1.75 weighted by population, from 0.60 in Miami
+  to 5.45 in Wichita among metros over 500,000 (Saiz 2010). [verified] Where supply is
+  inelastic, a demand shock shows up mostly as higher prices; where it is elastic, mostly as
+  more housing. [inference] The corpus now holds a value for each of 269 US metropolitan areas.
+  Each value is fitted from that area's land share, regulation index and population, not
+  estimated for the area alone, so any one area's elasticity remains [open].
   It changes residential rent: added units absorb demand that would otherwise bid for
   existing homes, which is what Asquith, Mast and Reed (2023) report near new buildings.
   [inference]
@@ -19,7 +22,9 @@ properties:
     4. The new stock eases the price rise; where land or permission is short, it does not.
   time_horizon: long-run
   elasticity_sign: positive
-  elasticity_standing: inference
+  elasticity_value: 1.75
+  elasticity_unit: long-run elasticity of housing units with respect to median house value, population-weighted mean across 269 US metropolitan areas, 1970–2000 (Saiz 2010)
+  elasticity_standing: verified
   standing: inference
 links:
   - target: ../market-response/capitalization.yml
@@ -29,5 +34,7 @@ links:
   - target: ../market-measure/residential-rent.yml
     relationship: changes
     claim_tag: inference
+  - target: ../../catalog/doi-10-1162-qjec-2010-125-3-1253.md
+    relationship: cites
   - target: ../supply-response.ont.yml
     relationship: instance-of
