@@ -1,23 +1,37 @@
 class: finding
 label: Ciccone and Hall 1996 — Productivity and the Density of Economic Activity
 description: |
-  Ciccone and Hall (1996, American Economic Review; catalogued through its 1993 NBER working
-  paper, w4313) related labour productivity across US states to the density of employment in
-  their counties. [inference] Per the working-paper abstract, on US gross state output
-  agglomeration more than offsets congestion in denser areas; the elasticity of productivity
-  with respect to density is small, but explains more than 50% of observed state productivity
-  differences. [verified] The figure of about six percent per doubling of density is recalled
-  from the published version, which has not been read, and holds [inference]. The estimate does
-  not separate agglomeration from sorting of more productive workers into dense places; how much
-  is sorting is [open].
+  Ciccone and Hall (1996, American Economic Review; read through its April 1993 NBER working
+  paper, w4313) related output per worker in US states to the density of employment in their
+  counties. [verified] On private non-agricultural gross state product for 1988 and 1989, the
+  working paper puts the elasticity of productivity with respect to density at about 0.04. The
+  instrumental-variables estimate of the density-index elasticity is 1.052 (SE .010), which
+  corresponds to returns to density of 1.036. The least-squares estimate is 1.050 (SE .008).
+  Agglomeration therefore more than offsets congestion. [verified] Within-state density
+  matters: New York County is 18% more productive than New York State. The paper also estimates
+  that workers in the least dense counties produce less than half the output of a New York City
+  worker. [verified] The working paper does not separate agglomeration from sorting. Average
+  schooling is its only control for worker quality, and that coefficient is imprecise (.46,
+  SE .40). Its one instrument, whether a state has a deep-water port, is valid only if ports
+  matter today solely through the density they once drew, which is asserted, not tested.
+  [inference] How much is sorting is [open]. A figure of about six percent per doubling of
+  density, recalled from the published version, is not in the working paper. [verified]
+  Whether the AER version's estimates, data and instruments differ is [open].
 properties:
   identification: instrumental-variables
-  effect_value: 6
-  effect_unit: percent labour productivity per doubling of employment density
-  place: US states, with density measured at county level
+  effect_value: 0.04
+  effect_unit: elasticity of output per worker with respect to employment density ("about .04", working paper's concluding remarks)
+  place: |
+    44 US states and the District of Columbia, with density measured at county level. Alaska,
+    Louisiana, New Mexico, West Virginia and Wyoming are excluded for mining; Virginia is absent
+    from the tables without explanation.
   conditions: |
-    Cross-section of US states. The year of data and the historical instruments are recalled
-    from the published version, not read, and are [inference].
+    Pooled cross-section of 1988 and 1989. Output is private non-agricultural gross state
+    product less proprietors' income; employment is from County Business Patterns, adjusted by
+    BEA. Capital is handled by assuming a common rental price, so the estimated index elasticity
+    θ overstates the returns-to-scale parameter γ slightly. Errors are serially correlated
+    within a state, and the IV instrument is a deep-water-port indicator. Restricting the
+    education elasticity to 1 barely moves θ (1.047 by least squares, unchanged by IV).
   standing: inference
 links:
   - target: ../market-response/agglomeration.yml
