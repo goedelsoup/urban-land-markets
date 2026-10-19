@@ -9,8 +9,8 @@ description: |
   paper puts the elasticity of output per worker with respect to county employment density at
   about 0.04. Its only control for worker quality is average schooling. [verified] In France, controlling for worker fixed effects roughly
   halves the elasticity of wages to employment density, to 0.030, per Combes, Duranton and
-  Gobillon's 2006 draft. [verified] How much survives elsewhere, and in the published estimate,
-  is [open].
+  Gobillon's 2006 draft and their February 2007 manuscript, which agree. [verified] How much
+  survives elsewhere, and whether the typeset article prints the same estimate, is [open].
 properties:
   pathway: |
     1. Firms and workers locate near one another.
