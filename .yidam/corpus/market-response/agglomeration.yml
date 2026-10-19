@@ -5,8 +5,10 @@ description: |
   workers in it, and through wages raises the rent of land where activity concentrates.
   [inference] Its existence is not much disputed; its size is, because more productive workers
   also choose denser places, and part of the wage gap between dense and sparse places is sorting
-  rather than agglomeration. [inference] How much of the urban wage premium survives once
-  sorting is controlled for is [open].
+  rather than agglomeration. [inference] In France, controlling for worker fixed effects roughly
+  halves the elasticity of wages to employment density, to 0.030, per Combes, Duranton and
+  Gobillon's 2006 draft. [verified] How much survives elsewhere, and in the published estimate,
+  is [open].
 properties:
   pathway: |
     1. Firms and workers locate near one another.
