@@ -1,0 +1,19 @@
+class: parameter
+label: Bid-Rent Model — Time Cost of Commuting per Unit Distance (t_v)
+description: |
+  t_v is the time part of t: the value of travel time multiplied by the travel time per unit of
+  distance commuted. No source held gives its value; it has not been calibrated for any place,
+  and its value is [open]. Value of travel time is owned by travel-demand, which is not a
+  declared dependency of this corpus, so nothing from it can be read here. [inference] Neither
+  the value of time nor commuting speed is held. No catalog entry is cited; none is held.
+properties:
+  symbol: t_v
+  unit: unstated
+  distribution: unset
+  basis: unset
+  standing: open
+links:
+  - target: ../model/alonso-muth-mills-bid-rent.yml
+    relationship: parameter-of
+  - target: ../parameter.ont.yml
+    relationship: instance-of

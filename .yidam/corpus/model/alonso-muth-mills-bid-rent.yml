@@ -14,7 +14,10 @@ properties:
     per unit of land, and chooses land q and other goods to maximise utility. Spatial equilibrium
     requires equal utility at every occupied x, which gives the bid-rent gradient
     r'(x) = −t / q(x): rent falls with distance at a rate equal to marginal commuting cost per
-    unit of land. The city edge is where r(x) falls to the agricultural rent.
+    unit of land. The city edge is where r(x) falls to the agricultural rent. Commuting cost per
+    unit distance is held in two parts, t = t_m + t_v: t_m is the money cost of travel per unit
+    distance, and t_v the time cost, the value of travel time times travel time per unit
+    distance, each over a period's commuting trips.
   standing: inference
 links:
   - target: ../market-response/capitalization.yml
