@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://www.newyorkfed.org/medialibrary/media/research/epr/98v04n1/9803blac.pdf
     description: full text as published by the Federal Reserve Bank of New York, 8 pages
+artifacts:
+  - sha256: 3f0658f836112e4c3a2edc649de6d1b8489a913e44a1eac44fbd61f573e47c31
+    bytes: 60258
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # Black, FRBNY Economic Policy Review (March 1998)
