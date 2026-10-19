@@ -1,0 +1,43 @@
+# What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
+# .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
+input_commit: a682c80a4817b4ce064fe1bdb9c7188dd183a635
+exported:
+  models: 0
+  parameter_sets: 0
+  parameters: 0
+  scenarios: 0
+  fixtures: 0
+  effects: 4
+models: []
+omitted_models:
+  - node: model/alonso-muth-mills-bid-rent.yml
+    reason: "no parameter of it is exported"
+  - node: model/hedonic-price-function.yml
+    reason: "no parameter of it is exported"
+  - node: model/residual-land-value-pro-forma.yml
+    reason: "no parameter of it is exported"
+omitted_parameters:
+  - node: parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml
+    reason: "standing is open"
+  - node: parameter/alonso-muth-mills-bid-rent-t-money.yml
+    reason: "standing is open"
+  - node: parameter/alonso-muth-mills-bid-rent-t-time.yml
+    reason: "standing is open"
+  - node: parameter/alonso-muth-mills-bid-rent-t.yml
+    reason: "standing is open"
+  - node: parameter/alonso-muth-mills-bid-rent-y.yml
+    reason: "standing is open"
+  - node: parameter/hedonic-price-function-beta-k.yml
+    reason: "standing is open"
+  - node: parameter/hedonic-price-function-beta-test-score.yml
+    reason: "unit 'log house price per point of 4th-grade MEAP reading-plus-mathematics score' has no engine unit"
+  - node: parameter/residual-land-value-pro-forma-build-period.yml
+    reason: "standing is open"
+  - node: parameter/residual-land-value-pro-forma-construction-cost.yml
+    reason: "standing is open"
+  - node: parameter/residual-land-value-pro-forma-developer-profit.yml
+    reason: "unit 'percent of gross development value' has no engine unit"
+  - node: parameter/residual-land-value-pro-forma-finance-rate.yml
+    reason: "standing is open"
+  - node: parameter/residual-land-value-pro-forma-gdv.yml
+    reason: "standing is open"

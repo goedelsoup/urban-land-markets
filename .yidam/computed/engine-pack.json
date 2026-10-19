@@ -1,0 +1,71 @@
+{
+  "pack_format": 1,
+  "corpus": "urban-land-markets",
+  "corpus_commit": "a682c80a4817b4ce064fe1bdb9c7188dd183a635",
+  "produced_by": {
+    "kind": "capability",
+    "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
+    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because no model has an exported parameter set. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+  },
+  "models": [],
+  "effects": [
+    {
+      "id": "school-quality-raises-sale-price",
+      "cause": "market-driver/school-quality.yml",
+      "mechanism": "market-response/capitalization.yml",
+      "measure": "market-measure/house-sale-price.yml",
+      "sign": "increase",
+      "tier": "verified",
+      "source": {
+        "node": "finding/black-1999-school-boundary-premium.yml",
+        "span": "deviation) higher school test score raises house prices by 2.1%, against 4.5% from a",
+        "tier_span": "cross-district hedonic regression on the same sales. [verified]",
+        "note": "Suburban Boston, single-family sales 1993–1995 within .15 mile of attendance-zone boundaries; the working-paper figure."
+      }
+    },
+    {
+      "id": "rent-control-withdrawal-raises-rent",
+      "cause": "policy-instrument/san-francisco-rent-control.yml",
+      "mechanism": "supply-response/rental-withdrawal.yml",
+      "measure": "market-measure/residential-rent.yml",
+      "sign": "increase",
+      "tier": "inference",
+      "source": {
+        "node": "supply-response/rental-withdrawal.yml",
+        "span": "The lost rental supply is claimed to raise market",
+        "tier_span": "rents for tenants who are not covered. [inference]",
+        "note": "Market rents for tenants rent control does not cover. The size the node gives, 5.1% city-wide for San Francisco, is a model result, not an observed one."
+      }
+    },
+    {
+      "id": "regulation-raises-sale-price",
+      "cause": "policy-instrument/land-use-regulation.yml",
+      "mechanism": "supply-response/new-construction.yml",
+      "measure": "market-measure/house-sale-price.yml",
+      "sign": "increase",
+      "tier": "inference",
+      "source": {
+        "node": "policy-instrument/land-use-regulation.yml",
+        "span": "On the market side, such rules restrict how much supply responds to a price rise, so more of a",
+        "tier_span": "rise in demand shows up as price and less as new housing. [inference]",
+        "note": "Under a rise in demand: the rules damp the supply response, so more of the rise is price."
+      }
+    },
+    {
+      "id": "new-building-lowers-nearby-rent",
+      "cause": "supply-response/new-construction.yml",
+      "mechanism": "supply-response/new-construction.yml",
+      "measure": "market-measure/residential-rent.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml",
+        "span": "published abstract puts the fall in nearby rents at about 6%. The working-paper version",
+        "tier_span": "by 3.4 points, about 15%. [verified]",
+        "note": "Within 250 m of large market-rate buildings in low-income tracts of 11 US central cities, against listings 250–600 m away or near buildings completed later. Cause and mechanism are the same node because the corpus holds the building and the pathway together."
+      }
+    }
+  ],
+  "scenarios": [],
+  "fixtures": []
+}

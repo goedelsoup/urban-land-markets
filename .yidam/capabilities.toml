@@ -1,6 +1,6 @@
-# What may run in this repository. No entry has a `run` yet,
-# so `yidam run` refuses each by name until one is written. Approved at bootstrap in
-# .yidam/decisions/proposals.yml.
+# What may run in this repository. Only engine-pack has a `run`; `yidam run` refuses the
+# others by name until one is written. Approved at bootstrap in
+# .yidam/decisions/proposals.yml, engine-pack in .yidam/decisions/engine-pack.yml.
 
 # ── connectors (crates/) ─────────────────────────────────────────────────────
 
@@ -46,4 +46,28 @@ verb   = "compute"
 kind   = "calculator"
 reads  = [".yidam/corpus/model/residual-land-value-pro-forma.yml"]
 writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# The corpus's models, parameter sets and effects as city-engine's pack format (pack_format 1),
+# every quoted span checked against the corpus before it is written → engine-pack.json, and the
+# parameters and models left out, with reasons. Method in .yidam/decisions/engine-pack.yml.
+[capability.engine-pack]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/engine-pack.py"]
+reads  = [
+  ".yidam/capabilities/engine-pack.py",
+  ".yidam/corpus/parameter/**",
+  ".yidam/corpus/model/**",
+  ".yidam/corpus/market-driver/school-quality.yml",
+  ".yidam/corpus/market-response/capitalization.yml",
+  ".yidam/corpus/market-measure/house-sale-price.yml",
+  ".yidam/corpus/market-measure/residential-rent.yml",
+  ".yidam/corpus/policy-instrument/san-francisco-rent-control.yml",
+  ".yidam/corpus/policy-instrument/land-use-regulation.yml",
+  ".yidam/corpus/supply-response/rental-withdrawal.yml",
+  ".yidam/corpus/supply-response/new-construction.yml",
+  ".yidam/corpus/finding/black-1999-school-boundary-premium.yml",
+  ".yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml",
+]
+writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"
