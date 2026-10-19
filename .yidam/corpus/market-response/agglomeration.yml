@@ -44,5 +44,13 @@ properties:
 links:
   - target: ../land-value/us-metropolitan-residential-land-value.yml
     relationship: changes
+  - target: ../../catalog/doi-10-3386-w4313.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2007-04-004.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2008-12-002.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00550.md
+    relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

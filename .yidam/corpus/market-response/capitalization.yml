@@ -40,5 +40,7 @@ links:
     relationship: changes
   - target: ../supply-response/new-construction.yml
     relationship: triggers
+  - target: ../../catalog/doi-10-1162-rest-a-00550.md
+    relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
