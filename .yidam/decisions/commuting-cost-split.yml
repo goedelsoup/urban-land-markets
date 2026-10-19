@@ -1,0 +1,28 @@
+id: commuting-cost-split
+summary: the bid-rent commuting cost t is held as the sum of a money part t_m and a time part t_v, each its own parameter node
+decision: |
+  The bid-rent model's formulation states t = t_m + t_v. t_m is the out-of-pocket money cost of
+  commuting per unit distance. t_v is its time cost: the value of travel time times travel time
+  per unit distance. Each is a parameter node, alonso-muth-mills-bid-rent-t-money and
+  alonso-muth-mills-bid-rent-t-time, linked to the model by `parameter-of`. t keeps its node as
+  the composite. It is given a value only when both parts have one, and then with
+  `basis: derived`.
+
+  Evidence about money cost moves from t to t_m: the IRS 2026 mileage rates, and the 2024 fuel
+  cost per light-duty vehicle-mile from FHWA and EIA. t_m stays `unset`, since nothing held
+  states its value; the fuel figure is a floor on it and is kept in prose as before. t_v is
+  `unset` and names travel-demand as the corpus that owns value of time. No edge joins t to its
+  parts, because the parameter class declares none. The split is stated in the model's
+  formulation and in each node's prose.
+context: |
+  Two phases looked for a value of t. commuting-cost found the IRS rates are full-cost tax rates.
+  fuel-cost-per-mile found fuel is about 14.1 cents per US light-duty vehicle-mile in 2024. Both
+  bear on the money part only, and with t whole, neither could be set on any property without
+  claiming it was t. The time part is the larger in standard calibrations, though that is recalled
+  rather than read here. It is owned by travel-demand, which is not a declared dependency.
+rationale: |
+  A node per part puts a money-cost value where it can be set once a source states one, and
+  leaves the time part as a gap that is queryable as unset, rather than one hidden inside t's
+  prose. The split is the usual decomposition of commuting cost in urban economics, so it adds
+  no assumption the model did not already make. Its cost is two more nodes and a formulation
+  that names three symbols for what it once called one.
