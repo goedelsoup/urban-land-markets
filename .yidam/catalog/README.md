@@ -27,7 +27,7 @@ Sorted by: type, then slug.
 | [doi-10-1080-01944360408976337.md](doi-10-1080-01944360408976337.md) | paper | Freeman and Braconi 2004, JAPA — gentrification and displacement in 1990s New York City. | yes | 1 | 1 | 0 |
 | [doi-10-1162-003355399556070.md](doi-10-1162-003355399556070.md) | paper | Black 1999, QJE — school quality capitalized into house prices at attendance-zone boundaries. | yes | 2 | 2 | 0 |
 | [doi-10-1162-qjec-2010-125-3-1253.md](doi-10-1162-qjec-2010-125-3-1253.md) | paper | Saiz 2010, QJE — geographic determinants of housing supply elasticity in US metros. | yes | 1 | 1 | 0 |
-| [doi-10-1162-rest-a-01055.md](doi-10-1162-rest-a-01055.md) | paper | Asquith, Mast and Reed 2023, REStat — new market-rate buildings lower nearby rents. | yes | 1 | 1 | 0 |
+| [doi-10-1162-rest-a-01055.md](doi-10-1162-rest-a-01055.md) | paper | Asquith, Mast and Reed 2023, REStat — new market-rate buildings lower nearby rents. | yes | 2 | 1 | 0 |
 | [doi-10-1177-1078087404273341.md](doi-10-1177-1078087404273341.md) | paper | Freeman 2005, Urban Affairs Review — mobility and displacement in gentrifying vs similar non-gentrifying US neighbourhoods. | yes | 1 | 1 | 0 |
 | [doi-10-1257-aer-104-2-687.md](doi-10-1257-aer-104-2-687.md) | paper | Rosenthal 2014, AER — filtering rates from a repeat-income model of the AHS panel. | yes | 1 | 1 | 0 |
 | [doi-10-1257-aer-20181289.md](doi-10-1257-aer-20181289.md) | paper | Diamond, McQuade and Qian 2019, AER — effects of San Francisco's 1994 rent control expansion on tenants and landlords. | yes | 2 | 4 | 0 |
