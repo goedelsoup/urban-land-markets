@@ -2,10 +2,15 @@ class: market-agent
 label: Young College-Educated Households
 description: |
   Households headed by adults under about 35 with a four-year degree — the in-movers in most
-  accounts of central-city gentrification in the United States since 1980. [inference] They are
-  treated as a segment because they are observed to value proximity to restaurants, bars and
-  other non-tradable services more than older or less-educated households do. [inference] Whether
-  that preference is stable or a cohort effect is [open].
+  accounts of central-city gentrification in the United States. [inference] Their movement
+  toward city centres became widespread in large US metropolitan areas only after 2000; in the
+  1980s and 1990s it was confined to a few gateway cities. [verified] They are treated as a
+  segment because they spend more on, and travel more to, restaurants and nightlife than older or
+  less-educated households, and increased those shares most since about 2000. [verified] Part of
+  that rise is a change in who they are rather than in what any one household prefers: from 1990
+  to 2014 more of them were unmarried and childless, and more earned top incomes, and these shifts
+  mechanically predict about 30% of their urban–suburban growth gap. [verified] How much of the
+  rest is a change in preference is [open].
 properties:
   bearer_kind: household
   decision_kind: location
