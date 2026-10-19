@@ -2,21 +2,32 @@ class: finding
 label: Couture and Handbury 2020 — Urban Revival in America
 description: |
   Couture and Handbury (2020, Journal of Urban Economics) documented the movement of college
-  graduates toward US city centres since 2000. [inference] Per the abstract of the earlier NBER
-  version (w24084, 2017), the movement is driven almost entirely by younger graduates in larger
-  cities, and in a residential choice model their rising taste for non-tradable service
-  amenities such as restaurants and nightlife accounts for more than 40 percent of it.
-  [verified] That the published version reports the same share is [inference]. The abstract
-  quantifies jobs and house prices as well but gives no share for them, so the claim that jobs
-  matter less is [inference]. How much of the rise in demand for those services is itself caused
-  by the in-movers is [open].
+  graduates toward US city centres since 2000. [verified] Per the working-paper version (NBER
+  w24084, revised 2019), the movement in 2000–2010 came from graduates aged 25–44 in the 50
+  largest CBSAs. Graduates aged 45 and over kept suburbanising, and smaller CBSAs show no
+  revival. [verified] In a nested-logit residential choice model over 355 CBSAs, the 2000
+  density of restaurants accounts for 45% of the positive contributions to young graduates'
+  urbanisation in the base IV specification. High-wage job growth, falling crime and schools
+  contribute little. [verified] The share is not robust in size: across the paper's seventeen
+  specifications it runs from 17% to 51%, and eight are below 40%. Restaurant density ranks
+  first in every IV specification except one with CBSA fixed effects. [inference] Reading the
+  coefficient as a rising taste for non-tradable services rests on the model's structure. The
+  authors trace the change to delayed family formation and top income growth, which
+  mechanically predict about 30% of the urban–suburban gap over 1990–2014. [inference] The
+  restaurant-density gradient has been stable since 1992, so the in-movers did not create the
+  density they were drawn to. Whether they raised its quality and diversity, which rose faster
+  downtown, is [open]. The published version's figures are [open].
 properties:
   identification: structural
-  effect_unit: share of the rise in downtown population of young graduates attributed to amenity preference
-  place: Central areas of large US cities, 2000–2010 (per the working paper's title and abstract)
+  effect_value: 45
+  effect_unit: percent of the positive contributions to young college graduates' downtown growth attributed to the 2000 level of restaurant density (base IV specification)
+  place: Census tracts in 355 US CBSAs, 2000–2010; the urbanisation is concentrated in the 50 largest
   conditions: |
-    Combines Census data with establishment counts; amenity preferences are estimated from a
-    location choice model, so the attribution rests on that model's specification.
+    Nested-logit choice model, first-differenced over 2000–2010. Instruments: predicted
+    establishment entry for amenity density, natural features of tracts one to three miles away
+    for house prices, and Bartik predictions for job density. Housing cost is a Zillow
+    two-bedroom house value index, not rent. The model predicts about one third of the observed
+    relative central growth. The 45% share ranges from 17% to 51% across specifications.
   standing: inference
 links:
   - target: ../market-response/gentrification.yml
