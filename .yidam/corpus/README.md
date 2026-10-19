@@ -57,6 +57,7 @@ Sorted by: kind, then alphabetically.
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 61 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 3 | 0v / 2i / 1o | — | 28 |
+| [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 3 | 0v / 2i / 1o | — | 25 |
 | [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 3 | 1v / 2i / 1o | — | 26 |
 | [alonso-muth-mills-bid-rent-agricultural-rent.yml](parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml) | parameter | Bid-Rent Model — Agricultural Rent | 2 | 0v / 0i / 1o | — | 17 |
@@ -64,6 +65,8 @@ Sorted by: kind, then alphabetically.
 | [alonso-muth-mills-bid-rent-t-time.yml](parameter/alonso-muth-mills-bid-rent-t-time.yml) | parameter | Bid-Rent Model — Time Cost of Commuting per Unit Distance (t_v) | 2 | 0v / 1i / 1o | — | 19 |
 | [alonso-muth-mills-bid-rent-t.yml](parameter/alonso-muth-mills-bid-rent-t.yml) | parameter | Bid-Rent Model — Commuting Cost per Unit Distance (t) | 2 | 0v / 1i / 1o | — | 20 |
 | [alonso-muth-mills-bid-rent-y.yml](parameter/alonso-muth-mills-bid-rent-y.yml) | parameter | Bid-Rent Model — Household Income (y) | 2 | 0v / 1i / 1o | — | 17 |
+| [ciccone-hall-density-production-gamma.yml](parameter/ciccone-hall-density-production-gamma.yml) | parameter | Ciccone–Hall Density Production — Returns to Density (γ) | 4 | 2v / 0i / 1o | — | 23 |
+| [ciccone-hall-density-production-theta.yml](parameter/ciccone-hall-density-production-theta.yml) | parameter | Ciccone–Hall Density Production — Density-Index Elasticity (θ) | 4 | 2v / 1i / 0o | — | 25 |
 | [hedonic-price-function-beta-k.yml](parameter/hedonic-price-function-beta-k.yml) | parameter | Hedonic Price Function — Implicit Price Coefficient (β_k) | 2 | 0v / 1i / 1o | — | 20 |
 | [hedonic-price-function-beta-test-score.yml](parameter/hedonic-price-function-beta-test-score.yml) | parameter | Hedonic Price Function — Coefficient on Elementary Test Score (β_test) | 4 | 2v / 2i / 1o | — | 29 |
 | [residual-land-value-pro-forma-build-period.yml](parameter/residual-land-value-pro-forma-build-period.yml) | parameter | Pro Forma — Build Period | 2 | 0v / 1i / 1o | — | 17 |
