@@ -7,12 +7,19 @@ description: |
   enabling law, so "enacted in the United States" records the country in which a family of
   local rules is in force, not a national rule. [inference] Prices observed here are stated in
   US dollars; each finding carries its own price-year. Whether metropolitan areas should be
-  promoted to jurisdictions of their own is [open] until several findings share one.
+  promoted to jurisdictions of their own is [open] until several findings share one. Two now
+  share the San Francisco Bay Area, but they draw it differently, as six counties and as nine.
+  The nine span five MSAs and 110 jurisdictions with no common government. [verified] So the Bay
+  Area is still held in prose. [inference]
 properties:
   level: national
   currency: USD
 links:
   - target: ../policy-instrument/land-use-regulation.yml
     relationship: enacts
+  - target: ../../catalog/doi-10-1086-522381.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2014-03-004.md
+    relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
