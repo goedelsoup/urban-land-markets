@@ -36,6 +36,7 @@ Sorted by: kind, then alphabetically.
 | [ellen-oregan-2011-entry-exit-enhancement.yml](finding/ellen-oregan-2011-entry-exit-enhancement.yml) | finding | Ellen and O'Regan 2011 — How Low Income Neighborhoods Change: Entry, Exit, and Enhancement | 4 | 3v / 1i / 0o | — | 35 |
 | [freeman-2005-displacement-or-succession.yml](finding/freeman-2005-displacement-or-succession.yml) | finding | Freeman 2005 — Displacement or Succession? Residential Mobility in Gentrifying Neighborhoods | 4 | 1v / 1i / 0o | — | 28 |
 | [freeman-braconi-2004-nyc-displacement.yml](finding/freeman-braconi-2004-nyc-displacement.yml) | finding | Freeman and Braconi 2004 — Gentrification and Displacement in New York City | 4 | 0v / 2i / 2o | — | 26 |
+| [kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml](finding/kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml) | finding | Kok, Monkkonen and Quigley 2014 — Land-Use Regulation and Land Prices in the Bay Area | 6 | 7v / 2i / 1o | — | 48 |
 | [liu-mcmanus-yannopoulos-2022-filtering-variation.yml](finding/liu-mcmanus-yannopoulos-2022-filtering-variation.yml) | finding | Liu, McManus and Yannopoulos 2022 — Variation in Filtering Rates | 4 | 3v / 1i / 2o | — | 40 |
 | [mckinnish-walsh-white-2010-who-gentrifies.yml](finding/mckinnish-walsh-white-2010-who-gentrifies.yml) | finding | McKinnish, Walsh and White 2010 — Who Gentrifies Low-Income Neighborhoods? | 4 | 4v / 1i / 0o | — | 42 |
 | [pennington-2025-sf-construction-spillovers.yml](finding/pennington-2025-sf-construction-spillovers.yml) | finding | Pennington 2025 — Rents, Movers, and Stayers in San Francisco | 7 | 3v / 1i / 0o | — | 42 |
@@ -43,8 +44,8 @@ Sorted by: kind, then alphabetically.
 | [rosenthal-2014-repeat-income-filtering.yml](finding/rosenthal-2014-repeat-income-filtering.yml) | finding | Rosenthal 2014 — Filtering Measured by a Repeat-Income Model | 4 | 1v / 1i / 1o | — | 28 |
 | [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 5 | 1v / 3i / 2o | — | 45 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
-| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 2 | 0v / 2i / 1o | — | 18 |
-| [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 3 | 2v / 4i / 0o | 0v / 1i / 0o | 26 |
+| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 4 | 1v / 3i / 1o | — | 25 |
+| [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 5 | 3v / 5i / 1o | 0v / 1i / 0o | 37 |
 | [residential-location-choice.yml](location-choice/residential-location-choice.yml) | location-choice | Residential Location Choice | 3 | 0v / 2i / 1o | — | 25 |
 | [low-income-renter-households.yml](market-agent/low-income-renter-households.yml) | market-agent | Low-Income Renter Households | 2 | 0v / 3i / 0o | — | 19 |
 | [residential-developers.yml](market-agent/residential-developers.yml) | market-agent | Residential Developers | 2 | 0v / 2i / 1o | — | 18 |
@@ -53,6 +54,7 @@ Sorted by: kind, then alphabetically.
 | [central-consumption-amenities.yml](market-driver/central-consumption-amenities.yml) | market-driver | Central Consumption Amenities | 2 | 0v / 2i / 1o | — | 17 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
+| [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 3 | 1v / 3i / 0o | — | 22 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 2 | 2v / 2i / 1o | — | 34 |
 | [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 4 | 0v / 4i / 1o | — | 38 |
@@ -76,7 +78,7 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 25 |
 | [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
-| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 4 | 0v / 3i / 1o | — | 27 |
+| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 5 | 1v / 4i / 2o | — | 35 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 6 | 5v / 1i / 1o | 0v / 1i / 1o | 46 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
 | [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 4 | 0v / 4i / 1o | 0v / 1i / 0o | 33 |
