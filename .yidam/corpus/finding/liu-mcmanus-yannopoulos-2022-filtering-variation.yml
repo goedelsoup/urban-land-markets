@@ -1,25 +1,37 @@
 class: finding
 label: Liu, McManus and Yannopoulos 2022 — Variation in Filtering Rates
 description: |
-  Liu, McManus and Yannopoulos (2022, Regional Science and Urban Economics) estimated filtering
-  rates across US metropolitan areas and over time. [open] They are reported to find that
-  filtering rates vary widely, and that in supply-constrained, high-price markets homes can
-  filter up rather than down. [open] If that holds, filtering is not a general source of
-  low-income housing in exactly the markets where it is most needed. [inference] The finding is
-  held [open] because the paper has not been read for this corpus — it is catalogued from its
-  Crossref record only; it is seeded because the
-  filtering pathway needs a contrary finding on record, and this is the nearest one known.
+  In owner-occupied homes with Freddie Mac mortgages, occupant real income falls about 0.42% a
+  year of house age nationally, but the rate varies widely across 180 metropolitan areas. It
+  ranges from −1.61% a year in Topeka to +0.71% in San Francisco and San Jose, where homes filter
+  up. [verified] Rates rise with house price appreciation; supply elasticity matters mostly
+  through prices, with downward filtering about 20% faster in elastic markets than in inelastic
+  ones. [verified] Variation within metropolitan areas is larger than variation across them, and
+  upward filtering sits nearest the city centre. [verified] These figures are from the March 2020
+  working paper; the published article is unread and may differ. [open]
+  The result is held as support for the filtering pathway rather than against it. The pathway
+  already includes filtering up where demand for older homes is strong (its step 4), and the
+  paper finds downward filtering on average with reversals in high-appreciation markets.
+  [inference] Against the claim that new building at the top supplies low-income housing in the
+  markets that need it most, the paper is contrary evidence. That claim is held [open] on the
+  pathway, not as a separate node.
 properties:
   identification: panel-descriptive
-  effect_unit: filtering rate by metropolitan area and period
-  place: US metropolitan areas sampled in the American Housing Survey
+  effect_value: -0.42
+  effect_unit: percent change in occupant real income per year of house age, national (repeat-income index over 40 years)
+  place: 180 US metropolitan areas (HUD 2013 ZIP-based definitions), owner-occupied 1-unit single-family homes, condos and townhouses with Freddie Mac-funded mortgages
   conditions: |
-    Extends the repeat-income approach of Rosenthal (2014) to estimate rates separately by
-    market and period. Details of sample and specification [open] until catalogued.
-  standing: open
+    Repeat purchases with loans originated 1993–2018; 1,233,888 repeat observations on 1,126,328
+    homes built after 1900, mean 8.26 years between sales. Income is the borrower's qualifying
+    income, CPI-deflated to 2018 dollars. Methods: Rosenthal's (2014) repeat-income index, a
+    linear model by MSA, ZIP Code–level local polynomials, and 2SLS with the MSA price index as
+    instrument (age −1.28% a year, price elasticity 0.356). Excludes rentals and under-represents
+    homes below and above the conforming loan range; a Heckman correction changes little. The
+    age effect is not significant when both sales fall in 2012–2018.
+  standing: inference
 links:
   - target: ../supply-response/filtering.yml
-    relationship: contradicts
+    relationship: supports
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../../catalog/doi-10-1016-j-regsciurbeco-2021-103758.md
