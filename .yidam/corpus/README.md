@@ -24,7 +24,7 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 6 | 2v / 2i / 0o | — | 46 |
 | [bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml](finding/bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml) | finding | Bayer, Ferreira and McMillan 2007 — School Quality Premium at Bay Area Attendance-Zone Boundaries | 7 | 3v / 3i / 1o | — | 51 |
-| [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 7 | 4v / 2i / 1o | — | 45 |
+| [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 8 | 5v / 2i / 1o | — | 50 |
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 5 | 5v / 2i / 2o | — | 55 |
 | [combes-duranton-gobillon-2008-sorting.yml](finding/combes-duranton-gobillon-2008-sorting.yml) | finding | Combes, Duranton and Gobillon 2008 — Spatial Wage Disparities and Sorting | 3 | 5v / 1i / 1o | — | 41 |
@@ -73,7 +73,7 @@ Sorted by: kind, then alphabetically.
 | [ciccone-hall-density-production-gamma.yml](parameter/ciccone-hall-density-production-gamma.yml) | parameter | Ciccone–Hall Density Production — Returns to Density (γ) | 4 | 2v / 0i / 1o | — | 23 |
 | [ciccone-hall-density-production-theta.yml](parameter/ciccone-hall-density-production-theta.yml) | parameter | Ciccone–Hall Density Production — Density-Index Elasticity (θ) | 4 | 2v / 1i / 0o | — | 25 |
 | [hedonic-price-function-beta-k.yml](parameter/hedonic-price-function-beta-k.yml) | parameter | Hedonic Price Function — Implicit Price Coefficient (β_k) | 2 | 0v / 1i / 1o | — | 20 |
-| [hedonic-price-function-beta-test-score.yml](parameter/hedonic-price-function-beta-test-score.yml) | parameter | Hedonic Price Function — Coefficient on Elementary Test Score (β_test) | 4 | 2v / 3i / 1o | — | 31 |
+| [hedonic-price-function-beta-test-score.yml](parameter/hedonic-price-function-beta-test-score.yml) | parameter | Hedonic Price Function — Coefficient on Elementary Test Score (β_test) | 5 | 3v / 3i / 1o | — | 34 |
 | [residual-land-value-pro-forma-build-period.yml](parameter/residual-land-value-pro-forma-build-period.yml) | parameter | Pro Forma — Build Period | 2 | 0v / 1i / 1o | — | 17 |
 | [residual-land-value-pro-forma-construction-cost.yml](parameter/residual-land-value-pro-forma-construction-cost.yml) | parameter | Pro Forma — Construction Cost | 3 | 1v / 1i / 1o | — | 23 |
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 25 |
