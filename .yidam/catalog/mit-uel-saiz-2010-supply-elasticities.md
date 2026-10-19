@@ -17,6 +17,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-10-19
     from: 0
+  - sha256: 8699efc85e76322494b804d9695727c0f6bd916a6a80ef2341e537c9a8520807
+    bytes: 32800
+    media_type: application/octet-stream
+    retrieved: 2026-10-19
+    from: 1
 ---
 
 # MIT Urban Economics Lab — Saiz (2010) Housing Supply Elasticities
