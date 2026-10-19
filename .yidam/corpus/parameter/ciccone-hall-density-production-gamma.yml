@@ -1,10 +1,9 @@
 class: parameter
 label: Ciccone–Hall Density Production — Returns to Density (γ)
 description: |
-  The working paper puts γ at 1.036, the value that corresponds to its IV estimate
-  θ = 1.052. [verified] It is derived from θ under the paper's capital assumption rather than
-  estimated directly. [verified] Whether the port instrument is valid, and how much of γ is
-  sorting, are [open].
+  The working paper puts γ at 1.036, corresponding to its IV estimate θ = 1.052. [verified]
+  It is derived from θ under the paper's capital assumption rather than estimated directly.
+  [verified] Whether the port instrument is valid, and how much of γ is sorting, are [open].
 properties:
   symbol: gamma
   parameter_set: nonlinear IV, 1988–1989
