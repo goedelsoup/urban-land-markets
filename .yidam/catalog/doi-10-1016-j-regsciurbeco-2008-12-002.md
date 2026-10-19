@@ -1,12 +1,16 @@
 ---
 name: doi-10-1016-j-regsciurbeco-2008-12-002
+description: Melo, Graham and Noland 2009, RSUE — a meta-analysis of 729 estimates of urban agglomeration elasticities from 34 studies, held from the authors' accepted manuscript.
 type: paper
-obtained: false
+obtained: true
 ttl_days: 365
 location:
   - kind: identifier
     value: doi:10.1016/j.regsciurbeco.2008.12.002
     description: the identifier this entry was added by
+  - kind: url
+    value: https://spiral.imperial.ac.uk/bitstreams/2373717d-3585-4207-92dc-748edb3b05b9/download
+    description: the authors' accepted manuscript in Imperial College London's Spiral repository (record 10044/1/14133), with Elsevier's author-version notice
 ---
 
 # doi:10.1016/j.regsciurbeco.2008.12.002
