@@ -1,40 +1,49 @@
 class: finding
 label: Saiz 2010 — Geographic Determinants of Housing Supply
 description: |
-  Saiz (2010, Quarterly Journal of Economics) estimated housing supply elasticities for US
-  metropolitan areas from satellite-derived measures of land lost to steep slopes and water,
-  together with an index of local land-use regulation. [inference] The article has not been read
-  here; that description, and its method, rest on recall.
+  Across 269 US metropolitan areas, 1970–2000, housing supply is less elastic where more of the
+  land within 50 km of the centre is lost to slopes over 15%, water and wetlands, and where local
+  regulation is stricter. [verified] Weighted by population the average long-run elasticity is
+  1.75, and 2.5 unweighted. A common elasticity is 1.54. [verified] For a metro of one million
+  with average regulation, moving from the 25th to the 75th percentile of land unavailability
+  takes the elasticity from 2.45 to 1.25; moving across the regulation index's interquartile
+  range with average land takes it from 1.76 to 1.38. [verified] Land constraints bind more the
+  larger the metro. [verified] Regulation is itself stricter where land is scarce, growth fast
+  and prices high, so the author instruments it; doing so shrinks its coefficient little in the
+  preferred specification. [verified]
 
-  The author's lab publishes the elasticities as a file citing the article
-  (../../catalog/mit-uel-saiz-2010-supply-elasticities.md). It covers 269 metropolitan areas
-  under 1999 definitions, with 2000 population, the Wharton regulation index and the share of
-  land within 50 km unavailable for development. Among the 95 areas over 500,000 people, the
-  elasticity runs from 0.595 in Miami to 5.453 in Wichita, with a median of 1.645, and 20 are
-  below 1. The lowest are Miami, Los Angeles–Long Beach, Fort Lauderdale, San Francisco, San
-  Diego and Oakland, all between 0.595 and 0.704. [verified]
-
-  Across the 269 areas, elasticity correlates at about −0.63 with the share of land unavailable
-  and about −0.64 with the regulation index; those two measures correlate at about 0.33 with
-  each other. Weighted by 2000 population, the mean elasticity is about 1.76. These figures are
-  computed here from the file, not stated by it. [inference] So in the file, supply is least
-  elastic where land is geographically scarce and regulation is tight, and the two go together
-  only loosely. Whether the article draws that conclusion, and whether its headline figures use
-  the same 269 areas, is [open] until it is read. Which elasticities city-engine should take is
+  Among the 95 metros over 500,000 the elasticity runs from 0.60 in Miami to 5.45 in Wichita;
+  Los Angeles–Long Beach, Fort Lauderdale, San Francisco, San Diego and Oakland are next lowest,
+  all below 0.71. [verified] Those 95 values agree to two decimals with the author's lab file,
+  which covers all 269 areas (0.595 to 5.453, median 1.645 among the 95). [verified] Across the
+  269, the file's elasticity correlates at about −0.63 with land unavailability and about −0.64
+  with the regulation index, which correlate at about 0.33 with each other; these are computed
+  here from the file. [inference]
+  Each metro's value is the preferred equation evaluated at its land share, regulation index and
+  population, not a separate estimate, and carries no standard error. [verified] So it is
+  evidence that a metro's supply elasticity is low where land and permission are short, and
+  weaker evidence of any one metro's exact elasticity. [inference] Whether the published tables
+  match the accepted manuscript held here, and which elasticities city-engine should take, are
   [open].
 properties:
   identification: instrumental-variables
-  effect_unit: elasticity of housing supply with respect to price, by metropolitan area
-  place: 269 US MSAs, PMSAs and NECMAs (1999 definitions) in the lab's file; 95 of them had 2000 population over 500,000
+  effect_value: 1.75
+  effect_unit: population-weighted mean long-run elasticity of housing units with respect to median house value across 269 US metropolitan areas, 1970–2000; per-metro values in Table 6 and the lab file
+  place: 269 US MSAs, PMSAs and NECMAs (1999 definitions); 95 of them had 2000 population over 500,000
   conditions: |
-    Cross-section of metropolitan areas; geography is treated as exogenous, regulation as
-    endogenous and instrumented. Elasticities describe long-run responses over decades. That
-    design is recalled, not read. [inference] The file gives point values only, with no
-    standard errors and no estimation period.
+    Long differences 1970–2000. The dependent variable is the change in log median Census house
+    value, which is owner-reported, net of calibrated construction-cost growth; the quantity is
+    the change in log households. Demand is instrumented by a 1974 industry shift-share, January
+    hours of sun and 1970–2000 immigration. Land unavailability, within a 50 km radius, is
+    treated as predetermined. The 2005 Wharton Regulation Index is instrumented by local
+    protective-inspection spending and the 1970 non-traditional Christian share. Region fixed
+    effects. Estimates are from the accepted manuscript of 5 January 2010. [verified]
   standing: inference
 links:
   - target: ../supply-response/new-construction.yml
     relationship: supports
+  - target: ../model/alonso-muth-mills-bid-rent.yml
+    relationship: estimates
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../../catalog/doi-10-1162-qjec-2010-125-3-1253.md
