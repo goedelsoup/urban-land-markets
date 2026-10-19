@@ -1,13 +1,61 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "a682c80a4817b4ce064fe1bdb9c7188dd183a635",
+  "corpus_commit": "740b53bcdcdf56299ecf02e49e252a57d616ebdd",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
     "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because no model has an exported parameter set. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
   },
-  "models": [],
+  "models": [
+    {
+      "node": "model/ciccone-hall-density-production.yml",
+      "label": "Ciccone–Hall Density Production Function",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/ciccone-hall-density-production.yml",
+        "span": "q/a = (n/a)^γ for each county, where q is output, n employment and a area. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "nonlinear-iv-1988-1989",
+          "label": "nonlinear IV, 1988–1989 (doi-10-3386-w4313)",
+          "parameters": [
+            {
+              "name": "gamma",
+              "symbol": "gamma",
+              "value": 1.036,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ciccone-hall-density-production-gamma.yml",
+                "span": "value: 1.036",
+                "tier_span": "The working paper puts γ at 1.036, corresponding to its IV estimate θ = 1.052. [verified]"
+              }
+            },
+            {
+              "name": "theta",
+              "symbol": "theta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 1.052,
+                "sd": 0.01
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ciccone-hall-density-production-theta.yml",
+                "span": "value: 1.052\n  spread: 0.010",
+                "tier_span": "Across US states in 1988–1989, the IV estimate of θ is 1.052, standard error .010. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "effects": [
     {
       "id": "school-quality-raises-sale-price",

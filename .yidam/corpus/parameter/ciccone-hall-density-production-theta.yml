@@ -1,0 +1,25 @@
+class: parameter
+label: Ciccone–Hall Density Production — Density-Index Elasticity (θ)
+description: |
+  Across US states in 1988–1989, the IV estimate of θ is 1.052, standard error .010. [verified]
+  The source is the nonlinear IV estimate in the 1993 working paper, with a deep-water port as
+  the only instrument; the least-squares estimate is 1.050 (.008). [verified] Reading the
+  standard error as a normal spread is conventional, not stated. [inference]
+properties:
+  symbol: theta
+  parameter_set: nonlinear IV, 1988–1989
+  value: 1.052
+  spread: 0.010
+  unit: dimensionless
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/ciccone-hall-density-production.yml
+    relationship: parameter-of
+  - target: ../finding/ciccone-hall-1996-density-productivity.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-3386-w4313.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,28 @@
+class: model
+label: Ciccone–Hall Density Production Function
+description: |
+  The model in which output per acre of a county rises more than in proportion to employment
+  per acre, so that a state's productivity depends on how densely, and how unequally across its
+  counties, its employment is packed. [verified] It is the formalization Ciccone and Hall give
+  agglomeration, read from their 1993 working paper. Two microfoundations lead to the same form,
+  local externalities and variety in locally produced intermediate services, and the data cannot
+  tell them apart. [verified] It is a production relation, not a model of rents. It feeds land
+  value only through the wage and location pathway that agglomeration describes. [inference]
+  Classing it equilibrium-analytical is a choice: it is a closed-form relation, and the paper's
+  equilibrium argument is verbal. [inference] Whether the form holds outside US states in
+  1988–1989 is [open].
+properties:
+  model_family: equilibrium-analytical
+  formulation: |
+    q/a = (n/a)^γ for each county, where q is output, n employment and a area. [verified]
+    γ is the product of a congestion elasticity α < 1 and an agglomeration elasticity λ > 1,
+    and only the product is identified. [verified] Summed to a state, output per worker is
+    proportional to a density index Dₛ(γ), which rises with average density and with how
+    unequally employment is spread across counties. [verified] With capital at a common
+    rental price, the elasticity estimated on the index is θ, slightly above γ. [verified]
+  standing: inference
+links:
+  - target: ../market-response/agglomeration.yml
+    relationship: formalizes
+  - target: ../model.ont.yml
+    relationship: instance-of
