@@ -12,7 +12,8 @@ Two parts, held to one rule:
   traffic-design's engine-pack.
 - Effects are curated below. The corpus states each direction as prose in a finding or a
   pathway node, so each entry quotes the text it rests on. No scenario or fixture is curated:
-  a fixture names a model in the pack, and no model here has an exported parameter set.
+  the one exported model, Ciccone and Hall's density production function, has no observed target
+  the engine's scenarios can express. The corpus holds no source terms, so the pack has none.
 Every source the pack records, generated or curated, is checked as city-engine's check-spans
 checks it: the span appears verbatim in the node file, a text carrying the tier's tag lies
 within 600 bytes of it, and no span carries [open]. A curated entry that fails stops the run; a
@@ -28,11 +29,20 @@ import re
 CORPUS = ".yidam/corpus/"
 REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 
-# Corpus unit → schema unit. Only a unit that is the schema's own, or `dimensionless` (the
-# schema's `1`), maps. Anything else has no SI conversion in the engine, and its parameter is
-# omitted with the unit as the reason rather than converted or passed through.
-SCHEMA_UNITS = ["1", "m", "s", "m/s", "km/h", "m/s^2", "1/m^2", "1/(m*s)", "1/s", "veh", "persons"]
-UNITS = dict({u: u for u in SCHEMA_UNITS}, dimensionless="1")
+# Corpus unit → schema unit. A unit that is the schema's own maps to itself, and the spellings
+# below map to the schema's spelling of the same unit (city-engine 097b804). Only the `unit`
+# field changes; nothing is converted and the cited span stays the node's text. Any other unit,
+# including one that merely contains a listed word ("percent of gross development value"), is
+# omitted with the unit as the reason.
+SCHEMA_UNITS = ["1", "m", "s", "m/s", "km/h", "m/s^2", "1/m^2", "1/(m*s)", "1/s", "veh", "persons",
+                "%", "ft", "mi", "d", "yr", "degC", "ug/m^3", "dB", "dB/degC", "g/(veh*km)",
+                "min/week"]
+SPELLINGS = {
+    "dimensionless": "1", "percent": "%", "mile": "mi", "days": "d", "years": "yr", "°C": "degC",
+    "µg/m3": "ug/m^3", "µg/m³": "ug/m^3", "dB/°C": "dB/degC", "g km-1 vehicle-1": "g/(veh*km)",
+    "minutes/week": "min/week",
+}
+UNITS = dict({u: u for u in SCHEMA_UNITS}, **SPELLINGS)
 
 # model.ont.yml model_family → the levels the model serves (the schema's fidelity values).
 FIDELITY = {
@@ -65,9 +75,9 @@ def src(node, span, tier_span=None, note=None):
     return s
 
 
-# No magnitude is given for any effect. Every size the corpus states is a percent of a price or
-# of a stock; the schema's relative magnitude is a proportion in unit `1`, and restating one as
-# the other is a conversion this capability does not make.
+# A magnitude is given where the node states an observed size in a unit the schema has. The
+# schema's `%` carries a percent as stated, so no size is restated as a proportion. The others are
+# left out, with the reason, in MAGNITUDE_OMITTED.
 EFFECTS = [
     {"id": "school-quality-raises-sale-price", "cause": "market-driver/school-quality.yml",
      "mechanism": "market-response/capitalization.yml", "measure": SALE_PRICE,
@@ -96,8 +106,20 @@ EFFECTS = [
                    "by 3.4 points, about 15%. [verified]",
                    "Within 250 m of large market-rate buildings in low-income tracts of 11 US central cities, "
                    "against listings 250–600 m away or near buildings completed later. Cause and mechanism are the same node because the corpus "
-                   "holds the building and the pathway together.")},
+                   "holds the building and the pathway together."),
+     "magnitude": {"value": -6, "unit": "%", "relative": True,
+                   "basis": "Rents of listings within 250 m of the new building, against listings 250–600 m "
+                            "away or near later-built sites; about 6%, per the published abstract."}},
 ]
+
+MAGNITUDE_OMITTED = {
+    "school-quality-raises-sale-price": "2.1% per standard deviation of test score is the working "
+        "paper's text; its abstract and the published abstract say 2.5%, and which the published "
+        "tables carry is [open]",
+    "rent-control-withdrawal-raises-rent": "the 5.1% city-wide rise is a model result, not an "
+        "observed one",
+    "regulation-raises-sale-price": "the node states no size",
+}
 
 SCENARIOS = []
 FIXTURES = []
@@ -436,6 +458,10 @@ def check(pack, graph):
             problems.append(f"effect {e['id']}: sign {e['sign']!r} is not the schema's")
         if e["tier"] not in ("verified", "inference"):
             problems.append(f"effect {e['id']}: tier {e['tier']!r} is not the schema's")
+        if "magnitude" in e and e["magnitude"]["unit"] not in SCHEMA_UNITS:
+            problems.append(f"effect {e['id']}: magnitude unit {e['magnitude']['unit']!r} is not the schema's")
+        if ("magnitude" in e) == (e["id"] in MAGNITUDE_OMITTED):
+            problems.append(f"effect {e['id']}: needs exactly one of a magnitude or a reason for none")
     for m in pack["models"]:
         for s in m["parameter_sets"]:
             if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", s["id"]):
@@ -472,8 +498,8 @@ def main():
             "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
             "note": (
                 "Models and parameter sets are generated from the parameter class; effects are curated "
-                "in the capability. No scenario or fixture is curated, because no model has an exported "
-                "parameter set. Every span is checked against the corpus at corpus_commit before the pack "
+                "in the capability. No scenario or fixture is curated, because the one exported model has no "
+                "observed target the engine's scenarios can express. The corpus holds no source terms. Every span is checked against the corpus at corpus_commit before the pack "
                 "is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
             ),
         },
@@ -504,6 +530,8 @@ def main():
         f"  scenarios: {len(pack['scenarios'])}",
         f"  fixtures: {len(pack['fixtures'])}",
         f"  effects: {len(pack['effects'])}",
+        f"  effect_magnitudes: {sum('magnitude' in e for e in pack['effects'])}",
+        "  source_terms: 0",
         "models:" + ("" if pack["models"] else " []"),
     ]
     lines += [f"  - model: {m['node']}\n    sets: [{', '.join(s['id'] for s in m['parameter_sets'])}]"
@@ -511,6 +539,8 @@ def main():
     for kind in ("models", "parameters"):
         lines.append(f"omitted_{kind}:" + ("" if omitted[kind] else " []"))
         lines += [f"  - node: {o['node']}\n    reason: {yaml_str(o['reason'])}" for o in omitted[kind]]
+    lines.append("omitted_effect_magnitudes:")
+    lines += [f"  - effect: {i}\n    reason: {yaml_str(r)}" for i, r in MAGNITUDE_OMITTED.items()]
     with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
 
