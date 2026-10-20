@@ -1,0 +1,46 @@
+class: finding
+label: Song 2025 — Minimum Lot Sizes at US Municipal Borders
+description: |
+  Minimum lot areas are inferred, not collected: each is the break in the distribution of lot
+  areas of single-family homes built since 1940, within proxy zoning districts, on the
+  assumption that it has not changed since. [verified] On that measure, 39% of municipalities in
+  US metros have a district with a minimum of an acre or more, and 16% of single-family homes
+  built after 1970 sit within 5% of their minimum. [verified] Across municipal borders in 20
+  states, with border-pair fixed effects, doubling the minimum goes with 37% lower density,
+  13.6% higher sale prices and 5.7% higher rents, and with buyers who earn 11% more and are 1.9
+  points more likely to be white. [verified] Holding the home's lot, floor area and age fixed,
+  about 4.5% of price remains, and controlling neighbours' race and income cuts that to 1.7%.
+  [verified] So a minimum raises prices mostly through what it forces to be built, and of the
+  rest mostly through who it draws as neighbours. [inference] The minimum is read off the same
+  lots, and may stand for the other rules that go with it, so the coefficient is that of the
+  minimum together with whatever changes with it at the border. [inference] These are
+  differences between places at one time. The author's own Connecticut model has a statewide
+  halving of minimums leaving existing prices nearly unchanged while raising construction 25%,
+  which is that model's counterfactual. [inference] Whether the 2025 article's revised design
+  keeps these magnitudes is [open].
+properties:
+  identification: regression-discontinuity
+  effect_value: 0.184
+  effect_unit: coefficient of log sale price on log minimum lot area across municipal borders (SE 0.006), with border-pair and CBSA-by-year fixed effects — 13.6% per doubling; for log rent 0.080 (SE 0.006)
+  place: single-family homes within 0.5 km of municipal borders in 20 US states where county subdivisions are general-purpose governments (CT, IL, IN, KS, ME, MA, MI, MN, MO, NE, NH, NJ, NY, ND, OH, PA, RI, SD, VT, WI); 6,884 borders
+  conditions: |
+    CoreLogic tax records 2009–2019 for lot areas and minimums; 2,122,884 HMDA-linked sales
+    1990–2019 and 142,775 closed MLS rental listings, in 2010 dollars. Borders where minimums
+    differ and each side has ten or more transactions; corner parcels dropped. Errors clustered
+    by municipality. Read from the November 2021 job-market paper; the published article, which
+    revises the dataset and compares zoning districts within border regions, was not read.
+    [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../market-measure/residential-rent.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2025-103784.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
