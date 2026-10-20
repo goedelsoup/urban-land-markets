@@ -160,6 +160,18 @@ description: |
   close substitute. Together the two predict an own-price premium only where substitutes are
   few. [inference] Neither paper tests that, so it does not settle the question above.
   [inference]
+  Hilber and Vermeulen write the substitutes argument into a model. Households' tastes for
+  places vary, so supply constraints make prices follow local earnings more steeply, unless
+  places are perfect substitutes. [verified] Across 353 English planning authorities over
+  1974–2008, with refusal instrumented, one standard deviation more refusal of major
+  residential applications raises the price–earnings elasticity by 0.29, and by 0.16 outside
+  Greater London (Hilber and Vermeulen 2016, read in its 2014 version). [verified] That is
+  Ganong and Shoag's steeper price response to demand, found within one country's planning
+  system rather than across US states. [inference] The first-stage F is 11.75, below the 10%
+  critical value of 13.43. [verified] The paper's figure of prices 35% lower without refusals
+  is its model's counterfactual, not an observed price. [inference] The authorities are
+  treated as imperfect substitutes and are not compared with their near neighbours, so the
+  prediction above is still untested. [inference]
 properties:
   instrument_kind: zoning
   lever: |
@@ -176,6 +188,8 @@ links:
   - target: ../supply-response/new-construction.yml
     relationship: constrains
   - target: ../jurisdiction/united-states.yml
+    relationship: enacted-in
+  - target: ../jurisdiction/england.yml
     relationship: enacted-in
   - target: ../../catalog/doi-10-1016-j-jue-2014-03-004.md
     relationship: cites
@@ -212,6 +226,8 @@ links:
   - target: ../../catalog/doi-10-3982-ecta9823.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2008-06-003.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1111-ecoj-12213.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
