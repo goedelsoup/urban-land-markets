@@ -23,6 +23,8 @@ Sorted by: kind, then alphabetically.
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
 | [ahern-giacoletti-2022-st-paul-rent-control-property-values.yml](finding/ahern-giacoletti-2022-st-paul-rent-control-property-values.yml) | finding | Ahern and Giacoletti 2022 — Saint Paul's rent control and property values | 5 | 4v / 3i / 0o | — | 38 |
+| [ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml](finding/ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml) | finding | Ahlfeldt, Redding, Sturm and Wolf 2015 — localized agglomeration within Berlin | 6 | 3v / 2i / 0o | — | 42 |
+| [ahlfeldt-et-al-2015-berlin-division-floor-prices.yml](finding/ahlfeldt-et-al-2015-berlin-division-floor-prices.yml) | finding | Ahlfeldt, Redding, Sturm and Wolf 2015 — Berlin's division and West Berlin floor prices | 5 | 4v / 3i / 0o | — | 42 |
 | [albouy-2016-land-rents-productivity.yml](finding/albouy-2016-land-rents-productivity.yml) | finding | Albouy 2016 — Land Rents, Local Productivity and the Total Value of Amenities | 5 | 7v / 2i / 1o | — | 49 |
 | [albouy-ehrlich-2018-housing-productivity.yml](finding/albouy-ehrlich-2018-housing-productivity.yml) | finding | Albouy and Ehrlich 2018 — Housing Productivity and the Social Cost of Land-Use Restrictions | 8 | 9v / 1i / 1o | — | 58 |
 | [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 6 | 2v / 2i / 0o | — | 46 |
@@ -53,7 +55,7 @@ Sorted by: kind, then alphabetically.
 | [gyourko-mayer-sinai-2013-superstar-cities.yml](finding/gyourko-mayer-sinai-2013-superstar-cities.yml) | finding | Gyourko, Mayer and Sinai 2013 — Superstar Cities | 5 | 6v / 3i / 0o | — | 46 |
 | [gyourko-saiz-summers-2008-wharton-index.yml](finding/gyourko-saiz-summers-2008-wharton-index.yml) | finding | Gyourko, Saiz and Summers 2008 — The Wharton Residential Land Use Regulatory Index | 3 | 7v / 2i / 1o | — | 44 |
 | [hilber-vermeulen-2016-england-planning-constraints.yml](finding/hilber-vermeulen-2016-england-planning-constraints.yml) | finding | Hilber and Vermeulen 2016 — The Impact of Supply Constraints on House Prices in England | 5 | 4v / 1i / 1o | — | 41 |
-| [ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml](finding/ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml) | finding | Ho, Hsieh, Hsu and Luo 2026 — Residential–Commercial Zoning Wedges in US Cities and Taipei | 4 | 5v / 2i / 1o | — | 45 |
+| [ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml](finding/ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml) | finding | Ho, Hsieh, Hsu and Luo 2026 — Residential–Commercial Zoning Wedges in US Cities and Taipei | 5 | 5v / 2i / 1o | — | 48 |
 | [hsieh-moretti-2019-spatial-misallocation.yml](finding/hsieh-moretti-2019-spatial-misallocation.yml) | finding | Hsieh and Moretti 2019 — Spatial Misallocation from Housing Constraints | 5 | 7v / 1i / 1o | — | 44 |
 | [ihlanfeldt-2007-florida-regulation-land-prices.yml](finding/ihlanfeldt-2007-florida-regulation-land-prices.yml) | finding | Ihlanfeldt 2007 — Land-Use Regulation and House and Land Prices in Florida | 8 | 4v / 4i / 1o | — | 53 |
 | [kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml](finding/kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml) | finding | Kok, Monkkonen and Quigley 2014 — Land-Use Regulation and Land Prices in the Bay Area | 6 | 7v / 2i / 1o | — | 48 |
@@ -73,7 +75,7 @@ Sorted by: kind, then alphabetically.
 | [turner-haughwout-van-der-klaauw-2014-border-land-prices.yml](finding/turner-haughwout-van-der-klaauw-2014-border-land-prices.yml) | finding | Turner, Haughwout and van der Klaauw 2014 — Land Use Regulation and Welfare | 5 | 5v / 0i / 1o | — | 39 |
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 4 | 2v / 3i / 1o | — | 28 |
-| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 3 | 3v / 1i / 0o | — | 20 |
+| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 4 | 4v / 2i / 0o | — | 25 |
 | [saint-paul.yml](jurisdiction/saint-paul.yml) | jurisdiction | Saint Paul | 3 | 1v / 2i / 0o | — | 18 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [taiwan.yml](jurisdiction/taiwan.yml) | jurisdiction | Taiwan | 2 | 2v / 1i / 1o | — | 20 |
@@ -87,19 +89,27 @@ Sorted by: kind, then alphabetically.
 | [central-consumption-amenities.yml](market-driver/central-consumption-amenities.yml) | market-driver | Central Consumption Amenities | 2 | 0v / 2i / 1o | — | 17 |
 | [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 2 | 0v / 5i / 1o | — | 21 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
+| [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 2 | 2v / 3i / 0o | — | 23 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 5 | 3v / 4i / 0o | — | 32 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
-| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 8 | 8v / 6i / 1o | — | 73 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 11 | 6v / 11i / 1o | — | 86 |
+| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 9 | 10v / 8i / 1o | — | 86 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 12 | 8v / 12i / 1o | — | 94 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
+| [ahlfeldt-redding-sturm-wolf-quantitative-city.yml](model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml) | model | Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model | 5 | 4v / 1i / 1o | — | 44 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 5 | 2v / 3i / 1o | — | 46 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 4 | 1v / 3i / 1o | — | 35 |
 | [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 3 | 1v / 2i / 1o | — | 26 |
 | [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 8 | 9v / 3i / 1o | — | 66 |
+| [ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ) | 4 | 2v / 1i / 0o | — | 26 |
+| [ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Commuting Heterogeneity (ε) | 4 | 2v / 1i / 0o | — | 25 |
+| [ahlfeldt-redding-sturm-wolf-quantitative-city-eta.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-eta.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Residential Elasticity (η) | 4 | 2v / 1i / 0o | — | 26 |
+| [ahlfeldt-redding-sturm-wolf-quantitative-city-lambda.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-lambda.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Elasticity (λ) | 4 | 2v / 1i / 0o | — | 27 |
+| [ahlfeldt-redding-sturm-wolf-quantitative-city-nu.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-nu.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Commuting Travel-Time Semi-Elasticity (ν = εκ) | 4 | 3v / 1i / 0o | — | 27 |
+| [ahlfeldt-redding-sturm-wolf-quantitative-city-rho.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Residential Decay (ρ) | 4 | 2v / 1i / 0o | — | 27 |
 | [alonso-muth-mills-bid-rent-agricultural-rent.yml](parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml) | parameter | Bid-Rent Model — Agricultural Rent | 2 | 0v / 0i / 1o | — | 17 |
 | [alonso-muth-mills-bid-rent-t-money.yml](parameter/alonso-muth-mills-bid-rent-t-money.yml) | parameter | Bid-Rent Model — Money Cost of Commuting per Unit Distance (t_m) | 5 | 2v / 4i / 1o | — | 41 |
 | [alonso-muth-mills-bid-rent-t-time.yml](parameter/alonso-muth-mills-bid-rent-t-time.yml) | parameter | Bid-Rent Model — Time Cost of Commuting per Unit Distance (t_v) | 2 | 0v / 1i / 1o | — | 19 |
