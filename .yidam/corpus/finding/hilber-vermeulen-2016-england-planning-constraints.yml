@@ -1,0 +1,41 @@
+class: finding
+label: Hilber and Vermeulen 2016 — The Impact of Supply Constraints on House Prices in England
+description: |
+  Across 353 English local planning authorities over 1974–2008, house prices respond more to
+  local earnings where more major residential applications are refused. With the refusal rate
+  instrumented, one standard deviation more refusal raises the price–earnings elasticity by
+  0.293, and one standard deviation more developed land by 0.295. [verified] The refusal
+  estimate is 0.164 or 0.339 depending on the instrument, and 0.158 without Greater London,
+  where the developed-land and elevation effects vanish. [verified] On the paper's model,
+  2008 prices in the average authority would be about 35% lower with no refusals. That is the
+  paper's counterfactual, not an observed price. [inference] The instruments, a 2002 delay
+  target and Labour's 1983 vote share, fall short of the 10% weak-instrument critical value,
+  and the Labour vote also predicts developed land. [verified] These are the 2014 accepted
+  manuscript's estimates. Whether the published ones match is [open].
+properties:
+  identification: instrumental-variables
+  effect_value: 0.293
+  effect_unit: rise in the elasticity of a local planning authority's real house price index with respect to male full-time weekly earnings per one-standard-deviation rise in its 1979–2008 average refusal rate of major residential applications (SE 0.057); 0.164 with the delay-rate instrument alone, 0.339 with the 1983 Labour vote alone, 0.067 by OLS, 0.158 outside Greater London
+  place: 353 local planning authorities in England, 1974–2008, on 2001 boundaries
+  conditions: |
+    Two-stage least squares on an annual panel of 12,355 authority-years with authority and
+    year fixed effects, standard errors clustered by pre-1996 county; Kleibergen–Paap F 11.75
+    against a 10% critical value of 13.43. Refusal is instrumented by the change in delay rate
+    between 1994–1996 and 2004–2006 around the 2002 targets, and by Labour's 1983 General
+    Election vote share; developed land in 1990 by 1911 population density; elevation range
+    is taken as exogenous. Constraints are standardized and interacted with log earnings.
+    Prices are mix-adjusted indices from CML samples and the Land Registry; earnings are by
+    workplace and county-level before 1997. Read in the accepted manuscript of 22 April 2014;
+    the published tables were not read. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1111-ecoj-12213.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
