@@ -94,11 +94,23 @@ description: |
   [verified] Glaeser and Gyourko's upper end of over 15% uses Hsieh and Moretti's Cobb–Douglas
   demand, so the high end of the range rests on that one model. [inference] The size of that
   cost, and its sign in Hsieh and Moretti's model, are [open].
+  Zoning also sets which uses a site may hold, and that lever is distinct from how much may be
+  built. In 34 large US metros in 2016, neighbourhoods are split far more into wholly
+  residential and wholly commercial areas than in Taipei, where most floor space may hold
+  either use; a city-wide specialization index averages 0.583 against Taipei's 0.491 (Ho, Hsieh,
+  Hsu and Luo 2026). [verified] A spatial model reads the excess as use-zoning wedges whose
+  90–10 spread is 0.749 log points against Taipei's 0.443, at a welfare cost of 9.3% in the
+  average city. Those are the model's residual and simulation, against a benchmark measured
+  from different data. [inference] Across 24 cities in both, the wedge spread correlates 0.05
+  with the 2018 Wharton index, so the cities whose use rules bind most are not those the survey
+  ranks most regulated. [inference] So a single regulation index cannot stand for both levers;
+  whether use separation affects prices and construction as density rules do is [open].
 properties:
   instrument_kind: zoning
   lever: |
     Permitted dwellings per site or per hectare, minimum lot size, maximum height and floor-area
-    ratio, and the time and discretion in obtaining a permit.
+    ratio, the uses a site may hold, residential or commercial, and the time and discretion in
+    obtaining a permit.
   boundary: |
     What a zone permits and the activity it produces belong to land-use-activity; this corpus holds
     only how prices, locations and supply respond to the rule. Where that line falls for density
@@ -131,6 +143,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2021-103337.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2017-07-002.md
+    relationship: cites
+  - target: ../../catalog/doi-10-3386-w35455.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
