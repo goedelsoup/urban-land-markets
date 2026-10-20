@@ -1,0 +1,27 @@
+class: parameter
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Elasticity (λ)
+description: |
+  Pooling Berlin's division and reunification, efficient GMM puts the elasticity of block
+  productivity with respect to travel-time-weighted workplace employment density at 0.0657,
+  standard error 0.0048. Division alone gives 0.0738 and reunification alone 0.0449. [verified]
+  The authors compare it with the 3–8% range of across-city estimates and put it at the high
+  end. [verified] Reading the standard error as a normal spread is conventional, not stated.
+  [inference]
+properties:
+  symbol: lambda
+  parameter_set: pooled efficient GMM, division and reunification of Berlin
+  value: 0.0657
+  spread: 0.0048
+  unit: dimensionless
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: parameter-of
+  - target: ../finding/ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

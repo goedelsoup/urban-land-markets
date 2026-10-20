@@ -1,0 +1,42 @@
+class: finding
+label: Ahlfeldt, Redding, Sturm and Wolf 2015 — localized agglomeration within Berlin
+description: |
+  Estimating their model on the shocks of Berlin's division and reunification, the authors put
+  the elasticity of a block's productivity with respect to travel-time-weighted workplace
+  employment density at 0.0657, and of its residential amenity with respect to residence
+  density at 0.1444. [verified] Both decay fast: production spillovers fall to 0.027 of their
+  value after 10 minutes of travel, about 0.83km on foot, and residential spillovers to 0.001.
+  [verified] With these values and fixed fundamentals the model reproduces the division effect
+  on floor prices, −0.781 in the first grid cell against −0.800 observed. Without residential
+  spillovers it gives −0.612, and without production spillovers −0.433. [verified]
+  The estimates are the paper's model fitted to one city, identified by assuming that
+  fundamentals did not change systematically with distance from the old centre and that each
+  kind of density enters only one of productivity and amenity. [inference] Because the
+  spillovers decay within minutes, a within-city λ measures something more local than the
+  across-city elasticities near 0.04, and the authors argue it should be larger. [inference]
+properties:
+  identification: structural
+  effect_value: 0.0657
+  effect_unit: elasticity of block productivity with respect to travel-time-weighted workplace employment density (pooled efficient GMM over division and reunification, SE 0.0048, Conley HAC)
+  place: Greater Berlin's blocks, mostly West Berlin's, 1936, 1986 and 2006, with district commuting flows from 2008
+  conditions: |
+    Moments: changes in recovered production and residential fundamentals uncorrelated with 50
+    percentile cells of distance to the pre-war CBD, the share of commutes under 30 minutes,
+    and the variance of log wages across West Berlin districts in 1986. Shares chosen, not
+    estimated: 1 − α = 0.20, 1 − β = 0.25, 1 − µ = 0.25. Pooled estimates δ = 0.3594, η = 0.1444,
+    ρ = 0.7376, ν = 0.0987, ε = 7.7143. Division alone: λ = 0.0738, η = 0.1441; reunification
+    alone: λ = 0.0449, η = 0.0740. Counterfactuals take the equilibrium nearest the observed.
+  standing: inference
+links:
+  - target: ../market-response/agglomeration.yml
+    relationship: supports
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: estimates
+  - target: ../market-measure/assessed-land-value.yml
+    relationship: measures
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

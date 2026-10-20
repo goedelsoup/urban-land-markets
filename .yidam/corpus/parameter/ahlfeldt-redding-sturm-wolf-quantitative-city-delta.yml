@@ -1,0 +1,26 @@
+class: parameter
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ)
+description: |
+  The pooled efficient GMM estimate of the rate at which production spillovers decay with
+  travel time is 0.3594 per minute, standard error 0.0724; division alone gives 0.3576 and
+  reunification alone 0.8896. [verified] At the pooled value a block's spillover from
+  employment 10 minutes away is 0.027 of that from employment in the block itself. [verified]
+  Reading the standard error as a normal spread is conventional, not stated. [inference]
+properties:
+  symbol: delta
+  parameter_set: pooled efficient GMM, division and reunification of Berlin
+  value: 0.3594
+  spread: 0.0724
+  unit: per minute of travel time
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: parameter-of
+  - target: ../finding/ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

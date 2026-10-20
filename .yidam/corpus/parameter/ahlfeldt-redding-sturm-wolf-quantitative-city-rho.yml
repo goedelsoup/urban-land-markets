@@ -1,0 +1,27 @@
+class: parameter
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Residential Decay (ρ)
+description: |
+  The pooled efficient GMM estimate of the rate at which residential spillovers decay with
+  travel time is 0.7376 per minute, standard error 0.1622. Division alone gives 0.8872, and
+  reunification alone 0.5532, which is not significant. [verified] At the pooled value the
+  spillover from residents 5 minutes away is 0.025 of that from residents in the block itself.
+  [verified] Reading the standard error as a normal spread is conventional, not stated.
+  [inference]
+properties:
+  symbol: rho
+  parameter_set: pooled efficient GMM, division and reunification of Berlin
+  value: 0.7376
+  spread: 0.1622
+  unit: per minute of travel time
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: parameter-of
+  - target: ../finding/ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

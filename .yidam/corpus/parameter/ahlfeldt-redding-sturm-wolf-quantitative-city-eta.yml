@@ -1,0 +1,26 @@
+class: parameter
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Residential Elasticity (η)
+description: |
+  The pooled efficient GMM estimate of the elasticity of residential amenity with respect to
+  travel-time-weighted residence employment density is 0.1444, standard error 0.0073. Division
+  alone gives 0.1441 and reunification alone 0.0740. [verified] It is identified only under the
+  exclusion that workplace density does not enter amenities. [verified] Reading the standard
+  error as a normal spread is conventional, not stated. [inference]
+properties:
+  symbol: eta
+  parameter_set: pooled efficient GMM, division and reunification of Berlin
+  value: 0.1444
+  spread: 0.0073
+  unit: dimensionless
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: parameter-of
+  - target: ../finding/ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
