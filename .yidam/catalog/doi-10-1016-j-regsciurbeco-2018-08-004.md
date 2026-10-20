@@ -1,5 +1,6 @@
 ---
 name: doi-10-1016-j-regsciurbeco-2018-08-004
+description: Twinam 2018, Regional Science and Urban Economics — Seattle's 1923 zoning, its variances and its 1957 revision against parcel land use in 1920, 1952 and 2015, separating the rule's own persistence from its early effect on land use.
 type: paper
 obtained: false
 ttl_days: 365
@@ -7,6 +8,9 @@ location:
   - kind: identifier
     value: doi:10.1016/j.regsciurbeco.2018.08.004
     description: the identifier this entry was added by
+  - kind: url
+    value: https://tatetwinam.github.io/papers/Twinam_Seattle_zoning.pdf
+    description: the published article as posted on the author's website
 ---
 
 # doi:10.1016/j.regsciurbeco.2018.08.004
