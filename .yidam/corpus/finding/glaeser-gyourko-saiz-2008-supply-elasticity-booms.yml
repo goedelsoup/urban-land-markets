@@ -1,0 +1,47 @@
+class: finding
+label: Glaeser, Gyourko and Saiz 2008 — Housing Supply and Housing Bubbles
+description: |
+  Across 79 US metros, real house prices rose less in both national booms where more land
+  within 50 km is flat enough to build on. [verified] In 1982–89, each point of buildable share
+  goes with 0.67 points less real appreciation (SE 0.17), or 0.52 (SE 0.17) with demand
+  controls. In 1996–2006 the figures are 1.54 (SE 0.21) and 0.77 (SE 0.23). [verified] By thirds
+  of buildable share, mean real appreciation was 28.6%, 12.5% and 3.4% in the first boom and
+  93.9%, 53.8% and 28.2% in the second. [verified] Booms, timed by the price-to-production-cost
+  ratio after 1996, lasted 1.7 years on average in the least constrained third and 4.1 in the
+  most. [verified]
+
+  Permits rose more where land is buildable only once demand is controlled for (0.007 log
+  points per point in both booms), and the 1982–89 coefficient without controls has the wrong
+  sign. [verified] In the 1989–96 bust the buildable share explains little until the 1980s boom
+  and its interaction are added, which the authors read as weaker mean reversion where supply is
+  elastic. [verified]
+  The buildable share is geography, chosen as plausibly exogenous, and the regulation-index
+  results are not shown. [verified] So this is evidence that supply constraints amplify price
+  booms. It is weaker evidence that they do so through supply rather than through coastal
+  demand, and no supply elasticity is estimated. [inference] That the booms were bubbles is the
+  paper's model reading, not a test. [inference] Whether the published article's numbers match
+  the working paper read here is [open].
+properties:
+  identification: panel-descriptive
+  effect_value: -0.67
+  effect_unit: percentage points of real house-price appreciation 1982–89 per percentage point of metro land within 50 km with slope under 15 degrees; −0.52 with demand controls, −1.54 and −0.77 for 1996–2006
+  place: 79 US metropolitan areas (2003 definitions) with OFHEO repeat-sales price series from 1982
+  conditions: |
+    Prices are the 2000 Census median value indexed by OFHEO repeat sales, in 2007 dollars.
+    Quantities are Census county permits. Production cost is R. S. Means economy-quality cost for
+    1,800 sq ft, with land at 20% of value and a 17% margin. The buildable share is from Saiz
+    (2008). Cross-section OLS for each boom and bust; demand controls are 1980 college share,
+    January temperature, precipitation, 1980 income and income growth. Read from NBER Working
+    Paper 14193 (July 2008); the JUE article was not read. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2008-07-007.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
