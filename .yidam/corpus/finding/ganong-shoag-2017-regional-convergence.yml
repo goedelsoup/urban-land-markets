@@ -1,0 +1,42 @@
+class: finding
+label: Ganong and Shoag 2017 — Land-Use Regulation and the Decline of Regional Income Convergence
+description: |
+  Income convergence across the 48 contiguous US states slowed from 2.41% a year per log point
+  of income over 1940–1960 to 0.99% over 1990–2010. Population stopped flowing towards
+  higher-income states, and the slope of house value on state income doubled from 0.95 to
+  2.04. [verified] By 1995–2000, high-skill adults still moved towards higher-income areas while
+  low-skill adults moved away, though towards higher income net of their housing costs.
+  [verified] Regulation is measured as a ranked count per capita of state appellate decisions
+  mentioning "land use". In the most regulated state-years, income no longer predicts housing
+  permits or population growth, the price–income slope roughly doubles, and convergence falls
+  from −2.03 to about −0.73. [verified] Ranking states by cases through 1965, they converged
+  alike before 1985 and the more litigious converged far less after. [verified] The court
+  count is a proxy that tracks the state-aggregated Wharton index at 0.36. It counts suits
+  whichever way they go, and the time-varying regressions omit state fixed effects. [inference]
+  The direction of the result is consistent with the corpus's supply-constraint pathway. That
+  it is regulation, rather than what made states litigate land use, that slowed convergence is
+  [open].
+properties:
+  identification: difference-in-differences
+  effect_value: 2.27
+  effect_unit: change in the annual twenty-year income-convergence coefficient (in % per log point of initial state income per capita) between the least and the most litigious quintile of states, ranked by land-use cases per capita through 1965, in windows ending 1985–2010 (SE 0.91, against a base of −1.92); in windows ending 1960–1984 the same interaction is 0.30 (SE 0.33)
+  place: 48 contiguous US states, 1940–2010; migration facts across 467 State Economic Areas (1935–40) and 1,020 migration PUMAs (1995–2000)
+  conditions: |
+    BEA state income per capita in 2012 dollars; IPUMS Census 1940–2000 and ACS 2006–2010,
+    without 1950 for housing costs; housing cost is 12 times monthly rent or 5% of house value.
+    Regulation from Westlaw counts of state supreme and appellate decisions containing "land
+    use", per capita, ranked across state-years and scaled 0–1. Standard errors clustered by
+    state (by metro for the Saiz county split). Read from the July 2017 NBER working paper;
+    the published article and the online appendix were not read. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2017-07-002.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

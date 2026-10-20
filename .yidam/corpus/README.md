@@ -38,6 +38,7 @@ Sorted by: kind, then alphabetically.
 | [ellen-oregan-2011-entry-exit-enhancement.yml](finding/ellen-oregan-2011-entry-exit-enhancement.yml) | finding | Ellen and O'Regan 2011 — How Low Income Neighborhoods Change: Entry, Exit, and Enhancement | 4 | 3v / 1i / 0o | — | 35 |
 | [freeman-2005-displacement-or-succession.yml](finding/freeman-2005-displacement-or-succession.yml) | finding | Freeman 2005 — Displacement or Succession? Residential Mobility in Gentrifying Neighborhoods | 4 | 1v / 1i / 0o | — | 28 |
 | [freeman-braconi-2004-nyc-displacement.yml](finding/freeman-braconi-2004-nyc-displacement.yml) | finding | Freeman and Braconi 2004 — Gentrification and Displacement in New York City | 4 | 0v / 2i / 2o | — | 26 |
+| [ganong-shoag-2017-regional-convergence.yml](finding/ganong-shoag-2017-regional-convergence.yml) | finding | Ganong and Shoag 2017 — Land-Use Regulation and the Decline of Regional Income Convergence | 5 | 5v / 1i / 1o | — | 42 |
 | [glaeser-gyourko-2018-price-to-production-cost.yml](finding/glaeser-gyourko-2018-price-to-production-cost.yml) | finding | Glaeser and Gyourko 2018 — House Prices Against Minimum Production Cost | 5 | 8v / 1i / 1o | — | 45 |
 | [glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml](finding/glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml) | finding | Glaeser, Gyourko and Saks 2005 — Manhattan's Regulatory Tax | 5 | 7v / 1i / 1o | — | 46 |
 | [gyourko-hartley-krimmel-2021-wharton-2018.yml](finding/gyourko-hartley-krimmel-2021-wharton-2018.yml) | finding | Gyourko, Hartley and Krimmel 2021 — The 2018 Wharton Index and Change Since 2006 | 3 | 9v / 1i / 1o | — | 41 |
@@ -66,7 +67,7 @@ Sorted by: kind, then alphabetically.
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 4 | 2v / 3i / 0o | — | 26 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 8 | 8v / 6i / 1o | — | 73 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 5 | 1v / 5i / 1o | — | 46 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 6 | 2v / 6i / 1o | — | 52 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 5 | 2v / 3i / 1o | — | 46 |
@@ -88,10 +89,10 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 25 |
 | [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
-| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 14 | 19v / 11i / 6o | — | 122 |
+| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 15 | 21v / 12i / 7o | — | 136 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 6 | 5v / 1i / 1o | 0v / 1i / 1o | 46 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
-| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 8 | 5v / 6i / 1o | 0v / 1i / 0o | 66 |
+| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 9 | 6v / 6i / 1o | 0v / 1i / 0o | 70 |
 | [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 5 | 1v / 3i / 1o | 0v / 1i / 1o | 35 |
 <!-- /REGEN -->
 

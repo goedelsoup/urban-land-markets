@@ -40,8 +40,20 @@ description: |
   editions' metro values correlate 0.66 across 33 matched metros, with the bottom of the
   ranking moving more than the top. [inference] In the communities answering both surveys,
   rezoning needed approval from more bodies and larger minimum lots, while exactions declined.
-  [verified] So the ranking held at the top over 2006–2018, and whether it held before the
-  2000s is [open].
+  [verified] So the ranking held at the top over 2006–2018. Before the first survey there is
+  only a proxy: a state's count per capita of appellate decisions mentioning "land use", which
+  correlates 0.36, in the ranked form used, with the Wharton index aggregated to states. Its own
+  state rankings in 1965 and 2005 correlate 0.47 (Ganong and Shoag 2017). [verified] On that
+  proxy, which counts suits whichever way they go, the geography of regulation changed a good
+  deal before the 2000s. Uses of the 2000s index for earlier decades, as in Hsieh and Moretti's
+  1964–2009 counterfactual, assume it did not. [inference] Whether the metro ranking held before
+  the 2000s is [open].
+  With that proxy, in the most regulated state-years over 1940–2010, income no longer predicts
+  housing permits or population growth, and convergence in income across states largely stops.
+  States ranked by their land-use cases through 1965 converged alike before 1985 and diverged
+  after. [verified] The regressions are by state and the time-varying ones omit state fixed
+  effects, so whether regulation itself, rather than what made states litigate land use,
+  slowed convergence is [open].
   With observed land prices, the gap between housing price and input cost can be measured
   directly. Across 230 metros in 2005–2010, holding land and construction prices fixed, a
   one-standard-deviation increase in the Wharton index raises housing prices by 0.081 log points
@@ -117,6 +129,8 @@ links:
   - target: ../../catalog/doi-10-1177-0042098007087341.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2021-103337.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2017-07-002.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of

@@ -12,7 +12,11 @@ description: |
   because amenities households value lower wages and so taxes, but only 0.66 of each dollar of
   productivity, because higher wages raise federal taxes. [verified] So between cities, land
   over-capitalizes amenities to households and under-capitalizes amenities to firms, which
-  matters for any land value built up from productivity. [inference] The degree of
+  matters for any land value built up from productivity. [inference] Across US states, the
+  slope of median house value on income per capita rose from 0.95 in 1960 to 2.04 in 2010, and
+  it is about twice as steep in state-years with the most land-use litigation (Ganong and Shoag
+  2017). [verified] More of a state's income advantage is now paid to housing, which lowers what
+  a move there gains a low-skill household. [inference] The degree of
   capitalization for any particular amenity in any particular place is [open] until a finding
   for that place is held.
 properties:
@@ -41,6 +45,8 @@ links:
   - target: ../supply-response/new-construction.yml
     relationship: triggers
   - target: ../../catalog/doi-10-1162-rest-a-00550.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2017-07-002.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
