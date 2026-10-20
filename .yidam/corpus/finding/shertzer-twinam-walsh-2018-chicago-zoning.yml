@@ -1,0 +1,37 @@
+class: finding
+label: Shertzer, Twinam and Walsh 2018 — Zoning and the Economic Geography of Cities
+description: |
+  Chicago's first zoning ordinance, of 1923, zoned over 40% of city blocks against their
+  existing use, and by 2005 land use had moved towards the map: a one-standard-deviation rise in
+  a block's 1923 commercial share raises the chance of commercial use by 10.8 points, and
+  commercial use jumps about 20 points at residential–commercial borders. [verified] Lower
+  volume and single-family zoning lowered 2010 population density. [verified] In 2000–2012
+  sales, within census tracts and with 1922 land use, land values and demographics controlled,
+  a one-standard-deviation rise in the 1923 single-family share within a quarter mile raises
+  prices by 1.18%; the premium is in the half of the city undeveloped in 1922. [verified] The
+  price estimates rest on observed controls, not the border design, so how much reflects where
+  the Commission chose to zone for single-family homes is [open].
+properties:
+  identification: hedonic
+  effect_value: 0.0118
+  effect_unit: change in log single-family sale price per one-standard-deviation increase in the share of land within a quarter mile zoned single-family residential in 1923, relative to apartment zoning (SE 0.0037); 0.0144 for a quarter to half a mile and 0.0162 for half a mile to a mile
+  place: City of Chicago; 14,582 city blocks for land use, 50,556 single-family sales 2000–2012 for prices
+  conditions: |
+    OLS with robust standard errors. Price regressions add housing characteristics, census tract
+    and year-month of sale fixed effects to the 1922 controls: geography, rail and street
+    proximity, pre-zoning commercial and industrial uses and tall buildings within the block and
+    500- and 1,000-foot rings, 1920 demographics and 1913 land values. Zoning variables are
+    standardized. Read from the September 2016 NBER working paper; the published article was
+    not read. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2018-01-006.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
