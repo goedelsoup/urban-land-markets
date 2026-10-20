@@ -7,7 +7,12 @@ description: |
   through it, and every other market response in the corpus either assumes it or qualifies it.
   [inference] How fully a change is capitalized depends on how elastic supply is in that place —
   where new housing can be built, more of the change shows up as quantity and less as price.
-  [inference] Across US cities, federal income taxes change what land captures. In Albouy's
+  [inference] Step 1's new rail station has been observed. Where London's 1999 Jubilee Line and
+  DLR extensions brought a station within 2km, prices rose about 2.1% for each kilometre nearer
+  over the next two years, against 8.5% in a cross-section of the same sales (Gibbons and Machin
+  2005). [verified] So access is capitalized, and within two years; the authors read the
+  cross-section's fourfold gradient as unobserved place effects, though it may also be the
+  long run their window cannot see. [inference] Across US cities, federal income taxes change what land captures. In Albouy's
   calibrated Rosen–Roback model, land rents capture about 1.17 of each dollar of quality of life,
   because amenities households value lower wages and so taxes, but only 0.66 of each dollar of
   productivity, because higher wages raise federal taxes. [verified] So between cities, land
@@ -74,6 +79,8 @@ links:
   - target: ../../catalog/doi-10-1257-pandp-20191023.md
     relationship: cites
   - target: ../../catalog/doi-10-3386-w30083.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2004-10-002.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

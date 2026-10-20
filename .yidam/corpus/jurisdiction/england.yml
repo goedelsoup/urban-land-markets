@@ -10,7 +10,9 @@ description: |
   gaining little in taxes from what they permit. [verified] That is the
   discretionary approval this corpus counts as restrictive land-use regulation, so England
   enacts it. [inference] Whether the rest of the United Kingdom should be held with it is
-  [open] until a finding observed there is held. Prices observed here are stated in pounds
+  [open] until a finding observed there is held. Gibbons and Machin's London rail-station
+  evidence is held here too, since Greater London is in England and the sample's 30km circle
+  around Holborn stays inside it. [inference] Prices observed here are stated in pounds
   sterling.
 properties:
   level: subnational
@@ -19,6 +21,8 @@ links:
   - target: ../policy-instrument/land-use-regulation.yml
     relationship: enacts
   - target: ../../catalog/doi-10-1111-ecoj-12213.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2004-10-002.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
