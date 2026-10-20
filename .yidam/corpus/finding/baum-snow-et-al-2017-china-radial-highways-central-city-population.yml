@@ -1,0 +1,45 @@
+class: finding
+label: Baum-Snow et al. 2017 — radial highways and the population of Chinese central cities
+description: |
+  Across 257 prefectures in China's primarily Han provinces, each radial limited-access highway
+  in 2010 lowered the change in log central-city population from 1990 to 2010 by 0.0423
+  (SE 0.0223, significant at the 10% level), about 4%. That is instrumental variables, with
+  the radial roads, railways and ring roads of 1962 as instruments, central cities held to
+  their 1990 core-city boundaries, and prefecture population growth instrumented by migration.
+  [verified] Central-city population grew 54% over the period against 5% in the rest of the
+  prefectures, so the highways slowed a centralization rather than reversing it; the authors
+  say so. [verified] Radial highways did not change prefecture population growth, so the
+  estimate is a shift of residents from the central city to the rest of the prefecture.
+  [verified] Adding a ring road gives −0.0587 per ray and −0.2520 for the ring, on a weak
+  first stage (F 4.05); without the West, rays are at least −0.059. [verified] About half the
+  response came by 1999. [verified] Radial railways did not move population but moved
+  industry: each lowered central-city industrial GDP by 0.239 log points. [verified]
+  Old roads had no measured effect on 1982–90 decentralization, which is the case that the
+  response began with the reforms of the 1990s and that 1962 networks act only through 2010
+  ones. [verified] The effect is about a third of the US estimate of −0.142 per ray over
+  1950–1990, in cities where few commuted by car (10% in Guangzhou), so whether it runs through
+  commuting or through the jobs and land conversion the roads brought is [open].
+properties:
+  identification: instrumental-variables
+  effect_value: -0.0423
+  effect_unit: change in log constant-boundary central-city population, 1990–2010, per radial limited-access highway in 2010 (SE 0.0223, clustered by province)
+  place: 257 prefectures in the primarily Han provinces of China, on 2005 prefecture boundaries, with central cities held to 1990 core-city boundaries
+  conditions: |
+    Table 4, column 2: long differences 1990–2010, the 1990 highway stock taken as zero, 2010
+    radial highways instrumented by 1962 radial roads (first stage 0.361, SE 0.086, F 13.1).
+    Δln prefecture population is instrumented with 1985–90 province-to-prefecture migration
+    shares times 1995–2000 out-migrants (coefficient 0.81). Controls are ln central-city area,
+    ln prefecture area, a provincial-capital indicator, ln 1982 prefecture population, and 1982
+    prefecture shares with high school or more and in manufacturing. A ray is counted as the
+    smaller number of crossings of rings 5km and 10km from the CBD, the brightest 1992
+    lights-at-night cell.
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: supports
+  - target: ../jurisdiction/china.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-00660.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

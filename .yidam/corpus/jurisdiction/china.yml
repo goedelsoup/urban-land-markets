@@ -1,0 +1,24 @@
+class: jurisdiction
+label: China
+description: |
+  The People's Republic of China, where Baum-Snow, Brandt, Henderson, Turner and Zhang study how
+  the highways, ring roads and railways built after 1990 shaped the central cities of 257
+  prefectures in its primarily Han provinces. [verified] Prefectures are subnational units, and
+  each central city is held to its 1990 core-city boundaries, so as elsewhere the cities are
+  held in prose and the country is the jurisdiction. [inference] In 1990 citizenship was held
+  in either the urban or the rural sector by birthright and migration between them was strictly
+  controlled. Urban land and industry were owned by the state, the land of the surrounding
+  rural counties by local collectives, and there was no formal way for a city resident or firm
+  to acquire rural land rights and move out. [verified] The study treats the market response to
+  transport as beginning with the reforms of the 1990s. [verified] No price of land is observed
+  here, and how land came to be priced after the reforms, and so whether capitalization runs as
+  it does where land is held freehold, is [open]. Prices observed here are stated in renminbi
+  (yuan).
+properties:
+  level: national
+  currency: CNY
+links:
+  - target: ../../catalog/doi-10-1162-rest-a-00660.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
