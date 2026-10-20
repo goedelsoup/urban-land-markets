@@ -54,6 +54,8 @@ Sorted by: kind, then alphabetically.
 | [gyourko-hartley-krimmel-2021-wharton-2018.yml](finding/gyourko-hartley-krimmel-2021-wharton-2018.yml) | finding | Gyourko, Hartley and Krimmel 2021 — The 2018 Wharton Index and Change Since 2006 | 3 | 9v / 1i / 1o | — | 41 |
 | [gyourko-mayer-sinai-2013-superstar-cities.yml](finding/gyourko-mayer-sinai-2013-superstar-cities.yml) | finding | Gyourko, Mayer and Sinai 2013 — Superstar Cities | 5 | 6v / 3i / 0o | — | 46 |
 | [gyourko-saiz-summers-2008-wharton-index.yml](finding/gyourko-saiz-summers-2008-wharton-index.yml) | finding | Gyourko, Saiz and Summers 2008 — The Wharton Residential Land Use Regulatory Index | 3 | 7v / 2i / 1o | — | 44 |
+| [heblich-redding-sturm-2020-london-commuting-gravity.yml](finding/heblich-redding-sturm-2020-london-commuting-gravity.yml) | finding | Heblich, Redding and Sturm 2020 — the 1921 commuting gravity of Greater London | 4 | 3v / 1i / 1o | — | 36 |
+| [heblich-redding-sturm-2020-london-railway-parish-population.yml](finding/heblich-redding-sturm-2020-london-railway-parish-population.yml) | finding | Heblich, Redding and Sturm 2020 — steam railways and the population of London's parishes | 4 | 4v / 2i / 1o | — | 41 |
 | [hilber-vermeulen-2016-england-planning-constraints.yml](finding/hilber-vermeulen-2016-england-planning-constraints.yml) | finding | Hilber and Vermeulen 2016 — The Impact of Supply Constraints on House Prices in England | 5 | 4v / 1i / 1o | — | 41 |
 | [ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml](finding/ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml) | finding | Ho, Hsieh, Hsu and Luo 2026 — Residential–Commercial Zoning Wedges in US Cities and Taipei | 5 | 5v / 2i / 1o | — | 48 |
 | [hsieh-moretti-2019-spatial-misallocation.yml](finding/hsieh-moretti-2019-spatial-misallocation.yml) | finding | Hsieh and Moretti 2019 — Spatial Misallocation from Housing Constraints | 5 | 7v / 1i / 1o | — | 44 |
@@ -74,7 +76,7 @@ Sorted by: kind, then alphabetically.
 | [song-2026-minimum-lot-size-panel.yml](finding/song-2026-minimum-lot-size-panel.yml) | finding | Song 2026 — Measuring Minimum Lot Size Regulation from the Housing Stock | 3 | 6v / 1i / 0o | — | 37 |
 | [turner-haughwout-van-der-klaauw-2014-border-land-prices.yml](finding/turner-haughwout-van-der-klaauw-2014-border-land-prices.yml) | finding | Turner, Haughwout and van der Klaauw 2014 — Land Use Regulation and Welfare | 5 | 5v / 0i / 1o | — | 39 |
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
-| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 4 | 2v / 3i / 1o | — | 28 |
+| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 5 | 3v / 3i / 1o | — | 32 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 4 | 4v / 2i / 0o | — | 25 |
 | [saint-paul.yml](jurisdiction/saint-paul.yml) | jurisdiction | Saint Paul | 3 | 1v / 2i / 0o | — | 18 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
@@ -87,20 +89,23 @@ Sorted by: kind, then alphabetically.
 | [residential-landlords.yml](market-agent/residential-landlords.yml) | market-agent | Residential Landlords | 2 | 0v / 2i / 1o | — | 20 |
 | [young-college-educated-households.yml](market-agent/young-college-educated-households.yml) | market-agent | Young College-Educated Households | 2 | 3v / 1i / 1o | — | 24 |
 | [central-consumption-amenities.yml](market-driver/central-consumption-amenities.yml) | market-driver | Central Consumption Amenities | 2 | 0v / 2i / 1o | — | 17 |
-| [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 2 | 0v / 5i / 1o | — | 21 |
+| [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 3 | 0v / 6i / 1o | — | 27 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 2 | 2v / 3i / 0o | — | 23 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 5 | 3v / 4i / 0o | — | 32 |
+| [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
-| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 9 | 10v / 8i / 1o | — | 86 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 12 | 8v / 12i / 1o | — | 94 |
+| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 10 | 11v / 8i / 2o | — | 93 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 13 | 9v / 14i / 1o | — | 103 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
+| [suburbanization.yml](market-response/suburbanization.yml) | market-response | Suburbanization | 3 | 2v / 4i / 1o | — | 50 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city.yml](model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml) | model | Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model | 5 | 4v / 1i / 1o | — | 44 |
-| [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 5 | 2v / 3i / 1o | — | 46 |
+| [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 7 | 3v / 4i / 1o | — | 54 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
+| [heblich-redding-sturm-commuting-gravity-city.yml](model/heblich-redding-sturm-commuting-gravity-city.yml) | model | Heblich–Redding–Sturm Commuting-Gravity City Model | 6 | 4v / 3i / 0o | — | 50 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 4 | 1v / 3i / 1o | — | 35 |
 | [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 3 | 1v / 2i / 1o | — | 26 |
 | [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 8 | 9v / 3i / 1o | — | 66 |
@@ -117,6 +122,11 @@ Sorted by: kind, then alphabetically.
 | [alonso-muth-mills-bid-rent-y.yml](parameter/alonso-muth-mills-bid-rent-y.yml) | parameter | Bid-Rent Model — Household Income (y) | 2 | 0v / 1i / 1o | — | 17 |
 | [ciccone-hall-density-production-gamma.yml](parameter/ciccone-hall-density-production-gamma.yml) | parameter | Ciccone–Hall Density Production — Returns to Density (γ) | 4 | 2v / 0i / 1o | — | 23 |
 | [ciccone-hall-density-production-theta.yml](parameter/ciccone-hall-density-production-theta.yml) | parameter | Ciccone–Hall Density Production — Density-Index Elasticity (θ) | 4 | 2v / 1i / 0o | — | 25 |
+| [heblich-redding-sturm-commuting-gravity-city-epsilon-phi.yml](parameter/heblich-redding-sturm-commuting-gravity-city-epsilon-phi.yml) | parameter | Heblich–Redding–Sturm Commuting-Gravity City — Commuting Elasticity to Travel Time (εφ) | 4 | 2v / 2i / 0o | — | 29 |
+| [heblich-redding-sturm-commuting-gravity-city-epsilon.yml](parameter/heblich-redding-sturm-commuting-gravity-city-epsilon.yml) | parameter | Heblich–Redding–Sturm Commuting-Gravity City — Fréchet Shape (ε) | 3 | 2v / 1i / 0o | — | 25 |
+| [heblich-redding-sturm-commuting-gravity-city-eta.yml](parameter/heblich-redding-sturm-commuting-gravity-city-eta.yml) | parameter | Heblich–Redding–Sturm Commuting-Gravity City — Residential Externality (η) | 3 | 1v / 0i / 1o | — | 23 |
+| [heblich-redding-sturm-commuting-gravity-city-mu.yml](parameter/heblich-redding-sturm-commuting-gravity-city-mu.yml) | parameter | Heblich–Redding–Sturm Commuting-Gravity City — Floor-Space Supply Elasticity (µ) | 3 | 3v / 0i / 1o | — | 25 |
+| [heblich-redding-sturm-commuting-gravity-city-psi.yml](parameter/heblich-redding-sturm-commuting-gravity-city-psi.yml) | parameter | Heblich–Redding–Sturm Commuting-Gravity City — Production Externality (ψ) | 3 | 1v / 0i / 1o | — | 23 |
 | [hedonic-price-function-beta-k.yml](parameter/hedonic-price-function-beta-k.yml) | parameter | Hedonic Price Function — Implicit Price Coefficient (β_k) | 2 | 0v / 1i / 1o | — | 20 |
 | [hedonic-price-function-beta-test-score.yml](parameter/hedonic-price-function-beta-test-score.yml) | parameter | Hedonic Price Function — Coefficient on Elementary Test Score (β_test) | 5 | 3v / 3i / 1o | — | 34 |
 | [residual-land-value-pro-forma-build-period.yml](parameter/residual-land-value-pro-forma-build-period.yml) | parameter | Pro Forma — Build Period | 2 | 0v / 1i / 1o | — | 17 |
