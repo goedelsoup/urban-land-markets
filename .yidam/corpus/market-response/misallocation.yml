@@ -36,5 +36,9 @@ properties:
 links:
   - target: ../location-choice/residential-location-choice.yml
     relationship: shifts
+  - target: ../../catalog/doi-10-1257-000282803769206188.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-aer-20181289.md
+    relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
