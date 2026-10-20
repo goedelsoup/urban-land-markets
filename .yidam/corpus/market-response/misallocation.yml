@@ -16,6 +16,13 @@ description: |
   The size of the total loss is [open]. Diamond, McQuade and Qian find San Francisco rent
   control lowered covered tenants' moves, which is the lock-in this pathway runs through, but
   they do not measure fit between household and unit. [inference]
+  A second, indirect test comes from Germany's rent brake, which caps only part of each market.
+  There, new, exempt units' asking rents rose about 3% within months of the cap. [verified]
+  Mense, Michelsen and Kholodilin's model shows that under partial control the free-market rent
+  rises only if units go to households valuing them below the old market rent. So the rise is
+  evidence of misallocation through that model, not an observed allocation. [inference] The two
+  tests measure different things, fit in one city and a price spillover across segments, and
+  neither measures the other's. [inference]
 properties:
   pathway: |
     1. A ceiling holds rents for some units below what the market would set.
@@ -31,6 +38,9 @@ properties:
     sort units to those who value them most, so the loss is only undersupply. Place
     differences: what looks like misallocation in a regulated city is that city's own housing
     costs and tastes, which a comparison with other cities cannot separate from regulation.
+    Supply shift: a partial cap raises free-market rents because controlled units leave the
+    rental stock, by conversion or sale, not because the wrong households hold them, which
+    Mense, Michelsen and Kholodilin name and judge too slow to matter within months.
   effect_standing: inference
   standing: inference
 links:
@@ -39,6 +49,8 @@ links:
   - target: ../../catalog/doi-10-1257-000282803769206188.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-aer-20181289.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2022-103513.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
