@@ -25,11 +25,22 @@ description: |
   counties — Miami (0.60), Fort Lauderdale (0.65) and West Palm Beach (0.83) — are among his
   least elastic. [verified] Whether Ihlanfeldt's positive point estimates in the most fragmented
   counties reflects fragmentation or inelastic supply is [open].
+  The cross-metro results here measure regulation with one index, built from planning
+  officials' answers to a survey around 2005 (Gyourko, Saiz and Summers 2008). Its single factor
+  loads most on reported approval delay and political pressure, and its eleven subindices are
+  only weakly correlated with each other. A metro's value is the mean over its 11 to 95
+  responding municipalities, and central cities score lower than their suburbs. [verified]
+  Delay can lengthen because more projects are proposed, which fits Saiz's finding that
+  regulation is stricter where demand grew. [inference] So a metro's index is one survey's
+  reading of its municipalities, and it may not describe the rules most of its housing is built
+  under. [inference] Whether its ranking held before the 2000s is [open].
   With observed land prices, the gap between housing price and input cost can be measured
   directly. Across 230 metros in 2005–2010, holding land and construction prices fixed, a
   one-standard-deviation increase in the Wharton index raises housing prices by 0.081 log points
   (0.135–0.169 with regulation instrumented, on instruments the paper's own tests question).
-  State political and court involvement weigh most among its subindices. [verified] Where the
+  State political and court involvement weigh most among its subindices. [verified] The
+  aggregate index gives court involvement a loading of −0.03, so it carries almost none of one
+  of the two subindices that raise costs most. [verified] Where the
   Bay Area land prices were read as an amenity, across metros with natural and artificial amenities controlled the predicted
   regulatory cost shows no quality-of-life benefit across metros, and the paper puts the cost of
   moving from the 5th percentile of regulation to the mean at about 2.3% of income (Albouy and
@@ -93,6 +104,8 @@ links:
   - target: ../../catalog/doi-10-1257-mac-20170388.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-mac-20230141.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1177-0042098007087341.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
