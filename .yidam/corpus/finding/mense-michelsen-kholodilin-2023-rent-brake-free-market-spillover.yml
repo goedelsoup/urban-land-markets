@@ -1,0 +1,39 @@
+class: finding
+label: Mense, Michelsen and Kholodilin 2023 — the rent brake's free-market spillover
+description: |
+  When Germany's rent brake took effect, state by state in 2015–16, asking rents of newly
+  built, exempt dwellings rose 2.9% (SE 1.0) relative to states not yet treated, once the first
+  two months are dropped. [verified] Over those two months the rise is small and not
+  significant. [verified] Controlled units' asking rents fell 1.5% from the first month, and
+  3.3% relative to new units in fast-growth postal codes. [verified] Against
+  propensity-weighted untreated municipalities the rise for new units is 3.3–3.8%. [verified]
+  Random start dates and untreated cities give effects near zero. [verified]
+  The paper's model reads a free-market rise under partial control as households valuing units
+  below the old market rent displacing those valuing them more, so this is evidence for
+  misallocation only through that model. [inference] No allocation of households to units is
+  observed, and the welfare loss is not estimated. [verified] Read from the 2019 working paper;
+  whether the published estimates match is [open].
+properties:
+  identification: regression-discontinuity
+  effect_value: 0.029
+  effect_unit: log points of asking rent for newly built, uncontrolled dwellings after the rent brake took effect, relative to states not yet treated (regression discontinuity in time, quadratic trends by state, Gaussian kernel, months 0 and 1 excluded; SE 0.010)
+  place: German municipalities under the rent brake in the eleven adopting states, listings by postal code
+  conditions: |
+    Asking rents from Immonet, Immowelt and Immobilienscout24, July 2011 to November 2016, with
+    hedonic controls and postal-code effects. Six-month windows around each state's start date,
+    June 2015 to April 2016, so not-yet-treated states are the controls. 36,353 listings of new
+    units (building age zero). Asking, not contract, rents; enforcement of the cap is by tenant
+    suit only. Read from FAU Discussion Paper 06/2019 (Table 3, model 5); the JUE article was
+    not read. [verified]
+  standing: inference
+links:
+  - target: ../market-response/misallocation.yml
+    relationship: supports
+  - target: ../market-measure/residential-rent.yml
+    relationship: measures
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2022-103513.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

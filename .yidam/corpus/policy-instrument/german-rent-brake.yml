@@ -1,0 +1,42 @@
+class: policy-instrument
+label: German Rent Brake (Mietpreisbremse)
+description: |
+  Germany's cap on rents in new tenancies of existing dwellings in declared tight housing
+  markets, switched on by eleven states between June 2015 and April 2016. [verified] Rents in a
+  new contract may not exceed the local reference rent by more than 10%, and new buildings are
+  exempt, so each covered market is split into a controlled and a free segment. [verified] It
+  is second-generation control: it caps the rent at letting, not the rent of a sitting tenant.
+  [inference]
+  On the market side, controlled asking rents fell 1–4% against new units when the cap took
+  effect, and new units' asking rents rose about 3% within months. [verified] Through the
+  authors' model the rise is a sign of misallocation, which is [inference]. Short moves by
+  high-income households fell. No effect on completions or maintenance shows by 2017.
+  [verified]
+properties:
+  instrument_kind: rent-regulation
+  lever: |
+    Which municipalities, or parts of them, a state declares tight housing markets, for up to
+    five years, on any of four criteria: rents growing faster than the national average, a
+    rent-to-income ratio well above it, population growing faster than new construction, or low
+    vacancy with high demand. The ceiling for a new contract is the local reference rent plus
+    10%, the reference rent coming from the municipality's rent survey (Mietspiegel) where one
+    exists. Four exemptions: dwellings first used after 1 October 2014 and all their later
+    contracts, temporary lets, the first contract after a refurbishment costing a third of
+    rebuilding, and a previous rent already above the ceiling, which may be charged again.
+    Enforcement is by tenant suit only, with refund of the excess. [verified] This is the rule
+    as Mense, Michelsen and Kholodilin describe it in 2019, not the statute, and later
+    amendments are not held. [verified]
+  boundary: |
+    This corpus holds the instrument whole. No revenue is raised, so civic-infrastructure owns
+    no part of it. The new-building exemption bears on land-use-activity's ground, where new
+    construction is decided; where that line falls is [open].
+links:
+  - target: ../market-response/misallocation.yml
+    relationship: drives
+    claim_tag: inference
+  - target: ../jurisdiction/germany.yml
+    relationship: enacted-in
+  - target: ../../catalog/doi-10-1016-j-jue-2022-103513.md
+    relationship: cites
+  - target: ../policy-instrument.ont.yml
+    relationship: instance-of
