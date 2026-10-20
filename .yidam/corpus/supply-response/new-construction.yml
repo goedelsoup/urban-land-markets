@@ -30,7 +30,9 @@ description: |
   [verified] So step 1 drives building only where price sits near cost. Above it, permission
   binds. Below it, durable housing is not torn down, so the stock does not shrink and prices
   fall instead. [inference] Their cost includes an assumed, not observed, 20% land share.
-  [verified]
+  [verified] Across states over 1940–2010, 10% higher income goes with a permitting rate 0.5
+  points of the stock higher a year in state-years with the least land-use litigation, and with
+  none in those with the most (Ganong and Shoag 2017). [verified]
   It changes residential rent: added units absorb demand that would otherwise bid for
   existing homes, which is what Asquith, Mast and Reed (2023) report near new buildings.
   [inference]
@@ -61,6 +63,8 @@ links:
   - target: ../../catalog/doi-10-1086-429979.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-jep-32-1-3.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2017-07-002.md
     relationship: cites
   - target: ../supply-response.ont.yml
     relationship: instance-of
