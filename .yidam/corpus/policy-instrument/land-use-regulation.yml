@@ -33,14 +33,23 @@ description: |
   Delay can lengthen because more projects are proposed, which fits Saiz's finding that
   regulation is stricter where demand grew. [inference] So a metro's index is one survey's
   reading of its municipalities, and it may not describe the rules most of its housing is built
-  under. [inference] Whether its ranking held before the 2000s is [open].
+  under. [inference] A 2018 re-survey gives a second edition that loads most on court and
+  political involvement rather than delay, so the two cannot be compared in level; CBSA dummies
+  explain 45% of its variation across communities (Gyourko, Hartley and Krimmel 2021).
+  [verified] No metro in the 2006 top quartile is lightly regulated in 2018, and the two
+  editions' metro values correlate 0.66 across 33 matched metros, with the bottom of the
+  ranking moving more than the top. [inference] In the communities answering both surveys,
+  rezoning needed approval from more bodies and larger minimum lots, while exactions declined.
+  [verified] So the ranking held at the top over 2006–2018, and whether it held before the
+  2000s is [open].
   With observed land prices, the gap between housing price and input cost can be measured
   directly. Across 230 metros in 2005–2010, holding land and construction prices fixed, a
   one-standard-deviation increase in the Wharton index raises housing prices by 0.081 log points
   (0.135–0.169 with regulation instrumented, on instruments the paper's own tests question).
   State political and court involvement weigh most among its subindices. [verified] The
   aggregate index gives court involvement a loading of −0.03, so it carries almost none of one
-  of the two subindices that raise costs most. [verified] The Bay Area land prices were read
+  of the two subindices that raise costs most. [verified] The 2018 edition, which measures
+  court involvement from survey answers rather than state ratings, loads it most. [verified] The Bay Area land prices were read
   as an amenity; across metros, with natural and artificial amenities controlled, the predicted
   regulatory cost shows no quality-of-life benefit, and the paper puts the cost of
   moving from the 5th percentile of regulation to the mean at about 2.3% of income (Albouy and
@@ -106,6 +115,8 @@ links:
   - target: ../../catalog/doi-10-1257-mac-20230141.md
     relationship: cites
   - target: ../../catalog/doi-10-1177-0042098007087341.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2021-103337.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
