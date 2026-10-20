@@ -16,7 +16,13 @@ description: |
   The plan connected cities as they were in 1940 and does not predict their 1940–1950 growth,
   which is the case for exogeneity. [verified] Without controls for metro growth and city size
   the estimate is near zero, and jobs left the centres too, so the effect may run partly
-  through jobs that people followed. [inference]
+  through jobs that people followed. [inference] In the published article, as Cox, Gordon and
+  Redfearn quote it, the 8% counterfactual uses −0.09, the lower bound of the draft's range.
+  [verified] The author's reply holds that identification rests on the 1947 plan and not on
+  the monocentric model. It cites 1950-geography San Diego growing 72% to 1990 as proof that an
+  8% gain was physically possible. The author agrees that undeveloped land inside some central
+  cities in 1950 limits how far the effect carries. [verified] The San Diego figure is from the
+  published appendix, unread here, and is [open].
 properties:
   identification: instrumental-variables
   effect_value: -0.142
@@ -36,6 +42,10 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../../catalog/doi-10-1162-qjec-122-2-775.md
+    relationship: cites
+  - target: ../../catalog/econjwatch-2008-cox-gordon-redfearn-highway-penetration.md
+    relationship: cites
+  - target: ../../catalog/econjwatch-2008-baum-snow-reply.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
