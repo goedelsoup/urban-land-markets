@@ -1,0 +1,41 @@
+class: finding
+label: Mayer and Somerville 2000 — Land Use Regulation and New Construction
+description: |
+  Across 44 US metropolitan areas over 1985–1996, metros where planners reported longer
+  subdivision approval issued fewer single-family permits. Each added month goes with 0.100
+  log points fewer quarterly permits by GLS and 0.127 by OLS, and each added route for growth
+  management with 0.062 to 0.080 fewer. [verified] Permits respond to price changes over six
+  quarters with a summed elasticity near 15. That response is 20% smaller where approval takes
+  more than four months and 30% smaller where any growth management exists, and most of the
+  gap is in the third to fifth lagged quarters. [verified] An impact-fee dummy is negative and
+  not significant, so delay matters more than fees on this survey's measures. [verified]
+  Regulation is one value per metro from a survey published in 1991. With it instrumented,
+  the delay coefficient is −0.093 with a t-statistic of about 1.75. [verified] That
+  regulation causes the lower and slower response, rather than going with places where demand
+  for building differs, is [open]. The direction is consistent with the corpus's account that
+  permission, not land alone, limits supply. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: -0.100
+  effect_unit: change in log quarterly single-family building permits per additional month of reported subdivision approval time, GLS with metro-specific variance and common AR(1) errors (SE 0.029); −0.127 (SE 0.017) by OLS, −0.093 (SE 0.053) with regulation instrumented; separately, the six-quarter summed price elasticity of permits is 20% lower where approval exceeds four months and 30% lower where any growth management exists
+  place: 44 US metropolitan areas, quarterly, 1985–1996, on post-1993 boundaries
+  conditions: |
+    Log single-family permits on the current and five lagged quarterly changes in the OFHEO
+    repeat-sales price index, the change in the real prime rate, log 1980 population, quarter
+    dummies and a metro-specific trend; 2,086 metro-quarters in Table 2 and 2,068 in Table 3.
+    Regulation from the Wharton Urban Decentralization Project survey of local planners
+    (Linneman and Summers 1991): months to subdivision approval (mean 3.67, SD 2.01), a 0–5
+    count of the ways growth management was introduced, and an impact-fee dummy. Instruments
+    include the number of jurisdictions with land-use control, Reagan's 1984 vote share,
+    congestion, 1975 income, schooling, 1980 population and state citizen referendums. Read in
+    the published article. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-s0166-0462-00-00055-7.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
