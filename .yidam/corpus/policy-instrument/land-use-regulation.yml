@@ -114,6 +114,12 @@ description: |
   2000–2012 sale prices by 1.2% (Shertzer, Twinam and Walsh 2018, read in its 2016 version).
   [verified] That price estimate rests on observed controls, not the border design, and comes
   from one city, so it narrows but does not settle the question above. [inference]
+  In Seattle the 1923 use map carried into the 1957 rezoning even after the land use of 1952 is
+  held fixed, weighing about twice as much as that land use. Building against the map was
+  common, with 9.8% of parcels vacant in 1920 developed in conflict with it and only a quarter
+  of those given variances (Twinam 2018). [verified] So within a city the rule itself persisted
+  rather than following the market. [inference] Both cities' estimates rest on observed
+  controls, and neither speaks to rankings across metros. [inference]
   One density rule has been priced on its own. Minimum lot areas, inferred from where lot sizes
   of new single-family homes bunch, are an acre or more somewhere in 39% of US metro
   municipalities. Across municipal borders in 20 states, a doubled minimum goes with 13.6%
@@ -181,6 +187,8 @@ links:
   - target: ../../catalog/song-2026-minimum-lot-size-panel.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2018-01-006.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2018-08-004.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of

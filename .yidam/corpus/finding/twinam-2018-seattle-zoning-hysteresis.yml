@@ -1,0 +1,31 @@
+class: finding
+label: Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015
+description: |
+  In central Seattle, a parcel's 1923 use zoning predicts its zoning in the 1957 comprehensive
+  rezoning even after 1952 land use, 1950 demographics and transport are controlled: 1923
+  manufacturing zoning raises the chance of 1957 manufacturing zoning by 46–62 points, and
+  1923 zoning weighs about twice as much as 1952 land use. [verified] Compliance was imperfect:
+  9.8% of parcels vacant in 1920 were built against the ordinance by 1952, a quarter of them
+  with a variance. [verified] 1923 zoning still predicts 2015 land use once the 1950s variables
+  are held, which the author reads as the rule's own persistence. [verified] The estimates
+  condition on observables and the sample has no single-family zoning, so whether this holds
+  under a quasi-experimental design or for residential density rules is [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 0.455
+  effect_unit: change in the probability that a parcel was zoned for manufacturing in 1957 if it was zoned for manufacturing in 1923, relative to multifamily zoning, conditional on 1920 and 1952 land use, 1920 and 1950 demographics, geography and transport (SE 0.067, 2,270 parcels that changed use 1920–1952); 0.618 (SE 0.092) in the 882-parcel comprehensive sample
+  place: Thirteen central Seattle neighbourhoods; 882 parcels in Lower Queen Anne and 2,270 parcels that changed use 1920–1952
+  conditions: |
+    Linear probability models, standard errors clustered by block. Land use from Seattle City
+    Planning Commission surveys of 1920 and 1952 and King County parcels in 2015; 1923 use
+    zoning, a 1953 survey of variances, and the 1957 rezoning, consolidated to multifamily,
+    business, commercial and manufacturing classes. Read from the published article as posted
+    by the author. [verified]
+  standing: inference
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2018-08-004.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
