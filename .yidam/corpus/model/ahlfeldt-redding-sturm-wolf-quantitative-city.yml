@@ -1,0 +1,44 @@
+class: model
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model
+description: |
+  The model of a city of many blocks in which firms are more productive near other workplaces,
+  residents value living near other residents, and workers choose where to live and where to
+  work, trading wages and amenities against commuting time. [verified] Unlike the bid-rent model
+  it has no single centre: where activity concentrates is decided by the blocks' fundamentals
+  and by the agglomeration and dispersion forces together. [verified] With exogenous
+  productivity and amenities it has a unique equilibrium. With agglomeration it can have many,
+  and the authors' counterfactuals take the one nearest the observed. [verified] Given the
+  parameters, each block's productivity and amenity fundamentals are recovered exactly from
+  floor prices, employment by workplace and residence, and travel times. [verified] It formalizes
+  agglomeration as spillovers that decay with travel time, and capitalization as floor prices
+  that move with access to employment and to residents. [inference] Whether the spillover
+  parameters estimated in Berlin hold in other cities is [open].
+properties:
+  model_family: spatial-equilibrium
+  formulation: |
+    Workers draw Fréchet-distributed idiosyncratic utility (shape ε) for each pair of residence i
+    and workplace j. Utility is Cobb-Douglas in goods and floor space (floor-space share 1 − β),
+    times amenity Bᵢ, divided by a commuting cost dᵢⱼ = e^(κτᵢⱼ), where τᵢⱼ is travel time in
+    minutes. Commuting flows follow a gravity equation with semi-elasticity ν = εκ in travel time.
+    Firms produce with Cobb-Douglas technology in labour and floor space (floor-space share 1 − α)
+    at productivity Aⱼ. Floor space is built from capital and land with land share 1 − µ, so
+    floor price Q = χR^(1−µ) for land price R.
+    Productivity is Aⱼ = aⱼ·Υⱼ^λ, with Υⱼ the sum of workplace employment densities discounted
+    by e^(−δτ). Amenity is Bᵢ = bᵢ·Ωᵢ^η, with Ωᵢ the sum of residence employment densities
+    discounted by e^(−ρτ). aⱼ and bᵢ are fundamentals; λ and η the agglomeration elasticities;
+    δ and ρ their decay per minute. A block's floor space goes to commercial use only where the
+    commercial price exceeds ξᵢ times the residential price, ξᵢ ≥ 1 being one plus the tax
+    equivalent of land-use rules that restrict commercial use. Population moves freely between
+    the city and the wider economy at a reservation utility.
+  standing: inference
+links:
+  - target: ../market-response/agglomeration.yml
+    relationship: formalizes
+  - target: ../market-response/capitalization.yml
+    relationship: formalizes
+  - target: ../location-choice/residential-location-choice.yml
+    relationship: represents
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

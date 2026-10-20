@@ -1,0 +1,42 @@
+class: finding
+label: Ahlfeldt, Redding, Sturm and Wolf 2015 — Berlin's division and West Berlin floor prices
+description: |
+  From 1936 to 1986, West Berlin blocks less than 1.25km from the pre-war centre lost 0.800 log
+  points of floor price relative to blocks more than 3.75km away, about 55%. [verified] The loss
+  shrinks with distance, cell by 500m cell, to 0.291 at 3.25–3.75km, and most of it had happened
+  by 1966. 1928–1936 shows no such gradient. [verified] After reunification, 1986–2006, the same
+  first cell gained 0.398 log points, about 49%, and blocks beyond 2.25km gained 0.033 or less.
+  [verified] District fixed effects, grid cells for distance to the Wall and the Kurfürstendamm,
+  and block characteristics shrink the division effect to 0.50–0.57, which the authors read as the centre's loss rather
+  than the Wall's disamenity. [verified]
+  Floor prices are built from assessed land values with an assumed land share of 0.25, so the
+  same result in land values is four times larger in logs. [inference] Holding productivity and
+  amenities fixed, the authors' model reproduces about half the division effect, −0.408; with
+  their estimated spillovers, −0.781. That is the paper's model, not an observed split.
+  [inference] So the lost access to East Berlin's jobs and residents was capitalized into West
+  Berlin's land within a few years, and the loss was largest nearest the old centre. [inference]
+properties:
+  identification: difference-in-differences
+  effect_value: -0.800
+  effect_unit: log points of floor-space price, 1936–1986, West Berlin blocks less than 1.25km from the pre-war CBD against blocks more than 3.75km from it, grid cells only (SE 0.071, Conley HAC); floor prices from assessed land values as Q = χR^0.25
+  place: West Berlin, about 9,000 blocks (6,260 with land values in 1936 and 1986), against the pre-war CBD at Friedrichstraße and Leipziger Straße in East Berlin
+  conditions: |
+    Land values per square metre of undeveloped land: Kalweit's 1936 street-level values,
+    aggregated to blocks, and the valuation committee's Bodenrichtwerte for 1986. Long
+    difference of log floor price on six 500m grid cells of distance to the pre-war CBD alone
+    (Table 1, column 1; R² 0.26). The first cell holds 32 blocks and the sixth 195. With
+    district fixed effects, then inner- and outer-boundary, Kurfürstendamm and
+    block-characteristic grid cells and controls, the first cell is −0.503 to −0.567.
+    Reunification, 1986–2006 on 7,050 blocks: +0.398 (SE 0.105), +0.281 with every control.
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/assessed-land-value.yml
+    relationship: measures
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,25 @@
+class: parameter
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Commuting Heterogeneity (ε)
+description: |
+  The pooled efficient GMM estimate of the Fréchet shape of workers' idiosyncratic utility over
+  residence and workplace pairs is 7.7143, standard error 0.1049. [verified] Calibrated instead
+  to the variance of log wages across West Berlin districts in 1986, it is 6.83. [verified]
+  Reading the standard error as a normal spread is conventional, not stated. [inference]
+properties:
+  symbol: epsilon
+  parameter_set: pooled efficient GMM, division and reunification of Berlin
+  value: 7.7143
+  spread: 0.1049
+  unit: dimensionless
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: parameter-of
+  - target: ../finding/ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

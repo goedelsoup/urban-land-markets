@@ -1,0 +1,23 @@
+class: market-measure
+label: Assessed Land Value
+description: |
+  The value a valuation body assigns to a square metre of land as if it were undeveloped,
+  published by zone or street as a guide rather than realized in a sale. [inference] In Berlin
+  the independent valuation committee, the Gutachterausschuss für Grundstückswerte, publishes
+  such values, the Bodenrichtwerte, on detailed maps. They are based on recent transactions by a
+  procedure the committee does not publish. For 1936, a surveyor with a government commission
+  published comparable street-level values (Kalweit 1937). [verified] Ahlfeldt, Redding, Sturm
+  and Wolf report that the committee's 2006 values correlate highly with values they compute
+  from 2000–2012 sales. [verified] An assessed value covers parcels that never sell, which a
+  sale price cannot, but it is only as recent as the transactions behind it and only as
+  accurate as an unpublished method. [inference] It is held with its place, its valuation date
+  and the use the zone is assessed for. [inference]
+properties:
+  measure_kind: price
+  unit: currency per square metre of land
+  indexing: Place of the zone or street and the valuation date, which is its price-year.
+links:
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../market-measure.ont.yml
+    relationship: instance-of

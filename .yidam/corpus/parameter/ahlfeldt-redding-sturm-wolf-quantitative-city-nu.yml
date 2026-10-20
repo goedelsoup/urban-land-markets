@@ -1,0 +1,27 @@
+class: parameter
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Commuting Travel-Time Semi-Elasticity (ν = εκ)
+description: |
+  The pooled efficient GMM estimate of the semi-elasticity of commuting flows with respect to
+  travel time is 0.0987 per minute, standard error 0.0016. [verified] The gravity equation on
+  2008 district commuting flows gives 0.0697 by OLS and 0.0771 by Poisson PML, and the authors
+  take 0.07 from it. [verified] With ε, the pooled value implies a commuting cost of
+  κ = 0.0128 per minute, so 10 minutes of commuting lowers utility to 0.880 of its value. [verified]
+  Reading the standard error as a normal spread is conventional, not stated. [inference]
+properties:
+  symbol: nu
+  parameter_set: pooled efficient GMM, division and reunification of Berlin
+  value: 0.0987
+  spread: 0.0016
+  unit: per minute of travel time
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: parameter-of
+  - target: ../finding/ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
