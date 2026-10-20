@@ -1,0 +1,41 @@
+class: finding
+label: Mense, Michelsen and Kholodilin 2019 — the rent brake and Bavarian land prices
+description: |
+  In Bavarian municipalities where Germany's rent brake took effect in 2015–16, the price of
+  vacant buildable land rose against comparable municipalities without it. In the published
+  article's appendix sample, trimmed and propensity-weighted, the price index rose 0.21 (SE 0.09)
+  in 2016, and the raw price €92.57 a square metre (SE 33.55); the log price rose 0.12, not
+  significant, and nothing is significant in 2015. [verified] The working paper's estimates for
+  2016 run from 0.18 to 0.23 in the index, and are significant in the full sample and when
+  weighted but not when only trimmed. [verified]
+  The new-building exemption is what makes this a capitalization result: the cap leaves new
+  units' rents free, and the authors read a higher expected income from new units as built into
+  the land they can still go on. [inference] Their mechanism for that higher income is
+  misallocation in the controlled stock, which is not observed. [inference] The outcome is a
+  municipality-year average of the few plots sold, some zoned for business, so a shift in which
+  plots sold is not ruled out. [inference] The published article's main estimates are unread
+  and [open].
+properties:
+  identification: difference-in-differences
+  effect_value: 0.21
+  effect_unit: points of a land price index (the municipality's average price per square metre of vacant buildable land sold in the year, over its 2010–12 average) in 2016, rent-brake municipalities against others, trimmed to propensity scores of 0.1–0.9 and weighted by p(1 − p), with covariates (SE 0.09, clustered by municipality)
+  place: Bavarian municipalities, 64 under the rent brake and 103 without it after trimming
+  conditions: |
+    Bavarian Statistical Office aggregate sales of developed, vacant buildable plots by
+    municipality and year, 2014–2016, with municipality and year effects and the area per sale;
+    693 municipality-years. The rent brake covered 144 Bavarian municipalities from 1 August
+    2015 and 137 from 1 January 2016. Plots include land for commercial and industrial use.
+    Read from the article's AEA online appendix (Table 3, model 1) and FAU Discussion Paper
+    24/2017 (Table 6); the article itself was not read. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/land-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-pandp-20191023.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
