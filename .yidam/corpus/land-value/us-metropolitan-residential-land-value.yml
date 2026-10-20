@@ -44,6 +44,12 @@ description: |
   Birmingham the remainder is zero. [verified] So much of what residual methods call land value
   in the most expensive metros is the value of permission to build, not of the ground.
   [inference] How Davis and Palumbo's San Francisco share divides between the two is [open].
+  Glaeser and Gyourko (2018) put a figure on one house. For the median 1,900-square-foot San
+  Francisco home in 2013, price less construction cost and builder's margin leaves about
+  $490,000 of land, against $48,235 assumed for a lightly regulated market. Appendix 2 puts the
+  real land gain on the median home bought there in 1985 at about $272,000 by 2013, a near
+  tripling. [verified] Both are residuals built on an assumed 20% free-market land share, so they
+  carry the same permission value as other residuals. [inference]
   It inheres in the United States because it is the value of US land, located there and
   stated in US dollars. [inference]
 properties:
@@ -63,6 +69,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
     relationship: cites
   - target: ../../catalog/doi-10-1086-429979.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-jep-32-1-3.md
     relationship: cites
   - target: ../jurisdiction/united-states.yml
     relationship: inheres-in
