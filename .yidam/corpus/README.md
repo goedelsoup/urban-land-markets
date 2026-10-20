@@ -87,7 +87,7 @@ Sorted by: kind, then alphabetically.
 | [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 8 | 3v / 8i / 1o | — | 64 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
-| [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 2 | 1v / 4i / 1o | — | 40 |
+| [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 4 | 1v / 4i / 1o | — | 44 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 5 | 2v / 3i / 1o | — | 46 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 4 | 1v / 3i / 1o | — | 35 |
