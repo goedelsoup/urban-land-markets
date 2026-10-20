@@ -9,6 +9,9 @@ description: |
   side, it lowers moves by covered tenants. It also pushes landlords to take units out of the rental market, so rental supply shrinks.
   [verified] The authors believe the shrinkage raised market rents for everyone else; that is
   [inference].
+  Lower moves by covered tenants are the lock-in through which rent control misallocates
+  housing in Glaeser and Luttmer's New York evidence. [inference] Whether San Francisco's
+  covered units are held by households who value them less is not measured, and is [open].
 properties:
   instrument_kind: rent-regulation
   lever: |
@@ -33,6 +36,9 @@ links:
   - target: ../market-response/displacement.yml
     relationship: drives
     claim_tag: open
+  - target: ../market-response/misallocation.yml
+    relationship: drives
+    claim_tag: open
   - target: ../supply-response/rental-withdrawal.yml
     relationship: constrains
     claim_tag: inference
@@ -41,6 +47,8 @@ links:
   - target: ../../catalog/doi-10-1257-aer-20181289.md
     relationship: cites
   - target: ../../catalog/sf-rent-ordinance-chapter-37.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-000282803769206188.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
