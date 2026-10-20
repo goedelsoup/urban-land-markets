@@ -1,0 +1,22 @@
+class: market-driver
+label: Rail Station Access
+description: |
+  How near a home is to a rail station, and how often trains call there. [inference] It is
+  accessibility at the scale of a walk: the distance to the network, not the distance to jobs,
+  though the network is how many households reach the jobs. [inference] The land market prices
+  it like any other condition of the site, and a new station is one of the few times it
+  changes while the home stays put. [inference] In London, where new stations opened in 1999,
+  prices rose about 2.1% for each kilometre nearer within 2km and showed no gain beyond it
+  (Gibbons and Machin 2005). [verified] The stations, lines and timetables are the transport
+  system's, so travel-demand owns the condition itself; what the market does with it is this
+  corpus's. [inference] Whether its price is the value of the travel time it saves, as the
+  bid-rent model would read it, or partly the shops and noise that come with a station, is
+  [open].
+properties:
+  driver_kind: accessibility
+  owning_corpus: travel-demand
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: drives
+  - target: ../market-driver.ont.yml
+    relationship: instance-of
