@@ -15,6 +15,14 @@ description: |
   separation of workplace and residence, not only growth. [inference] Their model, holding all
   else fixed, puts net commuting into the City at about 58,000 without railways against more
   than 370,000 in 1921; that is the paper's counterfactual, not an observation. [inference]
+  The same pathway ran through US cities a century later by road. From 1950 to 1990, each
+  limited-access highway ray built through a central city lowered the change in its log
+  population, on 1950 boundaries, by 0.142 (SE 0.038), instrumenting with the rays drawn in the
+  1947 interstate plan (Baum-Snow, 2005 draft). [verified] Within metros, density rose along
+  new highways. [verified] Two technologies, two centuries and two research designs point the
+  same way, so the pathway's sign is not one city's history. [inference] Neither study observes
+  land prices, and in the US jobs left the centres too, so whether highways moved people
+  directly or moved the jobs they followed is not settled by either. [inference]
   Whether the pathway runs the same way where incomes, central amenities or land-use rules
   differ, and how much of modern suburbanization it explains against its rivals, is [open].
 properties:
@@ -45,6 +53,8 @@ links:
   - target: ../location-choice/residential-location-choice.yml
     relationship: shifts
   - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-qjec-122-2-775.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
