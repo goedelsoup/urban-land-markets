@@ -1,0 +1,37 @@
+class: finding
+label: Cheshire, Hilber and Koster 2018 — Empty Homes, Longer Commutes
+description: |
+  Across 350 English local authorities over the Censuses of 1981–2011, authorities that came to
+  refuse more major residential applications came to have more vacant homes, not fewer. With
+  refusal instrumented by Labour council seats won beyond Labour's vote share, one standard
+  deviation more refusal raises the vacancy rate by 0.895 points, 23% of its mean. [verified]
+  The same change lengthens mean commutes from the authority's workplaces by 0.061 log points
+  and goes with about 1,800 fewer added dwellings a decade. [verified] In the cross-section
+  the sign is reversed: more refusal goes with less vacancy, the pattern planners rely on.
+  [verified] The preferred instrument has a first-stage F of 8.15. The vacancy estimate is
+  significant at 10% and the commuting one at 15%. [verified] The authors attribute the
+  result to slower adaptation of the stock to what households want, but the design is
+  reduced form. That mismatch is the mechanism is [open].
+properties:
+  identification: instrumental-variables
+  effect_value: 0.895
+  effect_unit: change in a local authority's housing vacancy rate, in percentage points, per one-standard-deviation rise in the change in its refusal rate of major residential applications over the Census year and two before (SE 0.530; base mean 3.89%); 0.82–0.86 without the vote-share polynomial, 0.043 by OLS in first differences; commuting distance from the workplace +0.0608 log points (SE 0.0407)
+  place: 350 local authorities in England, Census years 1981, 1991, 2001 and 2011, on 2001 boundaries
+  conditions: |
+    Two-stage least squares on 1,050 first-differenced authority-decades with year and
+    authority fixed effects and eight Census controls, standard errors clustered by authority.
+    The change in refusal is instrumented by the change in the share of Labour council seats,
+    holding a fifth-order polynomial in the change in Labour's local vote share; Kleibergen–Paap
+    F 8.15, and 17.5–19.0 without the polynomial. The 2011 vacancy count assumes the 2001 share
+    of second homes. Read in the published article; Appendix 2's tables were not read.
+    [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jpubeco-2017-12-006.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
