@@ -38,6 +38,7 @@ Sorted by: kind, then alphabetically.
 | [ellen-oregan-2011-entry-exit-enhancement.yml](finding/ellen-oregan-2011-entry-exit-enhancement.yml) | finding | Ellen and O'Regan 2011 — How Low Income Neighborhoods Change: Entry, Exit, and Enhancement | 4 | 3v / 1i / 0o | — | 35 |
 | [freeman-2005-displacement-or-succession.yml](finding/freeman-2005-displacement-or-succession.yml) | finding | Freeman 2005 — Displacement or Succession? Residential Mobility in Gentrifying Neighborhoods | 4 | 1v / 1i / 0o | — | 28 |
 | [freeman-braconi-2004-nyc-displacement.yml](finding/freeman-braconi-2004-nyc-displacement.yml) | finding | Freeman and Braconi 2004 — Gentrification and Displacement in New York City | 4 | 0v / 2i / 2o | — | 26 |
+| [glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml](finding/glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml) | finding | Glaeser, Gyourko and Saks 2005 — Manhattan's Regulatory Tax | 5 | 7v / 1i / 1o | — | 46 |
 | [ihlanfeldt-2007-florida-regulation-land-prices.yml](finding/ihlanfeldt-2007-florida-regulation-land-prices.yml) | finding | Ihlanfeldt 2007 — Land-Use Regulation and House and Land Prices in Florida | 8 | 4v / 4i / 1o | — | 53 |
 | [kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml](finding/kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml) | finding | Kok, Monkkonen and Quigley 2014 — Land-Use Regulation and Land Prices in the Bay Area | 6 | 7v / 2i / 1o | — | 48 |
 | [liu-mcmanus-yannopoulos-2022-filtering-variation.yml](finding/liu-mcmanus-yannopoulos-2022-filtering-variation.yml) | finding | Liu, McManus and Yannopoulos 2022 — Variation in Filtering Rates | 4 | 3v / 1i / 2o | — | 40 |
@@ -49,7 +50,7 @@ Sorted by: kind, then alphabetically.
 | [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 6 | 9v / 2i / 1o | — | 54 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 4 | 1v / 3i / 1o | — | 25 |
-| [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 8 | 7v / 6i / 3o | 0v / 1i / 0o | 62 |
+| [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 9 | 8v / 7i / 4o | 0v / 1i / 0o | 71 |
 | [residential-location-choice.yml](location-choice/residential-location-choice.yml) | location-choice | Residential Location Choice | 3 | 0v / 2i / 1o | — | 25 |
 | [low-income-renter-households.yml](market-agent/low-income-renter-households.yml) | market-agent | Low-Income Renter Households | 2 | 0v / 3i / 0o | — | 19 |
 | [residential-developers.yml](market-agent/residential-developers.yml) | market-agent | Residential Developers | 2 | 0v / 2i / 1o | — | 18 |
@@ -83,10 +84,10 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 25 |
 | [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
-| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 8 | 7v / 5i / 4o | — | 64 |
+| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 9 | 10v / 6i / 4o | — | 75 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 6 | 5v / 1i / 1o | 0v / 1i / 1o | 46 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
-| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 6 | 2v / 4i / 1o | 0v / 1i / 0o | 48 |
+| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 7 | 3v / 5i / 1o | 0v / 1i / 0o | 55 |
 | [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 5 | 1v / 3i / 1o | 0v / 1i / 1o | 35 |
 <!-- /REGEN -->
 

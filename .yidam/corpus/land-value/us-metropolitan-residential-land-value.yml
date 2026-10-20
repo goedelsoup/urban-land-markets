@@ -37,6 +37,13 @@ description: |
   reversal is what unequal housing productivity predicts. [inference] The two differ in geography
   (PMSA against CMSA), years and method, so whether housing productivity reorders the inferred
   rents like for like is still [open].
+  A residual land value also takes in whatever keeps supply from expanding. Glaeser, Gyourko
+  and Saks (2005) split the residual in 21 metros in 1998–99 into a hedonic price of lot size
+  and what is left over. In San Francisco land at the margin is worth about $4.10 per square
+  foot, and 53% of mean house value is neither structure nor marginal land; in Houston and
+  Birmingham the remainder is zero. [verified] So much of what residual methods call land value
+  in the most expensive metros is the value of permission to build, not of the ground.
+  [inference] How Davis and Palumbo's San Francisco share divides between the two is [open].
   It inheres in the United States because it is the value of US land, located there and
   stated in US dollars. [inference]
 properties:
@@ -54,6 +61,8 @@ links:
   - target: ../../catalog/doi-10-1162-rest-a-00550.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1086-429979.md
     relationship: cites
   - target: ../jurisdiction/united-states.yml
     relationship: inheres-in

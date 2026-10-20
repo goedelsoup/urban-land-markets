@@ -17,6 +17,11 @@ description: |
   elasticity from 0.5 to 3.0 between the 1st and 99th percentiles of metros; a one-point rise in
   it predicts a 1.05-point rise in Saiz's (Albouy and Ehrlich 2018). [verified] Two methods with
   different data agree on which metros supply housing readily. [inference]
+  Elasticity also changes over time within one place. In Manhattan, permits rose with the
+  previous year's price change in 1955–69 and the 1970s and not in the 1980s or 1990s, while
+  condominiums came to sell for twice the cost of adding a floor; the share of new units in
+  buildings over 20 stories fell from 80% to 44% (Glaeser, Gyourko and Saks 2005). [verified]
+  There, step 3 fails at the permission, not at the land. [inference]
   It changes residential rent: added units absorb demand that would otherwise bid for
   existing homes, which is what Asquith, Mast and Reed (2023) report near new buildings.
   [inference]
@@ -43,6 +48,8 @@ links:
   - target: ../../catalog/doi-10-1162-qjec-2010-125-3-1253.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1086-429979.md
     relationship: cites
   - target: ../supply-response.ont.yml
     relationship: instance-of
