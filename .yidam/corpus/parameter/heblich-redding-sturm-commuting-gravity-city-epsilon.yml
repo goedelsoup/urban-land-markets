@@ -1,0 +1,25 @@
+class: parameter
+label: Heblich–Redding–Sturm Commuting-Gravity City — Fréchet Shape (ε)
+description: |
+  The Fréchet shape of workers' idiosyncratic preferences over pairs of residence and
+  workplace is set to 3, following Bryan and Morten and Galle, Yi and Rodríguez-Clare. It is not
+  estimated. [verified] With the fitted εφ = 3.352 it gives φ = 1.12, the elasticity of
+  commuting cost to travel time. [verified] It is borrowed from studies of migration in Indonesia
+  and of trade, not of commuting, and Ahlfeldt, Redding, Sturm and Wolf estimate 7.71 in
+  Berlin. So the split of εφ between preference dispersion and cost is the weakest link in the
+  model's welfare figures. [inference]
+properties:
+  symbol: epsilon
+  parameter_set: CEP Discussion Paper 1573
+  value: 3
+  unit: dimensionless
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/heblich-redding-sturm-commuting-gravity-city.yml
+    relationship: parameter-of
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

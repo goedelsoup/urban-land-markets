@@ -46,7 +46,12 @@ description: |
   strong, very local and capitalized into land, though the estimates are the model's and rest
   on its identifying assumptions. [inference] Because spillovers decay so fast, a within-city
   elasticity measures a more local quantity than the across-city 0.04, and the two do not test
-  each other. [inference]
+  each other. [inference] In their later London study Heblich, Redding and Sturm's 2018
+  discussion paper sets the production and residential externalities at 0.05 each, chosen from
+  Rosenthal and Strange's review rather than estimated. With them, removing the railways in
+  1921 cuts the model's population of Greater London to 2.04 million rather than 5.15 million.
+  [verified] The published article reports structural estimates of both; they are unread here,
+  so whether London's agglomeration matches Berlin's is [open].
   What the elasticity is net of sorting in any one place, and how much of the land-rent gradient
   agglomeration causes, are [open].
 properties:
@@ -81,6 +86,8 @@ links:
   - target: ../../catalog/doi-10-1257-mac-20170388.md
     relationship: cites
   - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

@@ -6,7 +6,11 @@ description: |
   exactly enough to offset the extra commuting cost. [inference] It is the analytical form of
   capitalization of access, and the basis of every bid-rent curve in the urban economics
   literature. [inference] Its single-centre assumption fails for most present-day metropolitan
-  areas; how far its predictions survive that failure is [open].
+  areas; how far its predictions survive that failure is [open]. Its comparative static that
+  cheaper commuting flattens the gradient and moves households outward is the core of the
+  suburbanization pathway. [inference] Victorian London, still with one dominant centre, fits
+  it: the City lost about 90% of its residents as railways spread while its day population
+  rose. [verified]
   Saiz (2010) gives it a supply side: if only a share of the land around the centre can be
   built on, the city must spread farther to house the same population, so its average house
   value rises faster with population where less land is available. [verified] That makes the
@@ -39,6 +43,10 @@ links:
   - target: ../supply-response/new-construction.yml
     relationship: formalizes
   - target: ../../catalog/doi-10-1162-qjec-2010-125-3-1253.md
+    relationship: cites
+  - target: ../market-response/suburbanization.yml
+    relationship: formalizes
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
     relationship: cites
   - target: ../location-choice/residential-location-choice.yml
     relationship: represents

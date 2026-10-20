@@ -1,0 +1,23 @@
+class: parameter
+label: Heblich–Redding–Sturm Commuting-Gravity City — Residential Externality (η)
+description: |
+  The residential externality: the elasticity of a borough's amenity to its own residence employment, is set to 0.05 in the discussion paper's counterfactuals with agglomeration. It is
+  chosen to lie within the range Rosenthal and Strange (2004) review, not estimated. [verified]
+  The published article's abstract reports structural estimates of agglomeration in both
+  production and residence. Those estimates are unread here, so the value they replace this
+  0.05 with is [open].
+properties:
+  symbol: eta
+  parameter_set: CEP Discussion Paper 1573 counterfactuals, elastic floor space with agglomeration
+  value: 0.05
+  unit: dimensionless
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/heblich-redding-sturm-commuting-gravity-city.yml
+    relationship: parameter-of
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

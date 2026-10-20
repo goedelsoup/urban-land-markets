@@ -1,0 +1,29 @@
+class: parameter
+label: Heblich–Redding–Sturm Commuting-Gravity City — Commuting Elasticity to Travel Time (εφ)
+description: |
+  The elasticity of the commuting probability between two boroughs with respect to their
+  speed-weighted travel time is −3.352, standard error 0.048. It is estimated by two-stage least
+  squares on 3,023 positive 1921 flows between different boroughs of Greater London, with
+  residence and workplace fixed effects. Log straight-line distance is the instrument.
+  [verified] It is held here as the positive εφ the formulation uses. [inference] OLS gives
+  3.016, and adding the squared instrument, zone-pair effects and distance-quintile effects gives
+  3.352, 3.449 and 3.502. [verified] Reading the standard error as a normal spread is
+  conventional, not stated. [inference]
+properties:
+  symbol: epsilon phi
+  parameter_set: 1921 commuting gravity, 2SLS, CEP Discussion Paper 1573
+  value: 3.352
+  spread: 0.048
+  unit: dimensionless
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/heblich-redding-sturm-commuting-gravity-city.yml
+    relationship: parameter-of
+  - target: ../finding/heblich-redding-sturm-2020-london-commuting-gravity.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

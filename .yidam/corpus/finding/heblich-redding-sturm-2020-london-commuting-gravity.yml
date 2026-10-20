@@ -1,0 +1,36 @@
+class: finding
+label: Heblich, Redding and Sturm 2020 — the 1921 commuting gravity of Greater London
+description: |
+  In the 1921 census matrix of commuting between Greater London's boroughs, the share of
+  workers commuting from one borough to another falls with the speed-weighted travel time
+  between them with elasticity −3.352 (SE 0.048). That is two-stage least squares with residence
+  and workplace fixed effects, instrumenting travel time with straight-line distance. [verified]
+  OLS gives −3.016 (R² 0.834). Fixed effects for nine central, inner and outer flow types and for
+  distance quintiles give −3.449 and −3.502, and the overidentification test does not reject.
+  [verified] Travel times assume 21 mph by overground rail, 15 by underground, 6 by omnibus or
+  tram and 3 on foot, along least-cost paths; they are the authors' construction, not observed
+  journeys. [verified] Instrumenting by distance removes the bias from lines built where
+  commuters already were, only if distance affects commuting through nothing but travel time.
+  [inference] The figures are from the September 2018 discussion paper; whether the published
+  article's match is [open].
+properties:
+  identification: instrumental-variables
+  effect_value: -3.352
+  effect_unit: elasticity of the unconditional commuting probability between two boroughs with respect to speed-weighted least-cost travel time (SE 0.048)
+  place: Greater London, 1921 boroughs, 3,023 pairs of different boroughs with positive commuting flows
+  conditions: |
+    1921 census of England and Wales, the first to report commuting between boroughs. Flows
+    within a borough are excluded, and pairs with no commuters are taken as prohibitively
+    costly. Log straight-line distance as the instrument, first-stage elasticity 0.640 (F
+    9,738); with its square as well, F 5,625 and Hansen p 0.59 (Table 2, column 3, the authors' baseline).
+    Heteroskedasticity-robust standard errors.
+  standing: inference
+links:
+  - target: ../model/heblich-redding-sturm-commuting-gravity-city.yml
+    relationship: estimates
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

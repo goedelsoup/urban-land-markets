@@ -1,0 +1,23 @@
+class: market-measure
+label: Rateable Value
+description: |
+  The annual rent a property could reasonably be let for, as assessed in England and Wales for
+  local rates and for property income tax. [inference] In the London County Council's
+  definition, it is the yearly rent a tenant might reasonably pay, taking one year with another,
+  if the tenant paid the usual rates and taxes, after deducting the probable average cost of
+  repairs, insurance and other expenses. [verified] Assessments covered almost all property,
+  residential, commercial and public, but not roads, canals, railways, mines, Crown property
+  occupied by the Crown or places of worship. They were made by parish about every five years
+  in the nineteenth century. Schedule A income-tax values are thought the closest to market
+  values. [verified] It values land and buildings together, as a yearly flow, so it moves with
+  both the price and the quantity of floor space. [verified] It is evidence about land value
+  only after the structure is accounted for, which no source held here does. [inference]
+properties:
+  measure_kind: rent
+  unit: currency per year, for the land and buildings of a parish or borough
+  indexing: Place of the parish or borough and the year of assessment, which is its price-year; values between assessments are interpolated.
+links:
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../market-measure.ont.yml
+    relationship: instance-of
