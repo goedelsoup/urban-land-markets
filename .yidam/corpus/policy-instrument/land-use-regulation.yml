@@ -113,6 +113,19 @@ description: |
   That compares places at one time, and the minimum may stand for the other rules that change
   with it at the border. [inference] It also assumes each minimum has held since the mid-1900s,
   so it does not bear on whether rankings held before the 2000s. [inference]
+  The same method run over the whole built stock gives a panel by construction cohort from 1916.
+  The share of parcels under a minimum of an acre or more rose from 2.3% in 1916–1940 to 17.0%
+  in 1991–2000 and fell to 8.5% in 2016–2025. Fewer than two in five cells keep the same
+  estimate across disjoint windows, and many cells with no minimum on the books still show one,
+  from platting and developer convention (Song 2026). [verified] So minimums were not constant
+  since the mid-1900s, as the border estimate assumed. [inference] Gyourko, Hartley and
+  Krimmel's communities raised their largest minimums over 2006–2018 while the share of new
+  building under large ones fell; the first counts places, the second weights by where building
+  happened, and a minimum that stops building drops out of it. [inference] Across 104 metros the
+  mean minimum ranks −0.33 against the 2018 Wharton index and 0.29 against its density subindex.
+  [verified] So, as with use separation, the overall index does not rank metros by this lever.
+  [inference] The paper does not report whether metro rankings held across cohorts, and its panel
+  is not yet released, so that question is not settled. [verified]
 properties:
   instrument_kind: zoning
   lever: |
@@ -155,6 +168,8 @@ links:
   - target: ../../catalog/doi-10-3386-w35455.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2025-103784.md
+    relationship: cites
+  - target: ../../catalog/song-2026-minimum-lot-size-panel.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
