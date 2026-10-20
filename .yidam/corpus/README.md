@@ -42,6 +42,7 @@ Sorted by: kind, then alphabetically.
 | [freeman-2005-displacement-or-succession.yml](finding/freeman-2005-displacement-or-succession.yml) | finding | Freeman 2005 — Displacement or Succession? Residential Mobility in Gentrifying Neighborhoods | 4 | 1v / 1i / 0o | — | 28 |
 | [freeman-braconi-2004-nyc-displacement.yml](finding/freeman-braconi-2004-nyc-displacement.yml) | finding | Freeman and Braconi 2004 — Gentrification and Displacement in New York City | 4 | 0v / 2i / 2o | — | 26 |
 | [ganong-shoag-2017-regional-convergence.yml](finding/ganong-shoag-2017-regional-convergence.yml) | finding | Ganong and Shoag 2017 — Land-Use Regulation and the Decline of Regional Income Convergence | 5 | 5v / 1i / 1o | — | 42 |
+| [gibbons-machin-2005-london-rail-access.yml](finding/gibbons-machin-2005-london-rail-access.yml) | finding | Gibbons and Machin 2005 — new rail stations and London house prices | 6 | 3v / 2i / 1o | — | 43 |
 | [glaeser-gyourko-2003-implied-zoning-tax.yml](finding/glaeser-gyourko-2003-implied-zoning-tax.yml) | finding | Glaeser and Gyourko 2003 — Intensive and Extensive Land Prices | 5 | 7v / 1i / 1o | — | 44 |
 | [glaeser-gyourko-2018-price-to-production-cost.yml](finding/glaeser-gyourko-2018-price-to-production-cost.yml) | finding | Glaeser and Gyourko 2018 — House Prices Against Minimum Production Cost | 5 | 8v / 1i / 1o | — | 45 |
 | [glaeser-gyourko-saiz-2008-supply-elasticity-booms.yml](finding/glaeser-gyourko-saiz-2008-supply-elasticity-booms.yml) | finding | Glaeser, Gyourko and Saiz 2008 — Housing Supply and Housing Bubbles | 5 | 8v / 2i / 0o | — | 47 |
@@ -71,7 +72,7 @@ Sorted by: kind, then alphabetically.
 | [song-2026-minimum-lot-size-panel.yml](finding/song-2026-minimum-lot-size-panel.yml) | finding | Song 2026 — Measuring Minimum Lot Size Regulation from the Housing Stock | 3 | 6v / 1i / 0o | — | 37 |
 | [turner-haughwout-van-der-klaauw-2014-border-land-prices.yml](finding/turner-haughwout-van-der-klaauw-2014-border-land-prices.yml) | finding | Turner, Haughwout and van der Klaauw 2014 — Land Use Regulation and Welfare | 5 | 5v / 0i / 1o | — | 39 |
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
-| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 3 | 2v / 2i / 1o | — | 24 |
+| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 4 | 2v / 3i / 1o | — | 28 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 3 | 3v / 1i / 0o | — | 20 |
 | [saint-paul.yml](jurisdiction/saint-paul.yml) | jurisdiction | Saint Paul | 3 | 1v / 2i / 0o | — | 18 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
@@ -84,12 +85,13 @@ Sorted by: kind, then alphabetically.
 | [residential-landlords.yml](market-agent/residential-landlords.yml) | market-agent | Residential Landlords | 2 | 0v / 2i / 1o | — | 20 |
 | [young-college-educated-households.yml](market-agent/young-college-educated-households.yml) | market-agent | Young College-Educated Households | 2 | 3v / 1i / 1o | — | 24 |
 | [central-consumption-amenities.yml](market-driver/central-consumption-amenities.yml) | market-driver | Central Consumption Amenities | 2 | 0v / 2i / 1o | — | 17 |
+| [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 2 | 1v / 4i / 1o | — | 22 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 5 | 3v / 4i / 0o | — | 32 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 8 | 8v / 6i / 1o | — | 73 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 10 | 5v / 10i / 1o | — | 79 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 11 | 6v / 11i / 1o | — | 86 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
