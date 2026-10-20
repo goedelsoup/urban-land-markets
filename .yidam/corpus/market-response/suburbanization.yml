@@ -23,6 +23,15 @@ description: |
   same way, so the pathway's sign is not one city's history. [inference] Neither study observes
   land prices, and in the US jobs left the centres too, so whether highways moved people
   directly or moved the jobs they followed is not settled by either. [inference]
+  Against the highway leg, 42 Western European central cities of constant area all lost
+  population from their peaks to 1990, and those without a freeway ray into the core lost
+  slightly more, 0.79% a year against 0.71% (Cox, Gordon and Redfearn). [verified] That
+  comparison holds nothing else fixed, and it codes rays in 1990 against peaks from 1901 to
+  1981. [verified] So it shows that central cities emptied without highway penetration, and
+  that the pathway is not the only route to a falling centre. It does not show that
+  penetration did nothing. [inference] Baum-Snow's reply concedes other causes. It holds that
+  the US estimate rests on the 1947 plan and not on the monocentric model, and that it may not
+  carry to cities with open land inside their boundaries. [verified]
   Whether the pathway runs the same way where incomes, central amenities or land-use rules
   differ, and how much of modern suburbanization it explains against its rivals, is [open].
 properties:
@@ -44,7 +53,10 @@ properties:
     schools push households out whatever transport costs. Income: rising incomes raise the
     demand for space, which is cheaper farther out. Reversal: where central consumption
     amenities rise, young graduates move back towards centres (Couture and Handbury), which
-    the pathway as written does not predict.
+    the pathway as written does not predict. Long-run trend: suburbanization began with the
+    streetcar before 1950 and continued as rising incomes chose the automobile, with jobs
+    dispersing too, and highways followed the trend rather than leading it (Cox, Gordon and
+    Redfearn); on this account most of the central-city decline would have happened anyway.
   effect_sign: raises
   effect_unit: residential population of places that gain commuting access, relative to the centre
   effect_standing: inference
@@ -55,6 +67,10 @@ links:
   - target: ../../catalog/doi-10-1093-qje-qjaa014.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-qjec-122-2-775.md
+    relationship: cites
+  - target: ../../catalog/econjwatch-2008-cox-gordon-redfearn-highway-penetration.md
+    relationship: cites
+  - target: ../../catalog/econjwatch-2008-baum-snow-reply.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

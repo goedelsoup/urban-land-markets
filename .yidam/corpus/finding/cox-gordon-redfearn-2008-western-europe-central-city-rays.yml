@@ -1,0 +1,45 @@
+class: finding
+label: Cox, Gordon and Redfearn 2008 — freeway rays and the population of Western European central cities
+description: |
+  The study covers 42 Western European central cities, each with a 20th-century peak above
+  400,000 and no material change of area since 1950. All were smaller at the 1990 census cycle
+  than at their peak. [verified] The 17 that had a freeway ray into the core in 1990 lost 0.712%
+  a year on average from peak to 1990. The 25 without lost 0.793%, so cities without a ray lost
+  slightly more (medians 0.62% and 0.73%). [verified] Copenhagen, Paris, Liverpool and London
+  have no ray, and lost 39%, 26%, 44% and 45% from peaks in 1950, 1920, 1941 and 1901.
+  [verified]
+  The authors read this as decentralization without highway penetration, at odds with
+  Baum-Snow's counterfactual that US central cities would have grown without the interstates.
+  [verified] The comparison has no identification: it has no controls, no instrument and no
+  timing. The ray is coded in 1990, while 19 of the peaks came in 1970 or later, and a loss
+  from peak is guaranteed by how the change is measured. [verified] So it shows that central cities emptied in Europe with and without rays. It does
+  not show that rays had no effect there. [inference] Baum-Snow's reply disputes the coding of
+  Amsterdam, Bremen and Genoa and notes Europe's slower population growth. [verified]
+properties:
+  identification: panel-descriptive
+  effect_value: 0.081
+  effect_unit: difference in mean annualized population change from peak to the 1990 census cycle, central cities with a freeway ray into the core in 1990 minus those without, in percentage points a year (−0.712 against −0.793)
+  place: 42 central cities in the EU-15 without East Germany, Switzerland and Norway, with a 20th-century peak population of 400,000 or more, fully developed by 1980 and with no material change of area since 1950
+  conditions: |
+    Tables 1 and 2 of the comment. The populations come from national censuses and reference
+    volumes, not named city by city. London is the former London County Council area. Spans
+    run from each city's peak year (1901–1981) to its census of 1987–1991, about 31 years on
+    average. A ray is coded yes or no as of 1990 by the authors' own reading. Seven of the
+    cities are in England and eight in West Germany. The other 27 are in Italy (6), the
+    Netherlands and Spain (3 each), Greece, France, Scotland and Sweden (2 each), and
+    Austria, Denmark, Ireland, Northern Ireland, Norway, Portugal and Switzerland (1 each),
+    and are held here in prose.
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: contradicts
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../../catalog/econjwatch-2008-cox-gordon-redfearn-highway-penetration.md
+    relationship: cites
+  - target: ../../catalog/econjwatch-2008-baum-snow-reply.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

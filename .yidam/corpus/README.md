@@ -29,7 +29,7 @@ Sorted by: kind, then alphabetically.
 | [albouy-ehrlich-2018-housing-productivity.yml](finding/albouy-ehrlich-2018-housing-productivity.yml) | finding | Albouy and Ehrlich 2018 — Housing Productivity and the Social Cost of Land-Use Restrictions | 8 | 9v / 1i / 1o | — | 58 |
 | [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 6 | 2v / 2i / 0o | — | 46 |
 | [autor-palmer-pathak-2014-cambridge-decontrol-spillovers.yml](finding/autor-palmer-pathak-2014-cambridge-decontrol-spillovers.yml) | finding | Autor, Palmer and Pathak 2014 — Cambridge rent decontrol spillovers | 5 | 7v / 2i / 1o | — | 43 |
-| [baum-snow-2007-us-highways-central-city-population.yml](finding/baum-snow-2007-us-highways-central-city-population.yml) | finding | Baum-Snow 2007 — interstate highways and the population of US central cities | 4 | 4v / 2i / 1o | — | 41 |
+| [baum-snow-2007-us-highways-central-city-population.yml](finding/baum-snow-2007-us-highways-central-city-population.yml) | finding | Baum-Snow 2007 — interstate highways and the population of US central cities | 6 | 6v / 2i / 2o | — | 51 |
 | [bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml](finding/bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml) | finding | Bayer, Ferreira and McMillan 2007 — School Quality Premium at Bay Area Attendance-Zone Boundaries | 7 | 3v / 3i / 1o | — | 51 |
 | [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 8 | 5v / 2i / 1o | — | 50 |
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
@@ -37,6 +37,7 @@ Sorted by: kind, then alphabetically.
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 7 | 6v / 3i / 2o | — | 63 |
 | [combes-duranton-gobillon-2008-sorting.yml](finding/combes-duranton-gobillon-2008-sorting.yml) | finding | Combes, Duranton and Gobillon 2008 — Spatial Wage Disparities and Sorting | 3 | 5v / 1i / 1o | — | 41 |
 | [couture-handbury-2020-urban-revival.yml](finding/couture-handbury-2020-urban-revival.yml) | finding | Couture and Handbury 2020 — Urban Revival in America | 4 | 3v / 2i / 2o | — | 40 |
+| [cox-gordon-redfearn-2008-western-europe-central-city-rays.yml](finding/cox-gordon-redfearn-2008-western-europe-central-city-rays.yml) | finding | Cox, Gordon and Redfearn 2008 — freeway rays and the population of Western European central cities | 6 | 6v / 1i / 0o | — | 45 |
 | [davis-palumbo-2008-residential-land-share.yml](finding/davis-palumbo-2008-residential-land-share.yml) | finding | Davis and Palumbo 2008 — The Price of Residential Land in Large US Cities | 4 | 6v / 1i / 1o | — | 43 |
 | [diamond-mcquade-qian-2019-sf-rent-control.yml](finding/diamond-mcquade-qian-2019-sf-rent-control.yml) | finding | Diamond, McQuade and Qian 2019 — Rent Control Expansion in San Francisco | 5 | 3v / 3i / 1o | — | 42 |
 | [ding-hwang-divringi-2016-philadelphia-mobility.yml](finding/ding-hwang-divringi-2016-philadelphia-mobility.yml) | finding | Ding, Hwang and Divringi 2016 — Gentrification and Residential Mobility in Philadelphia | 4 | 4v / 1i / 0o | — | 40 |
@@ -77,8 +78,8 @@ Sorted by: kind, then alphabetically.
 | [song-2026-minimum-lot-size-panel.yml](finding/song-2026-minimum-lot-size-panel.yml) | finding | Song 2026 — Measuring Minimum Lot Size Regulation from the Housing Stock | 3 | 6v / 1i / 0o | — | 37 |
 | [turner-haughwout-van-der-klaauw-2014-border-land-prices.yml](finding/turner-haughwout-van-der-klaauw-2014-border-land-prices.yml) | finding | Turner, Haughwout and van der Klaauw 2014 — Land Use Regulation and Welfare | 5 | 5v / 0i / 1o | — | 39 |
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
-| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 5 | 3v / 3i / 1o | — | 32 |
-| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 4 | 4v / 2i / 0o | — | 25 |
+| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 1o | — | 36 |
+| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
 | [saint-paul.yml](jurisdiction/saint-paul.yml) | jurisdiction | Saint Paul | 3 | 1v / 2i / 0o | — | 18 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [taiwan.yml](jurisdiction/taiwan.yml) | jurisdiction | Taiwan | 2 | 2v / 1i / 1o | — | 20 |
@@ -103,7 +104,7 @@ Sorted by: kind, then alphabetically.
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
-| [suburbanization.yml](market-response/suburbanization.yml) | market-response | Suburbanization | 4 | 4v / 6i / 1o | — | 60 |
+| [suburbanization.yml](market-response/suburbanization.yml) | market-response | Suburbanization | 6 | 7v / 7i / 1o | — | 76 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city.yml](model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml) | model | Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model | 5 | 4v / 1i / 1o | — | 44 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 8 | 4v / 5i / 1o | — | 69 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |

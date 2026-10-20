@@ -9,8 +9,10 @@ description: |
   dwellings are owner-occupied, so most households rent. [verified] It is also where Ahlfeldt,
   Redding, Sturm and Wolf read Berlin's division and reunification through the city's assessed
   land values for 1936, 1986 and 2006. [verified] Those values predate the euro, but the results
-  are log changes, so no currency enters them. [inference] Prices observed here are stated in
-  euros.
+  are log changes, so no currency enters them. [inference] Cox, Gordon and Redfearn's European
+  central cities include eight in West Germany (Bremen, Cologne, Düsseldorf, Essen, Frankfurt, Hanover, Nuremberg and Stuttgart),
+  whose populations from peak to 1987 or 1991 are observed here. [inference] Prices observed here are
+  stated in euros.
 properties:
   level: national
   currency: EUR
@@ -20,6 +22,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2022-103513.md
     relationship: cites
   - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../../catalog/econjwatch-2008-cox-gordon-redfearn-highway-penetration.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
