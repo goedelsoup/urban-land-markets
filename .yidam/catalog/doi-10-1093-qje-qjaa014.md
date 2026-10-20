@@ -1,5 +1,6 @@
 ---
 name: doi-10-1093-qje-qjaa014
+description: Heblich, Redding and Sturm 2020, Quarterly Journal of Economics — what steam railways did to where Londoners lived and worked, to commuting into the City and to the value of land and buildings across Greater London from 1801 to 1921, read through a quantitative urban model, and held through the authors' September 2018 CEP discussion paper in LSE Research Online.
 type: paper
 obtained: false
 ttl_days: 365
@@ -7,6 +8,9 @@ location:
   - kind: identifier
     value: doi:10.1093/qje/qjaa014
     description: the identifier this entry was added by
+  - kind: url
+    value: https://researchonline.lse.ac.uk/id/eprint/91695/1/Heblich_The-making-of-the-modern-metropolis_Author.pdf
+    description: the authors' CEP Discussion Paper 1573 (September 2018), from LSE Research Online
 ---
 
 # doi:10.1093/qje/qjaa014
