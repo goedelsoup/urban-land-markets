@@ -22,6 +22,7 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
+| [ahern-giacoletti-2022-st-paul-rent-control-property-values.yml](finding/ahern-giacoletti-2022-st-paul-rent-control-property-values.yml) | finding | Ahern and Giacoletti 2022 — Saint Paul's rent control and property values | 5 | 4v / 3i / 0o | — | 38 |
 | [albouy-2016-land-rents-productivity.yml](finding/albouy-2016-land-rents-productivity.yml) | finding | Albouy 2016 — Land Rents, Local Productivity and the Total Value of Amenities | 5 | 7v / 2i / 1o | — | 49 |
 | [albouy-ehrlich-2018-housing-productivity.yml](finding/albouy-ehrlich-2018-housing-productivity.yml) | finding | Albouy and Ehrlich 2018 — Housing Productivity and the Social Cost of Land-Use Restrictions | 8 | 9v / 1i / 1o | — | 58 |
 | [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 6 | 2v / 2i / 0o | — | 46 |
@@ -72,6 +73,7 @@ Sorted by: kind, then alphabetically.
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 3 | 2v / 2i / 1o | — | 24 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 3 | 3v / 1i / 0o | — | 20 |
+| [saint-paul.yml](jurisdiction/saint-paul.yml) | jurisdiction | Saint Paul | 3 | 1v / 2i / 0o | — | 18 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [taiwan.yml](jurisdiction/taiwan.yml) | jurisdiction | Taiwan | 2 | 2v / 1i / 1o | — | 20 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 4 | 1v / 3i / 1o | — | 25 |
@@ -87,7 +89,7 @@ Sorted by: kind, then alphabetically.
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 5 | 3v / 4i / 0o | — | 32 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 8 | 8v / 6i / 1o | — | 73 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 9 | 4v / 9i / 1o | — | 72 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 10 | 5v / 10i / 1o | — | 79 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
@@ -112,6 +114,7 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
 | [german-rent-brake.yml](policy-instrument/german-rent-brake.yml) | policy-instrument | German Rent Brake (Mietpreisbremse) | 6 | 7v / 3i / 1o | 0v / 2i / 0o | 51 |
 | [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 25 | 39v / 29i / 9o | — | 244 |
+| [saint-paul-rent-control.yml](policy-instrument/saint-paul-rent-control.yml) | policy-instrument | Saint Paul Rent Control (2021 ordinance) | 4 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 8 | 5v / 2i / 2o | 0v / 1i / 2o | 54 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
 | [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 11 | 9v / 9i / 2o | 0v / 1i / 0o | 89 |

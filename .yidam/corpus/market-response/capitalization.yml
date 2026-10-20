@@ -27,7 +27,12 @@ description: |
   vacant buildable land rose 0.21 (SE 0.09) in 2016 against trimmed, propensity-weighted
   municipalities without the cap (Mense, Michelsen and Kholodilin 2019). [verified] Read
   through step 4, the land that can still carry uncontrolled units took the premium, although
-  the estimate rests on municipality averages of few sales. [inference] The degree of
+  the estimate rests on municipality averages of few sales. [inference] The same pathway runs
+  in reverse when a cap covers everything. In the three months after Saint Paul, Minnesota
+  voted in 2021 to cap every rental unit's yearly increase at 3%, its sale prices fell 0.061
+  log points against its suburbs, and rentals a further 0.064–0.073 (Ahern and Giacoletti
+  2022). [verified] There the lost rent growth was priced into the property itself, owner-
+  occupied homes included, through the chance that they would one day be let. [inference] The degree of
   capitalization for any particular amenity in any particular place is [open] until a finding
   for that place is held.
 properties:
@@ -67,6 +72,8 @@ links:
   - target: ../../catalog/doi-10-1257-pol-5-4-167.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-pandp-20191023.md
+    relationship: cites
+  - target: ../../catalog/doi-10-3386-w30083.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
