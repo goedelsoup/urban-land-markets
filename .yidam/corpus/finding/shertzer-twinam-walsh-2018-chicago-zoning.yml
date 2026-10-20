@@ -5,12 +5,13 @@ description: |
   existing use, and by 2005 land use had moved towards the map: a one-standard-deviation rise in
   a block's 1923 commercial share raises the chance of commercial use by 10.8 points, and
   commercial use jumps about 20 points at residential–commercial borders. [verified] Lower
-  volume and single-family zoning lowered 2010 population density. [verified] In 2000–2012
-  sales, within census tracts and with 1922 land use, land values and demographics controlled,
-  a one-standard-deviation rise in the 1923 single-family share within a quarter mile raises
-  prices by 1.18%; the premium is in the half of the city undeveloped in 1922. [verified] The
-  price estimates rest on observed controls, not the border design, so how much reflects where
-  the Commission chose to zone for single-family homes is [open].
+  volume and single-family zoning lowered population density, dated 2000 in one place and 2010
+  in another. [verified] In 2000–2012 sales, within census tracts and with 1922 land use, land
+  values and demographics controlled, a one-standard-deviation rise in the 1923 single-family
+  share within a quarter mile raises prices by 1.18%; the premium is in the half of the city
+  undeveloped in 1922. [verified] The price estimates rest on observed controls, not the border
+  design, so how much reflects where the Commission chose to zone for single-family homes is
+  [open].
 properties:
   identification: hedonic
   effect_value: 0.0118
@@ -21,8 +22,8 @@ properties:
     and year-month of sale fixed effects to the 1922 controls: geography, rail and street
     proximity, pre-zoning commercial and industrial uses and tall buildings within the block and
     500- and 1,000-foot rings, 1920 demographics and 1913 land values. Zoning variables are
-    standardized. Read from the September 2016 NBER working paper; the published article was
-    not read. [verified]
+    standardized. Read in the published article, as posted by the first author; its estimates
+    are the same as the September 2016 NBER working paper's. [verified]
   standing: inference
 links:
   - target: ../market-response/capitalization.yml
