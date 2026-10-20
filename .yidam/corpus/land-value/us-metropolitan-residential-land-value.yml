@@ -44,6 +44,13 @@ description: |
   Birmingham the remainder is zero. [verified] So much of what residual methods call land value
   in the most expensive metros is the value of permission to build, not of the ground.
   [inference] How Davis and Palumbo's San Francisco share divides between the two is [open].
+  The same two margins appear earlier in Glaeser and Gyourko (2003), with 26 metros in the
+  1999 AHS. Value less structure cost per square foot of lot is $14.57 in Chicago and $63.72 in
+  San Francisco, against hedonic prices mostly of $1–2. [verified] The ratio of the two is about
+  as high in Detroit and Cleveland as on the coasts, so what separates the dear metros is that
+  the extensive price rises with mean house price about twelve times as fast as the hedonic one.
+  [inference] The 2003 and 2005 papers share authors and data sources, so they are one
+  measurement, not two. [inference]
   Glaeser and Gyourko (2018) put a figure on one house. For the median 1,900-square-foot San
   Francisco home in 2013, price less construction cost and builder's margin leaves about
   $490,000 of land, against $48,235 assumed for a lightly regulated market. Appendix 2 puts the
@@ -69,6 +76,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
     relationship: cites
   - target: ../../catalog/doi-10-1086-429979.md
+    relationship: cites
+  - target: ../../catalog/frbny-epr-2003-glaeser-gyourko-building-restrictions.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-jep-32-1-3.md
     relationship: cites
