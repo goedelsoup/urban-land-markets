@@ -42,6 +42,7 @@ Sorted by: kind, then alphabetically.
 | [ganong-shoag-2017-regional-convergence.yml](finding/ganong-shoag-2017-regional-convergence.yml) | finding | Ganong and Shoag 2017 — Land-Use Regulation and the Decline of Regional Income Convergence | 5 | 5v / 1i / 1o | — | 42 |
 | [glaeser-gyourko-2003-implied-zoning-tax.yml](finding/glaeser-gyourko-2003-implied-zoning-tax.yml) | finding | Glaeser and Gyourko 2003 — Intensive and Extensive Land Prices | 5 | 7v / 1i / 1o | — | 44 |
 | [glaeser-gyourko-2018-price-to-production-cost.yml](finding/glaeser-gyourko-2018-price-to-production-cost.yml) | finding | Glaeser and Gyourko 2018 — House Prices Against Minimum Production Cost | 5 | 8v / 1i / 1o | — | 45 |
+| [glaeser-gyourko-saiz-2008-supply-elasticity-booms.yml](finding/glaeser-gyourko-saiz-2008-supply-elasticity-booms.yml) | finding | Glaeser, Gyourko and Saiz 2008 — Housing Supply and Housing Bubbles | 5 | 8v / 2i / 0o | — | 47 |
 | [glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml](finding/glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml) | finding | Glaeser, Gyourko and Saks 2005 — Manhattan's Regulatory Tax | 5 | 7v / 1i / 1o | — | 46 |
 | [glaeser-ward-2009-boston-minimum-lot-size.yml](finding/glaeser-ward-2009-boston-minimum-lot-size.yml) | finding | Glaeser and Ward 2009 — The Causes and Consequences of Land Use Regulation in Greater Boston | 4 | 5v / 1i / 1o | — | 37 |
 | [gyourko-hartley-krimmel-2021-wharton-2018.yml](finding/gyourko-hartley-krimmel-2021-wharton-2018.yml) | finding | Gyourko, Hartley and Krimmel 2021 — The 2018 Wharton Index and Change Since 2006 | 3 | 9v / 1i / 1o | — | 41 |
@@ -105,7 +106,7 @@ Sorted by: kind, then alphabetically.
 | [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 25 | 39v / 29i / 9o | — | 244 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 6 | 5v / 1i / 1o | 0v / 1i / 1o | 46 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
-| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 10 | 7v / 7i / 2o | 0v / 1i / 0o | 79 |
+| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 11 | 9v / 9i / 2o | 0v / 1i / 0o | 89 |
 | [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 5 | 1v / 3i / 1o | 0v / 1i / 1o | 35 |
 <!-- /REGEN -->
 
