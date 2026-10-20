@@ -27,7 +27,8 @@ properties:
     Floor space by use from Cotality property records (US) and Taiwan property-tax records;
     residents and jobs from LODES (US) and household registration and the Industry and Service
     Census (Taipei), excluding public, education, recreation, transport, warehouse and
-    industrial jobs. α = 0.8 and γ = 0.25 from Ahlfeldt et al. (2015); the Fréchet commuting
+    industrial jobs. α = 0.8 and γ = 0.25 from Ahlfeldt et al. (2015), who chose
+    their shares from the literature rather than estimating them; the Fréchet commuting
     elasticity estimated city by city from 2016 LODES flows (14.6–24.0) and its mean 20.08
     applied to Taipei; the supply elasticity between uses κ = 0.45 estimated in Taipei and
     imposed on US cities. Drive times only in the US, transit and driving in Taipei. No legal
@@ -40,6 +41,8 @@ links:
   - target: ../jurisdiction/taiwan.yml
     relationship: observed-in
   - target: ../../catalog/doi-10-3386-w35455.md
+    relationship: cites
+  - target: ../../catalog/doi-10-3982-ecta10876.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

@@ -12,7 +12,13 @@ description: |
   over the next two years, against 8.5% in a cross-section of the same sales (Gibbons and Machin
   2005). [verified] So access is capitalized, and within two years; the authors read the
   cross-section's fourfold gradient as unobserved place effects, though it may also be the
-  long run their window cannot see. [inference] Across US cities, federal income taxes change what land captures. In Albouy's
+  long run their window cannot see. [inference] Losing access is capitalized too. When the
+  Berlin Wall cut West Berlin off from the old centre, floor prices built from assessed land
+  values fell 0.800 log points from 1936 to 1986 in blocks within 1.25km of it, relative to
+  blocks beyond 3.75km, and most of the fall came by 1966 (Ahlfeldt, Redding, Sturm and Wolf
+  2015). [verified] The gradient reversed after reunification, by 0.398 log points. [verified]
+  So access to a city's jobs and residents is priced into land and repriced when it changes,
+  in either direction. [inference] Across US cities, federal income taxes change what land captures. In Albouy's
   calibrated Rosen–Roback model, land rents capture about 1.17 of each dollar of quality of life,
   because amenities households value lower wages and so taxes, but only 0.66 of each dollar of
   productivity, because higher wages raise federal taxes. [verified] So between cities, land
@@ -81,6 +87,8 @@ links:
   - target: ../../catalog/doi-10-3386-w30083.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2004-10-002.md
+    relationship: cites
+  - target: ../../catalog/doi-10-3982-ecta10876.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
