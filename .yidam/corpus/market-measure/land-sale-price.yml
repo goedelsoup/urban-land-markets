@@ -9,7 +9,11 @@ description: |
   1990–2010, CoStar records 7,419 such sales. Their mean price is $27.49 a square foot and their
   median $13.21, and about half are raw land. [verified] In 24 Florida counties, 2000–2002,
   county tax rolls record 57,343 arm's-length sales of vacant residential land, a mean of
-  $100,843 an acre on a mean lot of 0.83 acre. [verified] A land sale price is held only with its
+  $100,843 an acre on a mean lot of 0.83 acre. [verified] Bavaria's statistical office
+  publishes only municipality-year aggregates of developed, vacant buildable plots — the number
+  of sales, their area and the average price a square metre — and withholds the price where
+  sales are too few. [verified] Such an average moves with which plots sell as well as with
+  their value. [inference] A land sale price is held only with its
   place, its year of sale, and the parcel's condition and intended use. [inference]
 properties:
   measure_kind: price
@@ -21,6 +25,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2014-03-004.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2006-09-003.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-pandp-20191023.md
     relationship: cites
   - target: ../market-measure.ont.yml
     relationship: instance-of

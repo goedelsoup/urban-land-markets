@@ -21,7 +21,13 @@ description: |
   points more per log point of national high-income families, and their incomes and rich
   shares rose with them (Gyourko, Mayer and Sinai 2013). [verified] So scarce, preferred
   places capitalize growth in high-income demand and sort households by income, although
-  superstar status is defined partly from price growth itself. [inference] The degree of
+  superstar status is defined partly from price growth itself. [inference] A policy that
+  leaves only new building free can be capitalized too. In Bavaria, where Germany's rent brake
+  capped rents in new contracts for existing dwellings but exempted new ones, the price index of
+  vacant buildable land rose 0.21 (SE 0.09) in 2016 against trimmed, propensity-weighted
+  municipalities without the cap (Mense, Michelsen and Kholodilin 2019). [verified] Read
+  through step 4, the land that can still carry uncontrolled units took the premium, although
+  the estimate rests on municipality averages of few sales. [inference] The degree of
   capitalization for any particular amenity in any particular place is [open] until a finding
   for that place is held.
 properties:
@@ -59,6 +65,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2025-103784.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-pol-5-4-167.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-pandp-20191023.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
