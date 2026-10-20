@@ -9,6 +9,12 @@ description: |
   rents for tenants who are not covered. [inference] The source's model puts that city-wide
   increase at 5.1% for San Francisco; it is a model result, not an observed one. [inference] How large withdrawal is outside rent
   control, for example when market rents fall relative to sale prices, is [open].
+  In Cambridge, Massachusetts, rent control without vacancy decontrol led landlords to convert
+  controlled buildings to condominiums until a 1979 ordinance restricted removing units from the
+  rental stock. [verified] After decontrol in 1995, the condominium stock grew 32% by 2004,
+  largely through conversions, and the share of units offered for rent rose nearly 6 points
+  (Autor, Palmer and Pathak 2014, citing Sims 2007). [verified] So where removal is barred, rent
+  control holds back conversion instead of causing it, and decontrol releases both. [inference]
 properties:
   pathway: |
     1. The rent a landlord may charge falls below what the unit would fetch sold or
@@ -30,6 +36,8 @@ links:
   - target: ../market-agent/residential-landlords.yml
     relationship: made-by
   - target: ../../catalog/doi-10-1257-aer-20181289.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1086-675536.md
     relationship: cites
   - target: ../supply-response.ont.yml
     relationship: instance-of
