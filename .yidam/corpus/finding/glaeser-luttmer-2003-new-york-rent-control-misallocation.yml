@@ -1,0 +1,45 @@
+class: finding
+label: Glaeser and Luttmer 2003 — The Misallocation of Housing Under Rent Control
+description: |
+  In 1993 New York, renters in regulated buildings of six or more units are matched to
+  bedrooms less closely by household size, children, education and income than free-market
+  renters elsewhere. [verified] A one-person household has more bedrooms than a household of
+  three or more 7.7% of the time there, against 5.0% elsewhere. [verified] Valued with
+  quadratic utility at a demand elasticity of 0.5, and assuming efficient sorting on unobserved
+  tastes, misallocated bedrooms cost $31.5 per apartment a year (SE 5.43) after correcting for
+  sampling error. [verified] The loss is $37.5 for tenants who moved in before 1987 and $13.7
+  for later movers, and maintenance problems show none. [verified] Placebos give no
+  significant loss: half the US against the other half, Chicago renters, and New York owners.
+  [verified] Against the US metros most like New York the loss falls by 17–54% and stays
+  significant. [verified]
+  The dollar figures scale with an assumed elasticity and utility form, and the paper's
+  larger totals, from $200 million to $3 billion a year, rest on multipliers whose
+  arithmetic does not reconcile. [verified] That regulation rather than New York's own
+  conditions causes the gap is the authors' reading. [inference] Read from the 1997 working
+  paper; the published article reports a share of apartments misallocated, and whether its
+  estimates match is [open].
+properties:
+  identification: structural
+  effect_value: 31.5
+  effect_unit: dollars per apartment per year of deadweight loss from misallocated bedrooms, net of the sampling-error correction (SE 5.43), at a housing demand elasticity of 0.5 with efficient sorting on unobservables; 1993 dollars as reported
+  price_year: "1993"
+  place: New York City, renters in privately owned buildings of six or more units, against renters in such buildings in other US metropolitan areas
+  conditions: |
+    1993 New York City Housing and Vacancy Survey (4,953 renters: 4,560 under rent control,
+    rent stabilization, Mitchell-Lama and similar regimes, and 393 free-market) against the
+    1993 American Housing Survey outside New York and Chicago (3,663 renters). Housing demand is
+    modelled as normal, with means and variances from regressions on household attributes and
+    random metro effects. Deadweight loss uses quadratic utility calibrated to a demand
+    elasticity of 0.5. Standard errors and the sampling-error correction come from 25 bootstrap
+    draws. Read from NBER Working Paper 6220 (October 1997); the AER article was not read.
+    [verified]
+  standing: inference
+links:
+  - target: ../market-response/misallocation.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-000282803769206188.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

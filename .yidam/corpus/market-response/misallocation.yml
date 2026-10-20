@@ -1,0 +1,44 @@
+class: market-response
+label: Misallocation
+description: |
+  The pathway by which a rent ceiling, by cutting the link between rent and who gets a unit,
+  leaves housing with households who value it less than others would. [inference] In the
+  standard account a price control costs only the units it stops being supplied. If units are
+  instead rationed by queue, luck or tenure, the wrong households hold them, and that loss is
+  first order in the size of the control where undersupply is second order. That is Glaeser
+  and Luttmer's model result. [inference]
+  The one estimate the corpus holds is theirs, from 1993 New York. Regulated renters' bedroom
+  counts line up with household size, children, education and income less closely than
+  free-market renters' do elsewhere. Their lower bound is about $32 per apartment a year, and
+  the loss is nearly three times as large for tenants of six years or more as for recent movers.
+  [verified] That the gap is
+  caused by regulation rather than by how New York differs from other places is [inference].
+  The size of the total loss is [open]. Diamond, McQuade and Qian find San Francisco rent
+  control lowered covered tenants' moves, which is the lock-in this pathway runs through, but
+  they do not measure fit between household and unit. [inference]
+properties:
+  pathway: |
+    1. A ceiling holds rents for some units below what the market would set.
+    2. More households want those units than there are units, so they are rationed by
+       something other than rent: waiting, luck, connections, or already being the tenant.
+    3. Rent rises freely between tenancies, or controlled units are scarce, so sitting tenants
+       gain by staying even after their needs change.
+    4. Units end up with households who would not pay the most for them, and households end up
+       in units larger or smaller than they would choose at market rents.
+  rival_accounts: |
+    Misallocation: regulated units are held by households who value them less than others
+    would, a loss on top of undersupply. Efficient rationing: queues or informal side-payments
+    sort units to those who value them most, so the loss is only undersupply. Place
+    differences: what looks like misallocation in a regulated city is that city's own housing
+    costs and tastes, which a comparison with other cities cannot separate from regulation.
+  effect_standing: inference
+  standing: inference
+links:
+  - target: ../location-choice/residential-location-choice.yml
+    relationship: shifts
+  - target: ../../catalog/doi-10-1257-000282803769206188.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-aer-20181289.md
+    relationship: cites
+  - target: ../market-response.ont.yml
+    relationship: instance-of
