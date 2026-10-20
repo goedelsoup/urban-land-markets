@@ -68,6 +68,15 @@ description: |
   Ehrlich 2018). [verified] Its regressions of land values on regulation are, in its own word,
   provisional. [verified] Whether a cost across metros and an amenity within one are two sides of
   the same rules, or one of the two readings is wrong, is [open].
+  One design sets out to separate the two at municipal borders, splitting regulation's effect on
+  land into a cost to the regulated parcel, a value from neighbours' rules and a scarcity effect
+  (Turner, Haughwout and van der Klaauw 2014). [verified] Within 100 metres of straight borders,
+  land sells for $5.89 less per square foot on the side with a one-point higher Wharton index,
+  the first of the three. [verified] The estimate is positive and
+  insignificant until municipal demographics are controlled, and rests on 226 sales; the paper's
+  estimates of what neighbours' regulation is worth, and its welfare total, were not read.
+  [verified] An own-lot cost and an amenity from neighbours' rules can both hold, so this does
+  not yet say which reading is wrong. [inference]
   The price–cost gap has been measured where land drops out of it. In Manhattan, adding a
   floor needs no more land, and from 2001 condominiums sold for more than twice an upper-bound
   cost of doing so; across 21 metros in 1998–99 the gap net of a hedonic land price was zero or
@@ -189,6 +198,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2018-01-006.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-regsciurbeco-2018-08-004.md
+    relationship: cites
+  - target: ../../catalog/doi-10-3982-ecta9823.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
