@@ -1,0 +1,35 @@
+class: policy-instrument
+label: Saint Paul Rent Control (2021 ordinance)
+description: |
+  Saint Paul's rent-control ordinance, passed by ballot 53% to 47% on 2 November 2021. As passed
+  it capped yearly rent increases at 3% for all residential rental property, with no reset on
+  vacancy, no exemption for new construction or small landlords, and no inflation adjustment.
+  [verified] It is a cap on the rent of the unit, not of the contract, and it covered the whole
+  stock, so no free segment was left within the city. [inference]
+  In the three months after the vote, sale prices in Saint Paul fell about 6% against its
+  suburbs, and rental properties about 12%. [verified] That owner-occupied homes fell too is
+  read by the authors as expected capitalization, since homes switch to renting, and as an
+  externality; the split between them is a calibration. [inference]
+properties:
+  instrument_kind: rent-regulation
+  lever: |
+    The yearly cap on rent increases (3% as passed) and what it covers: as passed, every
+    residential rental unit, at every tenancy. On 29 April 2022 the city issued rules letting
+    landlords raise rents to keep inflation-adjusted net operating income at its 2019 level,
+    self-certified up to 8% a year, city-approved to 15%, with larger rises deferred. [verified]
+    This is the ordinance as Ahern and Giacoletti describe it in May 2022, not the code, and
+    later amendments are not held. [verified]
+  boundary: |
+    This corpus holds the instrument whole. No revenue is raised, so civic-infrastructure owns
+    no part of it. Whether new construction is covered bears on land-use-activity's ground;
+    where that line falls is [open].
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: drives
+    claim_tag: inference
+  - target: ../jurisdiction/saint-paul.yml
+    relationship: enacted-in
+  - target: ../../catalog/doi-10-3386-w30083.md
+    relationship: cites
+  - target: ../policy-instrument.ont.yml
+    relationship: instance-of

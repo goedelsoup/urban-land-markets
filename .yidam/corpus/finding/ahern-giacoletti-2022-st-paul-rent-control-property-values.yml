@@ -1,0 +1,38 @@
+class: finding
+label: Ahern and Giacoletti 2022 — Saint Paul's rent control and property values
+description: |
+  In the three months after Saint Paul passed rent control in November 2021, the log sale price
+  of residential property there fell 0.061 (SE 0.009) against its suburbs, with block-group
+  effects; ZIP code and city effects give 0.060 and 0.066. [verified] Against the downtowns of
+  five other Midwestern metros, which did not fall against their suburbs, the triple difference
+  is 0.063 to 0.082. [verified] Rental properties fell a further 0.064 to 0.073, and
+  owner-occupied ones fell too. [verified]
+  A cap on rent growth lowers the expected income of a property, and the price falls by its
+  present value, so this supports capitalization. [inference] That owner-occupied homes fell
+  is read by the authors as capitalization through future switching to rental and as an
+  externality, split two-thirds and one-third in a calibration resting on an assumed switching
+  rate. [inference] The window is three winter months before the city's April 2022 rules
+  weakened the law, so the effect is that of the law as then expected. [inference] Read from a
+  working paper; the Internet Appendix is unread.
+properties:
+  identification: difference-in-differences
+  effect_value: -0.061
+  effect_unit: log points of residential sale price in Saint Paul against its suburbs (Minneapolis excluded), November 2021 to January 2022 against January 2018 to October 2021, with block-group and year-month effects and size, age and type (SE 0.009, double-clustered by year-month and block group)
+  place: Saint Paul, Minnesota, against the rest of Anoka, Dakota, Hennepin, Ramsey and Washington counties outside Minneapolis
+  conditions: |
+    149,472 Redfin sales, January 2018 to January 2022; St. Paul's are mostly older single-family
+    houses (79%), and 7% are rentals. The ordinance as passed capped rent increases at 3% a year
+    for all rental units with no vacancy reset or exemption. Read from NBER Working Paper 30083
+    (Table IV, column 3). [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/saint-paul.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-3386-w30083.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

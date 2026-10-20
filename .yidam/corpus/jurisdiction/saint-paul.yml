@@ -1,0 +1,18 @@
+class: jurisdiction
+label: Saint Paul
+description: |
+  The City of Saint Paul, Minnesota, whose voters passed a rent-control ordinance on 2 November
+  2021. [verified] It is held because an instrument is enacted here, as San Francisco is.
+  [inference] It lies within the United States and its Twin Cities metro area beside
+  Minneapolis; the corpus has no edge for nesting jurisdictions, so the containment is held in
+  prose. [inference]
+properties:
+  level: municipal
+  currency: USD
+links:
+  - target: ../policy-instrument/saint-paul-rent-control.yml
+    relationship: enacts
+  - target: ../../catalog/doi-10-3386-w30083.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
