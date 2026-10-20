@@ -1,0 +1,44 @@
+class: finding
+label: Glaeser and Gyourko 2003 — Intensive and Extensive Land Prices
+description: |
+  In the 1999 American Housing Survey, house value less R. S. Means structure cost, per square
+  foot of lot, is $14.57 in Chicago, $32.33 in New York and $63.72 in San Francisco, while
+  within-metro hedonic regressions on lot size put land at the margin mostly at $1–2 per square
+  foot. [verified] The authors read the difference as an implicit tax on building, and say the
+  extensive price is "in many cases" about ten times the hedonic one. [verified] Across their
+  26 metros the median ratio is 11, but it is as high in Detroit, Cleveland and St. Louis as on
+  the coasts, so the ratio alone does not mark the expensive metros. [verified] What does: one SD
+  more mean house price goes with $13.82 more extensive-margin land price and $1.10 more hedonic
+  price. Land area per household is not significantly lower where more homes sit far above
+  cost, and with January warmth as the instrument the sign reverses, though it does fall with
+  median price (elasticity −0.565, SE 0.225). [verified] Each band more of 1989 rezoning-to-permit delay goes with $6.80 per square
+  foot more implied tax (SE 3.05, 22 metros) and 15 points more of the stock priced above 140% of
+  cost, but the second does not survive region dummies. [verified] So in the expensive metros
+  price stands above cost because building is restricted, not because ground is scarce.
+  [inference] The tax is a residual, the regulation evidence is a cross-sectional correlation,
+  and the authors call it "suggestive, not definitive". [verified] How much of it regulation
+  causes is [open].
+properties:
+  identification: hedonic
+  effect_value: 6.796
+  effect_unit: dollars per square foot of lot of implied zoning tax (house value less structure cost per square foot of lot, less the log-log hedonic price of land) per one-band increase in the 1989 Wharton survey's five-band rezoning-to-permit delay (SE 3.048, N 22)
+  place: 26 US metropolitan areas in the 1999 American Housing Survey for land prices; about 40 central cities for the density and regulation regressions
+  conditions: |
+    Owner-occupied single-unit homes, AHS 1989 and 1999, self-reported values cut 6% for
+    over-reporting and adjusted for depreciation, against R. S. Means 2000 costs for one-story
+    economy-quality homes with unfinished basements. Hedonic land price from metro-by-metro
+    regressions of value on lot size and house traits, linear and log-log. Density from 1990
+    land area per household. Regulation from the 1989 Wharton Land Use Control Survey, central
+    cities only. Read in the published Economic Policy Review article. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/frbny-epr-2003-glaeser-gyourko-building-restrictions.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
