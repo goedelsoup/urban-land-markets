@@ -1,0 +1,45 @@
+class: finding
+label: Ho, Hsieh, Hsu and Luo 2026 — Residential–Commercial Zoning Wedges in US Cities and Taipei
+description: |
+  Neighbourhoods in 34 large US metropolitan areas in 2016 are far more specialized into wholly
+  residential or wholly commercial use than in Taipei, where most floor space is zoned for either
+  use: a city-wide specialization index of floor space averages 0.583 across the US cities, from
+  0.528 in Austin to 0.707 in Chicago, against 0.491 in Taipei. [verified] In a quantitative
+  spatial model, the gap between residential space per resident and commercial space per worker
+  that productivity and amenity do not explain is read as a zoning wedge. Its 90–10 spread in
+  logs is 0.749 in the average US city and 0.443 in Taipei, and it is largest where the market
+  would most resist a binding rule. [verified] The wedge is a model residual against a Taipei
+  benchmark measured from different data, so how much of the gap is zoning rather than
+  measurement or unmodelled sorting is [open]. Shrinking US spreads to Taipei's raises welfare
+  by 9.3% in the model; that is the paper's simulation, not an observed outcome. [inference]
+  Wedges are more pro-residential where the market would put jobs, which the authors read as
+  zoning aimed at mixing uses, but that relation explains 5–31% of their variation. [verified]
+  Across 24 cities also in the 2018 Wharton index table, wedge spread and the index correlate
+  0.05, so use zoning and the supply rules the index measures do not rank cities alike.
+  [inference] The paper holds total floor space fixed and says nothing about how much is built.
+  [verified]
+properties:
+  identification: structural
+  effect_value: 0.749
+  effect_unit: 90–10 gap in the log residential–commercial zoning wedge across census block groups in the average of 34 US MSAs, inferred from a spatial equilibrium model (Taipei 0.443; the wedge is the gap between the shadow price ratio of commercial to residential floor space and its laissez-faire value)
+  place: 34 US MSAs over one million people (census block groups above 1,000 residents or 500 jobs per km²) and the Taipei metropolitan area (1,247 li in Taipei City and New Taipei City), 2016
+  conditions: |
+    Floor space by use from Cotality property records (US) and Taiwan property-tax records;
+    residents and jobs from LODES (US) and household registration and the Industry and Service
+    Census (Taipei), excluding public, education, recreation, transport, warehouse and
+    industrial jobs. α = 0.8 and γ = 0.25 from Ahlfeldt et al. (2015); the Fréchet commuting
+    elasticity estimated city by city from 2016 LODES flows (14.6–24.0) and its mean 20.08
+    applied to Taipei; the supply elasticity between uses κ = 0.45 estimated in Taipei and
+    imposed on US cities. Drive times only in the US, transit and driving in Taipei. No legal
+    zoning data for the US. Read from the July 2026 NBER working paper, not peer-reviewed.
+    [verified]
+  standing: inference
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../jurisdiction/taiwan.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-3386-w35455.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -43,6 +43,7 @@ Sorted by: kind, then alphabetically.
 | [glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml](finding/glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml) | finding | Glaeser, Gyourko and Saks 2005 — Manhattan's Regulatory Tax | 5 | 7v / 1i / 1o | — | 46 |
 | [gyourko-hartley-krimmel-2021-wharton-2018.yml](finding/gyourko-hartley-krimmel-2021-wharton-2018.yml) | finding | Gyourko, Hartley and Krimmel 2021 — The 2018 Wharton Index and Change Since 2006 | 3 | 9v / 1i / 1o | — | 41 |
 | [gyourko-saiz-summers-2008-wharton-index.yml](finding/gyourko-saiz-summers-2008-wharton-index.yml) | finding | Gyourko, Saiz and Summers 2008 — The Wharton Residential Land Use Regulatory Index | 3 | 7v / 2i / 1o | — | 44 |
+| [ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml](finding/ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml) | finding | Ho, Hsieh, Hsu and Luo 2026 — Residential–Commercial Zoning Wedges in US Cities and Taipei | 4 | 5v / 2i / 1o | — | 45 |
 | [hsieh-moretti-2019-spatial-misallocation.yml](finding/hsieh-moretti-2019-spatial-misallocation.yml) | finding | Hsieh and Moretti 2019 — Spatial Misallocation from Housing Constraints | 5 | 7v / 1i / 1o | — | 44 |
 | [ihlanfeldt-2007-florida-regulation-land-prices.yml](finding/ihlanfeldt-2007-florida-regulation-land-prices.yml) | finding | Ihlanfeldt 2007 — Land-Use Regulation and House and Land Prices in Florida | 8 | 4v / 4i / 1o | — | 53 |
 | [kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml](finding/kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml) | finding | Kok, Monkkonen and Quigley 2014 — Land-Use Regulation and Land Prices in the Bay Area | 6 | 7v / 2i / 1o | — | 48 |
@@ -54,6 +55,7 @@ Sorted by: kind, then alphabetically.
 | [rosenthal-2014-repeat-income-filtering.yml](finding/rosenthal-2014-repeat-income-filtering.yml) | finding | Rosenthal 2014 — Filtering Measured by a Repeat-Income Model | 4 | 1v / 1i / 1o | — | 28 |
 | [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 6 | 9v / 2i / 1o | — | 54 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
+| [taiwan.yml](jurisdiction/taiwan.yml) | jurisdiction | Taiwan | 2 | 2v / 1i / 1o | — | 20 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 4 | 1v / 3i / 1o | — | 25 |
 | [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 10 | 9v / 8i / 4o | 0v / 1i / 0o | 79 |
 | [residential-location-choice.yml](location-choice/residential-location-choice.yml) | location-choice | Residential Location Choice | 3 | 0v / 2i / 1o | — | 25 |
@@ -89,7 +91,7 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 25 |
 | [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
-| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 15 | 21v / 12i / 7o | — | 136 |
+| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 16 | 22v / 14i / 8o | — | 150 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 6 | 5v / 1i / 1o | 0v / 1i / 1o | 46 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
 | [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 9 | 6v / 6i / 1o | 0v / 1i / 0o | 70 |

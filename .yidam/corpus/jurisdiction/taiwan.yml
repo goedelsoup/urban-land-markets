@@ -1,0 +1,20 @@
+class: jurisdiction
+label: Taiwan
+description: |
+  Taiwan, where Ho, Hsieh, Hsu and Luo use the Taipei metropolitan area as a benchmark city with
+  little residential–commercial use zoning. [verified] It is the first jurisdiction outside the
+  United States in the corpus. The study area is Taipei City and New Taipei City, two
+  municipalities with no common government, so as with the Bay Area the metro is held in prose
+  and the country is the jurisdiction. [inference] Zoning here is set under the national Urban
+  Planning Act and municipal ordinances, and its residential and commercial zones mostly permit
+  both uses. [verified] Whether that amounts to the restrictive land-use regulation this corpus
+  holds for the United States, and so whether Taiwan enacts it, is [open]. Prices observed here
+  are stated in New Taiwan dollars.
+properties:
+  level: national
+  currency: TWD
+links:
+  - target: ../../catalog/doi-10-3386-w35455.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
