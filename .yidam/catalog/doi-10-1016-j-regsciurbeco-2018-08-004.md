@@ -11,6 +11,17 @@ location:
   - kind: url
     value: https://tatetwinam.github.io/papers/Twinam_Seattle_zoning.pdf
     description: the published article as posted on the author's website
+artifacts:
+  - sha256: ba618363c2e162d51f0528db2401e2f45435dedcb60a713516f08f32b2f677c0
+    bytes: 8243
+    media_type: application/json
+    retrieved: 2026-10-20
+    from: 0
+  - sha256: 92e401f1dbb39df1400a0a9d4cc13890806575754fd73e73b7e8ed082aa2de24
+    bytes: 3259684
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 1
 ---
 
 # doi:10.1016/j.regsciurbeco.2018.08.004
