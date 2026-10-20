@@ -1,0 +1,43 @@
+class: finding
+label: Autor, Palmer and Pathak 2014 — Cambridge rent decontrol spillovers
+description: |
+  When a 1994 statewide referendum ended rent control in Cambridge, Massachusetts, the assessed
+  values of formerly controlled properties rose 22–25 log points relative to never-controlled
+  ones over 1994–2004. [verified] Never-controlled houses rose more where more nearby units had
+  been controlled: 0.414 log points (SE 0.068) per unit of the share of units within 0.20 miles
+  controlled in 1994, whose mean is 0.34. [verified] Transaction prices give 0.359 (SE 0.085),
+  with no pre-1995 trend in the event study, and nearby cities without rent control show no
+  consistent analogue. [verified] The authors put the total at $1.78 billion, 57% of it on
+  never-controlled property, against $455 million of permitted investment. [verified]
+
+  The house spillover is robust to excluding converted structures, and falls to 0.194 (SE 0.103)
+  with tract-by-period effects. [verified] For condominiums, whose stock grew 32% through
+  conversions, the spillover is not significant. [verified] So this is evidence that removing a
+  price control raises the value of neighbouring uncontrolled housing, and that neighbourhood
+  conditions under control were capitalized into prices. [inference] That the channel is who
+  lives nearby rather than unpermitted maintenance is the authors' reading. [inference] All
+  figures are from NBER Working Paper 18125; whether the JPE article matches is [open].
+properties:
+  identification: difference-in-differences
+  effect_value: 0.414
+  effect_unit: log points of 1994–2004 change in assessed value of never-controlled houses per unit of rent control intensity (share of residential units within 0.20 miles controlled in 1994); 0.359 in 1988–2005 transaction prices
+  place: Cambridge, Massachusetts — all assessed houses and condominiums (15,475 properties in 1994, 17,505 in 2004) and 14,789 transactions
+  conditions: |
+    Rent control ended in January 1995 after a November 1994 statewide referendum. Outcomes are
+    1994 and 2004 assessed values from the city assessor, and Warren Group deeds 1988–2005, in
+    2008 dollars. The regression has year and structure-type effects, 89 block-group effects,
+    and an indicator for each property's own 1994 control status; standard errors are clustered
+    by block group. Read from NBER Working Paper 18125 (June 2012), with tables read as page
+    images. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1086-675536.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
