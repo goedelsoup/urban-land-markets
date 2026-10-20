@@ -1,0 +1,37 @@
+class: finding
+label: Song 2026 — Measuring Minimum Lot Size Regulation from the Housing Stock
+description: |
+  Minimum lot sizes are inferred from where constructed lot sizes bunch, for 92.0 million US
+  parcels in district or block-group cells and construction windows from 1916 to 2025.
+  [verified] Against Boston-area and Cook County statutes the estimate is within 10% in 60–66%
+  of districts with a documented minimum, but 43–72% of districts with no minimum also show
+  one, from platting and convention; the author reads the estimates as thresholds in the built
+  stock, not proof of an ordinance. [verified] In 2016–2025 the parcel-weighted median tract
+  minimum is about 7,800 square feet and 8.5% of parcels sit under one of an acre or more; that
+  share rose from 2.3% in 1916–1940 to 17.0% in 1991–2000 and then fell. [verified] Across the
+  104 metros with at least five surveyed municipalities, the mean minimum ranks −0.33 against
+  the 2018 Wharton index and 0.29 against its density-restriction subindex. [verified] So the
+  overall index does not rank metros by this density rule. [inference] The windows are
+  construction cohorts rather than adoption dates, and the paper does not report whether metro
+  rankings persisted across them. [verified]
+properties:
+  identification: panel-descriptive
+  effect_value: -0.33
+  effect_unit: Spearman rank correlation, weighted, between a CBSA's mean estimated minimum lot size for 2016–2025 construction and its 2018 Wharton Residential Land Use Regulatory Index, across the 104 CBSAs with at least five surveyed municipalities (−0.22 across all 373); against the 2018 density-restriction subindex the same correlations are 0.29 and 0.10
+  place: contiguous United States; 92.0 million parcels in 3,108 counties, aggregated to 76,770 census tracts and to CBSAs
+  conditions: |
+    ATTOM assessor records as of April 2026, with historical assessments; single-family,
+    attached and two-to-four unit parcels. Estimation cells are zoning districts where the
+    assessor names one (46.4% of single-family parcels) and block groups elsewhere, within
+    zoning authorities assigned from state enabling law; at least 30 parcels per cell and
+    construction window. Structural-break, density-jump and menu estimators, tuned on a
+    calibration split of MAPC and Cook County benchmarks. Read from the author's working paper
+    of 1 September 2026; the promised public panel was not available. [verified]
+  standing: inference
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/song-2026-minimum-lot-size-panel.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
