@@ -1,0 +1,37 @@
+class: finding
+label: Glaeser and Ward 2009 — The Causes and Consequences of Land Use Regulation in Greater Boston
+description: |
+  Across 185 towns between Route 495 and Boston, one more acre of average minimum lot size goes
+  with 0.547 log points fewer single-family permits over 1980–2002, with 1940 town controls.
+  [verified] Each added wetlands, septic or subdivision rule goes with 0.105 log points fewer
+  permits a year within a town. [verified] Minimum lot sizes are predicted mostly by housing
+  density in 1940 or 1915, so they are a legacy of early settlement more than a response to
+  later growth. [inference] Permits fell in the 1990s, and rising density explains only 14% of
+  that. [verified] The published abstract says the rules go with higher prices only until
+  contemporary density and demographics are controlled. On the paper's numbers, towns are
+  less dense than would maximize their land value. [verified] These are the 2006 working
+  paper's estimates. Whether the published construction coefficients match is [open].
+properties:
+  identification: panel-descriptive
+  effect_value: -0.547
+  effect_unit: change in log total single-family permits 1980–2002 per one-acre increase in a town's average minimum lot size (SE 0.133); −0.509 in the 1980s, −0.685 in the 1990s, −0.415 with 1980 controls, −0.337 for the 2000 housing stock
+  place: 185 cities and towns between Route 495 and Boston, Massachusetts, excluding Boston and Cape Cod
+  conditions: |
+    Cross-section of towns by OLS with robust standard errors. Controls are 1940 town area,
+    housing stock, distance to Boston, shares under 18, foreign-born and white, and a
+    major-university dummy. Minimum lot sizes are from MassGIS for 1999–2000, aggregated as
+    buildable area per allowed unit; their adoption dates are unknown. The other-rule estimate
+    is a town-year panel for 1980–2002 with town and year fixed effects and standard errors
+    clustered by town. The authors say an anti-growth mood could drive both rules and permits.
+    Read in NBER Working Paper 12601 (October 2006) and the published abstract; the published
+    tables were not read. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2008-06-003.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
