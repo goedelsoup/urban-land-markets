@@ -150,6 +150,16 @@ description: |
   [verified] So, as with use separation, the overall index does not rank metros by this lever.
   [inference] The paper does not report whether metro rankings held across cohorts, and its panel
   is not yet released, so that question is not settled. [verified]
+  Minimum lots also bear on quantities. Across 185 Greater Boston towns, one more acre of
+  average minimum goes with 0.547 log points fewer single-family permits over 1980–2002, and
+  the minimums are predicted mostly by each town's housing density in 1940 or 1915 (Glaeser and
+  Ward 2009, read in its 2006 version). [verified] The published abstract says the rules go with
+  higher prices only until contemporary density and demographics are controlled, since a
+  town's restriction should not raise its prices relative to close substitutes. [verified]
+  Kok, Monkkonen and Quigley use the same reasoning the other way round, for a city with no
+  close substitute. Together the two predict an own-price premium only where substitutes are
+  few. [inference] Neither paper tests that, so it does not settle the question above.
+  [inference]
 properties:
   instrument_kind: zoning
   lever: |
@@ -200,6 +210,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-regsciurbeco-2018-08-004.md
     relationship: cites
   - target: ../../catalog/doi-10-3982-ecta9823.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2008-06-003.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
