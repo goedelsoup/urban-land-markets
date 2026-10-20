@@ -1,0 +1,20 @@
+class: market-driver
+label: Highway Access
+description: |
+  How near a place is to a limited-access highway, and through it how fast it reaches a city's
+  centre. [inference] It is accessibility at the scale of the region: a highway shortens the
+  commute along a whole corridor rather than the walk to one stop. [inference] The roads, their
+  lanes and their congestion belong to the transport system, so travel-demand owns the
+  condition; what households and land do with it is this corpus's. [inference] The evidence that
+  highways through US central cities moved residents out of them from 1950 to 1990 is held as a
+  finding that supports suburbanization. [inference] Whether highway access is priced into land
+  the way a rail station is, and how far highways and the jobs that moved along them can be
+  told apart, are [open].
+properties:
+  driver_kind: accessibility
+  owning_corpus: travel-demand
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: drives
+  - target: ../market-driver.ont.yml
+    relationship: instance-of

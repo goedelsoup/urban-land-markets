@@ -1,0 +1,41 @@
+class: finding
+label: Baum-Snow 2007 — interstate highways and the population of US central cities
+description: |
+  Across 100 inland US metropolitan areas, each limited-access highway ray built through a
+  central city from 1950 to 1990 lowered the change in its log constant-area population by
+  0.142 (SE 0.038). That is instrumental variables, with the rays drawn in the 1947 national
+  interstate plan as the instrument, controlling for metro growth, central-city area and
+  simulated income. [verified] OLS gives −0.062 (SE 0.017), and the panel with metro fixed effects
+  −0.120 (SE 0.025) by IV. Across four samples IV runs −0.120 to −0.142, and −0.083 to −0.102 with
+  state fixed effects. [verified] Within metros, from 1970 to 1990 tract density rose about 1–2%
+  for each mile a new highway came nearer. [verified] The author settles on −0.09 to −0.12 per
+  ray. On that, without the interstates aggregate central-city population would have grown
+  6–14% instead of falling 16%; that is the author's extrapolation, not an observation. [inference]
+  These figures are from the February 2005 draft; whether the published article's match is
+  [open].
+  The plan connected cities as they were in 1940 and does not predict their 1940–1950 growth,
+  which is the case for exogeneity. [verified] Without controls for metro growth and city size
+  the estimate is near zero, and jobs left the centres too, so the effect may run partly
+  through jobs that people followed. [inference]
+properties:
+  identification: instrumental-variables
+  effect_value: -0.142
+  effect_unit: change in log constant-area central-city population, 1950–1990, per limited-access highway ray through the central city (SE 0.038, clustered by state)
+  place: 100 US metropolitan areas with 1950 population over 100,000, central city over 50,000, and centre more than 20 miles from a coast or international border
+  conditions: |
+    Table 6, Panel B, specification 4: long differences 1950–1990, rays instrumented by rays in
+    the 1947 plan (first stage 0.404, SE 0.095), controls for the square root of 1950
+    central-city area, the change in simulated log income from the 1940 industry mix, and the
+    change in log metro population. Central cities held to 1950 boundaries by matching tracts
+    to 1950 maps. A ray passes within 1 mile of the central business district; a highway
+    through the centre counts as two. Metro areas on 2000 county definitions.
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-qjec-122-2-775.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

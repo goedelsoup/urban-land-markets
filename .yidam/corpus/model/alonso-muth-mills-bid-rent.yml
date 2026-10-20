@@ -17,7 +17,12 @@ description: |
   supply elasticity fall with the unavailable share and, in his estimates, with metropolitan
   size. [verified] His long-run estimates across 269 US metropolitan areas are the empirical
   counterpart; they test the variant's prediction about supply, not the bid-rent gradient
-  itself. [inference]
+  itself. [inference] Baum-Snow's draft adds radial highways, along which travel is faster.
+  Each new one spreads population along it and lowers central-city population. With quasilinear
+  utility and a city half central, the first highway ray lowers log central-city population by
+  0.11 when highways are twice as fast as streets. [verified] The estimates of −0.06 to −0.14 per
+  ray across US cities bracket that, so the bid-rent model's prediction about where people
+  live survives a test the rent gradient itself was not put to. [inference]
 properties:
   model_family: equilibrium-analytical
   formulation: |
@@ -36,6 +41,14 @@ properties:
     builder's profit, t the money cost of commuting per unit distance, i the discount rate that
     turns rent into value, and γ the land each household uses. Average value rises with
     population faster the smaller Λ is, so the inverse supply elasticity rises as Λ falls.
+
+    Radial-highway variant (Baum-Snow 2005 draft): travel is at speed 1/b along any ray from the
+    centre and along lines perpendicular to a highway, and at speed 1/(bγ) on each of M
+    highways radiating evenly from the centre, γ < 1. The least travel time to (r, φ), with φ the
+    angle to the nearest highway, is L(r, φ) = min[br, br(γ cos φ + sin φ)]. Bid rent is set on
+    travel time rather than distance, ψ(L, u) = max_s {w[1 − L] − Z(s, u)} / s, and utility
+    equalizes. Each added highway raises equilibrium utility and lowers population near the
+    centre (Lemmas 1–2).
   standing: inference
 links:
   - target: ../market-response/capitalization.yml
@@ -47,6 +60,8 @@ links:
   - target: ../market-response/suburbanization.yml
     relationship: formalizes
   - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-qjec-122-2-775.md
     relationship: cites
   - target: ../location-choice/residential-location-choice.yml
     relationship: represents
