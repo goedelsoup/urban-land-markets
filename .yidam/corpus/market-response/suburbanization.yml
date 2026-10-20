@@ -1,0 +1,50 @@
+class: market-response
+label: Suburbanization
+description: |
+  The pathway by which cheaper or faster commuting lets households live farther from where they
+  work, so that residents spread outward from a city's centre while its jobs stay or
+  concentrate there. [inference] It is the location side of capitalization: the same fall in
+  commuting cost that flattens the bid-rent gradient moves residents along it. [inference] The
+  first large-scale case was the steam railway. In Greater London, 1801–1901, the population
+  of a parish outside the City grew faster than its own trend from the decade its first station
+  opened, by 0.114 log points after 10 years and 1.326 after 60 or more, with no departure from
+  trend before. [verified] In the City of London, where the jobs were, the same arrival cut
+  population growth below trend, and the City's night population fell about 90% between 1851
+  and 1921 while its day population rose (Heblich, Redding and Sturm, 2018 discussion paper).
+  [verified] So a station brought residents to the edge and took them from the centre: the
+  separation of workplace and residence, not only growth. [inference] Their model, holding all
+  else fixed, puts net commuting into the City at about 58,000 without railways against more
+  than 370,000 in 1921; that is the paper's counterfactual, not an observation. [inference]
+  Whether the pathway runs the same way where incomes, central amenities or land-use rules
+  differ, and how much of modern suburbanization it explains against its rivals, is [open].
+properties:
+  pathway: |
+    1. Commuting becomes cheaper or faster along a corridor (a railway, a road, a new line).
+    2. Distant sites near it come within an acceptable commute of the jobs at the centre.
+    3. Households there can trade a longer distance for more space or lower rent at the same
+       commuting time, and some move out.
+    4. Residential population grows at the edge and falls at the centre, while the centre
+       specializes in workplaces, so commuting flows into it grow.
+    5. Rents and land values rise where access improved and are repriced at the centre by
+       its new use (capitalization).
+  rival_accounts: |
+    Commuting cost: falling transport cost flattens the bid-rent gradient and moves residents
+    outward, as the monocentric model predicts. Comparative advantage: transport lets each
+    location specialize, the centre as a workplace and the edge as a residence, so the centre
+    loses residents because commerce outbids them, not only because commuting got cheaper.
+    Flight from the centre: central disamenities such as crowding, disease, crime or poor
+    schools push households out whatever transport costs. Income: rising incomes raise the
+    demand for space, which is cheaper farther out. Reversal: where central consumption
+    amenities rise, young graduates move back towards centres (Couture and Handbury), which
+    the pathway as written does not predict.
+  effect_sign: raises
+  effect_unit: residential population of places that gain commuting access, relative to the centre
+  effect_standing: inference
+  standing: open
+links:
+  - target: ../location-choice/residential-location-choice.yml
+    relationship: shifts
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../market-response.ont.yml
+    relationship: instance-of

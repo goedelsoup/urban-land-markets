@@ -1,0 +1,41 @@
+class: finding
+label: Heblich, Redding and Sturm 2020 — steam railways and the population of London's parishes
+description: |
+  Across 283 parishes of Greater London, 1801–1901, a parish's population grew faster than
+  its own trend from the decade its first overground or underground station opened. The
+  difference was 0.114 log points after 10 years (SE 0.041), 0.478 after 30 and 1.326 after 60
+  or more (SE 0.290). [verified] The six decades before the station show no departure from
+  trend, −0.048 to −0.109 and none significant. [verified] In the City of London the effect is
+  reversed: with trends it is −0.123 log points after 10 years and −0.827 after 30. [verified]
+  Parish by parish, the change in growth from the 30 years before a station to the 30 after
+  averages −0.56 log points within 5km of the Guildhall and +0.19 beyond. [verified] Those
+  figures are from the September 2018 discussion paper; whether the published article's
+  match is [open].
+  Railways were privately built where companies expected traffic, so a station timed to growth
+  the company foresaw would look the same. The trends and flat pre-period rule out only growth
+  already under way. [inference] Read with the City's falling night population and rising day
+  population, the station moved residents outward from the centre rather than only adding
+  them. [inference]
+properties:
+  identification: difference-in-differences
+  effect_value: 1.326
+  effect_unit: log points of parish population, 60 or more years after a parish's first railway station against its own trend, parishes of Greater London outside the City (SE 0.290, clustered on borough)
+  place: Greater London as the modern Greater London Authority bounds it, 283 constant parishes, 111 of them in the City of London
+  conditions: |
+    Census population 1801–1901 on constant parish units (Shaw-Taylor et al.), 3,113
+    parish-years. Treatment: a parish has an overground or underground station; τ counts census
+    years since the last without one. Parish fixed effects, year dummies and parish linear
+    trends (Table 1, column 2 as the text numbers it; R² 0.981). Without trends the 60-year
+    effect is 2.722. The City of London's interactions (Table 1, the text's columns 4–6) cover
+    10–30 years only, because few City parishes had a station before the underground came. Parish
+    boundaries are held constant to 1901 only.
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: supports
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

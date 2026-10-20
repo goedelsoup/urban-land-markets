@@ -1,0 +1,25 @@
+class: parameter
+label: Heblich–Redding–Sturm Commuting-Gravity City — Floor-Space Supply Elasticity (µ)
+description: |
+  The elasticity of floor space to its price is calibrated at 2.86. The calibration uses the
+  rateable values and Devaney's (2010) office rents for the City of London in the late
+  nineteenth century. [verified] It implies 69% growth in the City's floor space from 1871 to 1911,
+  against Turvey's estimate of at least 50%. The authors set it beside Saiz's (2010) values for
+  lightly regulated US metropolitan areas. [verified] The calibration itself is in the unread
+  web appendix (G.9) and is stated without a spread. [verified] Whether it measures supply in a
+  city with no planning control, or only in the City's offices, is [open].
+properties:
+  symbol: mu
+  parameter_set: CEP Discussion Paper 1573 counterfactuals, elastic floor space
+  value: 2.86
+  unit: dimensionless
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/heblich-redding-sturm-commuting-gravity-city.yml
+    relationship: parameter-of
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

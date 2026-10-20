@@ -1,0 +1,50 @@
+class: model
+label: Heblich–Redding–Sturm Commuting-Gravity City Model
+description: |
+  A class of quantitative urban models, not one model, defined by three properties: commuting
+  flows follow a gravity equation; landlords' income equals what residents and firms pay for
+  floor space; and residents spend a fixed share of their income on floor space and firms a
+  fixed share of their wage bill. [verified] Within the class, given one year's commuting matrix,
+  observed changes in residents and in the value of floor space are sufficient to recover the
+  unobserved changes in wages, workplace employment and commuting. That holds whatever the trade
+  costs, agglomeration, floor-space supply or reservation utility. [verified] For
+  counterfactuals the authors pick the canonical urban model in the class, with one traded good,
+  productivity and amenity spillovers within a borough, and an elastic supply of floor space.
+  [verified] With exogenous productivity, amenities and floor space, its equilibrium is unique;
+  with spillovers and elastic supply, uniqueness depends on their strength. [verified] It
+  formalizes suburbanization as specialization by comparative advantage once commuting costs
+  fall, and capitalization as the value of floor space rising with the income of those who live
+  and work there. [inference] In London its counterfactuals hold productivity and amenities
+  fixed and remove the railways from 1921. Population falls 30% and rateable value 22%, and
+  more with elastic floor space or spillovers. Those are the paper's model results, not
+  observations. [inference] It is the same authors' line of work as the Ahlfeldt–Redding–Sturm–Wolf
+  model. Its commuting cost is a power of a speed-weighted travel time, not an exponential in
+  minutes, and its spillovers stay within a borough, so their parameters do not transfer. [inference]
+properties:
+  model_family: spatial-equilibrium
+  formulation: |
+    Indirect utility of worker ω living in n and working in i is bₙᵢ(ω)·wᵢ / (κₙᵢ·Pₙ^α·Qₙ^(1−α)),
+    with bₙᵢ(ω) Fréchet with scale Bₙ and shape ε. The probability of living in n and working in
+    i is λₙᵢ = Bₙ(wᵢ/(κₙᵢPₙ^αQₙ^(1−α)))^ε / Σᵣ Σₗ Bᵣ(wₗ/(κᵣₗPᵣ^αQᵣ^(1−α)))^ε. Expected utility
+    equals the wider economy's reservation level Ū. Firms pay labour a share β of revenue and
+    floor space 1 − β. Land market clearing: the value of floor space in n is
+    𝒬ₙ = QₙHₙ = (1 − α)vₙRₙ + ((1 − β)/β)wₙLₙ, where vₙ = Σᵢ λᶜₙᵢ|ₙ wᵢ is residents' average
+    income, Rₙ residents and Lₙ workers. Floor space Hₙ = h·Qₙ^µ·Kₙ on land area Kₙ.
+    Commuting cost: −ε log κₙᵢ = −εφ log dₙᵢ + error, where dₙᵢ is the least-cost travel time
+    over the rail, omnibus and walking networks weighted by speed. Changes are solved by exact
+    hat algebra from a baseline year. In the counterfactual model, Pₙ = P, productivity
+    Aₙ = aₙLₙ^ψ and amenity Bₙ = bₙRₙ^η within each borough.
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: formalizes
+  - target: ../market-response/capitalization.yml
+    relationship: formalizes
+  - target: ../location-choice/residential-location-choice.yml
+    relationship: represents
+  - target: ../market-measure/rateable-value.yml
+    relationship: outputs
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
