@@ -1,0 +1,44 @@
+class: finding
+label: Gyourko, Saiz and Summers 2008 — The Wharton Residential Land Use Regulatory Index
+description: |
+  A mail survey of planning officials, answered by 2,649 of 6,896 US municipalities around
+  2005, is reduced to eleven subindices and then to their first factor, the Wharton Residential
+  Land Use Regulatory Index (WRLURI), with mean 0 and standard deviation 1. [verified] The
+  factor loads most on reported approval delay, local political pressure and state political
+  involvement, and barely or negatively on supply caps, state courts and the number of approval
+  bodies. [verified] Its subindices are weakly correlated with each other: the median pairwise
+  correlation is 0.07 and none exceeds 0.29. [verified] More regulated municipalities are
+  richer and more educated, with correlations of 0.33 with median family income and 0.32 with
+  median house value. The top quartile is less dense than the bottom quartile, and the middle
+  quartile is the densest. [verified] New England and the mid-Atlantic score highest and the
+  interior South and Midwest lowest; among metro areas, Providence and Boston score highest
+  and Kansas City, Indianapolis and St. Louis lowest. [verified] The authors read the density
+  pattern as evidence that regulation is not driven by land running out. That reading rests on
+  quartile means of municipal density without controls. [inference] Because the index weights
+  reported delay most, and delay can rise with demand, it may partly measure pressure on
+  regulation as well as its stringency. [inference] It is a single cross-section, and a
+  metro's value is the mean over between 11 and 95 responding municipalities, with central
+  cities scoring lower than their suburbs. [verified] Whether a metro's index describes the
+  regulation most of its residents and builders face, and whether its ranking held in earlier
+  decades, are [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 0.33
+  effect_unit: simple correlation between a municipality's WRLURI and its 2000 median family income, as the text reports it in discussing the 1,903 metropolitan-area communities; the sample and weighting of the correlation are not stated
+  place: 2,610 US municipalities with an index value, 1,903 of them in 293 metropolitan areas (1999 definitions) and 707 outside
+  conditions: |
+    Survey instrument dated June 2004 and described as a 2005 survey, mailed to the planning
+    director or chief administrative officer on the ICMA list; 38% response, higher in larger
+    places, corrected by inverse-probability weights from a selection logit. Missing delay and
+    political-pressure items imputed (ICE, ten iterations); without imputation 27% of the
+    sample is lost. State subindices from Foster and Summers (2005). First unrotated factor in
+    Stata 9.1. Community traits from the 2000 Census. Read from the October 2006 working-paper
+    draft; the published article and the data were not read. [verified]
+  standing: inference
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1177-0042098007087341.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
