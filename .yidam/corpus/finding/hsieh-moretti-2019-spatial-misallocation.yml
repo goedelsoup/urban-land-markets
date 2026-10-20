@@ -1,0 +1,44 @@
+class: finding
+label: Hsieh and Moretti 2019 — Spatial Misallocation from Housing Constraints
+description: |
+  Across 220 US metros from 1964 to 2009, the spread of residual wages, inferred local TFP and
+  housing costs widened. New York, San Francisco and San Jose gained the most TFP while their
+  employment fell relative to the mean. [verified] In a calibrated Rosen–Roback model these three
+  account for 5% of output growth, against 12% on an accounting measure, because their rising
+  housing costs widened the gap in the marginal product of labour. [verified] Giving them the
+  median metro's land-use regulation raises output growth by 36.3% and 2009 GDP by 3.7% with
+  imperfect mobility, and by 86.1% and 8.9% with perfect mobility. [verified] These are
+  calibrations without standard errors. In the working paper's own sensitivity table, the
+  perfect-mobility 86.1% falls to 3.6% at a mobility parameter others estimate, and the
+  published article drops that table. [verified] The published level effects do not follow by
+  compounding from its growth effects, and its appendix labels returns-to-scale panels as
+  imperfect mobility. [verified] A published comment, read only in its abstract, reports that
+  the counterfactual lowers output when replicated because of errors in the authors' code, and
+  that a version free of the choice of population unit gives a gain two orders of magnitude
+  smaller (Greaney 2026). [verified] So this paper does not establish the size of the national
+  output cost of restricting housing in productive cities, and its published sign is disputed.
+  [inference] Whether that cost is large is [open].
+properties:
+  identification: structural
+  effect_value: 3.7
+  effect_unit: percent by which 2009 US GDP would be higher had New York, San Francisco and San Jose had the median US metro's land-use regulation since 1964, with imperfect labour mobility (1/θ = 0.3), as published
+  place: 220 US metropolitan areas observed in both 1964 and 2009, about 72% of US employment
+  conditions: |
+    County Business Patterns 1964–65 and 2008–09, with residual wages net of schooling, race,
+    gender, age and union status; housing cost is median rent. Output Y = A·L^0.65·K^0.25·T^0.10
+    with mobile capital; housing share 0.32; supply elasticities from Saiz (2010), regulation
+    from the 2007 Wharton index applied to the whole period; mobility from Hornbeck and Moretti
+    (2018); housing owned by absentee landlords. Read from the published article and the May
+    2017 NBER working paper; the replication package was not read. [verified]
+  standing: open
+links:
+  - target: ../model/rosen-roback-spatial-equilibrium.yml
+    relationship: estimates
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-mac-20170388.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-mac-20230141.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

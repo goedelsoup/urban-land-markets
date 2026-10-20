@@ -54,7 +54,14 @@ description: |
   independent check; Albouy and Ehrlich's, with observed land prices, is. [inference] They put
   the output lost when restriction keeps workers out of productive metros at 0.7% to over 15% of
   GDP, depending on how steeply local wages fall as workers arrive, and call 2% both a lower and
-  an upper bound. [verified] The size of that cost is [open].
+  an upper bound. [verified] Hsieh and Moretti (2019) model that cost directly. Giving New
+  York, San Francisco and San Jose the median metro's regulation raises 2009 US GDP by 3.7% in
+  their published calibration, and by 8.9% with perfect mobility. Their working paper's own
+  sensitivity table shrinks the effect towards zero at the mobility rates other studies
+  estimate, and a 2026 comment reports that replicating it lowers output (Greaney 2026).
+  [verified] Glaeser and Gyourko's upper end of over 15% uses Hsieh and Moretti's Cobb–Douglas
+  demand, so the high end of the range rests on that one model. [inference] The size of that
+  cost, and its sign in Hsieh and Moretti's model, are [open].
 properties:
   instrument_kind: zoning
   lever: |
@@ -82,6 +89,10 @@ links:
   - target: ../../catalog/doi-10-1086-429979.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-jep-32-1-3.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-mac-20170388.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-mac-20230141.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of

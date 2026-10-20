@@ -30,6 +30,12 @@ description: |
   that rises with size accounts for about 0.004 of that gap. [verified] So size raises
   productivity net of dearer housing by about seven-tenths of what the traded-goods measure alone
   suggests. [inference] Their regressions are cross-sectional too. [verified]
+  Moving workers between cities leaves aggregate productivity unchanged by agglomeration only if
+  the elasticity is the same in cities of every size. Hsieh and Moretti (2019) assume so, citing
+  Kline and Moretti (2014) and Albouy (2008), and concede there is no evidence beyond the
+  observed range of city sizes. [verified] Their counterfactuals raise New York's rate of
+  employment growth by 318% to 1,010%. [verified] So their aggregate gains rest on that
+  assumption at city sizes where it has not been tested. [inference]
   What the elasticity is net of sorting in any one place, and how much of the land-rent gradient
   agglomeration causes, are [open].
 properties:
@@ -60,6 +66,8 @@ links:
   - target: ../../catalog/doi-10-1162-rest-a-00550.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-mac-20170388.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
