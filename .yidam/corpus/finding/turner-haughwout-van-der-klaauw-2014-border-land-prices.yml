@@ -1,0 +1,39 @@
+class: finding
+label: Turner, Haughwout and van der Klaauw 2014 — Land Use Regulation and Welfare
+description: |
+  At straight US municipal borders, vacant land within 100 metres of the line sells for $5.89
+  less per square foot on the side whose Wharton index is one point higher, with border-pair and
+  quarter fixed effects and municipal, demographic and parcel controls. [verified] With the
+  fixed effects alone the estimate is +1.51 and insignificant; it turns negative only once
+  municipal demographics enter, and it rests on 226 sales, 100 of them in Phoenix. [verified]
+  The paper calls this the own-lot effect: the cost of a municipality's rules to its own
+  parcels, read from parcels so close to the line that they share one landscape. [verified] Whether the demographic controls
+  remove sorting or absorb part of what regulation does is [open]. The paper's external and
+  supply effects and its welfare estimate, which its abstract calls large and negative, were not
+  read. [verified]
+properties:
+  identification: regression-discontinuity
+  effect_value: -5.89
+  effect_unit: dollars of gross sale price per square foot of land per one-point higher 2005 Wharton Residential Land Use Regulatory Index (WRLURI) in the parcel's own municipality (SE 2.16); −8.37 (SE 2.85) without parcel controls, +1.51 (SE 1.46) with border-pair and quarter fixed effects only
+  place: United States; land sales within 100 m of straight municipal borders, at least 1 km from any border intersection, in Wharton-surveyed municipalities of 19 metropolitan areas
+  conditions: |
+    CoStar land sales, 2000–2009, nominal dollars with quarter fixed effects. Row 3 of the
+    published Table II, as reported in full in the publisher's supplementary Table A.II; the
+    distance band and outcome are confirmed in the replication code. Controls in the headline
+    column are municipal per-pupil spending and property taxes per acre, share black, share
+    Asian, high-school and college shares and median income, parcel size and its square, log
+    distance to the CBD and its square, Toxics Release Inventory sites within 0.5, 5 and 10 km,
+    and 1994 employment and 1992 developed area within the same radii. Standard errors are
+    clustered by border pair. The published text and Table II itself were not read. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/land-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-3982-ecta9823.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
