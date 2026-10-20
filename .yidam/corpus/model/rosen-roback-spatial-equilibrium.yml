@@ -18,6 +18,13 @@ description: |
   productivity. In their system land values capitalize housing productivity while housing
   prices, in an open city, do not. [verified] Land rents inferred under equal home-productivity
   will therefore be too high where housing is dear to produce. [inference]
+  Hsieh and Moretti (2019) aggregate a version with absentee-owned housing and city-specific
+  supply elasticities. National output is then a power mean of city TFP, weighted by the inverse
+  of each city's housing-to-amenity price, so wage dispersion across cities is lost output, and a
+  city's employment change measures its contribution to national welfare. [verified] How large
+  their counterfactuals are turns on returns to scale and labour mobility. A 2026 comment
+  reports that the model's results depend on the unit population is measured in (Greaney 2026).
+  [verified]
   Its prices are equilibrium conditions, so they measure attribute values but not
   what would follow from changing an attribute, because population responds and may change the
   attribute in turn. [verified] Whether its first-order, single-household-type form holds for
@@ -50,6 +57,10 @@ links:
   - target: ../../catalog/doi-10-1162-rest-a-00550.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-mac-20170388.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-mac-20230141.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
