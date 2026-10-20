@@ -40,6 +40,7 @@ Sorted by: kind, then alphabetically.
 | [freeman-braconi-2004-nyc-displacement.yml](finding/freeman-braconi-2004-nyc-displacement.yml) | finding | Freeman and Braconi 2004 — Gentrification and Displacement in New York City | 4 | 0v / 2i / 2o | — | 26 |
 | [glaeser-gyourko-2018-price-to-production-cost.yml](finding/glaeser-gyourko-2018-price-to-production-cost.yml) | finding | Glaeser and Gyourko 2018 — House Prices Against Minimum Production Cost | 5 | 8v / 1i / 1o | — | 45 |
 | [glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml](finding/glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml) | finding | Glaeser, Gyourko and Saks 2005 — Manhattan's Regulatory Tax | 5 | 7v / 1i / 1o | — | 46 |
+| [hsieh-moretti-2019-spatial-misallocation.yml](finding/hsieh-moretti-2019-spatial-misallocation.yml) | finding | Hsieh and Moretti 2019 — Spatial Misallocation from Housing Constraints | 5 | 7v / 1i / 1o | — | 44 |
 | [ihlanfeldt-2007-florida-regulation-land-prices.yml](finding/ihlanfeldt-2007-florida-regulation-land-prices.yml) | finding | Ihlanfeldt 2007 — Land-Use Regulation and House and Land Prices in Florida | 8 | 4v / 4i / 1o | — | 53 |
 | [kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml](finding/kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml) | finding | Kok, Monkkonen and Quigley 2014 — Land-Use Regulation and Land Prices in the Bay Area | 6 | 7v / 2i / 1o | — | 48 |
 | [liu-mcmanus-yannopoulos-2022-filtering-variation.yml](finding/liu-mcmanus-yannopoulos-2022-filtering-variation.yml) | finding | Liu, McManus and Yannopoulos 2022 — Variation in Filtering Rates | 4 | 3v / 1i / 2o | — | 40 |
@@ -62,7 +63,7 @@ Sorted by: kind, then alphabetically.
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 4 | 2v / 3i / 0o | — | 26 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
-| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 7 | 6v / 5i / 1o | — | 65 |
+| [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 8 | 8v / 6i / 1o | — | 73 |
 | [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 5 | 1v / 5i / 1o | — | 46 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
@@ -70,7 +71,7 @@ Sorted by: kind, then alphabetically.
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 4 | 1v / 3i / 1o | — | 35 |
 | [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 3 | 1v / 2i / 1o | — | 26 |
-| [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 6 | 7v / 3i / 1o | — | 55 |
+| [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 8 | 9v / 3i / 1o | — | 66 |
 | [alonso-muth-mills-bid-rent-agricultural-rent.yml](parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml) | parameter | Bid-Rent Model — Agricultural Rent | 2 | 0v / 0i / 1o | — | 17 |
 | [alonso-muth-mills-bid-rent-t-money.yml](parameter/alonso-muth-mills-bid-rent-t-money.yml) | parameter | Bid-Rent Model — Money Cost of Commuting per Unit Distance (t_m) | 5 | 2v / 4i / 1o | — | 41 |
 | [alonso-muth-mills-bid-rent-t-time.yml](parameter/alonso-muth-mills-bid-rent-t-time.yml) | parameter | Bid-Rent Model — Time Cost of Commuting per Unit Distance (t_v) | 2 | 0v / 1i / 1o | — | 19 |
@@ -85,7 +86,7 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 25 |
 | [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
-| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 10 | 13v / 7i / 5o | — | 87 |
+| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 12 | 14v / 8i / 5o | — | 98 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 6 | 5v / 1i / 1o | 0v / 1i / 1o | 46 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
 | [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 8 | 5v / 6i / 1o | 0v / 1i / 0o | 66 |
