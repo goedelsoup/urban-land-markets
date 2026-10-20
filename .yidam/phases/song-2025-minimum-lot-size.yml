@@ -1,0 +1,9 @@
+format_version: 1
+phase: song-2025-minimum-lot-size
+type: Investigation
+input:
+  commit: d994d26981cbb82aa937318f9f4863aaf2ff5223
+  manifest_sha256: da3bfc7916c5f6763ec77b922ad857d27d90b63de44075be488390a890f8701f
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
