@@ -18,7 +18,14 @@ description: |
   blocks beyond 3.75km, and most of the fall came by 1966 (Ahlfeldt, Redding, Sturm and Wolf
   2015). [verified] The gradient reversed after reunification, by 0.398 log points. [verified]
   So access to a city's jobs and residents is priced into land and repriced when it changes,
-  in either direction. [inference] Across US cities, federal income taxes change what land captures. In Albouy's
+  in either direction. [inference] A whole network was priced in Victorian London. As steam
+  railways let workers live far from the City after 1851, its night population fell about 90%.
+  Its share of Greater London's rateable value, the annual rent of land and buildings together,
+  rose from 9% to 11% and then fell again (Heblich, Redding and Sturm, 2018 discussion paper).
+  [verified]
+  In their model, removing the network in 1921 lowers Greater London's rateable value by 22%,
+  holding all else (Heblich, Redding and Sturm). [inference] That is the model's counterfactual,
+  not an observed change, and it prices buildings with the land. [inference] Across US cities, federal income taxes change what land captures. In Albouy's
   calibrated Rosen–Roback model, land rents capture about 1.17 of each dollar of quality of life,
   because amenities households value lower wages and so taxes, but only 0.66 of each dollar of
   productivity, because higher wages raise federal taxes. [verified] So between cities, land
@@ -89,6 +96,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2004-10-002.md
     relationship: cites
   - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
