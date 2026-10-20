@@ -46,6 +46,7 @@ Sorted by: kind, then alphabetically.
 | [glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml](finding/glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml) | finding | Glaeser, Gyourko and Saks 2005 — Manhattan's Regulatory Tax | 5 | 7v / 1i / 1o | — | 46 |
 | [glaeser-ward-2009-boston-minimum-lot-size.yml](finding/glaeser-ward-2009-boston-minimum-lot-size.yml) | finding | Glaeser and Ward 2009 — The Causes and Consequences of Land Use Regulation in Greater Boston | 4 | 5v / 1i / 1o | — | 37 |
 | [gyourko-hartley-krimmel-2021-wharton-2018.yml](finding/gyourko-hartley-krimmel-2021-wharton-2018.yml) | finding | Gyourko, Hartley and Krimmel 2021 — The 2018 Wharton Index and Change Since 2006 | 3 | 9v / 1i / 1o | — | 41 |
+| [gyourko-mayer-sinai-2013-superstar-cities.yml](finding/gyourko-mayer-sinai-2013-superstar-cities.yml) | finding | Gyourko, Mayer and Sinai 2013 — Superstar Cities | 5 | 6v / 3i / 0o | — | 46 |
 | [gyourko-saiz-summers-2008-wharton-index.yml](finding/gyourko-saiz-summers-2008-wharton-index.yml) | finding | Gyourko, Saiz and Summers 2008 — The Wharton Residential Land Use Regulatory Index | 3 | 7v / 2i / 1o | — | 44 |
 | [hilber-vermeulen-2016-england-planning-constraints.yml](finding/hilber-vermeulen-2016-england-planning-constraints.yml) | finding | Hilber and Vermeulen 2016 — The Impact of Supply Constraints on House Prices in England | 5 | 4v / 1i / 1o | — | 41 |
 | [ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml](finding/ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml) | finding | Ho, Hsieh, Hsu and Luo 2026 — Residential–Commercial Zoning Wedges in US Cities and Taipei | 4 | 5v / 2i / 1o | — | 45 |
@@ -81,7 +82,7 @@ Sorted by: kind, then alphabetically.
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 4 | 2v / 3i / 0o | — | 26 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 8 | 8v / 6i / 1o | — | 73 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 7 | 2v / 7i / 1o | — | 57 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 8 | 3v / 8i / 1o | — | 64 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 5 | 2v / 3i / 1o | — | 46 |

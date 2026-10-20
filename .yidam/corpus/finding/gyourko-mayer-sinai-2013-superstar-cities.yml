@@ -1,0 +1,46 @@
+class: finding
+label: Gyourko, Mayer and Sinai 2013 — Superstar Cities
+description: |
+  Across 279 US metros, the 21 that were superstars in at least two census years of 1970–2000
+  (high demand, with price growth far outrunning unit growth) saw house values and incomes
+  diverge from other metros as the national number of high-income families grew. [verified]
+  With metro and year effects, log mean house value rises 0.3943 (SE 0.0356) more in
+  superstars per log point of national rich families, log income 0.1292 more, and the rich
+  share 4.1 points more, while the middle-poor share falls 6.2 points more. [verified] Within
+  metros and years, superstar towns show the same pattern against the metro's number rich, at
+  0.1565 for log house value. [verified] Superstars' log price-to-rent ratios are also higher,
+  by 0.3145 across metros, as anticipated growth would imply. [verified]
+
+  The authors say the national rich account for over 80% of superstars' excess price growth;
+  with the log change of 0.959 that the regressor implies, the figure is about 50%. [inference]
+  Superstar status is defined partly from price growth, and with four census years the
+  interaction cannot be told apart from any superstar-specific trend shaped like the national
+  series. [inference] Ex ante definitions from Saiz's topography and January temperature or
+  early growth leave interactions of 0.27–0.30. [verified] So this is evidence that scarce,
+  preferred places capitalize growth in high-income demand into prices and sort by income. It is
+  weaker evidence that taste rather than productivity drives the sorting, and it says nothing
+  about which households left. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 0.3943
+  effect_unit: log points of mean owner-reported house value per log point of the national number of families with income over $145,537 (2000 dollars), for ever-superstar MSAs relative to others; 0.1565 for superstar places against the MSA's number rich
+  place: 279 US metropolitan areas with 1950 population of at least 50,000 (1990 county boundaries, New York PMSA excluded), and 3,788 census places within them
+  conditions: |
+    Decennial census owner-reported house values and family incomes, 1970–2000, in 2000 dollars,
+    not quality-adjusted; census appreciation correlates with FHFA at 0.94 and 0.87 in the 1980s
+    and 1990s. A metro is a superstar in a decade when its prior 20-year price plus unit growth
+    is above the median and its price-to-unit growth ratio is in the top decile; the regressor
+    is superstar in at least two decades interacted with the log national number rich, with MSA
+    and year fixed effects, N = 1,116. Read from the published AEJ article. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-pol-5-4-167.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

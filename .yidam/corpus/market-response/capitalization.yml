@@ -16,7 +16,12 @@ description: |
   slope of median house value on income per capita rose from 0.95 in 1960 to 2.04 in 2010, and
   it is about twice as steep in state-years with the most land-use litigation (Ganong and Shoag
   2017). [verified] More of a state's income advantage is now paid to housing, which lowers what
-  a move there gains a low-skill household. [inference] The degree of
+  a move there gains a low-skill household. [inference] Across 279 US metros in 1970–2000,
+  the 21 superstars, where price growth far outran unit growth, saw house values rise 0.39 log
+  points more per log point of national high-income families, and their incomes and rich
+  shares rose with them (Gyourko, Mayer and Sinai 2013). [verified] So scarce, preferred
+  places capitalize growth in high-income demand and sort households by income, although
+  superstar status is defined partly from price growth itself. [inference] The degree of
   capitalization for any particular amenity in any particular place is [open] until a finding
   for that place is held.
 properties:
@@ -52,6 +57,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2017-07-002.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2025-103784.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-pol-5-4-167.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
