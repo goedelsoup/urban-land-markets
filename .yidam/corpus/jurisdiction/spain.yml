@@ -1,0 +1,21 @@
+class: jurisdiction
+label: Spain
+description: |
+  Spain, where Garcia-López, Holl and Viladecans-Marsal study how the highways built from 1991 to
+  2006 changed where the population of 123 metropolitan areas lived. [verified] Spain has more
+  than 8,100 municipalities, and outside the largest cities no administrative definition of a
+  metropolitan area; the study's areas are drawn by land-use continuity and commuting. [verified]
+  So, as with Taiwan and the Bay Area, the metropolitan areas are held in prose and the country
+  is the jurisdiction. [inference] Its highway network grew from 4,435 km to 12,073 km over those
+  fifteen years. The first national plan's highways, from 1984, closely followed the radial
+  roads laid out from Madrid in the 18th century. [verified] Population growth after 2001 came mostly from
+  international immigration. [verified] How Spain's land-use rules shaped where suburban growth
+  could go is not observed here and is [open]. Prices observed here are stated in euros.
+properties:
+  level: national
+  currency: EUR
+links:
+  - target: ../../catalog/doi-10-1016-j-jue-2014-11-002.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
