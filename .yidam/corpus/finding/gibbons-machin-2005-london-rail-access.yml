@@ -1,0 +1,43 @@
+class: finding
+label: Gibbons and Machin 2005 — new rail stations and London house prices
+description: |
+  Where the Jubilee Line Extension and the DLR's Lewisham extension, opened at the end of 1999,
+  brought a postcode's nearest Underground or DLR station within 2km, prices in 2000–2001 rose
+  0.089 log points more than elsewhere in London (t = 3.46), and 0.061 against matched controls.
+  [verified] Per kilometre nearer, the gain is 5.5% with postcode and year effects alone, and
+  2.1% once housing characteristics and a distance-to-centre trend are added; a cross-section of
+  the same years gives 8.5%. [verified] Those figures are from the January 2004 working paper;
+  the published article is unread, and whether its estimates match is [open]. Prices grew faster
+  near the centre over these years, so the trend controls matter; the south-east London
+  sample's 1.4%, which the authors round to 1.5%, is what they call their most conservative
+  estimate. [verified]
+  The estimate is a two-year response to new stations and carries whatever arrived with them,
+  shops or noise included, not access alone. [inference] That the cross-section is larger
+  because of unobserved place effects, rather than because it sees the long run, is the authors'
+  reading, which they do not test. [inference]
+properties:
+  identification: difference-in-differences
+  effect_value: 2.1
+  effect_unit: percent (100 × log points) of house price per kilometre nearer the nearest Underground or DLR station, for postcodes within 2km of it
+  place: London within 30km of Holborn — 207 postcodes brought nearer a station by the 1999 Jubilee Line and DLR Lewisham extensions, against 7,267 others
+  conditions: |
+    Nationwide Building Society sales 1997–2001, averaged into postcode cells before (1997–1999)
+    and after (2000–2001) the opening; 14,948 cells. Straight-line distance from the postcode
+    centroid to the nearest station. Postcode fixed effects, year effects, a monthly trend,
+    a distance-to-centre trend, trends by distance band and housing and school controls
+    (Table 3, column 4; t = −3.33). Within 20km of Bromley the same column gives 1.4%
+    (t = −2.10). Beyond 2km the coefficient turns positive and significant with controls.
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../model/hedonic-price-function.yml
+    relationship: estimates
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2004-10-002.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
