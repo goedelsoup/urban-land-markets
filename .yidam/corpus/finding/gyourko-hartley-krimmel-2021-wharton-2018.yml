@@ -1,0 +1,41 @@
+class: finding
+label: Gyourko, Hartley and Krimmel 2021 — The 2018 Wharton Index and Change Since 2006
+description: |
+  A 2018 re-survey of US municipalities, answered by 2,825 of 10,949 (25.8%), gives a second
+  edition of the Wharton index from twelve subindices, with 2,472 communities indexed.
+  [verified] Its first component loads most on court involvement (0.42), state political
+  involvement and local political pressure, and approval delay only 0.28; the 2006 edition
+  loaded most on delay and slightly negatively on courts, then rated by state. [verified] So
+  the two editions weight different things and cannot be compared in level. [verified] More
+  regulated communities are richer and, unlike in 2006, denser: the top quartile has 2,118
+  people per square mile against 1,671 in the bottom. [verified] CBSA dummies explain 45% of
+  the variation across communities. [verified] In a panel of 890 communities answering both
+  surveys, 45% increased the number of bodies that must approve a rezoning and 15% reduced it;
+  minimum lot sizes spread from 84% to 94% of communities, and exactions fell by about a
+  quarter. [verified] No metro in the top quartile in 2006 is lightly regulated in 2018.
+  [verified] Across the 33 metros matched between the two editions' tables, their values
+  correlate 0.66. The most regulated metros stay high, while the two least regulated in 2006,
+  Indianapolis and Kansas City, are mid-table by 2018. [inference] Metro values for markets with
+  about ten responses move by up to 0.4 of a standard deviation under survey weights.
+  [verified] Whether the ranking was stable before the first survey, and why the most
+  regulated markets did not deregulate, are [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 45
+  effect_unit: percent of communities answering both the 2004–06 and the 2018 survey that reported more bodies required to approve a project needing rezoning, of the six bodies asked about in both (15% reported fewer)
+  place: 2,472 US municipalities with a 2018 index value, 2,233 of them in CBSAs and 239 outside; a panel of 890 that answered both surveys
+  conditions: |
+    ICMA member municipalities surveyed in calendar 2018, mostly suburban, county governments
+    excluded. First principal component in Stata, standardised; equal weighting of
+    respondents, with inverse-probability weights as a robustness check. Community traits
+    from 2010 sources. Change is measured from identical or near-identical questions, not
+    from the index. Read from the published article and the December 2019 NBER working
+    paper; the online appendix and the data were not read. [verified]
+  standing: inference
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2021-103337.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
