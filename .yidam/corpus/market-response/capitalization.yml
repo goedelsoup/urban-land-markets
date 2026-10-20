@@ -33,7 +33,10 @@ properties:
     it unpriced). A further account holds that what is capitalized is partly the neighbours the
     amenity attracts, not the amenity alone. At Bay Area attendance-zone boundaries, the school
     premium halves once the neighbours' race, education and income are controlled, which
-    supports this account for school quality there. [inference]
+    supports this account for school quality there. [inference] The same holds for zoning: at
+    US municipal borders, a stricter minimum lot size's premium for a given house falls from
+    about 4.5% to 1.7% per doubling once neighbours' race and income are controlled (Song
+    2025). [inference]
   effect_sign: raises
   effect_standing: inference
   standing: inference
@@ -47,6 +50,8 @@ links:
   - target: ../../catalog/doi-10-1162-rest-a-00550.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2017-07-002.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2025-103784.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

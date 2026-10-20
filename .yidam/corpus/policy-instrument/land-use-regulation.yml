@@ -105,6 +105,14 @@ description: |
   with the 2018 Wharton index, so the cities whose use rules bind most are not those the survey
   ranks most regulated. [inference] So a single regulation index cannot stand for both levers;
   whether use separation affects prices and construction as density rules do is [open].
+  One density rule has been priced on its own. Minimum lot areas, inferred from where lot sizes
+  of new single-family homes bunch, are an acre or more somewhere in 39% of US metro
+  municipalities. Across municipal borders in 20 states, a doubled minimum goes with 13.6%
+  higher sale prices, 5.7% higher rents and 37% lower density, about two thirds of the price
+  effect through the larger homes it forces (Song 2025, read in its 2021 version). [verified]
+  That compares places at one time, and the minimum may stand for the other rules that change
+  with it at the border. [inference] It also assumes each minimum has held since the mid-1900s,
+  so it does not bear on whether rankings held before the 2000s. [inference]
 properties:
   instrument_kind: zoning
   lever: |
@@ -145,6 +153,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2017-07-002.md
     relationship: cites
   - target: ../../catalog/doi-10-3386-w35455.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2025-103784.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
