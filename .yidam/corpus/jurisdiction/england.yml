@@ -1,0 +1,24 @@
+class: jurisdiction
+label: England
+description: |
+  England, where Hilber and Vermeulen study 353 local planning authorities over 1974–2008.
+  [verified] It is a country of the United Kingdom without a government of its own, and its
+  planning law and targets are set by the UK Parliament and the central department for all of
+  England. So it is held as a subnational jurisdiction, with the planning authorities in
+  prose. [inference] Since the Town and Country Planning Act 1947, local planning authorities
+  decide applications to develop and often refuse them, larger projects especially, while
+  gaining little in taxes from what they permit. [verified] That is the
+  discretionary approval this corpus counts as restrictive land-use regulation, so England
+  enacts it. [inference] Whether the rest of the United Kingdom should be held with it is
+  [open] until a finding observed there is held. Prices observed here are stated in pounds
+  sterling.
+properties:
+  level: subnational
+  currency: GBP
+links:
+  - target: ../policy-instrument/land-use-regulation.yml
+    relationship: enacts
+  - target: ../../catalog/doi-10-1111-ecoj-12213.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
