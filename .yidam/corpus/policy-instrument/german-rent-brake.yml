@@ -12,6 +12,10 @@ description: |
   authors' model the rise is a sign of misallocation, which is [inference]. Short moves by
   high-income households fell. No effect on completions or maintenance shows by 2017.
   [verified]
+  On the land side, in Bavaria the price index of vacant buildable land rose 0.21 (SE 0.09) in
+  2016 where the cap applied, against trimmed, propensity-weighted municipalities without it;
+  the log-price and 2015 estimates are not significant. [verified] Because new buildings are
+  exempt, the cap can raise what buildable land is worth, which is [inference].
 properties:
   instrument_kind: rent-regulation
   lever: |
@@ -34,9 +38,14 @@ links:
   - target: ../market-response/misallocation.yml
     relationship: drives
     claim_tag: inference
+  - target: ../market-response/capitalization.yml
+    relationship: drives
+    claim_tag: inference
   - target: ../jurisdiction/germany.yml
     relationship: enacted-in
   - target: ../../catalog/doi-10-1016-j-jue-2022-103513.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-pandp-20191023.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
