@@ -25,6 +25,7 @@ Sorted by: kind, then alphabetically.
 | [albouy-2016-land-rents-productivity.yml](finding/albouy-2016-land-rents-productivity.yml) | finding | Albouy 2016 — Land Rents, Local Productivity and the Total Value of Amenities | 5 | 7v / 2i / 1o | — | 49 |
 | [albouy-ehrlich-2018-housing-productivity.yml](finding/albouy-ehrlich-2018-housing-productivity.yml) | finding | Albouy and Ehrlich 2018 — Housing Productivity and the Social Cost of Land-Use Restrictions | 8 | 9v / 1i / 1o | — | 58 |
 | [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 6 | 2v / 2i / 0o | — | 46 |
+| [autor-palmer-pathak-2014-cambridge-decontrol-spillovers.yml](finding/autor-palmer-pathak-2014-cambridge-decontrol-spillovers.yml) | finding | Autor, Palmer and Pathak 2014 — Cambridge rent decontrol spillovers | 5 | 7v / 2i / 1o | — | 43 |
 | [bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml](finding/bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml) | finding | Bayer, Ferreira and McMillan 2007 — School Quality Premium at Bay Area Attendance-Zone Boundaries | 7 | 3v / 3i / 1o | — | 51 |
 | [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 8 | 5v / 2i / 1o | — | 50 |
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
@@ -108,7 +109,7 @@ Sorted by: kind, then alphabetically.
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 6 | 5v / 1i / 1o | 0v / 1i / 1o | 46 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
 | [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 11 | 9v / 9i / 2o | 0v / 1i / 0o | 89 |
-| [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 5 | 1v / 3i / 1o | 0v / 1i / 1o | 35 |
+| [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 6 | 3v / 4i / 1o | 0v / 1i / 1o | 43 |
 <!-- /REGEN -->
 
 ## Semantic index status
