@@ -1,0 +1,9 @@
+format_version: 1
+phase: gyourko-hartley-krimmel-2021-wharton-2018
+type: Investigation
+input:
+  commit: 5fe5bfbfeb9019de7ee41fe734121eaea89d063f
+  manifest_sha256: da3bfc7916c5f6763ec77b922ad857d27d90b63de44075be488390a890f8701f
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
