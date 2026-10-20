@@ -59,6 +59,7 @@ Sorted by: kind, then alphabetically.
 | [mayer-somerville-2000-regulation-new-construction.yml](finding/mayer-somerville-2000-regulation-new-construction.yml) | finding | Mayer and Somerville 2000 — Land Use Regulation and New Construction | 4 | 5v / 1i / 1o | — | 41 |
 | [mckinnish-walsh-white-2010-who-gentrifies.yml](finding/mckinnish-walsh-white-2010-who-gentrifies.yml) | finding | McKinnish, Walsh and White 2010 — Who Gentrifies Low-Income Neighborhoods? | 4 | 4v / 1i / 0o | — | 42 |
 | [melo-graham-noland-2009-agglomeration-meta-analysis.yml](finding/melo-graham-noland-2009-agglomeration-meta-analysis.yml) | finding | Melo, Graham and Noland 2009 — Meta-Analysis of Urban Agglomeration Elasticities | 3 | 7v / 1i / 1o | — | 39 |
+| [mense-michelsen-kholodilin-2023-rent-brake-free-market-spillover.yml](finding/mense-michelsen-kholodilin-2023-rent-brake-free-market-spillover.yml) | finding | Mense, Michelsen and Kholodilin 2023 — the rent brake's free-market spillover | 5 | 7v / 1i / 1o | — | 39 |
 | [pennington-2025-sf-construction-spillovers.yml](finding/pennington-2025-sf-construction-spillovers.yml) | finding | Pennington 2025 — Rents, Movers, and Stayers in San Francisco | 7 | 3v / 1i / 0o | — | 42 |
 | [qiang-timmins-wang-2021-la-environmental-gentrification.yml](finding/qiang-timmins-wang-2021-la-environmental-gentrification.yml) | finding | Qiang, Timmins and Wang 2021 — Displacement and the Consequences of Gentrification, Los Angeles | 4 | 3v / 1i / 0o | — | 38 |
 | [rosenthal-2014-repeat-income-filtering.yml](finding/rosenthal-2014-repeat-income-filtering.yml) | finding | Rosenthal 2014 — Filtering Measured by a Repeat-Income Model | 4 | 1v / 1i / 1o | — | 28 |
@@ -69,6 +70,7 @@ Sorted by: kind, then alphabetically.
 | [turner-haughwout-van-der-klaauw-2014-border-land-prices.yml](finding/turner-haughwout-van-der-klaauw-2014-border-land-prices.yml) | finding | Turner, Haughwout and van der Klaauw 2014 — Land Use Regulation and Welfare | 5 | 5v / 0i / 1o | — | 39 |
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 3 | 2v / 2i / 1o | — | 24 |
+| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 3 | 3v / 1i / 0o | — | 20 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [taiwan.yml](jurisdiction/taiwan.yml) | jurisdiction | Taiwan | 2 | 2v / 1i / 1o | — | 20 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 4 | 1v / 3i / 1o | — | 25 |
@@ -87,7 +89,7 @@ Sorted by: kind, then alphabetically.
 | [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 8 | 3v / 8i / 1o | — | 64 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
-| [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 4 | 1v / 4i / 1o | — | 44 |
+| [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 5 | 2v / 3i / 1o | — | 46 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 4 | 1v / 3i / 1o | — | 35 |
@@ -107,6 +109,7 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 25 |
 | [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
+| [german-rent-brake.yml](policy-instrument/german-rent-brake.yml) | policy-instrument | German Rent Brake (Mietpreisbremse) | 4 | 6v / 2i / 1o | 0v / 1i / 0o | 42 |
 | [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 25 | 39v / 29i / 9o | — | 244 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 8 | 5v / 2i / 2o | 0v / 1i / 2o | 54 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
