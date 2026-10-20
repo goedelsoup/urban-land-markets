@@ -32,8 +32,21 @@ description: |
   penetration did nothing. [inference] Baum-Snow's reply concedes other causes. It holds that
   the US estimate rests on the 1947 plan and not on the monocentric model, and that it may not
   carry to cities with open land inside their boundaries. [verified]
-  Whether the pathway runs the same way where incomes, central amenities or land-use rules
-  differ, and how much of modern suburbanization it explains against its rivals, is [open].
+  A poorer country with different land rules gives the same sign at a smaller size. In 257
+  Chinese prefectures from 1990 to 2010, each radial highway lowered central-city population
+  growth by 0.0423 log points (SE 0.0223), instrumenting with the roads of 1962, while radial
+  highways left prefecture population unchanged (Baum-Snow, Brandt, Henderson, Turner and
+  Zhang). [verified] Those central cities grew 54% over the period, so the highways slowed a
+  centralization rather than emptying the centre: the pathway shifts residents relative to the
+  centre whatever the centre's own trend. [inference] Before the reforms of the 1990s,
+  registration rules and collective rural land kept residents from moving out at all, and old
+  roads had no measured effect then. [verified] So the market had to be free to respond before
+  access could move anyone, which the pathway as written assumes rather than states.
+  [inference] With about 10% of Guangzhou's commuters driving, the Chinese effect may run more
+  through the jobs and land the roads opened than through car commutes. [inference]
+  How far the pathway runs the same way where incomes, central amenities or land-use rules
+  differ, which the Chinese case begins to answer for sign but not for mechanism, and how much
+  of modern suburbanization it explains against its rivals, is [open].
 properties:
   pathway: |
     1. Commuting becomes cheaper or faster along a corridor (a railway, a road, a new line).
@@ -71,6 +84,8 @@ links:
   - target: ../../catalog/econjwatch-2008-cox-gordon-redfearn-highway-penetration.md
     relationship: cites
   - target: ../../catalog/econjwatch-2008-baum-snow-reply.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00660.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
