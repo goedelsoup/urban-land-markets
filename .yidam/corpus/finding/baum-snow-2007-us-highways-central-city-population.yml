@@ -23,6 +23,11 @@ description: |
   8% gain was physically possible. The author agrees that undeveloped land inside some central
   cities in 1950 limits how far the effect carries. [verified] The San Diego figure is from the
   published appendix, unread here, and is [open].
+  The same design, with four co-authors, applied to 257 Chinese prefectures from 1990 to 2010,
+  gives −0.0423 per radial highway, about a third of this estimate, in central cities that were
+  growing rather than shrinking (Baum-Snow, Brandt, Henderson, Turner and Zhang). [verified]
+  The sign carries to a different economy; the size does not, and the difference in periods,
+  incomes, car use and land rules leaves why [open].
 properties:
   identification: instrumental-variables
   effect_value: -0.142
@@ -46,6 +51,8 @@ links:
   - target: ../../catalog/econjwatch-2008-cox-gordon-redfearn-highway-penetration.md
     relationship: cites
   - target: ../../catalog/econjwatch-2008-baum-snow-reply.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00660.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
