@@ -45,6 +45,16 @@ description: |
   blocked views and 5% in congestion. [verified] The gap is a residual, and the paper does not price
   any one rule. [verified] It agrees with Albouy and Ehrlich's lower housing productivity in San
   Francisco and higher in Houston, from different data and a different method. [inference]
+  The same authors later carry the measure across metros and years. With land assumed at 20% of
+  cost and a 17% builder's margin, the median house exceeded 1.25 times its minimum production
+  cost in 6.4% of AHS metros in 1985 and 15.4% in 2013, and San Francisco stood at 2.84; the
+  2013 median price correlates about 0.5 with the Wharton index (Glaeser and Gyourko 2018).
+  [verified] They say the evidence suggests but does not prove that regulation causes the gap.
+  [verified] Their two measures share authors and R. S. Means costs, so their agreement is not an
+  independent check; Albouy and Ehrlich's, with observed land prices, is. [inference] They put
+  the output lost when restriction keeps workers out of productive metros at 0.7% to over 15% of
+  GDP, depending on how steeply local wages fall as workers arrive, and call 2% both a lower and
+  an upper bound. [verified] The size of that cost is [open].
 properties:
   instrument_kind: zoning
   lever: |
@@ -70,6 +80,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
     relationship: cites
   - target: ../../catalog/doi-10-1086-429979.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-jep-32-1-3.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of

@@ -22,6 +22,15 @@ description: |
   condominiums came to sell for twice the cost of adding a floor; the share of new units in
   buildings over 20 stories fell from 80% to 44% (Glaeser, Gyourko and Saks 2005). [verified]
   There, step 3 fails at the permission, not at the land. [inference]
+  Across metros the response is asymmetric. Over 2000–2013, metros whose 2013 median price was
+  1.5 or more times minimum production cost typically added under 15% to their 2000 stock, and
+  metros at 0.7 or below also added little; metros near 1 range widely. Atlanta's permits swung
+  from under 0.5% to nearly 4.5% of stock a year with its ratio near 1, and San Francisco's were
+  flat over 1997–2005 as its ratio rose from below 2 to over 5 (Glaeser and Gyourko 2018).
+  [verified] So step 1 drives building only where price sits near cost. Above it, permission
+  binds. Below it, durable housing is not torn down, so the stock does not shrink and prices
+  fall instead. [inference] Their cost includes an assumed, not observed, 20% land share.
+  [verified]
   It changes residential rent: added units absorb demand that would otherwise bid for
   existing homes, which is what Asquith, Mast and Reed (2023) report near new buildings.
   [inference]
@@ -50,6 +59,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2018-06-002.md
     relationship: cites
   - target: ../../catalog/doi-10-1086-429979.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-jep-32-1-3.md
     relationship: cites
   - target: ../supply-response.ont.yml
     relationship: instance-of

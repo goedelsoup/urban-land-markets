@@ -1,0 +1,45 @@
+class: finding
+label: Glaeser and Gyourko 2018 — House Prices Against Minimum Production Cost
+description: |
+  Across US metros in the American Housing Survey, the median house sold for more than 1.25
+  times its minimum profitable production cost (structure cost from R. S. Means, plus land at
+  20% of the total, plus a 17% builder's margin) in 6.4% of 78 metros in 1985, 48.5% of 64 in
+  2007 and 15.4% of 65 in 2013. In 2013 the ratio was below 0.75 in a third of metros. [verified]
+  In San Francisco it was 2.84 in 2013, which implies about $490,000 of land under a modest
+  1,900-square-foot house, against $48,235 assumed for a lightly regulated market. [verified]
+  Permits there were flat over 1997–2005 while the ratio rose from below 2 to over 5. Atlanta
+  stayed near 1 while its permits swung from under 0.5% to nearly 4.5% of stock a year. Detroit
+  stayed below 1, and its permits never exceeded about 1% of stock. [verified] Metros at 1.5 or
+  above built typically under 15% of their 2000 stock over 2000–2013; metros at 0.7 or below also
+  built little. [verified] The 2013 median price correlates about 0.5 with the Wharton regulation
+  index. [verified] So supply responds to price where price is near cost, does not respond where
+  it is far above, and does not shrink where it is below, because housing is durable.
+  [inference] The land share and margin are assumed, values are owners' self-reports, and the
+  regulatory reading rests on a correlation and on earlier work; the paper says the evidence
+  suggests but does not prove it. [verified] Its estimate of the output lost to labour
+  misallocation spans 0.7% to over 15% of GDP with the elasticity of local labour demand, and it
+  calls 2% both a lower and an upper bound. [verified] How much of the gap regulation causes is
+  [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 2.84
+  effect_unit: ratio of median house price to minimum profitable production cost, San Francisco–Oakland–Hayward CBSA, 2013
+  place: 98 US core-based statistical areas in the American Housing Survey, with metro medians for those with at least 25 observations (62 to 78 a year)
+  conditions: |
+    AHS biannual micro data, 1985–2013: self-reported values of single-family detached homes,
+    matched by living area to R. S. Means 2015 economy-quality, one-story construction costs.
+    Minimum profitable production cost = (land + construction) × 1.17, with land at 20% of land
+    plus construction, a builder's rule of thumb. Binned at 0.75, 1.25 and 2. Read from the
+    September 2017 NBER working paper; the published JEP article was not read. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-jep-32-1-3.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
