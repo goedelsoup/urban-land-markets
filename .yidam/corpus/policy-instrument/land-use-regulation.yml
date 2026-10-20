@@ -105,6 +105,15 @@ description: |
   with the 2018 Wharton index, so the cities whose use rules bind most are not those the survey
   ranks most regulated. [inference] So a single regulation index cannot stand for both levers;
   whether use separation affects prices and construction as density rules do is [open].
+  In one city, use separation can be seen being imposed. Chicago in 1922 was highly mixed;
+  its first zoning ordinance, in 1923, zoned over 40% of blocks against their existing use, and
+  by 2005 commercial and industrial uses had moved to the zones drawn for them. Commercial use
+  jumps about 20 points at residential–commercial borders, and 1923 zoning matters as much as
+  1922 land use for where commerce is today. [verified] Within census tracts, a
+  one-standard-deviation rise in the 1923 single-family share within a quarter mile raises
+  2000–2012 sale prices by 1.2% (Shertzer, Twinam and Walsh 2018, read in its 2016 version).
+  [verified] That price estimate rests on observed controls, not the border design, and comes
+  from one city, so it narrows but does not settle the question above. [inference]
   One density rule has been priced on its own. Minimum lot areas, inferred from where lot sizes
   of new single-family homes bunch, are an acre or more somewhere in 39% of US metro
   municipalities. Across municipal borders in 20 states, a doubled minimum goes with 13.6%
@@ -170,6 +179,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2025-103784.md
     relationship: cites
   - target: ../../catalog/song-2026-minimum-lot-size-panel.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2018-01-006.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
