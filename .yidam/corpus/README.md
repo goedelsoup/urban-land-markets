@@ -85,7 +85,7 @@ Sorted by: kind, then alphabetically.
 | [residential-landlords.yml](market-agent/residential-landlords.yml) | market-agent | Residential Landlords | 2 | 0v / 2i / 1o | — | 20 |
 | [young-college-educated-households.yml](market-agent/young-college-educated-households.yml) | market-agent | Young College-Educated Households | 2 | 3v / 1i / 1o | — | 24 |
 | [central-consumption-amenities.yml](market-driver/central-consumption-amenities.yml) | market-driver | Central Consumption Amenities | 2 | 0v / 2i / 1o | — | 17 |
-| [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 2 | 1v / 4i / 1o | — | 22 |
+| [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 2 | 0v / 5i / 1o | — | 21 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 5 | 3v / 4i / 0o | — | 32 |
