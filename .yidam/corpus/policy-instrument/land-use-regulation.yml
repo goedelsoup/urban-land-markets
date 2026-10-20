@@ -172,6 +172,15 @@ description: |
   is its model's counterfactual, not an observed price. [inference] The authorities are
   treated as imperfect substitutes and are not compared with their near neighbours, so the
   prediction above is still untested. [inference]
+  Regulation can also leave homes empty. Across 350 English authorities over the Censuses of
+  1981–2011, more refusal goes with less vacancy in the cross-section. With refusal
+  instrumented by Labour seats won beyond Labour's vote share, one standard deviation more
+  refusal instead raises vacancy by 0.9 points, 23% of the mean, and lengthens commutes from
+  the authority's jobs by about 6% (Cheshire, Hilber and Koster 2018). [verified] The first-stage
+  F is 8.15, and the commuting estimate is significant only at 15%. [verified] The authors'
+  account is that a stock slow to adapt leaves households searching longer and farther. If it
+  holds, a planning rule justified by vacant homes adds to them. [inference] Whether that
+  mismatch is the mechanism is [open].
 properties:
   instrument_kind: zoning
   lever: |
@@ -228,6 +237,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2008-06-003.md
     relationship: cites
   - target: ../../catalog/doi-10-1111-ecoj-12213.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jpubeco-2017-12-006.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
