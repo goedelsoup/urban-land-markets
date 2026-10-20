@@ -44,6 +44,7 @@ Sorted by: kind, then alphabetically.
 | [glaeser-ward-2009-boston-minimum-lot-size.yml](finding/glaeser-ward-2009-boston-minimum-lot-size.yml) | finding | Glaeser and Ward 2009 — The Causes and Consequences of Land Use Regulation in Greater Boston | 4 | 5v / 1i / 1o | — | 37 |
 | [gyourko-hartley-krimmel-2021-wharton-2018.yml](finding/gyourko-hartley-krimmel-2021-wharton-2018.yml) | finding | Gyourko, Hartley and Krimmel 2021 — The 2018 Wharton Index and Change Since 2006 | 3 | 9v / 1i / 1o | — | 41 |
 | [gyourko-saiz-summers-2008-wharton-index.yml](finding/gyourko-saiz-summers-2008-wharton-index.yml) | finding | Gyourko, Saiz and Summers 2008 — The Wharton Residential Land Use Regulatory Index | 3 | 7v / 2i / 1o | — | 44 |
+| [hilber-vermeulen-2016-england-planning-constraints.yml](finding/hilber-vermeulen-2016-england-planning-constraints.yml) | finding | Hilber and Vermeulen 2016 — The Impact of Supply Constraints on House Prices in England | 5 | 4v / 1i / 1o | — | 41 |
 | [ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml](finding/ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml) | finding | Ho, Hsieh, Hsu and Luo 2026 — Residential–Commercial Zoning Wedges in US Cities and Taipei | 4 | 5v / 2i / 1o | — | 45 |
 | [hsieh-moretti-2019-spatial-misallocation.yml](finding/hsieh-moretti-2019-spatial-misallocation.yml) | finding | Hsieh and Moretti 2019 — Spatial Misallocation from Housing Constraints | 5 | 7v / 1i / 1o | — | 44 |
 | [ihlanfeldt-2007-florida-regulation-land-prices.yml](finding/ihlanfeldt-2007-florida-regulation-land-prices.yml) | finding | Ihlanfeldt 2007 — Land-Use Regulation and House and Land Prices in Florida | 8 | 4v / 4i / 1o | — | 53 |
@@ -60,6 +61,7 @@ Sorted by: kind, then alphabetically.
 | [song-2026-minimum-lot-size-panel.yml](finding/song-2026-minimum-lot-size-panel.yml) | finding | Song 2026 — Measuring Minimum Lot Size Regulation from the Housing Stock | 3 | 6v / 1i / 0o | — | 37 |
 | [turner-haughwout-van-der-klaauw-2014-border-land-prices.yml](finding/turner-haughwout-van-der-klaauw-2014-border-land-prices.yml) | finding | Turner, Haughwout and van der Klaauw 2014 — Land Use Regulation and Welfare | 5 | 5v / 0i / 1o | — | 39 |
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
+| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 3 | 2v / 2i / 1o | — | 24 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [taiwan.yml](jurisdiction/taiwan.yml) | jurisdiction | Taiwan | 2 | 2v / 1i / 1o | — | 20 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 4 | 1v / 3i / 1o | — | 25 |
@@ -97,7 +99,7 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 25 |
 | [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
-| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 22 | 34v / 25i / 8o | — | 217 |
+| [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 24 | 37v / 28i / 8o | — | 233 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 6 | 5v / 1i / 1o | 0v / 1i / 1o | 46 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
 | [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 9 | 6v / 6i / 1o | 0v / 1i / 0o | 70 |
