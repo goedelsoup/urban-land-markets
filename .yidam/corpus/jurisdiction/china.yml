@@ -22,7 +22,12 @@ description: |
   over 0.60, while local governments' gross land income rose from 542 billion yuan in 2003 to
   1.6 trillion in 2009
   (Wu, Gyourko and Deng 2012). [verified] So the boom of those years was carried mostly by land,
-  whose seller was the state. [inference] Whether capitalization runs as it does where land is held freehold, when the
+  whose seller was the state. [inference] The lease's end is unsettled: the 2007 Property Rights
+  Law grants ownership of the building but not the land and suggests renewal is automatic,
+  without saying at what cost. Land sales have in some years provided up to 40% of local fiscal
+  revenue, and property is taxed on sale but not while held (Glaeser, Huang, Ma and Shleifer
+  2017). [verified] So a buyer pays for a lease whose renewal price is unknown, and holding an
+  empty unit costs nothing in tax. [inference] Whether capitalization runs as it does where land is held freehold, when the
   seller of the land also sets its density and keeps the revenue, is [open]. Prices observed here are stated in renminbi
   (yuan).
 properties:
@@ -34,6 +39,8 @@ links:
   - target: ../../catalog/doi-10-1162-rest-a-00650.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-regsciurbeco-2011-03-003.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-jep-31-1-93.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
