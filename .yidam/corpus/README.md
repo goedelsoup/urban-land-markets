@@ -62,6 +62,8 @@ Sorted by: kind, then alphabetically.
 | [glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml](finding/glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml) | finding | Glaeser, Gyourko and Saks 2005 — Manhattan's Regulatory Tax | 5 | 7v / 1i / 1o | — | 46 |
 | [glaeser-luttmer-2003-new-york-rent-control-misallocation.yml](finding/glaeser-luttmer-2003-new-york-rent-control-misallocation.yml) | finding | Glaeser and Luttmer 2003 — The Misallocation of Housing Under Rent Control | 4 | 8v / 1i / 1o | — | 45 |
 | [glaeser-ward-2009-boston-minimum-lot-size.yml](finding/glaeser-ward-2009-boston-minimum-lot-size.yml) | finding | Glaeser and Ward 2009 — The Causes and Consequences of Land Use Regulation in Greater Boston | 4 | 5v / 1i / 1o | — | 37 |
+| [gonzalez-navarro-quintana-domeque-2016-acayucan-paving-land-value.yml](finding/gonzalez-navarro-quintana-domeque-2016-acayucan-paving-land-value.yml) | finding | Gonzalez-Navarro and Quintana-Domeque 2016 — randomized street paving and appraised land value in Acayucan | 5 | 4v / 2i / 0o | — | 42 |
+| [gonzalez-navarro-quintana-domeque-2016-acayucan-paving-rents.yml](finding/gonzalez-navarro-quintana-domeque-2016-acayucan-paving-rents.yml) | finding | Gonzalez-Navarro and Quintana-Domeque 2016 — randomized street paving and rents in Acayucan | 5 | 3v / 3i / 0o | — | 36 |
 | [gyourko-hartley-krimmel-2021-wharton-2018.yml](finding/gyourko-hartley-krimmel-2021-wharton-2018.yml) | finding | Gyourko, Hartley and Krimmel 2021 — The 2018 Wharton Index and Change Since 2006 | 3 | 9v / 1i / 1o | — | 41 |
 | [gyourko-mayer-sinai-2013-superstar-cities.yml](finding/gyourko-mayer-sinai-2013-superstar-cities.yml) | finding | Gyourko, Mayer and Sinai 2013 — Superstar Cities | 5 | 6v / 3i / 0o | — | 46 |
 | [gyourko-saiz-summers-2008-wharton-index.yml](finding/gyourko-saiz-summers-2008-wharton-index.yml) | finding | Gyourko, Saiz and Summers 2008 — The Wharton Residential Land Use Regulatory Index | 3 | 7v / 2i / 1o | — | 44 |
@@ -89,6 +91,7 @@ Sorted by: kind, then alphabetically.
 | [song-2026-minimum-lot-size-panel.yml](finding/song-2026-minimum-lot-size-panel.yml) | finding | Song 2026 — Measuring Minimum Lot Size Regulation from the Housing Stock | 3 | 6v / 1i / 0o | — | 37 |
 | [turner-haughwout-van-der-klaauw-2014-border-land-prices.yml](finding/turner-haughwout-van-der-klaauw-2014-border-land-prices.yml) | finding | Turner, Haughwout and van der Klaauw 2014 — Land Use Regulation and Welfare | 5 | 5v / 0i / 1o | — | 39 |
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
+| [acayucan.yml](jurisdiction/acayucan.yml) | jurisdiction | Acayucan | 2 | 3v / 1i / 0o | — | 19 |
 | [china.yml](jurisdiction/china.yml) | jurisdiction | China | 2 | 3v / 1i / 1o | — | 24 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 1o | — | 36 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
@@ -109,13 +112,13 @@ Sorted by: kind, then alphabetically.
 | [highway-access.yml](market-driver/highway-access.yml) | market-driver | Highway Access | 3 | 0v / 16i / 1o | — | 50 |
 | [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 3 | 0v / 6i / 1o | — | 27 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
-| [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 2 | 2v / 3i / 0o | — | 23 |
+| [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 3 | 3v / 4i / 0o | — | 31 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 5 | 3v / 4i / 0o | — | 32 |
 | [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 11 | 12v / 10i / 2o | — | 103 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 14 | 12v / 15i / 1o | — | 112 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 15 | 14v / 17i / 1o | — | 124 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
