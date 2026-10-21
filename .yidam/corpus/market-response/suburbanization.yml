@@ -81,6 +81,20 @@ description: |
   leaves unexplained. [inference] The instrumented tract estimate has a weak first stage, and later routes were
   steered towards Black tracts and away from dense and educated ones, so the size is less
   secure than the sign. [inference]
+  In Switzerland, where cities are small and rail was already dense, a different design gives the
+  same sign. Twenty years after a highway access point opened within 10 km, small municipalities
+  outside the metropolitan areas had about 11% more taxpayers than their own trends predict, and
+  the 27 central cities had 0.396 log points fewer employed residents and 0.254 fewer workers,
+  1970–2010 (Fretz, Parchet and Robert-Nicoud, 2017 discussion paper). [verified] So residents
+  left the centres more than jobs did, as in the US, and moved to places beyond the metropolitan
+  areas but within reach of a road, which is exurban growth as much as suburban. [inference] Those
+  who moved were disproportionately better-off: the top decile's share of taxpayers rose 0.172
+  log points where access arrived, and the centres' share of highly educated residents fell.
+  [verified] That fits the commuting-cost account if the better-paid gain most from cheaper
+  commuting, as the authors' model has it, and fits the income account too, so it does not choose
+  between them. [inference] The design compares municipalities reached earlier with those reached
+  later, each against its own trend, rather than instrumenting with a plan, and tax counts cannot
+  separate movers from residents whose incomes rose. [inference]
   How far the pathway runs the same way where incomes, central amenities or land-use rules
   differ, which the Chinese case begins to answer for sign but not for mechanism, and how much
   of modern suburbanization it explains against its rivals, is [open].
@@ -131,6 +145,8 @@ links:
   - target: ../../catalog/doi-10-1162-rest-a-01244.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-00855.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1093-ej-ueab070.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
