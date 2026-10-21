@@ -1,0 +1,42 @@
+class: finding
+label: Wu, Gyourko and Deng 2012 — price-to-rent ratios in eight large Chinese housing markets, 2007 to early 2010
+description: |
+  For the same typical unit, priced and rented through one national broker and indexed by
+  Tsinghua University, Beijing's price-to-rent ratio rose from 26.4 in 2007(1) to 45.9 in
+  2010(1), Shanghai's from 32.7 to 45.5 and Hangzhou's from 31.8 to 65.5; Shenzhen's passed 40,
+  and Chengdu, Tianjin, Wuhan and Xian, though lower, rose 28–78%. [verified] In Beijing price
+  over per-capita income, at 30 square metres a person, held at 14–15 and reached 18.5 in
+  2010(1). [verified] From 1999 to 2009 net new housing units, at an assumed 100 square metres
+  each, numbered 0.86 per new household in Beijing, 0.73 in Hangzhou and 0.67 in Shenzhen, and
+  1.04–1.62 in the other five. [verified]
+  With a 3.6% deposit rate, 2.5% for maintenance and depreciation and a 2% risk premium, owning
+  in Beijing costs no more than renting only if prices are expected to rise 5.9% a year (4.5–6.6%
+  across the eight); expected appreciation of 4% would put Beijing's ratio near 24 and prices
+  nearly half lower. [inference] That is the authors' user-cost arithmetic on assumed costs, not
+  an observed fall, and the authors say no bubble test is possible from these series. [inference]
+  The supply ratios rest on an assumed unit size and are, as the authors note, all the supply
+  evidence they had: they knew of no sound estimate of a Chinese supply elasticity. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 45.9
+  effect_unit: ratio of the hedonic house price to the annual hedonic rent of the same typical unit, Beijing, 2010(1); 26.4 in 2007(1)
+  place: Beijing, Chengdu, Hangzhou, Shanghai, Shenzhen, Tianjin, Wuhan and Xian, 2007(1)–2010(1)
+  conditions: |
+    Figure 11 and Table 7: price and rent series built by Tsinghua University's Institute of Real
+    Estate Studies from a national broker's transactions, hedonic and of the same typical unit in
+    each city. The user cost and breakeven appreciation in Table 7 are the authors' calculation.
+    Price-to-income from Figure 12; supply against households from Table 8, whose note inverts the
+    ratio its title and text describe. Read from NBER Working Paper 16189 of July 2010; the
+    published article is unread. [verified]
+  standing: inference
+links:
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../market-measure/residential-rent.yml
+    relationship: measures
+  - target: ../jurisdiction/china.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2011-03-003.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

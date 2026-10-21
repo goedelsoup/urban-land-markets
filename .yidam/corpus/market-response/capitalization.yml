@@ -99,7 +99,14 @@ description: |
   voted in 2021 to cap every rental unit's yearly increase at 3%, its sale prices fell 0.061
   log points against its suburbs, and rentals a further 0.064–0.073 (Ahern and Giacoletti
   2022). [verified] There the lost rent growth was priced into the property itself, owner-
-  occupied homes included, through the chance that they would one day be let. [inference] The degree of
+  occupied homes included, through the chance that they would one day be let. [inference]
+  Where the state sells the land, access is priced into it all the same. Across Beijing's 309
+  residential land auctions of 2003–2010, the price per square metre of permitted floor area fell
+  0.556 per log point of distance to Tiananmen and 0.137 per log point of distance to the nearest
+  subway station, and the constant-quality price rose 788% while land's share of nearby new
+  house value went from 0.37 on average to above 0.60 (Wu, Gyourko and Deng 2012). [verified]
+  As step 4 has it, the land took the boom, though how much was fundamentals the authors cannot
+  say. [inference] The degree of
   capitalization for any particular amenity in any particular place is [open] until a finding
   for that place is held.
 properties:
@@ -159,6 +166,8 @@ links:
   - target: ../../catalog/doi-10-1257-aer-20141707.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-00734.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2011-03-003.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

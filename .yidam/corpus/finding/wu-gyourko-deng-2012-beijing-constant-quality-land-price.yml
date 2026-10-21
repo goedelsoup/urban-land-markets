@@ -1,0 +1,44 @@
+class: finding
+label: Wu, Gyourko and Deng 2012 — Beijing's constant-quality residential land price, 2003 to early 2010
+description: |
+  Across all 309 residential parcels Beijing sold by auction or bidding from 2003(1) to 2010(1),
+  the log real price per square metre of permitted floor area, net of distance to Tiananmen and
+  to the nearest subway station, FAR, site preparation, infrastructure and required affordable
+  shares, was 2.184 log points (t 11.76) higher in 2010(1) than in 2003, a rise of 788%; the 2009
+  effect is 1.455, so the index roughly doubled in the last year. [verified] In the same
+  regression the price falls 0.556 per log point of distance to Tiananmen and 0.137 per log point
+  of distance to the subway, and parcels bought by central-government SOEs fetch 0.242 log
+  points more (t 2.27) in a further column. [verified] Matched to new housing projects within
+  5 km sold in the year before, the land price averaged 0.37 of the house price per square metre
+  of floor area, 0.30–0.40 in 2003–2007 and above 0.60 by early 2010. [verified]
+  So access to the centre and to rail was priced into Beijing's land, and a housing boom showed
+  up mostly in land, as the capitalization pathway would have it. [inference] The authors cannot
+  say how much of the rise is fundamentals, and the central-SOE premium is a correlation whose
+  control for site quality is unreported. [inference] Per square metre of land rather than of
+  floor area, the FAR coefficient implies an elasticity of about 0.79 at the mean FAR of 2.08,
+  computed here. [inference]
+properties:
+  identification: hedonic
+  effect_value: 2.184
+  effect_unit: log points of the real constant-quality residential land price per square metre of permitted floor area, 2010(1) relative to 2003 (t 11.76); +788%
+  place: Residential land parcels sold by auction or bidding in Beijing, 2003(1)–2010(1)
+  conditions: |
+    Table 5, column 1: OLS of the log real price (2003 yuan) on log distance to Tiananmen and to
+    the nearest working subway station, FAR in levels, land-levelling and full-infrastructure
+    dummies, required shares of public rental and price-controlled units, an auction dummy and
+    year dummies; 309 parcels, adjusted R² 0.709. Column 2 adds developer type and grade; column 3
+    adds the past year's Beijing house price growth, cutting the 2010(1) effect to 1.296. Data
+    from the Beijing land authority's website, located by GIS. Read from NBER Working Paper 16189
+    of July 2010; the published article is unread. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/land-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/china.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2011-03-003.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -17,7 +17,12 @@ description: |
   (Brueckner, Fu, Gu and Zhang 2017). [verified] Those lease prices rise with the density a
   lease permits, and in Beijing fall with distance to the CBD and to parks. [verified] So the
   price of land in China carries both the regulation and the location, as elsewhere.
-  [inference] Whether capitalization runs as it does where land is held freehold, when the
+  [inference] In Beijing, auctions of residential land from 2003 to early 2010 rose 788% at
+  constant quality, and land's share of the price of nearby new housing went from 0.30–0.40 to
+  over 0.60, while local governments' gross land income rose from 542 billion yuan in 2003 to
+  1.6 trillion in 2009
+  (Wu, Gyourko and Deng 2012). [verified] So the boom of those years was carried mostly by land,
+  whose seller was the state. [inference] Whether capitalization runs as it does where land is held freehold, when the
   seller of the land also sets its density and keeps the revenue, is [open]. Prices observed here are stated in renminbi
   (yuan).
 properties:
@@ -27,6 +32,8 @@ links:
   - target: ../../catalog/doi-10-1162-rest-a-00660.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-00650.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2011-03-003.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
