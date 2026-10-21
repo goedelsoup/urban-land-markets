@@ -1,0 +1,38 @@
+class: finding
+label: Brueckner, Fu, Gu and Zhang 2017 — Beijing's planners raised permitted density where new subway stations came nearer
+description: |
+  Between the 1999 and 2006 detailed plans for central Beijing, mean planned FAR rose from 1.99
+  to 2.23 on 2,589 residential parcels and from 2.11 to 2.36 on 2,822 commercial ones; it was
+  raised on 35.9% and 34.3% of them and lowered on 10.1% and 21.4%. [verified] The change in log
+  planned FAR falls 0.0186 (SE 0.0061) per log point of change in distance to the nearest subway
+  station, as new lines opened before the 2008 Olympics, and 0.0166 (SE 0.0064) with distance
+  controls and district dummies; for commercial parcels the estimates are of similar size and
+  not significant. [verified] Parcels nearer Tiananmen were less likely to be raised. [verified]
+  Halving the distance to a station goes with about 1.2–1.3% more permitted floor space, so
+  permission eased where access improved, though by little. [inference] The authors read it as
+  planners responding to demand, as efficiency would require, and concede that stations may
+  have been sited where FAR was going to rise anyway. [inference] It measures plans, not
+  building, so step 3 of new construction is shown to ease, not that more was built. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: -0.0186
+  effect_unit: change in log planned floor area ratio, 1999–2006, per unit change in log distance to the nearest subway station, residential parcels (SE 0.0061, clustered by district); −0.0166 (SE 0.0064) with controls and district dummies
+  place: Residential and commercial parcels in the Central Area of Beijing covered by both the 1999 and 2006 detailed plans
+  conditions: |
+    Table 6: change in log planned FAR on change in log distance to the nearest subway station,
+    controlling for log 1999 FAR, which enters at −0.33; with or without 2006 distances to the
+    1999 station, Tiananmen, the Second Ring Road, the nearest highway, key middle school,
+    hospital and park, and 8 district dummies; 2,588 residential and 2,772 commercial parcels.
+    From the Beijing Institute of City Planning's Detailed Planning Dataset, parcels linked
+    across plans by their 1999 centroid. Read from the authors' working paper of March 2016; the
+    published article is unread. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../jurisdiction/china.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-00650.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

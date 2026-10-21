@@ -1,0 +1,44 @@
+class: finding
+label: Brueckner, Fu, Gu and Zhang 2017 — how China's land lease prices rise with the floor area ratio a lease permits
+description: |
+  Across residential land leases sold at auction in Chinese cities from 2002 to 2011, the log
+  price per unit of land rises 0.357 (SE 0.078) per log point of the maximum floor area ratio
+  the lease permits, among leases in the same city, district, year and use whose addresses share
+  their first twelve Chinese characters; 0.364 (SE 0.065) for commercial leases. [verified] With
+  only city-district-by-year effects the slopes are 0.747 and 0.567, and city by city they range
+  from about zero to 1.55, with the largest cities below the mean. [verified]
+  Where a density limit did not bind, a parcel allowed more floor space would not fetch more, so
+  the positive slope among near neighbours is evidence that FAR limits hold building below what
+  developers would choose. [inference] In the authors' model the slope is larger the tighter the
+  limit, and with a building technology they assume, the average limit is about two-thirds of
+  the free-market FAR; inverting their own elasticity consistently gives about four-fifths, and
+  the model bounds the slope below 1 while thirteen city estimates exceed it, so the size of the
+  gap is less secure than its sign. [inference] City rankings change between the two samples, so
+  no single city's stringency is established. [inference]
+properties:
+  identification: hedonic
+  effect_value: 0.3572
+  effect_unit: elasticity of the auction price per unit of land with respect to the lease's maximum floor area ratio, residential leases, matched-address-cluster effects (SE 0.0782, clustered by city-district); 0.3641 (SE 0.0649) for commercial leases
+  place: Residential and commercial land-use-right leases sold at auction in more than 200 Chinese cities, 2002–2011
+  conditions: |
+    Table 2, panel C: log unit land price on log maximum FAR with fixed effects for 1,874
+    residential and 1,410 commercial clusters of leases in the same city, district, year and use
+    whose addresses share their first twelve Chinese characters; 5,675 and 4,052 leases. From
+    the China Index Academy's records, with the top and bottom 1% of price and FAR trimmed and
+    mixed-use leases in both samples. Panel A, with city-district-by-year effects on 29,349 and
+    24,580 leases, gives 0.7466 (0.0303) and 0.5669 (0.0204). Read from the authors' working
+    paper of March 2016; the published article is unread. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+  - target: ../market-measure/land-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/china.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-00650.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
