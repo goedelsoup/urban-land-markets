@@ -22,9 +22,12 @@ description: |
   and a local disamenity at once, and near the centre the disamenity outweighs the access.
   [inference] Chicago land values from 1949 to 1990 rose more slowly near central freeways and
   faster near outlying ones, but that is shown only in a figure, without an estimate.
+  [inference] Across the 100 largest US metros, 1960–2000, each radial highway moved central-city
+  working residents out about three times as much as central-city jobs, 0.16 against 0.06 in
+  log points, and is held as a finding that supports suburbanization. [inference] So highways
+  moved people more than the jobs that moved along them, though they moved some jobs too.
   [inference] Whether highway access, net of the road's own disamenity, is priced into land the
-  way a rail station is, and how far highways and the jobs that moved along them can be told
-  apart, are [open].
+  way a rail station is, is [open].
 properties:
   driver_kind: accessibility
   owning_corpus: travel-demand

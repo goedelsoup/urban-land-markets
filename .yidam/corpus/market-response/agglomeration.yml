@@ -46,7 +46,15 @@ description: |
   strong, very local and capitalized into land, though the estimates are the model's and rest
   on its identifying assumptions. [inference] Because spillovers decay so fast, a within-city
   elasticity measures a more local quantity than the across-city 0.04, and the two do not test
-  each other. [inference] In their later London study Heblich, Redding and Sturm's 2018
+  each other. [inference] Baum-Snow (2020, read from the July 2019 revision) reads the split
+  from where firms did not move. Across 100 US metros, 1960–2000, each radial highway moved
+  14–16% of central-city working residents to the suburbs but only 4–6% of central-city jobs.
+  [verified] In the author's calibrated model, firms stayed despite the central city's falling cost
+  advantage only if central employment raises central TFP more than suburban TFP, by an
+  elasticity of 0.040–0.087, least in trade and most in FIRE. The author reads that as most of the
+  metro-level elasticity operating within parts of a metro. Those are the model's numbers, and
+  they assume highways left central amenities unchanged. [inference] So a third design, from a
+  location response rather than wages or prices, also finds agglomeration local. [inference] In their later London study Heblich, Redding and Sturm's 2018
   discussion paper sets the production and residential externalities at 0.05 each, chosen from
   Rosenthal and Strange's review rather than estimated. With them, removing the railways in
   1921 cuts the model's population of Greater London to 2.04 million rather than 5.15 million.
@@ -88,6 +96,8 @@ links:
   - target: ../../catalog/doi-10-3982-ecta10876.md
     relationship: cites
   - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00855.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

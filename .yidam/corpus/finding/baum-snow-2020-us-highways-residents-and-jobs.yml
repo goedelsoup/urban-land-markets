@@ -1,0 +1,44 @@
+class: finding
+label: Baum-Snow 2020 — highways moved central-city residents more than jobs
+description: |
+  Across the 100 largest US metropolitan areas of 1960, each radial limited-access highway built
+  from 1950 to 2000 lowered the 1960–2000 change in log central-city working residents by 0.16
+  (SE 0.048), instrumenting with the rays in the 1947 interstate plan. It lowered log
+  central-city employment by only 0.06 (SE 0.033). The difference, 0.10 (SE 0.039), is
+  significant. [verified] Without the control for metro growth, the estimates are −0.14 for
+  residents and −0.04 for jobs; the author reads the two specifications as bounds. [verified]
+  Total metro employment and population did not respond. [verified] The residential response
+  exceeds the job response in every industry. Jobs moved least in FIRE and most in wholesale
+  and retail trade. [verified] With the central city drawn as a fixed radius of 2–11 km, each ray
+  moved 17–20% of residents out. [verified]
+  So by 2000 highways had separated residence from workplace in US cities, as railways did in
+  London, though here jobs decentralized too. [inference] Central cities' share of working
+  residents fell from 49% to 24% over the period, and of jobs from 61% to 34%. [verified]
+  The paper's calibrated model attributes up to 41% of the residential effect to housing using
+  more land as central rents fell, and puts the fall in central-city land rent at 4.3–8.6% per
+  ray. It sets highway effects on central amenities to zero, and its components fall short of
+  the observed −0.16. These are the model's numbers, not observations. [inference] These are the
+  July 2019 revision's numbers; whether the published article's match is [open].
+properties:
+  identification: instrumental-variables
+  effect_value: -0.16
+  effect_unit: change in log central-city working residents, 1960–2000, per radial limited-access highway built 1950–2000 (SE 0.048, robust)
+  place: the 100 largest US SMSAs, each with at least 250,000 residents in 1960, on 1960 central-city and SMSA boundaries
+  conditions: |
+    Table 2, Panel B (Specification 2), all industries: IV on rays in the 1947 plan (first
+    stage 0.47, F 16.77), controlling for 1960 central-city radius and the change in log SMSA
+    population and employment. Specification 1, without the growth control, gives −0.14 (SE
+    0.061). Central-city employment −0.06 (SE 0.033) and −0.04 (SE 0.055). Table 3's 3SLS
+    difference between them, holding industry mix fixed, is 0.10 (SE 0.039–0.041, clustered by
+    SMSA). OLS gives −0.03 to −0.05. Jobs and residents from the 1960 census journey-to-work
+    tables and the 2000 CTPP, allocated to 1960 geography; rays from Rand McNally atlases.
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-00855.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

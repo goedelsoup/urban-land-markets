@@ -1,0 +1,40 @@
+class: finding
+label: Baum-Snow 2020 — localized agglomeration inferred from where highways moved jobs
+description: |
+  Highways cut commuting costs enough to move 14–16% of central-city working residents to the
+  suburbs per ray but only 4–6% of central-city jobs, across 100 US metros from 1960 to 2000.
+  [verified] In the author's calibrated two-region model, firms stay central only if the
+  central productivity premium covers the wage and rent premium. That requires central-city
+  employment to raise central-city TFP more than suburban TFP, by an elasticity of 0.040–0.087
+  for all industries. If spillovers are symmetric, a region's own employment raises its TFP
+  0.020–0.043 more than the other region's does. [inference] By industry the gap runs from
+  0.015–0.034 in wholesale and retail trade to 0.060–0.120 in FIRE. [verified]
+  Against consensus metro-level TFP elasticities of 0.04–0.07, the author concludes that most
+  agglomeration economies operate within parts of a metro area. [inference] The numbers scale
+  with the assumed travel-time cut per ray, 0.005–0.01 of the day, and with central amenities
+  held fixed. The author notes that a highway disamenity would raise them. [verified] They are
+  the model's inference from a job response, not a measured productivity. [inference] These are
+  the July 2019 revision's numbers; whether the published article's match is [open].
+properties:
+  identification: structural
+  effect_value: 0.04
+  effect_unit: elasticity of central-city TFP minus elasticity of suburban TFP with respect to central-city employment, all industries (calibrated lower end; 0.040–0.087 across calibrations)
+  place: an average of the 100 largest US SMSAs of 1960, central city against suburban ring, 1960–2000
+  conditions: |
+    Table 4, all industries. Combines the IV employment and resident effects of Table 3 with
+    firm indifference between central city and suburbs, d ln A = φN d ln w + φL d ln r, with
+    metro population fixed. Δt/Δhwy = −0.005 gives 0.040 and 0.044, −0.01 gives 0.080 and 0.087,
+    with common or industry-specific cost shares (labour 0.7 or 0.825). Central-city amenity
+    change set to zero. Agriculture is negative, −0.015 to −0.097.
+  standing: inference
+links:
+  - target: ../market-response/agglomeration.yml
+    relationship: supports
+  - target: ../model/rosen-roback-spatial-equilibrium.yml
+    relationship: estimates
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-00855.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
