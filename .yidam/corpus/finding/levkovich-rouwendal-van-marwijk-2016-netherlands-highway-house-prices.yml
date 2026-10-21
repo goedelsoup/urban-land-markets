@@ -1,0 +1,40 @@
+class: finding
+label: Levkovich, Rouwendal and van Marwijk 2016 — new Dutch highways and nearby house prices
+description: |
+  In postcodes whose accessibility rose more than 2.5% when two highways in the east of the
+  Netherlands were completed in 2004, house prices rose 0.0251 log points (SE 0.00497) more after
+  completion than in postcodes within 10 km, by repeat sales. Against postcodes that gained over
+  1.5% the figure is 0.0431. [verified] Sales from 2000 to June 2004, while the roads were built,
+  were already 0.047–0.053 higher. [verified] The two roads differ. Around the A50, a new road
+  that raised accessibility 5.9–11.0%, houses gained 0.049–0.067 after completion. Around the
+  A30, mostly an older road widened and extended, accessibility rose only 1.7–3.1% and prices
+  fell 0.009–0.027. [verified]
+  So where a highway brought real new access, it was capitalized into house prices, and
+  largely before it opened. Where it brought little, what remained was its cost. [inference] No
+  pre-period test is reported, and errors are clustered by six-digit postcode while treatment
+  varies by four-digit postcode, so the precision is overstated and the design rests on
+  1995–1999 trends that are not shown. [inference]
+properties:
+  identification: difference-in-differences
+  effect_value: 0.0251
+  effect_unit: log points of house price after completion, treated postcodes against postcodes within 10 km (repeat sales, SE 0.00497 clustered by six-digit postcode)
+  place: postcodes around the A50 (Eindhoven–Uden) and A30 (Barneveld–Ede) in five provinces of the east and south of the Netherlands
+  conditions: |
+    Table 4, column 1. Kadaster repeat sales 1995–2011, 42,148 in the distance study area.
+    Treated postcodes gained over 2.5% in economic-potential accessibility, holding population
+    fixed. Control period 1995–1999, anticipation 2000 to June 2004 (0.0471, SE 0.0124),
+    treatment July 2004–2011; year dummies. Column 2's control area, postcodes gaining over
+    1.5%, gives 0.0431 and 0.0532 over 91,613 sales. Columns 3–4 split the roads: A50 0.0489
+    to 0.0670, A30 −0.0265 to −0.00876.
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1007-s11116-015-9580-7.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

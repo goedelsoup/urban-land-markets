@@ -1,0 +1,42 @@
+class: finding
+label: Levkovich, Rouwendal and van Marwijk 2016 — highway access priced, with discounts next to the road
+description: |
+  Across 269,129 Dutch repeat sales from 1995 to 2011, each 1% rise in a postcode's
+  accessibility from two highways completed in 2004 raised the price ratio 1.765% (SE 0.078),
+  with municipality-by-period effects. [verified] In the same regression, houses within 300 m of
+  a new highway lost 0.036 log points (SE 0.022, p < 0.1), and houses within 1 km of a new
+  interchange lost 0.030 (SE 0.013). [verified] Only 99 and 503 sales after completion fall in
+  those zones. [verified] By town, the accessibility elasticity is 0.53–1.41 around the A50 and
+  insignificant in two of three A30 towns; in Uden the noise and traffic discounts are 0.060 and
+  0.054. [verified]
+  So a highway is priced as access across a wide area and as a nuisance in a narrow band beside
+  it, and for most houses the access outweighs the nuisance. [inference] The noise and traffic
+  zones are distance dummies, not measurements. [verified] The pooled elasticity exceeds every
+  A50 town's own, and the 10–19% gains it implies for A50 towns exceed their 4.9–6.7% in the
+  difference-in-differences. So the 1.76 is not a figure to carry into a valuation, as the
+  authors do for their €1.28 billion. [inference]
+properties:
+  identification: difference-in-differences
+  effect_value: 1.765
+  effect_unit: elasticity of the repeat-sales price ratio with respect to economic-potential accessibility (SE 0.078, clustered by six-digit postcode)
+  place: five provinces of the east and south of the Netherlands, outside the city of Utrecht, around the A50 and A30
+  conditions: |
+    Table 5, column 2. Kadaster repeat sales 1995–2011. Accessibility is each four-digit
+    postcode's sum of others' population over road travel time (α = 1), population held fixed.
+    The noise term is a dummy for within 300 m of the new road, the traffic term for within 1 km
+    of a new interchange, each switched on for sales after completion. Year dummies and
+    municipality-by-period interactions. Column 1, accessibility alone, gives 1.760 (SE 0.078).
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../model/hedonic-price-function.yml
+    relationship: estimates
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1007-s11116-015-9580-7.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

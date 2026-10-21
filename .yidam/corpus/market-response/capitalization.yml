@@ -18,7 +18,14 @@ description: |
   blocks beyond 3.75km, and most of the fall came by 1966 (Ahlfeldt, Redding, Sturm and Wolf
   2015). [verified] The gradient reversed after reunification, by 0.398 log points. [verified]
   So access to a city's jobs and residents is priced into land and repriced when it changes,
-  in either direction. [inference] A whole network was priced in Victorian London. As steam
+  in either direction. [inference] Road access is capitalized too, net of the road. Around
+  two highways completed in the east of the Netherlands in 2004, houses in postcodes that gained
+  accessibility rose 0.025–0.043 log points after completion, and 0.047–0.053 while the roads
+  were being built (Levkovich, Rouwendal and van Marwijk 2016). [verified] Within the same
+  sales, houses within 300 m of the road lost 0.036 and houses within 1 km of an interchange
+  0.030, and around the road that added little access prices fell. [verified] So buyers priced
+  the access before it arrived, and the nuisance only where they would bear it. [inference]
+  The design reports no pre-trend test and observes houses, not land. [verified] A whole network was priced in Victorian London. As steam
   railways let workers live far from the City after 1851, its night population fell about 90%.
   Its share of Greater London's rateable value, the annual rent of land and buildings together,
   rose from 9% to 11% and then fell again (Heblich, Redding and Sturm, 2018 discussion paper).
@@ -98,6 +105,8 @@ links:
   - target: ../../catalog/doi-10-3982-ecta10876.md
     relationship: cites
   - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1007-s11116-015-9580-7.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

@@ -70,6 +70,8 @@ Sorted by: kind, then alphabetically.
 | [hsieh-moretti-2019-spatial-misallocation.yml](finding/hsieh-moretti-2019-spatial-misallocation.yml) | finding | Hsieh and Moretti 2019 — Spatial Misallocation from Housing Constraints | 5 | 7v / 1i / 1o | — | 44 |
 | [ihlanfeldt-2007-florida-regulation-land-prices.yml](finding/ihlanfeldt-2007-florida-regulation-land-prices.yml) | finding | Ihlanfeldt 2007 — Land-Use Regulation and House and Land Prices in Florida | 8 | 4v / 4i / 1o | — | 53 |
 | [kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml](finding/kok-monkkonen-quigley-2014-bay-area-regulation-land-prices.yml) | finding | Kok, Monkkonen and Quigley 2014 — Land-Use Regulation and Land Prices in the Bay Area | 6 | 7v / 2i / 1o | — | 48 |
+| [levkovich-rouwendal-van-marwijk-2016-netherlands-highway-access-noise.yml](finding/levkovich-rouwendal-van-marwijk-2016-netherlands-highway-access-noise.yml) | finding | Levkovich, Rouwendal and van Marwijk 2016 — highway access priced, with discounts next to the road | 6 | 5v / 2i / 0o | — | 42 |
+| [levkovich-rouwendal-van-marwijk-2016-netherlands-highway-house-prices.yml](finding/levkovich-rouwendal-van-marwijk-2016-netherlands-highway-house-prices.yml) | finding | Levkovich, Rouwendal and van Marwijk 2016 — new Dutch highways and nearby house prices | 5 | 3v / 2i / 0o | — | 40 |
 | [liu-mcmanus-yannopoulos-2022-filtering-variation.yml](finding/liu-mcmanus-yannopoulos-2022-filtering-variation.yml) | finding | Liu, McManus and Yannopoulos 2022 — Variation in Filtering Rates | 4 | 3v / 1i / 2o | — | 40 |
 | [mayer-somerville-2000-regulation-new-construction.yml](finding/mayer-somerville-2000-regulation-new-construction.yml) | finding | Mayer and Somerville 2000 — Land Use Regulation and New Construction | 4 | 5v / 1i / 1o | — | 41 |
 | [mckinnish-walsh-white-2010-who-gentrifies.yml](finding/mckinnish-walsh-white-2010-who-gentrifies.yml) | finding | McKinnish, Walsh and White 2010 — Who Gentrifies Low-Income Neighborhoods? | 4 | 4v / 1i / 0o | — | 42 |
@@ -88,6 +90,7 @@ Sorted by: kind, then alphabetically.
 | [china.yml](jurisdiction/china.yml) | jurisdiction | China | 2 | 3v / 1i / 1o | — | 24 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 1o | — | 36 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
+| [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 2v / 1i / 1o | — | 19 |
 | [saint-paul.yml](jurisdiction/saint-paul.yml) | jurisdiction | Saint Paul | 3 | 1v / 2i / 0o | — | 18 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 4v / 1i / 1o | — | 21 |
@@ -100,7 +103,7 @@ Sorted by: kind, then alphabetically.
 | [residential-landlords.yml](market-agent/residential-landlords.yml) | market-agent | Residential Landlords | 2 | 0v / 2i / 1o | — | 20 |
 | [young-college-educated-households.yml](market-agent/young-college-educated-households.yml) | market-agent | Young College-Educated Households | 2 | 3v / 1i / 1o | — | 24 |
 | [central-consumption-amenities.yml](market-driver/central-consumption-amenities.yml) | market-driver | Central Consumption Amenities | 2 | 0v / 2i / 1o | — | 17 |
-| [highway-access.yml](market-driver/highway-access.yml) | market-driver | Highway Access | 2 | 0v / 12i / 1o | — | 38 |
+| [highway-access.yml](market-driver/highway-access.yml) | market-driver | Highway Access | 3 | 0v / 14i / 1o | — | 45 |
 | [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 3 | 0v / 6i / 1o | — | 27 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 2 | 2v / 3i / 0o | — | 23 |
@@ -109,7 +112,7 @@ Sorted by: kind, then alphabetically.
 | [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 11 | 12v / 10i / 2o | — | 103 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 13 | 9v / 14i / 1o | — | 103 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 14 | 12v / 15i / 1o | — | 112 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
