@@ -1,0 +1,41 @@
+class: finding
+label: Garcia-López, Holl and Viladecans-Marsal 2015 — highway rays and the population of Spanish central cities
+description: |
+  Across 123 Spanish metropolitan areas, each highway ray built through a central city from
+  1991 to 2006 lowered the change in its log population from 1991 to 2011 by 0.050 (SE 0.015),
+  about 5%. That is instrumental variables, with the rays of the 19th-century main roads as the
+  instrument, controlling for land area, geography and metropolitan population growth.
+  [verified] OLS gives −0.015. [verified] The central cities grew 14% on average over the
+  period, so this is a slower central city relative to its metropolitan area, as in China, not
+  the absolute loss estimated for the US. [inference] The estimate holds at −0.047 to −0.056
+  when simulated income, highway kilometres or a Bartik instrument for metropolitan growth is
+  added. A placebo on 1981–1991 growth is null. [verified] The preferred first stage is just
+  under F 10, and without geography controls, nearest the US specification, it is 2.42 and the
+  estimate −0.126. [verified] So the size rests on the controls chosen. [inference] These are
+  the 2013 working paper's numbers; whether the published article's match is [open].
+  Against Cox, Gordon and Redfearn's finding that European central cities without a highway ray
+  lost population slightly faster than those with one, this is an instrumented estimate within one European country that rays did lower
+  central-city growth. [inference]
+properties:
+  identification: instrumental-variables
+  effect_value: -0.050
+  effect_unit: change in log central-city population, 1991–2011, per highway ray added through the central city 1991–2006 (SE 0.015, clustered by region)
+  place: 123 Spanish metropolitan areas with a central city of at least 20,000 in 1991, as urban areas are drawn by land-use continuity and commuting
+  conditions: |
+    Table 6, column 8: two-stage least squares, the 1991–2006 change in central-city highway rays
+    instrumented by the rays of 19th-century main roads (Kleibergen-Paap F 9.72). Controls are
+    ln central-city land area, ln metropolitan land area, distance to coast, altitude,
+    ruggedness and elevation ranges, the 1991–2011 change in ln metropolitan population, and ln
+    1991 metropolitan population. A ray is a limited-access highway from the central city
+    serving a significant part of the suburbs, as Baum-Snow defines it. Municipal boundaries are
+    fixed, so population growth is density growth.
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: supports
+  - target: ../jurisdiction/spain.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2014-11-002.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

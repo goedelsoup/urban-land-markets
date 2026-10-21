@@ -29,7 +29,7 @@ Sorted by: kind, then alphabetically.
 | [albouy-ehrlich-2018-housing-productivity.yml](finding/albouy-ehrlich-2018-housing-productivity.yml) | finding | Albouy and Ehrlich 2018 — Housing Productivity and the Social Cost of Land-Use Restrictions | 8 | 9v / 1i / 1o | — | 58 |
 | [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 6 | 2v / 2i / 0o | — | 46 |
 | [autor-palmer-pathak-2014-cambridge-decontrol-spillovers.yml](finding/autor-palmer-pathak-2014-cambridge-decontrol-spillovers.yml) | finding | Autor, Palmer and Pathak 2014 — Cambridge rent decontrol spillovers | 5 | 7v / 2i / 1o | — | 43 |
-| [baum-snow-2007-us-highways-central-city-population.yml](finding/baum-snow-2007-us-highways-central-city-population.yml) | finding | Baum-Snow 2007 — interstate highways and the population of US central cities | 7 | 7v / 2i / 3o | — | 58 |
+| [baum-snow-2007-us-highways-central-city-population.yml](finding/baum-snow-2007-us-highways-central-city-population.yml) | finding | Baum-Snow 2007 — interstate highways and the population of US central cities | 8 | 8v / 2i / 3o | — | 63 |
 | [baum-snow-et-al-2017-china-radial-highways-central-city-population.yml](finding/baum-snow-et-al-2017-china-radial-highways-central-city-population.yml) | finding | Baum-Snow et al. 2017 — radial highways and the population of Chinese central cities | 4 | 7v / 0i / 1o | — | 45 |
 | [bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml](finding/bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml) | finding | Bayer, Ferreira and McMillan 2007 — School Quality Premium at Bay Area Attendance-Zone Boundaries | 7 | 3v / 3i / 1o | — | 51 |
 | [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 8 | 5v / 2i / 1o | — | 50 |
@@ -38,7 +38,7 @@ Sorted by: kind, then alphabetically.
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 7 | 6v / 3i / 2o | — | 63 |
 | [combes-duranton-gobillon-2008-sorting.yml](finding/combes-duranton-gobillon-2008-sorting.yml) | finding | Combes, Duranton and Gobillon 2008 — Spatial Wage Disparities and Sorting | 3 | 5v / 1i / 1o | — | 41 |
 | [couture-handbury-2020-urban-revival.yml](finding/couture-handbury-2020-urban-revival.yml) | finding | Couture and Handbury 2020 — Urban Revival in America | 4 | 3v / 2i / 2o | — | 40 |
-| [cox-gordon-redfearn-2008-western-europe-central-city-rays.yml](finding/cox-gordon-redfearn-2008-western-europe-central-city-rays.yml) | finding | Cox, Gordon and Redfearn 2008 — freeway rays and the population of Western European central cities | 6 | 6v / 1i / 0o | — | 45 |
+| [cox-gordon-redfearn-2008-western-europe-central-city-rays.yml](finding/cox-gordon-redfearn-2008-western-europe-central-city-rays.yml) | finding | Cox, Gordon and Redfearn 2008 — freeway rays and the population of Western European central cities | 7 | 7v / 2i / 0o | — | 52 |
 | [davis-palumbo-2008-residential-land-share.yml](finding/davis-palumbo-2008-residential-land-share.yml) | finding | Davis and Palumbo 2008 — The Price of Residential Land in Large US Cities | 4 | 6v / 1i / 1o | — | 43 |
 | [diamond-mcquade-qian-2019-sf-rent-control.yml](finding/diamond-mcquade-qian-2019-sf-rent-control.yml) | finding | Diamond, McQuade and Qian 2019 — Rent Control Expansion in San Francisco | 5 | 3v / 3i / 1o | — | 42 |
 | [ding-hwang-divringi-2016-philadelphia-mobility.yml](finding/ding-hwang-divringi-2016-philadelphia-mobility.yml) | finding | Ding, Hwang and Divringi 2016 — Gentrification and Residential Mobility in Philadelphia | 4 | 4v / 1i / 0o | — | 40 |
@@ -47,6 +47,8 @@ Sorted by: kind, then alphabetically.
 | [freeman-2005-displacement-or-succession.yml](finding/freeman-2005-displacement-or-succession.yml) | finding | Freeman 2005 — Displacement or Succession? Residential Mobility in Gentrifying Neighborhoods | 4 | 1v / 1i / 0o | — | 28 |
 | [freeman-braconi-2004-nyc-displacement.yml](finding/freeman-braconi-2004-nyc-displacement.yml) | finding | Freeman and Braconi 2004 — Gentrification and Displacement in New York City | 4 | 0v / 2i / 2o | — | 26 |
 | [ganong-shoag-2017-regional-convergence.yml](finding/ganong-shoag-2017-regional-convergence.yml) | finding | Ganong and Shoag 2017 — Land-Use Regulation and the Decline of Regional Income Convergence | 5 | 5v / 1i / 1o | — | 42 |
+| [garcia-lopez-holl-viladecans-2015-spain-highway-rays-central-city-population.yml](finding/garcia-lopez-holl-viladecans-2015-spain-highway-rays-central-city-population.yml) | finding | Garcia-López, Holl and Viladecans-Marsal 2015 — highway rays and the population of Spanish central cities | 4 | 4v / 3i / 1o | — | 41 |
+| [garcia-lopez-holl-viladecans-2015-spain-ramp-distance-suburban-growth.yml](finding/garcia-lopez-holl-viladecans-2015-spain-ramp-distance-suburban-growth.yml) | finding | Garcia-López, Holl and Viladecans-Marsal 2015 — nearer highway ramps and the growth of Spanish suburbs | 4 | 4v / 2i / 2o | — | 40 |
 | [gibbons-machin-2005-london-rail-access.yml](finding/gibbons-machin-2005-london-rail-access.yml) | finding | Gibbons and Machin 2005 — new rail stations and London house prices | 6 | 3v / 2i / 1o | — | 43 |
 | [glaeser-gyourko-2003-implied-zoning-tax.yml](finding/glaeser-gyourko-2003-implied-zoning-tax.yml) | finding | Glaeser and Gyourko 2003 — Intensive and Extensive Land Prices | 5 | 7v / 1i / 1o | — | 44 |
 | [glaeser-gyourko-2018-price-to-production-cost.yml](finding/glaeser-gyourko-2018-price-to-production-cost.yml) | finding | Glaeser and Gyourko 2018 — House Prices Against Minimum Production Cost | 5 | 8v / 1i / 1o | — | 45 |
@@ -84,6 +86,7 @@ Sorted by: kind, then alphabetically.
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
 | [saint-paul.yml](jurisdiction/saint-paul.yml) | jurisdiction | Saint Paul | 3 | 1v / 2i / 0o | — | 18 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
+| [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 4v / 1i / 1o | — | 21 |
 | [taiwan.yml](jurisdiction/taiwan.yml) | jurisdiction | Taiwan | 2 | 2v / 1i / 1o | — | 20 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 2v / 3i / 1o | — | 28 |
 | [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 11 | 10v / 10i / 4o | 0v / 1i / 0o | 88 |
@@ -93,7 +96,7 @@ Sorted by: kind, then alphabetically.
 | [residential-landlords.yml](market-agent/residential-landlords.yml) | market-agent | Residential Landlords | 2 | 0v / 2i / 1o | — | 20 |
 | [young-college-educated-households.yml](market-agent/young-college-educated-households.yml) | market-agent | Young College-Educated Households | 2 | 3v / 1i / 1o | — | 24 |
 | [central-consumption-amenities.yml](market-driver/central-consumption-amenities.yml) | market-driver | Central Consumption Amenities | 2 | 0v / 2i / 1o | — | 17 |
-| [highway-access.yml](market-driver/highway-access.yml) | market-driver | Highway Access | 2 | 0v / 5i / 1o | — | 23 |
+| [highway-access.yml](market-driver/highway-access.yml) | market-driver | Highway Access | 2 | 0v / 7i / 1o | — | 28 |
 | [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 3 | 0v / 6i / 1o | — | 27 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 2 | 2v / 3i / 0o | — | 23 |
@@ -106,7 +109,7 @@ Sorted by: kind, then alphabetically.
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
-| [suburbanization.yml](market-response/suburbanization.yml) | market-response | Suburbanization | 7 | 9v / 10i / 1o | — | 91 |
+| [suburbanization.yml](market-response/suburbanization.yml) | market-response | Suburbanization | 8 | 12v / 12i / 1o | — | 106 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city.yml](model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml) | model | Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model | 5 | 4v / 1i / 1o | — | 44 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 8 | 4v / 5i / 1o | — | 69 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |

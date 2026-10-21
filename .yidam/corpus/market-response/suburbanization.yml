@@ -44,6 +44,19 @@ description: |
   access could move anyone, which the pathway as written assumes rather than states.
   [inference] With about 10% of Guangzhou's commuters driving, the Chinese effect may run more
   through the jobs and land the roads opened than through car commutes. [inference]
+  Within Europe the same design now gives the same sign. Across 123 Spanish metropolitan areas,
+  each highway ray built through a central city from 1991 to 2006 lowered its 1991–2011 growth
+  by 0.050 log points (SE 0.015), instrumenting with 19th-century roads, while the average
+  central city grew 14% (Garcia-López, Holl and Viladecans-Marsal, 2013 working paper).
+  [verified] That answers the reading of Cox, Gordon and Redfearn's comparison that highways did
+  nothing to European centres, though not their point that centres emptied without them.
+  [inference] The same study observes step 4 of the pathway inside metropolitan areas: each
+  kilometre a suburb came nearer a highway ramp raised its growth by 0.046 log points, most 5–11
+  km from the centre and only along the highways, while nearness to ramps that already existed
+  in 1991 lowered growth. [verified] So residents moved outward along the new roads onto open
+  land, not merely away from the centre. [inference] Across the US, China and Spain the estimate
+  per ray runs −0.142, −0.042 and −0.050, and the two later ones fall in cities that were still
+  growing. [verified]
   How far the pathway runs the same way where incomes, central amenities or land-use rules
   differ, which the Chinese case begins to answer for sign but not for mechanism, and how much
   of modern suburbanization it explains against its rivals, is [open].
@@ -86,6 +99,8 @@ links:
   - target: ../../catalog/econjwatch-2008-baum-snow-reply.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-00660.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2014-11-002.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

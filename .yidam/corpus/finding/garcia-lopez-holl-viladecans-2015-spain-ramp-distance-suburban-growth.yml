@@ -1,0 +1,40 @@
+class: finding
+label: Garcia-López, Holl and Viladecans-Marsal 2015 — nearer highway ramps and the growth of Spanish suburbs
+description: |
+  Across 1,300 municipalities in 123 Spanish metropolitan areas, each kilometre by which the
+  distance to the nearest highway ramp fell from 1991 to 2006 raised municipal population growth
+  from 1991 to 2011 by 0.025 log points (SE 0.011). That is instrumental variables, with distance
+  to the 1760 post roads as the instrument, metropolitan fixed effects and controls for 1991
+  population, land area, distance to the central city, geography, 1991 socioeconomic
+  characteristics and population every decade from 1900. [verified] OLS gives −0.002.
+  [verified] Among suburbs alone it is 0.046 per kilometre; in suburbs 5.4–11.1 km from the
+  central city 0.071, and beyond 11.1 km nothing. Growth went only to suburbs with a highway
+  inside them or within 2.4 km of one (0.037). [verified] Being near a ramp that already existed
+  in 1991 lowered growth, which the authors read as growth going to undeveloped land near new
+  highways rather than built-up land near old ones. [inference] Placebos on 1981–1991 growth are
+  null. [verified] This is the within-metropolitan half of the pathway: population moved outward
+  and along the new roads, as Baum-Snow's model of radial highways predicts. [inference] No price
+  is observed, so whether land near the new ramps rose in value is [open]. These are the 2013
+  working paper's numbers; whether the published article's match is [open].
+properties:
+  identification: instrumental-variables
+  effect_value: -0.025
+  effect_unit: change in log municipal population, 1991–2011, per kilometre change in distance from the municipal centroid to the nearest highway ramp 1991–2006 (SE 0.011; negative means a nearer ramp raised growth)
+  place: 1,300 municipalities, 123 central cities and 1,177 suburbs, in 123 Spanish metropolitan areas
+  conditions: |
+    Table 11, column 10: two-stage least squares, the 1991–2006 change in straight-line distance
+    to the nearest ramp instrumented by distance to the nearest 1760 post road (Kleibergen-Paap F
+    30.35). Metropolitan fixed effects; controls for ln 1991 population, ln land area, distance
+    to the central city, distance to coast, altitude, ruggedness, latitude, longitude, 1991
+    unemployment, employment, manufacturing, age, university and foreign-born shares, and ln
+    population every ten years 1900–1981. Weighted by 1991 population; unweighted, −0.054.
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: supports
+  - target: ../jurisdiction/spain.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2014-11-002.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

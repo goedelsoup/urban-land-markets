@@ -15,6 +15,11 @@ description: |
   from peak is guaranteed by how the change is measured. [verified] So it shows that central cities emptied in Europe with and without rays. It does
   not show that rays had no effect there. [inference] Baum-Snow's reply disputes the coding of
   Amsterdam, Bremen and Genoa and notes Europe's slower population growth. [verified]
+  A later instrumented study of 123 Spanish metropolitan areas, which include this sample's three
+  Spanish cities, Barcelona, Bilbao and Madrid, finds that each highway ray built from 1991 to 2006 lowered central-city growth
+  by 0.050 log points (Garcia-López, Holl and Viladecans-Marsal). [verified] It covers a later
+  period and growing cities, so it does not overturn these figures, but it answers the reading
+  that rays did nothing in Europe. [inference]
 properties:
   identification: panel-descriptive
   effect_value: 0.081
@@ -38,6 +43,8 @@ links:
   - target: ../jurisdiction/germany.yml
     relationship: observed-in
   - target: ../../catalog/econjwatch-2008-cox-gordon-redfearn-highway-penetration.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2014-11-002.md
     relationship: cites
   - target: ../../catalog/econjwatch-2008-baum-snow-reply.md
     relationship: cites
