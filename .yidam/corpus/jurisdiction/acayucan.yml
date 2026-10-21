@@ -1,0 +1,19 @@
+class: jurisdiction
+label: Acayucan
+description: |
+  Acayucan, Veracruz, Mexico, one of the country's 56 metropolitan areas, made of three
+  municipalities with 105,000 people in 2005, where Gonzalez-Navarro and Quintana-Domeque ran a
+  randomized street-paving trial from 2006 to 2009. [verified] Its centre is mostly paved, and in
+  the outer sections residences are built and lived in long before their street is paved, which
+  the city does project by project. [verified] It is held as a city, not as Mexico, because the
+  trial observes one city's streets; the corpus has no edge for nesting jurisdictions, so its
+  place in Veracruz and Mexico is held in prose. [inference] Values and rents observed here are
+  stated in Mexican pesos. [verified]
+properties:
+  level: metropolitan
+  currency: MXN
+links:
+  - target: ../../catalog/doi-10-1162-rest-a-00553.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

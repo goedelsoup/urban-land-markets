@@ -1,0 +1,36 @@
+class: finding
+label: Gonzalez-Navarro and Quintana-Domeque 2016 — randomized street paving and rents in Acayucan
+description: |
+  Rents on residential streets the city paved for the first time were 0.31 log points (SE 0.13),
+  36%, higher in 2009 than on streets assigned to remain unpaved, controlling for the rent the
+  previous household paid for the same dwelling in 2006. [verified] The estimate rests on 56
+  rented dwellings. [verified]
+  A rent is paid for the period it covers, so it cannot carry an expectation that a control
+  street would be paved later; that it rose about as much as owners' estimates of value, 0.25, is
+  the authors' evidence that the value gains are not anticipation. [inference] It is also the
+  only measure here that a market set rather than an appraiser or an owner, and it supports
+  capitalization through the flow as well as the stock. [inference] Renters paid for the paving
+  in their rent; whether any were displaced by it is not separately tested. [inference]
+properties:
+  identification: instrumental-variables
+  effect_value: 0.31
+  effect_unit: log points of monthly rent, 2009, on a street paved between 2006 and 2009 against one assigned to remain unpaved (2SLS, being paved instrumented with random assignment; SE 0.13, clustered by the 56 projects)
+  place: Acayucan, Veracruz, Mexico — rented dwellings on 56 candidate paving projects in the city's unpaved outer sections, 28 assigned to paving
+  conditions: |
+    Rent as stated by renters in the Acayucan Standards of Living Survey, 2009, 56 dwellings, with
+    the rent paid by the dwelling's previous household in 2006 as the baseline control; survey
+    weights. The reduced form on assignment is 0.18 (SE 0.08) (Table 5). The design is a
+    randomized trial, held as its instrumental-variables estimate because the schema has no value
+    for an experiment. Read from the published article. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/residential-rent.yml
+    relationship: measures
+  - target: ../jurisdiction/acayucan.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-00553.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

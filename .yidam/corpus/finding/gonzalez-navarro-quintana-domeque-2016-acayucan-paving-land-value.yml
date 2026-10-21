@@ -1,0 +1,42 @@
+class: finding
+label: Gonzalez-Navarro and Quintana-Domeque 2016 — randomized street paving and appraised land value in Acayucan
+description: |
+  Where the city paved a residential street for the first time, a professional appraiser's value
+  of the land beside it rose 0.54 log points (SE 0.10), 72%, by 2009 against streets left
+  unpaved, and the value of the whole property 0.16 (SE 0.04), 17%. [verified] The 56 candidate
+  projects were assigned at random, half to be paved; 2009 values on streets assigned but not yet
+  paved did not differ from control, and neither moving in nor moving out responded to
+  assignment. [verified] Owners' own estimates rose 0.25 (SE 0.15), and the price paid by the 29
+  households that bought in between rose 0.85, imprecisely (SE 1.22). [verified]
+  This is the first experimental evidence in the corpus that access is capitalized, and the land
+  gain, on land worth about a quarter of the property, accounts for nearly all of the property
+  gain, as step 4 of the pathway has it. [inference] One appraiser valued every plot in both
+  years, from outside, on a form with a "paved street" box, and was told the study's purpose only
+  afterwards, so a fixed premium for paving in the appraiser's method would give the same
+  result; the agreement of owners' estimates and rents is what argues for a market change.
+  [inference]
+properties:
+  identification: instrumental-variables
+  effect_value: 0.54
+  effect_unit: log points of the professionally appraised value of the land of a residential plot, 2009, on a street paved between 2006 and 2009 against one assigned to remain unpaved (2SLS, being paved instrumented with random assignment; SE 0.10, clustered by the 56 projects)
+  place: Acayucan, Veracruz, Mexico — residential plots on 56 candidate paving projects in the city's unpaved outer sections, 28 assigned to paving
+  conditions: |
+    Appraisals of every second household interviewed by the Acayucan Standards of Living Survey,
+    2006 and 2009, 548 properties in the regression, by one bank-contracted appraiser who did not
+    enter the properties. Controls for the 2006 value; survey weights. By February 2009, 17
+    assigned projects were fully paved and 11 under way, and no control project was paved; the
+    reduced form on assignment is 0.32 (SE 0.06) (Table 5). The design is a randomized trial; the
+    schema's identification values have none for an experiment, so it is held as the
+    instrumental-variables estimate it is. Read from the published article. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/assessed-land-value.yml
+    relationship: measures
+  - target: ../jurisdiction/acayucan.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-00553.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
