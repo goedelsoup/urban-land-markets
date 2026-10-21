@@ -85,6 +85,7 @@ Sorted by: kind, then alphabetically.
 | [pennington-2025-sf-construction-spillovers.yml](finding/pennington-2025-sf-construction-spillovers.yml) | finding | Pennington 2025 — Rents, Movers, and Stayers in San Francisco | 7 | 3v / 1i / 0o | — | 42 |
 | [qiang-timmins-wang-2021-la-environmental-gentrification.yml](finding/qiang-timmins-wang-2021-la-environmental-gentrification.yml) | finding | Qiang, Timmins and Wang 2021 — Displacement and the Consequences of Gentrification, Los Angeles | 4 | 3v / 1i / 0o | — | 38 |
 | [rosenthal-2014-repeat-income-filtering.yml](finding/rosenthal-2014-repeat-income-filtering.yml) | finding | Rosenthal 2014 — Filtering Measured by a Repeat-Income Model | 4 | 1v / 1i / 1o | — | 28 |
+| [rossi-hansberg-sarte-owens-2010-richmond-revitalization-land-prices.yml](finding/rossi-hansberg-sarte-owens-2010-richmond-revitalization-land-prices.yml) | finding | Rossi-Hansberg, Sarte and Owens 2010 — concentrated housing investment and nearby land prices in Richmond | 6 | 4v / 3i / 0o | — | 45 |
 | [saiz-2010-geographic-supply-elasticity.yml](finding/saiz-2010-geographic-supply-elasticity.yml) | finding | Saiz 2010 — Geographic Determinants of Housing Supply | 6 | 9v / 2i / 1o | — | 54 |
 | [shertzer-twinam-walsh-2018-chicago-zoning.yml](finding/shertzer-twinam-walsh-2018-chicago-zoning.yml) | finding | Shertzer, Twinam and Walsh 2018 — Zoning and the Economic Geography of Cities | 5 | 4v / 0i / 1o | — | 38 |
 | [song-2025-minimum-lot-size-borders.yml](finding/song-2025-minimum-lot-size-borders.yml) | finding | Song 2025 — Minimum Lot Sizes at US Municipal Borders | 6 | 5v / 3i / 1o | — | 46 |
@@ -96,6 +97,7 @@ Sorted by: kind, then alphabetically.
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 1o | — | 36 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 2v / 1i / 1o | — | 19 |
+| [richmond.yml](jurisdiction/richmond.yml) | jurisdiction | Richmond | 2 | 3v / 1i / 0o | — | 18 |
 | [saint-paul.yml](jurisdiction/saint-paul.yml) | jurisdiction | Saint Paul | 3 | 1v / 2i / 0o | — | 18 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 4v / 1i / 1o | — | 21 |
@@ -118,7 +120,7 @@ Sorted by: kind, then alphabetically.
 | [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 11 | 12v / 10i / 2o | — | 103 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 15 | 14v / 17i / 1o | — | 124 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 16 | 15v / 18i / 1o | — | 133 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
@@ -127,7 +129,7 @@ Sorted by: kind, then alphabetically.
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 8 | 4v / 5i / 1o | — | 69 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [heblich-redding-sturm-commuting-gravity-city.yml](model/heblich-redding-sturm-commuting-gravity-city.yml) | model | Heblich–Redding–Sturm Commuting-Gravity City Model | 6 | 4v / 3i / 0o | — | 50 |
-| [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 4 | 1v / 3i / 1o | — | 35 |
+| [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 5 | 2v / 4i / 1o | — | 42 |
 | [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 3 | 1v / 2i / 1o | — | 26 |
 | [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 8 | 9v / 3i / 1o | — | 66 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ) | 4 | 2v / 1i / 0o | — | 26 |

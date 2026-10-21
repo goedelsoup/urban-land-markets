@@ -1,0 +1,45 @@
+class: finding
+label: Rossi-Hansberg, Sarte and Owens 2010 — concentrated housing investment and nearby land prices in Richmond
+description: |
+  In four Richmond neighbourhoods where the city concentrated about $14 million of housing
+  investment from 1999 to 2004, land prices at sites that received none of it grew 5.93–9.71% a
+  year from 1998 to 2004, against 3.88% in Bellemeade, a neighbourhood matched to them and left
+  out. [verified] The excess was 2.05–5.84 points a year, 12–15% a year near the funding centres,
+  and it fell with distance to Bellemeade's rate at 2,500–3,500 feet, while Bellemeade's own
+  growth did not fall with distance from its centre. [verified] Summed over six years and
+  applied to each neighbourhood's 1998 land value, the excess comes to $2.13–6.73 of land value
+  per programme dollar, which the authors read as an upper bound. [verified]
+  The improvement of nearby houses, not of the site, was priced into land, which supports
+  capitalization of a neighbourhood amenity and gives it a reach of a few hundred metres.
+  [inference] The design compares four chosen neighbourhoods with one that was not, without a
+  pre-trend test or standard errors on the means, and private investment the hedonic
+  characteristics miss would be counted as land, so the size is less secure than the gradient.
+  [inference] In the authors' calibrated model the externality halves every 990 feet; that is the
+  model's parameter, not an estimate with an error. [inference]
+properties:
+  identification: difference-in-differences
+  effect_value: 2.05
+  effect_unit: percentage points a year of land-price growth, 1998–2004, above the control neighbourhood's 3.88%, in the targeted neighbourhood with the smallest excess (Blackwell); the four range from 2.05 to 5.84
+  place: Richmond, Virginia — Church Hill, Blackwell, Highland Park-Southern Barton Heights and Jackson Ward-Carver, each widened to 3,500 feet from its impact areas, against Bellemeade
+  conditions: |
+    44,412 residential sales across Richmond, 1993–2004, in 2000 dollars, with every property
+    that received programme money removed. Land price is the location component of the log
+    price per square foot of land, after Yatchew differencing on housing characteristics and
+    year effects, estimated by kernel regression separately for 1993–1998 and 1999–2004.
+    Blackwell, the lowest, was also subject to HOPE VI demolitions. The excess returns have no
+    reported standard errors. Read from NBER Working Paper 14369, September 2008; the published
+    article is unread. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../model/hedonic-price-function.yml
+    relationship: estimates
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/richmond.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1086-653138.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

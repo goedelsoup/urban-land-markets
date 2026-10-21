@@ -35,7 +35,14 @@ description: |
   the property, the land gain is nearly the whole property gain, as step 4 has it, and the rise
   in rents shows the value was paid by tenants as well as banked by owners. [inference] One
   appraiser, with a "paved street" box on the form, valued every plot, so the land result rests
-  partly on how that appraiser prices paving. [inference] A whole network was priced in Victorian London. As steam
+  partly on how that appraiser prices paving. [inference] Neighbours' houses are priced the same
+  way. Where Richmond, Virginia concentrated about $14 million of housing investment in four poor
+  neighbourhoods in 1999–2004, land prices at sites that received none of it grew 2.05–5.84
+  points a year faster than in a matched neighbourhood left out, fastest near the funded houses
+  and level with it by 2,500–3,500 feet (Rossi-Hansberg, Sarte and Owens, 2008 working paper).
+  [verified] So the condition of nearby housing is a site's amenity too, capitalized within a few
+  hundred metres, though the comparison rests on one neighbourhood and private improvements the
+  sales records miss would count as land. [inference] A whole network was priced in Victorian London. As steam
   railways let workers live far from the City after 1851, its night population fell about 90%.
   Its share of Greater London's rateable value, the annual rent of land and buildings together,
   rose from 9% to 11% and then fell again (Heblich, Redding and Sturm, 2018 discussion paper).
@@ -119,6 +126,8 @@ links:
   - target: ../../catalog/doi-10-1007-s11116-015-9580-7.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-00553.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1086-653138.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
