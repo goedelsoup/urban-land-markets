@@ -55,6 +55,7 @@ Sorted by: kind, then alphabetically.
 | [ding-hwang-divringi-2016-philadelphia-mobility.yml](finding/ding-hwang-divringi-2016-philadelphia-mobility.yml) | finding | Ding, Hwang and Divringi 2016 — Gentrification and Residential Mobility in Philadelphia | 4 | 4v / 1i / 0o | — | 40 |
 | [dragan-ellen-glied-2020-nyc-medicaid-children.yml](finding/dragan-ellen-glied-2020-nyc-medicaid-children.yml) | finding | Dragan, Ellen and Glied 2020 — Does Gentrification Displace Poor Children? NYC Medicaid | 4 | 4v / 1i / 1o | — | 37 |
 | [ellen-oregan-2011-entry-exit-enhancement.yml](finding/ellen-oregan-2011-entry-exit-enhancement.yml) | finding | Ellen and O'Regan 2011 — How Low Income Neighborhoods Change: Entry, Exit, and Enhancement | 4 | 3v / 1i / 0o | — | 35 |
+| [fang-gu-xiong-zhou-2016-china-new-home-price-growth.yml](finding/fang-gu-xiong-zhou-2016-china-new-home-price-growth.yml) | finding | Fang, Gu, Xiong and Zhou 2016 — new-home prices in China's first-tier cities grew 13.1% a year in real terms, twice income, 2003–2013 | 4 | 4v / 2i / 0o | — | 39 |
 | [freeman-2005-displacement-or-succession.yml](finding/freeman-2005-displacement-or-succession.yml) | finding | Freeman 2005 — Displacement or Succession? Residential Mobility in Gentrifying Neighborhoods | 4 | 1v / 1i / 0o | — | 28 |
 | [freeman-braconi-2004-nyc-displacement.yml](finding/freeman-braconi-2004-nyc-displacement.yml) | finding | Freeman and Braconi 2004 — Gentrification and Displacement in New York City | 4 | 0v / 2i / 2o | — | 26 |
 | [fretz-parchet-robert-nicoud-2022-switzerland-highway-access-central-cities.yml](finding/fretz-parchet-robert-nicoud-2022-switzerland-highway-access-central-cities.yml) | finding | Fretz, Parchet and Robert-Nicoud 2022 — Swiss highway access and the residents and jobs of the 27 central cities | 4 | 3v / 2i / 0o | — | 36 |
@@ -108,7 +109,7 @@ Sorted by: kind, then alphabetically.
 | [wu-gyourko-deng-2012-china-price-to-rent.yml](finding/wu-gyourko-deng-2012-china-price-to-rent.yml) | finding | Wu, Gyourko and Deng 2012 — price-to-rent ratios in eight large Chinese housing markets, 2007 to early 2010 | 5 | 4v / 3i / 0o | — | 42 |
 | [acayucan.yml](jurisdiction/acayucan.yml) | jurisdiction | Acayucan | 2 | 3v / 1i / 0o | — | 19 |
 | [boston.yml](jurisdiction/boston.yml) | jurisdiction | Boston | 2 | 3v / 1i / 0o | — | 19 |
-| [china.yml](jurisdiction/china.yml) | jurisdiction | China | 7 | 9v / 6i / 1o | — | 66 |
+| [china.yml](jurisdiction/china.yml) | jurisdiction | China | 8 | 11v / 8i / 1o | — | 79 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 1o | — | 36 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 2v / 1i / 1o | — | 19 |
@@ -130,7 +131,7 @@ Sorted by: kind, then alphabetically.
 | [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 3 | 0v / 7i / 1o | — | 30 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 5 | 6v / 6i / 0o | — | 50 |
-| [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
+| [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 3 | 1v / 4i / 0o | — | 24 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 9 | 8v / 8i / 0o | — | 65 |
 | [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
