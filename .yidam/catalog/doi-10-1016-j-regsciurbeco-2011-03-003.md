@@ -1,5 +1,6 @@
 ---
 name: doi-10-1016-j-regsciurbeco-2011-03-003
+description: Wu, Gyourko and Deng 2012, Regional Science and Urban Economics — a constant-quality index of Beijing's residential land auction prices from 2003, land's rising share of house value, and price-to-rent and price-to-income ratios in eight large Chinese markets, held through the NBER working paper of July 2010, an earlier version.
 type: paper
 obtained: false
 ttl_days: 365
@@ -7,6 +8,9 @@ location:
   - kind: identifier
     value: doi:10.1016/j.regsciurbeco.2011.03.003
     description: the identifier this entry was added by
+  - kind: url
+    value: http://www.nber.org/papers/w16189.pdf
+    description: NBER Working Paper 16189 of July 2010, an earlier version, from NBER
 ---
 
 # doi:10.1016/j.regsciurbeco.2011.03.003
