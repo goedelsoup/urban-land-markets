@@ -1,0 +1,9 @@
+format_version: 1
+phase: brinkman-lin-2024-freeway-revolts-quality-of-life
+type: Investigation
+input:
+  commit: 609ff105bc4a33007c950f59700ebb42c986b3b0
+  manifest_sha256: da3bfc7916c5f6763ec77b922ad857d27d90b63de44075be488390a890f8701f
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
