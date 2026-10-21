@@ -39,6 +39,9 @@ Sorted by: kind, then alphabetically.
 | [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 8 | 5v / 2i / 1o | — | 50 |
 | [brinkman-lin-2024-chicago-freeway-disamenity.yml](finding/brinkman-lin-2024-chicago-freeway-disamenity.yml) | finding | Brinkman and Lin 2024 — the amenity cost of a freeway in Chicago | 5 | 4v / 2i / 1o | — | 44 |
 | [brinkman-lin-2024-us-freeway-proximity-central-tract-population.yml](finding/brinkman-lin-2024-us-freeway-proximity-central-tract-population.yml) | finding | Brinkman and Lin 2024 — freeway proximity and the growth of central and outlying US tracts | 4 | 6v / 3i / 2o | — | 48 |
+| [brueckner-fu-gu-zhang-2017-beijing-far-stringency-tiananmen.yml](finding/brueckner-fu-gu-zhang-2017-beijing-far-stringency-tiananmen.yml) | finding | Brueckner, Fu, Gu and Zhang 2017 — Beijing's land price rises most steeply with permitted density near Tiananmen | 6 | 4v / 3i / 0o | — | 42 |
+| [brueckner-fu-gu-zhang-2017-beijing-subway-planned-far.yml](finding/brueckner-fu-gu-zhang-2017-beijing-subway-planned-far.yml) | finding | Brueckner, Fu, Gu and Zhang 2017 — Beijing's planners raised permitted density where new subway stations came nearer | 4 | 4v / 3i / 0o | — | 38 |
+| [brueckner-fu-gu-zhang-2017-china-far-land-price-elasticity.yml](finding/brueckner-fu-gu-zhang-2017-china-far-land-price-elasticity.yml) | finding | Brueckner, Fu, Gu and Zhang 2017 — how China's land lease prices rise with the floor area ratio a lease permits | 6 | 3v / 3i / 0o | — | 44 |
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
 | [cheshire-hilber-koster-2018-england-vacancy-commuting.yml](finding/cheshire-hilber-koster-2018-england-vacancy-commuting.yml) | finding | Cheshire, Hilber and Koster 2018 — Empty Homes, Longer Commutes | 4 | 5v / 0i / 1o | — | 37 |
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 7 | 6v / 3i / 2o | — | 63 |
@@ -99,7 +102,7 @@ Sorted by: kind, then alphabetically.
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
 | [acayucan.yml](jurisdiction/acayucan.yml) | jurisdiction | Acayucan | 2 | 3v / 1i / 0o | — | 19 |
 | [boston.yml](jurisdiction/boston.yml) | jurisdiction | Boston | 2 | 3v / 1i / 0o | — | 19 |
-| [china.yml](jurisdiction/china.yml) | jurisdiction | China | 2 | 3v / 1i / 1o | — | 24 |
+| [china.yml](jurisdiction/china.yml) | jurisdiction | China | 3 | 5v / 2i / 1o | — | 32 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 1o | — | 36 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 2v / 1i / 1o | — | 19 |
@@ -118,11 +121,11 @@ Sorted by: kind, then alphabetically.
 | [young-college-educated-households.yml](market-agent/young-college-educated-households.yml) | market-agent | Young College-Educated Households | 2 | 3v / 1i / 1o | — | 24 |
 | [central-consumption-amenities.yml](market-driver/central-consumption-amenities.yml) | market-driver | Central Consumption Amenities | 2 | 0v / 2i / 1o | — | 17 |
 | [highway-access.yml](market-driver/highway-access.yml) | market-driver | Highway Access | 3 | 0v / 16i / 1o | — | 50 |
-| [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 3 | 0v / 6i / 1o | — | 27 |
+| [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 3 | 0v / 7i / 1o | — | 30 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 5 | 6v / 6i / 0o | — | 50 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
-| [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 5 | 3v / 4i / 0o | — | 32 |
+| [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 6 | 5v / 5i / 0o | — | 40 |
 | [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 11 | 12v / 10i / 2o | — | 103 |
@@ -136,7 +139,7 @@ Sorted by: kind, then alphabetically.
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [heblich-redding-sturm-commuting-gravity-city.yml](model/heblich-redding-sturm-commuting-gravity-city.yml) | model | Heblich–Redding–Sturm Commuting-Gravity City Model | 6 | 4v / 3i / 0o | — | 50 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 5 | 2v / 4i / 1o | — | 42 |
-| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 3 | 1v / 2i / 1o | — | 26 |
+| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 4 | 2v / 4i / 1o | — | 34 |
 | [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 9 | 9v / 4i / 1o | — | 73 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ) | 4 | 2v / 1i / 0o | — | 26 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Commuting Heterogeneity (ε) | 4 | 2v / 1i / 0o | — | 25 |
@@ -168,7 +171,7 @@ Sorted by: kind, then alphabetically.
 | [saint-paul-rent-control.yml](policy-instrument/saint-paul-rent-control.yml) | policy-instrument | Saint Paul Rent Control (2021 ordinance) | 4 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 8 | 5v / 2i / 2o | 0v / 1i / 2o | 54 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
-| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 12 | 11v / 10i / 2o | 0v / 1i / 0o | 99 |
+| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 13 | 13v / 12i / 2o | 0v / 1i / 0o | 112 |
 | [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 6 | 3v / 4i / 1o | 0v / 1i / 1o | 43 |
 <!-- /REGEN -->
 
