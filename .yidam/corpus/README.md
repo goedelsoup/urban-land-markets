@@ -43,6 +43,7 @@ Sorted by: kind, then alphabetically.
 | [brueckner-fu-gu-zhang-2017-beijing-subway-planned-far.yml](finding/brueckner-fu-gu-zhang-2017-beijing-subway-planned-far.yml) | finding | Brueckner, Fu, Gu and Zhang 2017 — Beijing's planners raised permitted density where new subway stations came nearer | 4 | 4v / 3i / 0o | — | 38 |
 | [brueckner-fu-gu-zhang-2017-china-far-land-price-elasticity.yml](finding/brueckner-fu-gu-zhang-2017-china-far-land-price-elasticity.yml) | finding | Brueckner, Fu, Gu and Zhang 2017 — how China's land lease prices rise with the floor area ratio a lease permits | 6 | 3v / 3i / 0o | — | 44 |
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
+| [cai-henderson-zhang-2013-china-two-stage-auction-price.yml](finding/cai-henderson-zhang-2013-china-two-stage-auction-price.yml) | finding | Cai, Henderson and Zhang 2013 — China's two-stage land auctions sold leaseholds for less than English auctions at the same reserve | 4 | 4v / 2i / 0o | — | 42 |
 | [cheshire-hilber-koster-2018-england-vacancy-commuting.yml](finding/cheshire-hilber-koster-2018-england-vacancy-commuting.yml) | finding | Cheshire, Hilber and Koster 2018 — Empty Homes, Longer Commutes | 4 | 5v / 0i / 1o | — | 37 |
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 7 | 6v / 3i / 2o | — | 63 |
 | [collins-shester-2013-us-urban-renewal-property-values.yml](finding/collins-shester-2013-us-urban-renewal-property-values.yml) | finding | Collins and Shester 2013 — urban renewal grants and US cities' property values | 6 | 4v / 3i / 0o | — | 44 |
@@ -106,7 +107,7 @@ Sorted by: kind, then alphabetically.
 | [wu-gyourko-deng-2012-china-price-to-rent.yml](finding/wu-gyourko-deng-2012-china-price-to-rent.yml) | finding | Wu, Gyourko and Deng 2012 — price-to-rent ratios in eight large Chinese housing markets, 2007 to early 2010 | 5 | 4v / 3i / 0o | — | 42 |
 | [acayucan.yml](jurisdiction/acayucan.yml) | jurisdiction | Acayucan | 2 | 3v / 1i / 0o | — | 19 |
 | [boston.yml](jurisdiction/boston.yml) | jurisdiction | Boston | 2 | 3v / 1i / 0o | — | 19 |
-| [china.yml](jurisdiction/china.yml) | jurisdiction | China | 5 | 7v / 4i / 1o | — | 46 |
+| [china.yml](jurisdiction/china.yml) | jurisdiction | China | 6 | 8v / 5i / 1o | — | 56 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 1o | — | 36 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 2v / 1i / 1o | — | 19 |
@@ -129,7 +130,7 @@ Sorted by: kind, then alphabetically.
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 5 | 6v / 6i / 0o | — | 50 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
-| [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 7 | 6v / 6i / 0o | — | 48 |
+| [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 8 | 7v / 7i / 0o | — | 57 |
 | [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 11 | 12v / 10i / 2o | — | 103 |
