@@ -22,7 +22,17 @@ description: |
   new highways. [verified] Two technologies, two centuries and two research designs point the
   same way, so the pathway's sign is not one city's history. [inference] Neither study observes
   land prices, and in the US jobs left the centres too, so whether highways moved people
-  directly or moved the jobs they followed is not settled by either. [inference]
+  directly or moved the jobs they followed is not settled by either. [inference] Baum-Snow's
+  later paper (2020, read from the July 2019 revision) measures both, on the same instrument,
+  for the 100 largest metros of 1960. Each ray lowered the 1960–2000 change in log central-city
+  working residents by 0.16 (SE 0.048) and central-city jobs by 0.06 (SE 0.033), a significant
+  difference that holds in every industry. [verified] So residents moved about three times as
+  far as jobs, which a pathway through cheaper commuting predicts and one in which residents
+  only followed jobs does not. [inference] Highways did move some jobs, so the US pattern
+  differs from London's railways, which centralized jobs. [verified] The paper's model credits
+  up to 41% of the residential effect to housing using more land as central rents fell, puts the
+  fall in central land rent at 4.3–8.6% per ray, and falls short of the observed effect by a
+  force the author suggests may be amenities. Those are the model's numbers. [inference]
   Against the highway leg, 42 Western European central cities of constant area all lost
   population from their peaks to 1990, and those without a freeway ray into the core lost
   slightly more, 0.79% a year against 0.71% (Cox, Gordon and Redfearn). [verified] That
@@ -67,7 +77,8 @@ description: |
   attribute to Baum-Snow's estimate; that is the model's counterfactual. [inference] So part of
   the highway leg runs through the flight-from-the-centre rival, with the road itself as the
   central disamenity, and the two accounts work together rather than against each other.
-  [inference] The instrumented tract estimate has a weak first stage, and later routes were
+  [inference] It is a plausible part of what Baum-Snow's model, which holds amenities fixed,
+  leaves unexplained. [inference] The instrumented tract estimate has a weak first stage, and later routes were
   steered towards Black tracts and away from dense and educated ones, so the size is less
   secure than the sign. [inference]
   How far the pathway runs the same way where incomes, central amenities or land-use rules
@@ -118,6 +129,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2014-11-002.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-01244.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00855.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
