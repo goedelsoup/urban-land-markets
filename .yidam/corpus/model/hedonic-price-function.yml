@@ -10,7 +10,12 @@ description: |
   Bayer, Ferreira and McMillan regress the level of the monthly user cost of housing, not the log
   of sale price, and add the neighbours' race, education and income to the boundary fixed
   effects. [verified] So their coefficient is in dollars a month, and it can be set beside a
-  log-price coefficient only through an average price. [inference] Whether an implicit price
+  log-price coefficient only through an average price. [inference] Rossi-Hansberg, Sarte and
+  Owens leave location unparameterized: they difference housing characteristics out of the log
+  price per square foot of land between sales ordered along a nearest-neighbour path, then
+  estimate what is left by kernel regression over space, and read it as the price of land.
+  [verified] That reading holds only if the characteristics capture the structure, since
+  anything they miss is counted as land. [inference] Whether an implicit price
   measures willingness to pay for the marginal buyer or for any buyer is [open] without further
   assumptions.
 properties:
@@ -30,6 +35,8 @@ links:
   - target: ../market-measure/house-sale-price.yml
     relationship: outputs
   - target: ../../catalog/doi-10-1086-522381.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1086-653138.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
