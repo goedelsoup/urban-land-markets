@@ -42,7 +42,16 @@ description: |
   and level with it by 2,500–3,500 feet (Rossi-Hansberg, Sarte and Owens, 2008 working paper).
   [verified] So the condition of nearby housing is a site's amenity too, capitalized within a few
   hundred metres, though the comparison rests on one neighbourhood and private improvements the
-  sales records miss would count as land. [inference] A whole network was priced in Victorian London. As steam
+  sales records miss would count as land. [inference] Clearing and rebuilding was priced at the scale of a
+  city. Across 458 US cities, each $100 per 1950 resident of federal urban renewal grants,
+  1949–1974, raised the 1980 median owner-reported property value by 0.069 log points (SE 0.035),
+  instrumenting with the years each state's enabling law allowed, while those years predicted
+  nothing in rural counties (Collins and Shester, 2012 revision). [verified] The rise was absent
+  in 1960, appeared by 1970, and did not reach the surrounding counties. [verified] So removing
+  the worst buildings and reassembling land raised values across the city, as the Richmond
+  gradient would predict at a larger scale, though the measure joins house and land and the
+  estimate falls just short of 5% significance in three of its seven checks. [inference] A whole
+  network was priced in Victorian London. As steam
   railways let workers live far from the City after 1851, its night population fell about 90%.
   Its share of Greater London's rateable value, the annual rent of land and buildings together,
   rose from 9% to 11% and then fell again (Heblich, Redding and Sturm, 2018 discussion paper).
@@ -128,6 +137,8 @@ links:
   - target: ../../catalog/doi-10-1162-rest-a-00553.md
     relationship: cites
   - target: ../../catalog/doi-10-1086-653138.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-app-5-1-239.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

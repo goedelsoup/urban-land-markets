@@ -1,0 +1,44 @@
+class: finding
+label: Collins and Shester 2013 — urban renewal grants and US cities' property values
+description: |
+  Across 458 US cities, those whose states passed urban renewal enabling laws earlier received
+  more Title I grants, and by 1980 their median owner-reported property values were higher.
+  Instrumenting with the years of eligibility, each $100 of grants per 1950 resident raised the
+  1980 log median value by 0.069 (SE 0.035), against a median city's $122. [verified] The same
+  state years predicted nothing in rural counties. The effect was absent in 1960, present by 1970, larger
+  but less precise in 2000, and not detected in the surrounding counties. [verified] Controlling for
+  the 1980 racial and educational mix raised it to 0.080. [verified]
+  So clearing and rebuilding part of a city was priced into property values across the city, not
+  only on the cleared sites, and the rise was not a change in who lived there. [inference] The
+  census values house and land together, so how much of it is land is not shown. The estimate's
+  t-ratio is 2.00 and falls to 1.77–1.81 when the largest city in each state is dropped or the
+  laws are recoded, so the sign is better supported than the size. [inference] The authors read
+  the joint rise in values, incomes and population as higher local productivity in a
+  Rosen–Roback model; that is their reading. [inference]
+properties:
+  identification: instrumental-variables
+  effect_value: 0.000690
+  effect_unit: log points of 1980 median owner-reported property value per dollar of cumulative Title I grants approved, 1949–1974, per 1950 resident (0.069 per $100); nominal grants
+  place: 458 US cities with at least 25,000 residents in 1950 and 1980, excluding Hawaii, Alaska and Washington, DC
+  conditions: |
+    Two-stage least squares, with grants instrumented by 1974 less the year of state enabling
+    legislation (first-stage F 13.8), controlling for 13 city characteristics of 1950 including
+    the 1950 value, and census-division effects; errors clustered by state. Property value is the
+    census median value of owner-occupied units, house and land together. Instrumenting instead
+    with state supreme court reversals in Georgia, South Carolina and Florida gives 0.000852 (SE
+    0.000384). The instrument varies little in the Northeast and Midwest. Read from NBER Working
+    Paper 17458, revised November 2012; the published article is unread. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../model/rosen-roback-spatial-equilibrium.yml
+    relationship: estimates
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-app-5-1-239.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

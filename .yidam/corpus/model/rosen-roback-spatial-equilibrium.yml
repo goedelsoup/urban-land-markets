@@ -25,6 +25,11 @@ description: |
   their counterfactuals are turns on returns to scale and labour mobility. A 2026 comment
   reports that the model's results depend on the unit population is measured in (Greaney 2026).
   [verified]
+  Collins and Shester (2013) use it to read a policy. US cities that could do more federal urban
+  renewal had higher property values, incomes and population by 1980, which they read as a rise
+  in local productivity shifting firms' isocost curve; backing the model's parameters out of
+  their estimates, which they call distant from measurement, points to traded-sector
+  productivity rather than consumer amenities. That is the authors' reading. [inference]
   Its prices are equilibrium conditions, so they measure attribute values but not
   what would follow from changing an attribute, because population responds and may change the
   attribute in turn. [verified] Whether its first-order, single-household-type form holds for
@@ -61,6 +66,8 @@ links:
   - target: ../../catalog/doi-10-1257-mac-20170388.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-mac-20230141.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-app-5-1-239.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
