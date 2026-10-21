@@ -19,8 +19,14 @@ description: |
   into the lease (Brueckner, Fu, Gu and Zhang 2017). [verified] The China Index Academy records
   about 120,000 such auctions in more than 200 cities in 2002–2011. [verified] Such a price is
   for a fixed term and a fixed density, so it is the value of that permission, not of the land
-  freehold. [inference] A land sale price is held only with its
-  place, its year of sale, and the parcel's condition and intended use. [inference]
+  freehold. [inference] Chinese residential land is also quoted per square metre of the floor
+  area a lease permits, not of the land, and Beijing's land authority publishes it so (Wu,
+  Gyourko and Deng 2012). [verified] The basis changes the sign of density: per square metre of
+  floor area Beijing's price falls 0.102 log points for each unit of FAR, which per square metre
+  of land is an elasticity of about 0.79 at the mean FAR, computed here, near the 0.75 across
+  China and 0.65 in Beijing that Brueckner and coauthors estimate per unit of land. [inference] A land sale price is held only
+  with its place, its year of sale, the parcel's condition and intended use, and the area it is
+  quoted per. [inference]
 properties:
   measure_kind: price
   unit: currency per square foot, square metre or acre of land
@@ -35,6 +41,8 @@ links:
   - target: ../../catalog/doi-10-1257-pandp-20191023.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-00650.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-regsciurbeco-2011-03-003.md
     relationship: cites
   - target: ../market-measure.ont.yml
     relationship: instance-of
