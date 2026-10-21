@@ -66,6 +66,8 @@ Sorted by: kind, then alphabetically.
 | [glaeser-gyourko-2018-price-to-production-cost.yml](finding/glaeser-gyourko-2018-price-to-production-cost.yml) | finding | Glaeser and Gyourko 2018 — House Prices Against Minimum Production Cost | 5 | 8v / 1i / 1o | — | 45 |
 | [glaeser-gyourko-saiz-2008-supply-elasticity-booms.yml](finding/glaeser-gyourko-saiz-2008-supply-elasticity-booms.yml) | finding | Glaeser, Gyourko and Saiz 2008 — Housing Supply and Housing Bubbles | 5 | 8v / 2i / 0o | — | 47 |
 | [glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml](finding/glaeser-gyourko-saks-2005-manhattan-regulatory-tax.yml) | finding | Glaeser, Gyourko and Saks 2005 — Manhattan's Regulatory Tax | 5 | 7v / 1i / 1o | — | 46 |
+| [glaeser-huang-ma-shleifer-2017-china-construction-cost.yml](finding/glaeser-huang-ma-shleifer-2017-china-construction-cost.yml) | finding | Glaeser, Huang, Ma and Shleifer 2017 — China's construction cost against its housing prices, 2014–2016 | 6 | 4v / 3i / 0o | — | 43 |
+| [glaeser-huang-ma-shleifer-2017-china-vacant-housing.yml](finding/glaeser-huang-ma-shleifer-2017-china-vacant-housing.yml) | finding | Glaeser, Huang, Ma and Shleifer 2017 — unoccupied new housing in urban China, 2009–2015 | 4 | 5v / 2i / 0o | — | 40 |
 | [glaeser-luttmer-2003-new-york-rent-control-misallocation.yml](finding/glaeser-luttmer-2003-new-york-rent-control-misallocation.yml) | finding | Glaeser and Luttmer 2003 — The Misallocation of Housing Under Rent Control | 4 | 8v / 1i / 1o | — | 45 |
 | [glaeser-ward-2009-boston-minimum-lot-size.yml](finding/glaeser-ward-2009-boston-minimum-lot-size.yml) | finding | Glaeser and Ward 2009 — The Causes and Consequences of Land Use Regulation in Greater Boston | 4 | 5v / 1i / 1o | — | 37 |
 | [gonzalez-navarro-quintana-domeque-2016-acayucan-paving-land-value.yml](finding/gonzalez-navarro-quintana-domeque-2016-acayucan-paving-land-value.yml) | finding | Gonzalez-Navarro and Quintana-Domeque 2016 — randomized street paving and appraised land value in Acayucan | 5 | 4v / 2i / 0o | — | 42 |
@@ -104,7 +106,7 @@ Sorted by: kind, then alphabetically.
 | [wu-gyourko-deng-2012-china-price-to-rent.yml](finding/wu-gyourko-deng-2012-china-price-to-rent.yml) | finding | Wu, Gyourko and Deng 2012 — price-to-rent ratios in eight large Chinese housing markets, 2007 to early 2010 | 5 | 4v / 3i / 0o | — | 42 |
 | [acayucan.yml](jurisdiction/acayucan.yml) | jurisdiction | Acayucan | 2 | 3v / 1i / 0o | — | 19 |
 | [boston.yml](jurisdiction/boston.yml) | jurisdiction | Boston | 2 | 3v / 1i / 0o | — | 19 |
-| [china.yml](jurisdiction/china.yml) | jurisdiction | China | 4 | 6v / 3i / 1o | — | 39 |
+| [china.yml](jurisdiction/china.yml) | jurisdiction | China | 5 | 7v / 4i / 1o | — | 46 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 1o | — | 36 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 2v / 1i / 1o | — | 19 |
@@ -141,7 +143,7 @@ Sorted by: kind, then alphabetically.
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [heblich-redding-sturm-commuting-gravity-city.yml](model/heblich-redding-sturm-commuting-gravity-city.yml) | model | Heblich–Redding–Sturm Commuting-Gravity City Model | 6 | 4v / 3i / 0o | — | 50 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 5 | 2v / 4i / 1o | — | 42 |
-| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 4 | 2v / 4i / 1o | — | 34 |
+| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 5 | 3v / 5i / 1o | — | 41 |
 | [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 9 | 9v / 4i / 1o | — | 73 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ) | 4 | 2v / 1i / 0o | — | 26 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Commuting Heterogeneity (ε) | 4 | 2v / 1i / 0o | — | 25 |
@@ -173,7 +175,7 @@ Sorted by: kind, then alphabetically.
 | [saint-paul-rent-control.yml](policy-instrument/saint-paul-rent-control.yml) | policy-instrument | Saint Paul Rent Control (2021 ordinance) | 4 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 8 | 5v / 2i / 2o | 0v / 1i / 2o | 54 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
-| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 13 | 13v / 12i / 2o | 0v / 1i / 0o | 112 |
+| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 14 | 14v / 13i / 2o | 0v / 1i / 0o | 122 |
 | [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 6 | 3v / 4i / 1o | 0v / 1i / 1o | 43 |
 <!-- /REGEN -->
 
