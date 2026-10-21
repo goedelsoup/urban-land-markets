@@ -1,0 +1,43 @@
+class: finding
+label: Fretz, Parchet and Robert-Nicoud 2022 — new Swiss highway access and the size and income mix of small municipalities
+description: |
+  In 782 non-urban Swiss municipalities that gained a highway access point within 10 km between
+  1960 and 2010, the number of taxpayers 20 years after opening was 0.105 log points (SE 0.019),
+  about 11%, above what each municipality's own trend predicts, against municipalities that gained
+  access later (2017 discussion paper). [verified] The income mix moved up with it: the share of
+  taxpayers in the nation-wide top decile rose 0.172 log points and the share below the median
+  fell 0.060. [verified] Adding municipalities never reached within 10 km gives 0.114 for the
+  count and 0.241 for the top decile. [verified] The count rose 0.051 at 0–5 km and 0.106 at 5–10
+  km and not beyond, while the income mix shifted out to 15 km. [verified]
+  So access brought residents outward to small places within reach of a road, and brought
+  higher-income residents more than others, as the authors' model predicts. [inference] Tax counts
+  cannot separate households that moved in from residents whose incomes rose past the filing
+  threshold, and no prices are observed, so this is evidence on where people located and not on
+  what land was worth. [inference] The published article gives 24% and 8% for the two shares where
+  this version gives 19% and 6%; which estimates it reports is [open].
+properties:
+  identification: difference-in-differences
+  effect_value: 0.105
+  effect_unit: log points of the number of taxpayers 20 years after an access point opened within 10 km, against the municipality's own trend and later-treated municipalities (SE 0.019 clustered by municipality)
+  place: non-urban municipalities of Switzerland, outside the metropolitan areas defined in 2000, that gained a national highway access point within 10 km road distance
+  conditions: |
+    Table 3, column 2, of the November 2017 SERC discussion paper. Federal income tax statistics
+    in two-year periods, 1947–2010, 24,885 observations on 782 municipalities, all eventually
+    treated. Ten two-year lags of the access dummy summed, municipality fixed effects,
+    municipality-specific linear trends and year effects; without trends, 0.117. Shares by
+    nation-wide income band: below median −0.060 (0.011), median–75th 0.049 (0.019), 75th–90th
+    0.159 (0.029), top decile 0.172 (0.046). Table 6 adds never-treated municipalities (1,571):
+    0.114 for the count, 0.241 for the top decile. Table 7, 1,263 municipalities within 20 km:
+    0.051 (0.029) at 0–5 km, 0.106 (0.024) at 5–10 km, insignificant beyond. Census residents in
+    employment rise 0.071 (0.021). The effect begins about four years before opening, during
+    construction. Cantonal highways and the A16 are excluded.
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: supports
+  - target: ../jurisdiction/switzerland.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1093-ej-ueab070.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

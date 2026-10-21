@@ -1,0 +1,20 @@
+class: jurisdiction
+label: Switzerland
+description: |
+  Switzerland, where Fretz, Parchet and Robert-Nicoud study how the national highway network,
+  fixed by parliament in 1960 and built over the following five decades, changed the size and
+  income mix of the municipalities it reached. [verified] Their data are the federal income tax
+  statistics by municipality from 1947 to 2010 and the censuses from 1950 to 2010, across about
+  2,500 municipalities, 908 of them in metropolitan areas. [verified] The municipalities studied
+  are small, averaging about 1,200 inhabitants, so the country is the jurisdiction and the
+  municipalities are held in prose. [inference] Rents, house prices and land values are not
+  observed here, and how cantonal and municipal zoning shaped where housing could follow the
+  roads is [open]. Incomes observed here are stated in Swiss francs.
+properties:
+  level: national
+  currency: CHF
+links:
+  - target: ../../catalog/doi-10-1093-ej-ueab070.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

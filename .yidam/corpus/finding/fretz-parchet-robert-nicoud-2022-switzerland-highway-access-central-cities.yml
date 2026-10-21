@@ -1,0 +1,36 @@
+class: finding
+label: Fretz, Parchet and Robert-Nicoud 2022 — Swiss highway access and the residents and jobs of the 27 central cities
+description: |
+  In the 27 largest Swiss cities, gaining a highway access point within 10 km lowered the number
+  of employed residents 0.396 log points (SE 0.058) and of workers 0.254 (SE 0.067) against each
+  city's own trend, 1970–2010, and 0.279 and 0.163 on 1950–2010 (2017 discussion paper).
+  [verified] On the longer panel, employed residents rose 0.104 at 1–20 km from a centre and
+  0.231 at 21–40 km. [verified] The centres' high-education share of residents fell and their
+  low-education share rose, while the high-education share of their in-commuters rose. [verified]
+  So, as in the US, highways moved residents out of central cities more than they moved jobs,
+  and the residents who left were disproportionately skilled ones who kept working in the centre.
+  [inference] The estimate rests on 27 centres, each with its own trend, and the composition
+  coefficients are large enough that the size is less secure than the sign. [inference]
+properties:
+  identification: difference-in-differences
+  effect_value: -0.396
+  effect_unit: log points of employed residents of a central city 20 years after an access point opened within 10 km, against the city's own trend (census 1970–2010, SE 0.058 clustered by municipality)
+  place: the 27 Swiss cities of categories 1 and 2 in the Federal Statistical Office's 2000 nomenclature, from Zurich to Locarno, within a sample of 1,528 municipalities within 10 km of a highway access point
+  conditions: |
+    Table 5, column 2, Panel A, of the November 2017 SERC discussion paper. Decennial censuses
+    restricted to employees with education recorded, 1970–2010, 7,553 observations; two decennial
+    lags, municipality fixed effects, municipality-specific linear trends and year effects, with
+    separate access effects for centres and for municipalities 1–20, 21–40 and over 40 km from a
+    centre. Workers −0.254 (0.067). Column 1, 1950–2010: residents −0.279 (0.087), workers −0.163
+    (0.077). Centres' residents' shares: high education −1.214 (0.122), low education 0.966
+    (0.130). In-commuters' high-education share 0.352 (0.132).
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: supports
+  - target: ../jurisdiction/switzerland.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1093-ej-ueab070.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
