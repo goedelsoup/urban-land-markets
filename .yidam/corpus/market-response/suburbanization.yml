@@ -57,6 +57,19 @@ description: |
   land, not merely away from the centre. [inference] Across the US, China and Spain the estimate
   per ray runs −0.142, −0.042 and −0.050, and the two later ones fall in cities that were still
   growing. [verified]
+  A highway does more than lower the cost of commuting. Across 64 US metros, tracts within
+  2.5 miles of the centre grew 0.241 log points more from 1950 to 2010 for each mile they lay
+  from the nearest freeway, while beyond 5 miles tracts nearer one grew more (Brinkman and Lin,
+  2022 working paper). [verified] Fitting a quantitative city model to Chicago, the same authors
+  put the amenity lost next to a freeway at 18.4%, mostly gone within 2.4 miles. [verified] In
+  their model, burying the freeways while keeping their travel times raises the City of
+  Chicago's population 8%, which they set at one-third of the central-city decline they
+  attribute to Baum-Snow's estimate; that is the model's counterfactual. [inference] So part of
+  the highway leg runs through the flight-from-the-centre rival, with the road itself as the
+  central disamenity, and the two accounts work together rather than against each other.
+  [inference] The instrumented tract estimate has a weak first stage, and later routes were
+  steered towards Black tracts and away from dense and educated ones, so the size is less
+  secure than the sign. [inference]
   How far the pathway runs the same way where incomes, central amenities or land-use rules
   differ, which the Chinese case begins to answer for sign but not for mechanism, and how much
   of modern suburbanization it explains against its rivals, is [open].
@@ -76,7 +89,9 @@ properties:
     location specialize, the centre as a workplace and the edge as a residence, so the centre
     loses residents because commerce outbids them, not only because commuting got cheaper.
     Flight from the centre: central disamenities such as crowding, disease, crime or poor
-    schools push households out whatever transport costs. Income: rising incomes raise the
+    schools push households out whatever transport costs. A central highway is one of them:
+    its local disamenity, barriers to crossing among it, falls hardest near the centre
+    (Brinkman and Lin). Income: rising incomes raise the
     demand for space, which is cheaper farther out. Reversal: where central consumption
     amenities rise, young graduates move back towards centres (Couture and Handbury), which
     the pathway as written does not predict. Long-run trend: suburbanization began with the
@@ -101,6 +116,8 @@ links:
   - target: ../../catalog/doi-10-1162-rest-a-00660.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2014-11-002.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-01244.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
