@@ -1,0 +1,42 @@
+class: finding
+label: Cai, Henderson and Zhang 2013 — China's two-stage land auctions sold leaseholds for less than English auctions at the same reserve
+description: |
+  Across 2,302 leasehold land auctions in 15 Chinese cities in 2003–2007, a plot sold by
+  two-stage auction fetched 0.707 log points (SE 0.217) less per square metre than one sold by
+  English auction at the same reserve price, when selection into the format is modelled. By OLS
+  the gap is 0.170 (SE 0.037). [verified] Selection into two-stage auctions was positive (rho
+  0.641), so the plots sent to the format with the lower price had the better unobservables.
+  [verified] The gap is a gap in entry. Two-stage sales were competitive, at more than 0.5%
+  above the reserve, 0.427 less often. Among the 1,235 competitive sales the format made no
+  difference to price (OLS −0.031, SE 0.071). [verified] So how a lease is sold shapes the price
+  observed for it. A two-stage sale often records the appraiser's reserve rather than a bid,
+  and the land's value is not observed. [inference] The authors read the positive selection as
+  officials steering the more valuable plots to the format a favoured bidder can claim by
+  bidding first. That reading, and their model's 25% revenue gain from English sales, are their
+  own. [inference]
+properties:
+  identification: instrumental-variables
+  effect_value: -0.707
+  effect_unit: log points of sale price per square metre of land, two-stage against English auction, at the same reserve price (Heckman MLE, SE 0.217)
+  place: Leasehold land sold at auction in 15 Chinese cities, Shanghai, Beijing and Nanjing excluded, 2003–2007
+  conditions: |
+    Table 5: log sale price per square metre of land on a two-stage dummy, log reserve price,
+    use, log area, log distance to the CBD, rail and highway within 2.5 km, and season, year
+    and city effects, for 2,302 completed sales with both prices, 1,661 two-stage and 641
+    English; industrial land and 1,714 unsold or incomplete listings are excluded. Selection
+    is modelled with a Heckman endogenous dummy whose exclusions are listings one month before
+    and after a new party secretary takes office, and three and two months before a land
+    corruption case is reported; implied first-stage F 8.1, Sargan p-value 0.15. Other
+    estimators give −0.410 (Heckman two-step) and −0.428 (LIML). Read from the authors' 2009
+    text filed as the accepted manuscript in PubMed Central; the published article is unread.
+    [verified]
+  standing: inference
+links:
+  - target: ../market-measure/land-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/china.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1111-1756-2171-12028.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

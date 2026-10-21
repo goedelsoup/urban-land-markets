@@ -24,7 +24,14 @@ description: |
   Gyourko and Deng 2012). [verified] The basis changes the sign of density: per square metre of
   floor area Beijing's price falls 0.102 log points for each unit of FAR, which per square metre
   of land is an elasticity of about 0.79 at the mean FAR, computed here, near the 0.75 across
-  China and 0.65 in Beijing that Brueckner and coauthors estimate per unit of land. [inference] A land sale price is held only
+  China and 0.65 in Beijing that Brueckner and coauthors estimate per unit of land. [inference]
+  How the parcel is sold enters the price too. In 15 Chinese cities in 2003–2007, leases sold
+  by two-stage auction, where a single bidder takes the plot at its bid, fetched 0.707 log
+  points less than English sales at the same appraised reserve once selection is modelled, and
+  0.170 less by OLS. 57% of two-stage sales closed within 0.5% of the reserve, against 18% of English
+  sales, and among sales with competing bidders the format made no difference (Cai, Henderson
+  and Zhang 2013). [verified] So where one bidder is the norm the recorded price is the
+  appraisal, not a bid, and a series that mixes sale formats moves with the mix. [inference] A land sale price is held only
   with its place, its year of sale, the parcel's condition and intended use, and the area it is
   quoted per. [inference]
 properties:
@@ -43,6 +50,8 @@ links:
   - target: ../../catalog/doi-10-1162-rest-a-00650.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-regsciurbeco-2011-03-003.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1111-1756-2171-12028.md
     relationship: cites
   - target: ../market-measure.ont.yml
     relationship: instance-of
