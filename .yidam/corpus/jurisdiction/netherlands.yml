@@ -1,0 +1,19 @@
+class: jurisdiction
+label: Netherlands
+description: |
+  The Netherlands, where Levkovich, Rouwendal and van Marwijk study how two highways completed
+  in 2004, the A50 north of Eindhoven and the A30 near Ede, changed house prices in the towns
+  around them. [verified] Their data are every recorded house sale in five provinces from 1995
+  to 2011, from Kadaster, the national land registry, so prices are transaction prices rather
+  than assessments. [verified] The towns studied are small and the study area excludes the city
+  of Utrecht, so the country is the jurisdiction and the towns are held in prose. [inference]
+  How Dutch land-use planning shaped where housing could follow the new roads is not observed
+  here and is [open]. Prices observed here are stated in euros.
+properties:
+  level: national
+  currency: EUR
+links:
+  - target: ../../catalog/doi-10-1007-s11116-015-9580-7.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
