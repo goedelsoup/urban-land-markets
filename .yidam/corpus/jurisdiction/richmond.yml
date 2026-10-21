@@ -1,0 +1,18 @@
+class: jurisdiction
+label: Richmond
+description: |
+  The City of Richmond, Virginia, which concentrated about $14 million of mostly federal housing
+  money in four poor neighbourhoods in the east of the city from 1999 to 2004, the
+  Neighborhoods-in-Bloom programme studied by Rossi-Hansberg, Sarte and Owens. [verified] In 2000
+  it had 197,790 people in 60 square miles. [verified] It is held as a city because the programme
+  and the sales records are the city's; it lies within the United States, and the corpus has no
+  edge for nesting jurisdictions, so the containment is held in prose. [inference] Prices
+  observed here are stated in US dollars of 2000. [verified]
+properties:
+  level: municipal
+  currency: USD
+links:
+  - target: ../../catalog/doi-10-1086-653138.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
