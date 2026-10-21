@@ -23,6 +23,17 @@ description: |
   0.11 when highways are twice as fast as streets. [verified] The estimates of −0.06 to −0.14 per
   ray across US cities bracket that, so the bid-rent model's prediction about where people
   live survives a test the rent gradient itself was not put to. [inference]
+  Muth's side of the model, in which developers combine land and capital and build denser
+  where land costs more, has been put to a test in Chicago. Tall buildings rose 0.478 log points
+  per log point of land price for commercial uses and 0.311 for residential in 2000, and the
+  city's land price gradient from the centre flattened from −1.63 in 1873 to −0.19 in 1961
+  before steepening to −1.42 in 2000 (Ahlfeldt and McMillen 2018). [verified] In the authors'
+  version of that side, the height elasticity is the elasticity of substitution between land
+  and capital over one plus the height elasticity of construction cost, net of space lost to the
+  core, which gives about 0.76 for commercial buildings of 30 floors. [inference] So both the
+  gradient and density's response to it hold in one city over 140 years, while the gradient's
+  return after 1990 is a change the model's comparative statics on commuting cost alone do not
+  predict. [inference]
 properties:
   model_family: equilibrium-analytical
   formulation: |
@@ -65,5 +76,7 @@ links:
     relationship: cites
   - target: ../location-choice/residential-location-choice.yml
     relationship: represents
+  - target: ../../catalog/doi-10-1162-rest-a-00734.md
+    relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

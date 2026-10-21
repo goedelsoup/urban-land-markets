@@ -48,6 +48,14 @@ description: |
   more where land is buildable only once demand is controlled for. [verified] Step 1 fires in
   elastic metros too, but step 4 cuts the boom short. [inference] The measure is geography, so
   whether regulation amplifies booms in the same way is not shown there. [inference]
+  Supply also responds in height on the same land. Across 1,737 tall buildings completed in
+  Chicago from 1870 to 2014, height rose 0.478 log points per log point of the land price
+  beneath for commercial buildings and 0.311 for residential ones in 2000, within decades, and
+  the commercial response was about 0.18 in 1900 (Ahlfeldt and McMillen 2018). [verified]
+  Local estimates rise when height limits were lifted in 1920–1923 and fall when floor area
+  ratio zoning came in 1957. [verified] So where land is dear developers build up, by less than
+  one for one, and the response grew as building tall got cheaper and shrank where rules capped
+  it; that is the authors' reading, from OLS, which their IV checks match in sign. [inference]
   It changes residential rent: added units absorb demand that would otherwise bid for
   existing homes, which is what Asquith, Mast and Reed (2023) report near new buildings.
   [inference]
@@ -84,6 +92,8 @@ links:
   - target: ../../catalog/doi-10-1016-s0166-0462-00-00055-7.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jue-2008-07-007.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00734.md
     relationship: cites
   - target: ../supply-response.ont.yml
     relationship: instance-of
