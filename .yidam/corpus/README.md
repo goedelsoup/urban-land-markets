@@ -40,6 +40,7 @@ Sorted by: kind, then alphabetically.
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
 | [cheshire-hilber-koster-2018-england-vacancy-commuting.yml](finding/cheshire-hilber-koster-2018-england-vacancy-commuting.yml) | finding | Cheshire, Hilber and Koster 2018 — Empty Homes, Longer Commutes | 4 | 5v / 0i / 1o | — | 37 |
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 7 | 6v / 3i / 2o | — | 63 |
+| [collins-shester-2013-us-urban-renewal-property-values.yml](finding/collins-shester-2013-us-urban-renewal-property-values.yml) | finding | Collins and Shester 2013 — urban renewal grants and US cities' property values | 6 | 4v / 3i / 0o | — | 44 |
 | [combes-duranton-gobillon-2008-sorting.yml](finding/combes-duranton-gobillon-2008-sorting.yml) | finding | Combes, Duranton and Gobillon 2008 — Spatial Wage Disparities and Sorting | 3 | 5v / 1i / 1o | — | 41 |
 | [couture-handbury-2020-urban-revival.yml](finding/couture-handbury-2020-urban-revival.yml) | finding | Couture and Handbury 2020 — Urban Revival in America | 4 | 3v / 2i / 2o | — | 40 |
 | [cox-gordon-redfearn-2008-western-europe-central-city-rays.yml](finding/cox-gordon-redfearn-2008-western-europe-central-city-rays.yml) | finding | Cox, Gordon and Redfearn 2008 — freeway rays and the population of Western European central cities | 7 | 7v / 2i / 0o | — | 52 |
@@ -120,7 +121,7 @@ Sorted by: kind, then alphabetically.
 | [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 11 | 12v / 10i / 2o | — | 103 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 16 | 15v / 18i / 1o | — | 133 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 17 | 17v / 19i / 1o | — | 144 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
@@ -131,7 +132,7 @@ Sorted by: kind, then alphabetically.
 | [heblich-redding-sturm-commuting-gravity-city.yml](model/heblich-redding-sturm-commuting-gravity-city.yml) | model | Heblich–Redding–Sturm Commuting-Gravity City Model | 6 | 4v / 3i / 0o | — | 50 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 5 | 2v / 4i / 1o | — | 42 |
 | [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 3 | 1v / 2i / 1o | — | 26 |
-| [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 8 | 9v / 3i / 1o | — | 66 |
+| [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 9 | 9v / 4i / 1o | — | 73 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ) | 4 | 2v / 1i / 0o | — | 26 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Commuting Heterogeneity (ε) | 4 | 2v / 1i / 0o | — | 25 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-eta.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-eta.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Residential Elasticity (η) | 4 | 2v / 1i / 0o | — | 26 |
