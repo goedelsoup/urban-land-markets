@@ -50,8 +50,16 @@ description: |
   in 1960, appeared by 1970, and did not reach the surrounding counties. [verified] So removing
   the worst buildings and reassembling land raised values across the city, as the Richmond
   gradient would predict at a larger scale, though the measure joins house and land and the
-  estimate falls just short of 5% significance in three of its seven checks. [inference] A whole
-  network was priced in Victorian London. As steam
+  estimate falls just short of 5% significance in three of its seven checks. [inference]
+  Rebuilding a district all at once was priced into its land. After Boston's Great Fire of 1872
+  burned 65 acres of its commercial centre, assessed land values in the burned area rose 0.172
+  log points (SE 0.018) from 1872 to 1873 against unburned plots, single building fires
+  elsewhere left land unchanged, and unburned land gained out to about 1,400 feet (Hornbeck and
+  Keniston, 2014 working paper). [verified] The gain in land, $15.2 million in 1872 dollars, was
+  1.18 times the 1872 value of the buildings that burned, and by 1894 the burned area's own gain
+  had reversed. [verified] So the quality of neighbouring buildings is capitalized into land, as
+  in Richmond, and outdated buildings held a growing centre's land values down until they were
+  cleared together. [inference] A whole network was priced in Victorian London. As steam
   railways let workers live far from the City after 1851, its night population fell about 90%.
   Its share of Greater London's rateable value, the annual rent of land and buildings together,
   rose from 9% to 11% and then fell again (Heblich, Redding and Sturm, 2018 discussion paper).
@@ -139,6 +147,8 @@ links:
   - target: ../../catalog/doi-10-1086-653138.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-app-5-1-239.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-aer-20141707.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

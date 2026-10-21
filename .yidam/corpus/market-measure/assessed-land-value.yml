@@ -16,8 +16,14 @@ description: |
   property of 578 plots in 2006 and 2009, from outside, on a form whose method the article leaves
   to its appendix (Gonzalez-Navarro and Quintana-Domeque 2016). [verified] Such a value is
   plot by plot rather than by zone, but it rests on one person's judgement, and how it splits
-  land from structure is that person's. [inference] It is held with its place, its valuation
-  date and the use the zone or plot is assessed for. [inference]
+  land from structure is that person's. [inference] A city's tax assessment of each plot's land,
+  apart from its building, is held here too. Boston's assessors valued land and buildings
+  separately in the nineteenth century; for 1867–1894, 88 assessed plots matched to deed sales
+  show no significant change after the 1872 fire in the gap between sale price and assessed
+  value, though only 16 of them lie in the burned area (Hornbeck and Keniston, 2014 working
+  paper). [verified] A tax assessment covers every plot every year it is made, which suits a
+  panel, but its split of land from building is the assessor's. [inference]
+  It is held with its place, its valuation date and the use the zone or plot is assessed for. [inference]
 properties:
   measure_kind: price
   unit: currency per square metre of land
@@ -26,6 +32,8 @@ links:
   - target: ../../catalog/doi-10-3982-ecta10876.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-00553.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-aer-20141707.md
     relationship: cites
   - target: ../market-measure.ont.yml
     relationship: instance-of

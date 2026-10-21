@@ -1,0 +1,19 @@
+class: jurisdiction
+label: Boston
+description: |
+  The City of Boston, Massachusetts, whose commercial centre burned in November 1872: 776
+  buildings over 65 acres, about $75 million of damage, 11% of the city's assessed real and
+  personal property, the Great Fire studied by Hornbeck and Keniston. [verified] Its tax
+  assessors valued each plot's land and building separately, which is what lets land be
+  observed here apart from what stands on it. [verified] It is held as a city because the
+  assessments are the city's; it lies within the United States, and the corpus has no edge for
+  nesting jurisdictions, so the containment is held in prose. [inference] Prices observed here
+  are stated in US dollars of 1872. [verified]
+properties:
+  level: municipal
+  currency: USD
+links:
+  - target: ../../catalog/doi-10-1257-aer-20141707.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
