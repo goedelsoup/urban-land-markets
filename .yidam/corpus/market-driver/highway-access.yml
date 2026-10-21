@@ -26,13 +26,20 @@ description: |
   working residents out about three times as much as central-city jobs, 0.16 against 0.06 in
   log points, and is held as a finding that supports suburbanization. [inference] So highways
   moved people more than the jobs that moved along them, though they moved some jobs too.
-  [inference] Whether highway access, net of the road's own disamenity, is priced into land the
-  way a rail station is, is [open].
+  [inference] Around two Dutch highways completed in 2004, house prices rose where the road
+  brought real new access, mostly before it opened, and fell where it brought little; within
+  the same sales, houses beside the road or near an interchange were discounted about 3%. Both
+  are held as findings that support capitalization. [inference] So in small towns highway access
+  is priced into houses net of the road's nuisance, as rail access is. [inference] Whether it is
+  priced into land, and whether the same holds near the centre of a large city, where the
+  disamenity weighed more, are [open].
 properties:
   driver_kind: accessibility
   owning_corpus: travel-demand
 links:
   - target: ../market-response/suburbanization.yml
+    relationship: drives
+  - target: ../market-response/capitalization.yml
     relationship: drives
   - target: ../market-driver.ont.yml
     relationship: instance-of
