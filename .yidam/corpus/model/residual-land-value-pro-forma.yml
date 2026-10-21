@@ -7,7 +7,13 @@ description: |
   developed when its residual exceeds its value in current use. [inference] Planning guidance in
   England prescribes this comparison for viability assessment, setting the benchmark at existing
   use value plus a premium to the landowner, and gives developer return as 15–20% of GDV for plan
-  making. [verified] The model is used in practice more than it is tested as an account of when
+  making. [verified] The same residual underlies an economist's developer: Brueckner, Fu, Gu and
+  Zhang (2017) model the price of land as revenue from the floor space built less the cost of
+  the capital that builds it, so a binding density limit lowers the residual, and the more so the
+  tighter the limit. [inference] On Chinese land leases sold at auction, the price per unit of
+  land rises with the floor area ratio the lease permits, 0.357 log points per log point among
+  leases at nearly the same address, as the residual predicts where limits bind. [verified] That
+  tests the residual as a price of land, not as a trigger for building. [inference] The model is used in practice more than it is tested as an account of when
   building happens; how well it predicts actual construction is [open].
 properties:
   model_family: pro-forma
@@ -22,5 +28,7 @@ links:
     relationship: cites
   - target: ../supply-response/new-construction.yml
     relationship: formalizes
+  - target: ../../catalog/doi-10-1162-rest-a-00650.md
+    relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

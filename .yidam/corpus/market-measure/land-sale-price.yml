@@ -13,7 +13,13 @@ description: |
   publishes only municipality-year aggregates of developed, vacant buildable plots — the number
   of sales, their area and the average price a square metre — and withholds the price where
   sales are too few. [verified] Such an average moves with which plots sell as well as with
-  their value. [inference] A land sale price is held only with its
+  their value. [inference] In China, where urban land is owned by the state, the land sold is a
+  use right: local governments lease it to developers for up to 70 years for residential use and
+  40 for commercial, by auction since 2004, with the use and the maximum floor area ratio written
+  into the lease (Brueckner, Fu, Gu and Zhang 2017). [verified] The China Index Academy records
+  about 120,000 such auctions in more than 200 cities in 2002–2011. [verified] Such a price is
+  for a fixed term and a fixed density, so it is the value of that permission, not of the land
+  freehold. [inference] A land sale price is held only with its
   place, its year of sale, and the parcel's condition and intended use. [inference]
 properties:
   measure_kind: price
@@ -27,6 +33,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2006-09-003.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-pandp-20191023.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00650.md
     relationship: cites
   - target: ../market-measure.ont.yml
     relationship: instance-of
