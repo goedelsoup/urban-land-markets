@@ -31,7 +31,13 @@ description: |
   0.170 less by OLS. 57% of two-stage sales closed within 0.5% of the reserve, against 18% of English
   sales, and among sales with competing bidders the format made no difference (Cai, Henderson
   and Zhang 2013). [verified] So where one bidder is the norm the recorded price is the
-  appraisal, not a bid, and a series that mixes sale formats moves with the mix. [inference] A land sale price is held only
+  appraisal, not a bid, and a series that mixes sale formats moves with the mix. [inference]
+  The use written into the lease is priced too. Across 266 Chinese prefectures in 2008–2015,
+  residential land fetched a median 2.2 times the price of industrial land of the same size,
+  density allowance, tier and format in the same district, from 0.68 to 8.7 by city (Henderson,
+  Su, Zhang and Zheng 2022). [verified] So a Chinese land price series that pools uses moves
+  with the share sold for industry, and an industrial price there is not the land's value in
+  housing. [inference] A land sale price is held only
   with its place, its year of sale, the parcel's condition and intended use, and the area it is
   quoted per. [inference]
 properties:
@@ -52,6 +58,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-regsciurbeco-2011-03-003.md
     relationship: cites
   - target: ../../catalog/doi-10-1111-1756-2171-12028.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jpubeco-2022-104730.md
     relationship: cites
   - target: ../market-measure.ont.yml
     relationship: instance-of

@@ -35,7 +35,15 @@ description: |
   English sales rose for a month before a new party secretary took office (Cai, Henderson and
   Zhang 2013). [verified] The authors read this as officials reserving the better plots for
   favoured developers. If the estimates hold, whatever the cause, part of the land's value went to buyers rather than
-  to the city that sold it. [inference] Whether capitalization runs as it does where land is held freehold, when the
+  to the city that sold it. [inference] The city also chooses how much land to sell for each
+  use, and the price it gets differs by use. Local governments make over 70% of public spending
+  on under half of budget revenue, keep land revenue off the budget, and since 2008 must spend
+  it on infrastructure. In 2008–2015 their residential land sold for a median 2.2 times
+  comparable industrial land, 7.9 times in Beijing and near parity in some small prefectures
+  (Henderson, Su, Zhang and Zheng 2022). [verified] The authors read the wedge as leaders
+  selling industrial land cheaply to raise measured GDP at residents' expense. That weight is
+  their model's restatement of the ratio, and the model's reform lowers house prices almost
+  everywhere. [inference] Whether capitalization runs as it does where land is held freehold, when the
   seller of the land also sets its density and keeps the revenue, is [open]. Prices observed here are stated in renminbi
   (yuan).
 properties:
@@ -51,6 +59,8 @@ links:
   - target: ../../catalog/doi-10-1257-jep-31-1-93.md
     relationship: cites
   - target: ../../catalog/doi-10-1111-1756-2171-12028.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jpubeco-2022-104730.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
