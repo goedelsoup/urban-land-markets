@@ -27,7 +27,15 @@ description: |
   without saying at what cost. Land sales have in some years provided up to 40% of local fiscal
   revenue, and property is taxed on sale but not while held (Glaeser, Huang, Ma and Shleifer
   2017). [verified] So a buyer pays for a lease whose renewal price is unknown, and holding an
-  empty unit costs nothing in tax. [inference] Whether capitalization runs as it does where land is held freehold, when the
+  empty unit costs nothing in tax. [inference] The auction does not settle the price
+  by itself. Leases were allocated by private negotiation until August 2004, and the city's land
+  bureau still chooses the format. In 2003–2007 it sent most plots to two-stage auctions, in
+  which an early bid at the reserve can deter rivals. Those sales fetched less than English
+  sales at the same reserve, while the plots sent to them had the better unobservables, and
+  English sales rose for a month before a new party secretary took office (Cai, Henderson and
+  Zhang 2013). [verified] The authors read this as officials reserving the better plots for
+  favoured developers. If the estimates hold, whatever the cause, part of the land's value went to buyers rather than
+  to the city that sold it. [inference] Whether capitalization runs as it does where land is held freehold, when the
   seller of the land also sets its density and keeps the revenue, is [open]. Prices observed here are stated in renminbi
   (yuan).
 properties:
@@ -41,6 +49,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-regsciurbeco-2011-03-003.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-jep-31-1-93.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1111-1756-2171-12028.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
