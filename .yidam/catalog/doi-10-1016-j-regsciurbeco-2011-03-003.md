@@ -11,6 +11,17 @@ location:
   - kind: url
     value: http://www.nber.org/papers/w16189.pdf
     description: NBER Working Paper 16189 of July 2010, an earlier version, from NBER
+artifacts:
+  - sha256: 04aa4b4b81ff0d6775982a02050501d250dfe32594aec70523f7106963da66c3
+    bytes: 9752
+    media_type: application/json
+    retrieved: 2026-10-21
+    from: 0
+  - sha256: ff24fe84cfc08028c26f59878a09f6b86ffbda2ab773efe2fa816f4a1760d01c
+    bytes: 551137
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 1
 ---
 
 # doi:10.1016/j.regsciurbeco.2011.03.003
