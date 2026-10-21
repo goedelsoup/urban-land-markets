@@ -59,7 +59,15 @@ description: |
   1.18 times the 1872 value of the buildings that burned, and by 1894 the burned area's own gain
   had reversed. [verified] So the quality of neighbouring buildings is capitalized into land, as
   in Richmond, and outdated buildings held a growing centre's land values down until they were
-  cleared together. [inference] A whole network was priced in Victorian London. As steam
+  cleared together. [inference] Access to one centre was priced into a city's land for 140
+  years. Across Chicago's 330-foot grid cells, the log land price fell with log distance from
+  the centre by 1.63 in 1873, 0.19 in 1961 and 1.42 in 2000, on values drawn from Hoyt's maps,
+  an assessment company's estimates and vacant land sales; land within 0.1 mile of the Chicago
+  River went from about 1% below its surroundings in 1900 to 0.089 log points above them in
+  2000 (Ahlfeldt and McMillen 2018). [verified] So the price of access flattened while
+  residents left the centre and steepened when they returned, and a river cleaned up was
+  priced in as it changed, as the authors read it, though the gradient alone identifies none
+  of those causes. [inference] A whole network was priced in Victorian London. As steam
   railways let workers live far from the City after 1851, its night population fell about 90%.
   Its share of Greater London's rateable value, the annual rent of land and buildings together,
   rose from 9% to 11% and then fell again (Heblich, Redding and Sturm, 2018 discussion paper).
@@ -149,6 +157,8 @@ links:
   - target: ../../catalog/doi-10-1257-app-5-1-239.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-aer-20141707.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00734.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of
