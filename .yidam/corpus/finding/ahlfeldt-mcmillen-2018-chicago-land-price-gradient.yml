@@ -1,0 +1,44 @@
+class: finding
+label: Ahlfeldt and McMillen 2018 — Chicago's land price gradient from the centre, 1873–2010
+description: |
+  Across Chicago's 330-foot grid cells, the log land price fell with log distance from the
+  centre by 1.63 in 1873 and 1913, 0.97 in 1926, 0.56 in 1949 and 0.19 in 1961, then by 0.69 in
+  1990, 1.42 in 2000 and 1.03 in 2010, one regression for each year, each significant at 1%.
+  [verified] Pooled over 625,316 cell-years with time interactions, the gradient is −0.541 (SE
+  0.005) in 2000 and about −1.04 in 1900; nearness to Lake Michigan is priced throughout, and
+  cells within 0.1 mile of the Chicago River went from about 1% below their surroundings in
+  1900 to 0.089 log points (SE 0.022) above them in 2000. [verified]
+  So access to the centre was priced into Chicago's land for 140 years, at a slope that
+  flattened through the mid-twentieth century and steepened again after 1990. [inference] The
+  flattening runs with the years in which highways moved central residents out, and the
+  steepening with the return of graduates to centres, but the gradient itself identifies
+  neither. [inference] The authors read the river's turn as its clean-up capitalized; the
+  timing is a linear interaction, not a test of that cause. [inference] The series joins three
+  sources, so its gradients compare across years better than its levels do. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: -0.541
+  effect_unit: elasticity of land price with respect to distance from the CBD in 2000, pooled over 1873–2010 with a linear time interaction (SE 0.005, robust); 0.005 a year flatter after 1900
+  place: City of Chicago, 330 by 330 foot grid cells, thirteen cross-sections 1873–2010
+  conditions: |
+    Table 4, column 6: log land price on log distance from the CBD and from Lake Michigan, a
+    dummy for within 0.1 mile of the Chicago River, a trend centred on 2000 and each interacted
+    with it. Year-by-year gradients from Table 3, where no standard errors are printed. Land
+    prices are nominal dollars per square foot, from Hoyt's 1873 and 1892 maps, Olcott's
+    assessment-company estimates of 1913–1990, and vacant land sales for 2000 and 2010, each
+    smoothed by locally weighted regression on Olcott's values. Read from the authors' version
+    of September 2017; the published article is unread. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../model/alonso-muth-mills-bid-rent.yml
+    relationship: estimates
+  - target: ../market-measure/assessed-land-value.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-00734.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,48 @@
+class: finding
+label: Ahlfeldt and McMillen 2018 — the height of Chicago's tall buildings and the price of the land beneath them
+description: |
+  Across 1,737 buildings of five or more floors completed in Chicago from 1870 to 2014, a
+  building's log height rises with the log land price of its 330-foot grid cell at the start of
+  its decade, within decades: 0.478 (SE 0.039) for commercial buildings and 0.311 (SE 0.029) for
+  residential ones in 2000, with use controls. [verified] The commercial elasticity rises 0.003 a
+  year, from about 0.18 in 1900, and local estimates jump after height limits were lifted in
+  1920–1923 and fall after floor area ratio zoning in 1957. [verified] Instrumenting land price
+  with distance from the centre, the lake and the river gives 0.479 and 0.405; other instruments,
+  including the previous decade's land price, give 0.36–0.66 and 0.38–0.62. [verified] On the
+  2003 assessment roll, the floor area ratio of about 249,000 small residential properties rises
+  0.264 per log point of land price in the denser half and not at all in the sparser half.
+  [verified]
+  So developers substitute capital for land where land is dear, the intensive margin of supply,
+  and less than one for one. [inference] In the authors' model the elasticity is the elasticity
+  of substitution between land and capital over one plus the height elasticity of construction
+  cost, net of space lost to the core, and its rise over the century is cheaper building in
+  height; that is the paper's reading. [inference] The preferred estimate is OLS, and the IV
+  check by use fails its over-identification test, so the size is less secure than the sign.
+  [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 0.478
+  effect_unit: elasticity of building height with respect to land price for commercial tall buildings in 2000 (OLS, SE 0.039, clustered by decade); 0.311 (SE 0.029) for residential
+  place: City of Chicago, tall buildings of five or more floors completed 1870–2014
+  conditions: |
+    Table 5, column 5: log height on log land price interacted with commercial, residential and
+    other use and with a linear trend centred on 2000, with decade and decade-by-use effects and
+    dummies for retail, hotel, industrial, public, cultural, sports and church use. Heights from
+    Emporis; land prices from Hoyt's 1873 and 1892 maps, Olcott's assessment-company estimates of
+    1913–1990, and vacant land sales for 2000 and 2010, matched to the cell's value at the start
+    of the decade. Read from the authors' version of September 2017; the published article is
+    unread. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../model/alonso-muth-mills-bid-rent.yml
+    relationship: estimates
+  - target: ../market-measure/assessed-land-value.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-00734.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
