@@ -13,7 +13,12 @@ description: |
   tighter the limit. [inference] On Chinese land leases sold at auction, the price per unit of
   land rises with the floor area ratio the lease permits, 0.357 log points per log point among
   leases at nearly the same address, as the residual predicts where limits bind. [verified] That
-  tests the residual as a price of land, not as a trigger for building. [inference] The model is used in practice more than it is tested as an account of when
+  tests the residual as a price of land, not as a trigger for building. [inference] In China's
+  top cities the residual is most of the price: building cost 1,362–1,817 RMB per square metre
+  of gross floor area in 2014, about 2,000–3,800 per square metre of usable space, while Beijing
+  sold for over 35,000 by 2016 and its land for 23,385 per square metre of floor area in 2014
+  (Glaeser, Huang, Ma and Shleifer 2017). [verified] Read as a residual, land took about
+  two-thirds of Beijing's price, though the figures are of different years. [inference] The model is used in practice more than it is tested as an account of when
   building happens; how well it predicts actual construction is [open].
 properties:
   model_family: pro-forma
@@ -29,6 +34,8 @@ links:
   - target: ../supply-response/new-construction.yml
     relationship: formalizes
   - target: ../../catalog/doi-10-1162-rest-a-00650.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-jep-31-1-93.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

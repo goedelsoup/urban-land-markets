@@ -1,0 +1,40 @@
+class: finding
+label: Glaeser, Huang, Ma and Shleifer 2017 — unoccupied new housing in urban China, 2009–2015
+description: |
+  Developers' unsold inventory in 32 Chinese cities rose from just over 4 billion square feet in
+  2011 to over 10 billion in 2015, mostly in lower-tier cities, and the share of households'
+  units owned but left empty, in 36 cities, rose after 2009 to near 20% in first-tier cities and
+  about 13% in the rest by 2012. [verified] Scaled by tier to the urban population, developers'
+  2014 inventory and households' 2009 vacancies together come to 18.42 billion square feet, 16
+  square feet a person in first-tier cities, 37 in second-tier and 30 in third-tier, against
+  about 4.5 a person in US developers' hands in 2006. [verified] Both are higher where prices
+  had risen more. [verified] In the same years Chinese builders completed about 10 billion square
+  feet a year, and housing stock per capita grew faster in cities with lower income in 2000.
+  [verified]
+  So supply responded to price far beyond occupation, most where economies were weakest, and the
+  stock waiting for a buyer or a tenant is a large share of a year's building. [inference] The
+  authors read the empty units held by households as investment in an economy with few other
+  outlets, and the building in poorer cities as local governments' pursuit of growth; neither is
+  tested. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 18.42
+  effect_unit: billion square feet of unoccupied housing in urban China, developers' inventory in 2014 plus households' vacant space at 2009 rates, by tier scaled to the 2010 urban population
+  place: Urban China, from 32 cities' developer inventories and 36 to 120 cities' household surveys
+  conditions: |
+    Table 1: developer inventory per capita by tier from local housing bureau (Fangguanju) data
+    compiled by Soufun for 2014, with fourth-tier cities assumed equal to third-tier; vacant area
+    per capita from the 2009 Urban Household Survey; urban population from the 2010 census.
+    Figure 5 for vacancy rates in 2002–2012, Figure 4 for inventory in 2011–2015, Figure 3b for
+    the cross-city slope of −0.45. Read from NBER Working Paper 22789 of October 2016, revised
+    November 2016; the published article is unread. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../jurisdiction/china.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-jep-31-1-93.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
