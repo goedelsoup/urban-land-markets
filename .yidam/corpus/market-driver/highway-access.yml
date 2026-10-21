@@ -30,9 +30,14 @@ description: |
   brought real new access, mostly before it opened, and fell where it brought little; within
   the same sales, houses beside the road or near an interchange were discounted about 3%. Both
   are held as findings that support capitalization. [inference] So in small towns highway access
-  is priced into houses net of the road's nuisance, as rail access is. [inference] Whether it is
-  priced into land, and whether the same holds near the centre of a large city, where the
-  disamenity weighed more, are [open].
+  is priced into houses net of the road's nuisance, as rail access is. [inference] In
+  Switzerland, 1960–2010, small municipalities that gained an access point within 10 km grew
+  about 11% above trend, less beside the road than 5–10 km from it, and gained higher-income
+  residents most, while the 27 central cities lost residents more than jobs. Both are held as
+  findings that support suburbanization. [inference] So highway access sorts residents by income
+  as well as moving them: the count of residents responded within about 10 km, and their income
+  mix out to 15 km. [inference] Whether it is priced into land, and whether the same holds near
+  the centre of a large city, where the disamenity weighed more, are [open].
 properties:
   driver_kind: accessibility
   owning_corpus: travel-demand

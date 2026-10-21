@@ -50,6 +50,8 @@ Sorted by: kind, then alphabetically.
 | [ellen-oregan-2011-entry-exit-enhancement.yml](finding/ellen-oregan-2011-entry-exit-enhancement.yml) | finding | Ellen and O'Regan 2011 — How Low Income Neighborhoods Change: Entry, Exit, and Enhancement | 4 | 3v / 1i / 0o | — | 35 |
 | [freeman-2005-displacement-or-succession.yml](finding/freeman-2005-displacement-or-succession.yml) | finding | Freeman 2005 — Displacement or Succession? Residential Mobility in Gentrifying Neighborhoods | 4 | 1v / 1i / 0o | — | 28 |
 | [freeman-braconi-2004-nyc-displacement.yml](finding/freeman-braconi-2004-nyc-displacement.yml) | finding | Freeman and Braconi 2004 — Gentrification and Displacement in New York City | 4 | 0v / 2i / 2o | — | 26 |
+| [fretz-parchet-robert-nicoud-2022-switzerland-highway-access-central-cities.yml](finding/fretz-parchet-robert-nicoud-2022-switzerland-highway-access-central-cities.yml) | finding | Fretz, Parchet and Robert-Nicoud 2022 — Swiss highway access and the residents and jobs of the 27 central cities | 4 | 3v / 2i / 0o | — | 36 |
+| [fretz-parchet-robert-nicoud-2022-switzerland-highway-access-municipal-taxpayers.yml](finding/fretz-parchet-robert-nicoud-2022-switzerland-highway-access-municipal-taxpayers.yml) | finding | Fretz, Parchet and Robert-Nicoud 2022 — new Swiss highway access and the size and income mix of small municipalities | 4 | 4v / 2i / 1o | — | 43 |
 | [ganong-shoag-2017-regional-convergence.yml](finding/ganong-shoag-2017-regional-convergence.yml) | finding | Ganong and Shoag 2017 — Land-Use Regulation and the Decline of Regional Income Convergence | 5 | 5v / 1i / 1o | — | 42 |
 | [garcia-lopez-holl-viladecans-2015-spain-highway-rays-central-city-population.yml](finding/garcia-lopez-holl-viladecans-2015-spain-highway-rays-central-city-population.yml) | finding | Garcia-López, Holl and Viladecans-Marsal 2015 — highway rays and the population of Spanish central cities | 4 | 4v / 3i / 1o | — | 41 |
 | [garcia-lopez-holl-viladecans-2015-spain-ramp-distance-suburban-growth.yml](finding/garcia-lopez-holl-viladecans-2015-spain-ramp-distance-suburban-growth.yml) | finding | Garcia-López, Holl and Viladecans-Marsal 2015 — nearer highway ramps and the growth of Spanish suburbs | 4 | 4v / 2i / 2o | — | 40 |
@@ -94,6 +96,7 @@ Sorted by: kind, then alphabetically.
 | [saint-paul.yml](jurisdiction/saint-paul.yml) | jurisdiction | Saint Paul | 3 | 1v / 2i / 0o | — | 18 |
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 4v / 1i / 1o | — | 21 |
+| [switzerland.yml](jurisdiction/switzerland.yml) | jurisdiction | Switzerland | 2 | 2v / 1i / 1o | — | 20 |
 | [taiwan.yml](jurisdiction/taiwan.yml) | jurisdiction | Taiwan | 2 | 2v / 1i / 1o | — | 20 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 6 | 3v / 3i / 1o | — | 32 |
 | [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 11 | 10v / 10i / 4o | 0v / 1i / 0o | 88 |
@@ -103,7 +106,7 @@ Sorted by: kind, then alphabetically.
 | [residential-landlords.yml](market-agent/residential-landlords.yml) | market-agent | Residential Landlords | 2 | 0v / 2i / 1o | — | 20 |
 | [young-college-educated-households.yml](market-agent/young-college-educated-households.yml) | market-agent | Young College-Educated Households | 2 | 3v / 1i / 1o | — | 24 |
 | [central-consumption-amenities.yml](market-driver/central-consumption-amenities.yml) | market-driver | Central Consumption Amenities | 2 | 0v / 2i / 1o | — | 17 |
-| [highway-access.yml](market-driver/highway-access.yml) | market-driver | Highway Access | 3 | 0v / 14i / 1o | — | 45 |
+| [highway-access.yml](market-driver/highway-access.yml) | market-driver | Highway Access | 3 | 0v / 16i / 1o | — | 50 |
 | [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 3 | 0v / 6i / 1o | — | 27 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 2 | 2v / 3i / 0o | — | 23 |
@@ -116,7 +119,7 @@ Sorted by: kind, then alphabetically.
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
-| [suburbanization.yml](market-response/suburbanization.yml) | market-response | Suburbanization | 10 | 16v / 18i / 1o | — | 136 |
+| [suburbanization.yml](market-response/suburbanization.yml) | market-response | Suburbanization | 11 | 18v / 21i / 1o | — | 152 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city.yml](model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml) | model | Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model | 5 | 4v / 1i / 1o | — | 44 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 8 | 4v / 5i / 1o | — | 69 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
