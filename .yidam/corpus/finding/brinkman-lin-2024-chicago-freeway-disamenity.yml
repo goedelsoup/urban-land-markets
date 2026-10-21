@@ -1,0 +1,44 @@
+class: finding
+label: Brinkman and Lin 2024 — the amenity cost of a freeway in Chicago
+description: |
+  Fitting a quantitative city model to Chicago's tracts in 2000, the authors find that
+  residential amenity next to a freeway is 18.4% lower (SE 0.012) and the loss decays with
+  distance at 1.237 per mile (SE 0.125), so 95% of it is gone by 2.4 miles. [verified] The
+  loss equals 0.77 of a standard deviation of tract amenity. Across the elasticities tried it is
+  11.9–24.7%, and the decay is always within a few miles. Productivity near freeways is about 2%
+  lower, not significantly. [verified] Instrumenting freeway distance gives 20.3% in the
+  baseline, decaying over 6.7 miles. [verified]
+  The amenity is not observed. It is what the model needs to rationalize where people live,
+  given travel times, commuting flows, population and land area, and the estimate is
+  identified from the cross-section. [inference] The model's rents predict 1990 Chicago
+  appraised land values with slope 0.746 and R² 0.381, which supports it but leaves most of
+  the variation unexplained. [verified]
+  In the model, burying every freeway while keeping its travel times raises welfare 5.6% and
+  the City of Chicago's population 8%; removing only the barrier to crossing gives 2.9% and
+  5.2%. The authors set the 8% against the 25% they attribute to Baum-Snow and call the
+  disamenity one-third of freeways' effect on central cities. These are the model's
+  counterfactuals, not observations. [inference] These are the 2022 working paper's numbers;
+  whether the published article's match is [open].
+properties:
+  identification: structural
+  effect_value: 0.184
+  effect_unit: proportional reduction in residential amenity adjacent to a freeway, b_F in 1 − b_F e^(−η × miles) (nonlinear least squares, SE 0.012; η = 1.237, SE 0.125)
+  place: census tracts of the Chicago metropolitan area, 2000
+  conditions: |
+    Table 3, baseline row. The model follows Ahlfeldt, Redding, Sturm and Wolf (2015) in a
+    closed city with land consumed directly, calibrated to the 2000 Census Transportation
+    Planning Package with κ = 0.005, β = 0.94, α = 0.97, ε = 3.8 (εκ = 0.019). Amenities are
+    recovered from the model and the disamenity function fitted to them in levels. The other
+    calibrations give 0.119–0.247; with freeway land excluded, 0.172 and η 1.26.
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: supports
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: estimates
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-01244.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

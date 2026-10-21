@@ -11,7 +11,9 @@ description: |
   share the San Francisco Bay Area, but they draw it differently, as six counties and as nine.
   The nine span five MSAs and 110 jurisdictions with no common government. [verified] So the Bay
   Area is still held in prose. [inference] Baum-Snow's evidence on highways and central-city
-  population covers 240 US metropolitan areas from 1950 to 1990 and is held here. [verified]
+  population covers 240 US metropolitan areas from 1950 to 1990 and is held here. [verified] So is Brinkman and Lin's, on census tracts in 64
+  metropolitan areas from 1950 to 2010 and a model of Chicago in 2000; Chicago is held in prose
+  until a second finding is observed there. [verified]
 properties:
   level: national
   currency: USD
@@ -23,6 +25,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2014-03-004.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-qjec-122-2-775.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-01244.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of

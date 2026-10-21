@@ -15,9 +15,16 @@ description: |
   nearer, most where land was still open; it is held as two findings that support
   suburbanization. [inference] Nearness to a highway counted for growth only within a few
   kilometres of one, so this driver works at the scale of a municipality as well as a region.
-  [inference] Whether highway access is priced into land
-  the way a rail station is, and how far highways and the jobs that moved along them can be
-  told apart, are [open].
+  [inference] Nearness also costs something. In 64 US metros, 1950–2010, tracts near the
+  centre grew less the nearer a freeway lay, while tracts farther out grew more; a Chicago model
+  puts the amenity lost next to a freeway at about 18%, mostly gone within 2.4 miles. Both are
+  held as findings that support suburbanization. [inference] So a highway is regional access
+  and a local disamenity at once, and near the centre the disamenity outweighs the access.
+  [inference] Chicago land values from 1949 to 1990 rose more slowly near central freeways and
+  faster near outlying ones, but that is shown only in a figure, without an estimate.
+  [inference] Whether highway access, net of the road's own disamenity, is priced into land the
+  way a rail station is, and how far highways and the jobs that moved along them can be told
+  apart, are [open].
 properties:
   driver_kind: accessibility
   owning_corpus: travel-demand

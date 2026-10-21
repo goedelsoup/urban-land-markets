@@ -1,0 +1,48 @@
+class: finding
+label: Brinkman and Lin 2024 — freeway proximity and the growth of central and outlying US tracts
+description: |
+  Across 64 US metropolitan areas, census tracts within 2.5 miles of the city centre grew
+  0.241 log points more from 1950 to 2010 (SE 0.076) for each mile they lay from the nearest
+  freeway, about 27%. That is weighted least squares with metro fixed effects, weighting each
+  metro equally. [verified] At 2.5–5 miles it is 0.118, at 5–10 miles −0.156, and beyond 10
+  miles insignificant. Near the centre, tracts far from a freeway gained; farther out, tracts
+  near one gained. [verified] With 1950 controls the pattern holds at 0.165 and −0.205, and it
+  survives dropping New York and Los Angeles, removing weights, and binning by distance to the
+  coast. It is concentrated in the 1950s and 1960s, when the roads were built. [verified]
+  Instrumented by the 1947 plan, shortest-distance routes, 1898 railroads and exploration routes,
+  the central estimate is 0.888. Its effective F, 10.2, is below the 13.7 critical value, so it
+  confirms the sign and not the size. [verified] The authors read the central result as a local
+  disamenity outweighing access, and the outlying one as access outweighing it. [inference]
+  Routes were not placed at random: later ones avoided dense and college-educated tracts and ran
+  through Black ones. [verified] The controls address that but cannot settle it. [inference]
+  Income and owner-occupied house values also grew more farther from freeways, but the house
+  values show no clear pattern by distance to the centre. [verified] So the price side is
+  [open]. These are the 2022 working paper's numbers; whether the published article's match is
+  [open].
+  Baum-Snow measured the central-city loss across metros by the number of rays. Within metros,
+  this places the loss nearest the road and nearest the centre, which access alone would not
+  predict. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 0.241
+  effect_unit: change in log tract population, 1950–2010, per mile from the tract to the nearest freeway, tracts within 2.5 miles of the city centre (SE 0.076, clustered by metro)
+  place: 2,312 census tracts within 2.5 miles of the 1982 central business district in 64 US metropolitan areas with tracts in 1950, on 2010 tract boundaries
+  conditions: |
+    Table 1, panel (a): weighted least squares of the 1950–2010 change in log tract population
+    on distance to the nearest limited-access freeway (National Highway Planning Network) with
+    metro fixed effects, weighted by the inverse of each metro's tract count, estimated
+    separately in four bands of distance to the centre. Panel (b) adds 1950 tract
+    characteristics (0.165, SE 0.059). Panel (c) instruments distance with the 1947 Interstate
+    plan, shortest-distance routes, 1898 railroads and 19th-century exploration routes:
+    0.888 (SE 0.273), Montiel Olea–Pflueger effective F 10.2 against a 10% critical value of
+    13.7, Sargan p 0.726. The historical routes alone give 0.859 (F 14.2).
+  standing: inference
+links:
+  - target: ../market-response/suburbanization.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-01244.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
