@@ -1,0 +1,46 @@
+class: finding
+label: Hornbeck and Keniston 2017 — assessed land values in the area burned by Boston's Great Fire of 1872
+description: |
+  In the year after the fire, the assessed value of land per square foot in the burned area rose
+  0.172 log points (SE 0.018) relative to the rest of the sample, against 1872, with each plot's
+  pre-fire block average and nearest neighbour's value controlled year by year. [verified] The
+  gain was 0.144 (SE 0.042) in 1882 and had turned to −0.145 (SE 0.060) by 1894. [verified]
+  Within 1,000 feet of the fire's boundary, where burned and unburned land had nearly the same
+  1872 value, the 1873 gain is 0.133 (SE 0.021). [verified] Individual building fires elsewhere
+  in the city left land values unchanged. [verified]
+  In the authors' benchmark model without spillovers, where land is worth the option to build on
+  an empty plot, a fire leaves land values unchanged. [inference] That the land of a whole
+  district rose when its buildings burned means the rebuilt neighbourhood was worth more to each
+  plot than the old one. [inference] So the quality of neighbouring
+  buildings is capitalized into land, as in Richmond, and here the whole area was rebuilt at
+  once. [inference] The authors read the gain as the externality from simultaneous
+  reconstruction in their model; that the fire did not also clear away something else, such as
+  tenants or uses, is not tested. [inference] Burned-area land had been falling 3.5% a year
+  relative to the rest from 1867 to 1872; with block controls the 1867 difference shrinks to
+  0.019 (SE 0.013), and the uncontrolled 1873 estimate is 0.149 (SE 0.020). [verified] So the
+  sign does not rest on the controls. [inference]
+properties:
+  identification: difference-in-differences
+  effect_value: 0.172
+  effect_unit: log points of assessed land value per square foot in 1873 relative to 1872, burned plots against unburned plots (SE 0.018, clustered by block)
+  place: Boston, Massachusetts — the 65 acres of the commercial centre burned in November 1872, against unburned plots in the surrounding sample region
+  conditions: |
+    City tax assessments of 1867, 1872, 1873, 1882 and 1894, which value land and buildings
+    separately, matched to atlas and insurance maps; 31,302 plot-years. Year effects interacted
+    with each plot's pre-fire block average and nearest neighbour's value; weighted by plot size
+    (Table 2, column 4). Unweighted, 0.192 (SE 0.020); excluding plots that lost land to road
+    widening, 0.148 (SE 0.019). A check against 88 matched deed sales, 16 in the burned area,
+    finds no significant change in the gap between sale and assessed value. Read from NBER
+    Working Paper 20467, September 2014; the published article is unread. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/assessed-land-value.yml
+    relationship: measures
+  - target: ../jurisdiction/boston.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-aer-20141707.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,38 @@
+class: finding
+label: Hornbeck and Keniston 2017 — the total gain in land value in and around Boston's 1872 burned district
+description: |
+  Fitting a constant effect within the burned area and one declining linearly outside it, unburned
+  land gained in 1873 out to an estimated 1,394 feet (SE 125) from the fire's boundary. [verified]
+  Land in the burned area gained $5.5 million and land outside it $9.7 million, $15.2 million in
+  all (SE 1.6 million) in 1872 dollars, which is 1.18 times the 1872 value of the buildings that
+  burned. [verified] At the ends of the cutoff's confidence interval the total is $13.3 million
+  and $16.9 million; by 1882 it is $19.8 million. [verified]
+  Most of the gain in land was outside the burned area, on plots whose own buildings still stood,
+  so it is neighbours' rebuilding that was capitalized there, at a reach of about 400 metres.
+  [inference] That the land gained about as much as the buildings lost is the authors' measure
+  of how much outdated buildings and the spillovers between them had held back a growing city;
+  it counts only the sample region, not gains or losses farther away. [inference]
+properties:
+  identification: difference-in-differences
+  effect_value: 15211
+  effect_unit: thousands of 1872 dollars of total land value gained by 1873, in the burned area and in unburned plots out to the estimated cutoff (SE 1,632, clustered by block)
+  price_year: "1872"
+  place: Boston, Massachusetts — the burned area and the surrounding sample region, with the effect outside it declining linearly to an estimated 1,394 feet
+  conditions: |
+    The same assessments and controls as the burned-area estimate; plot effects by distance to the
+    fire's boundary constrained to be constant inside it, linear outside it and zero beyond the
+    cutoff, which is estimated (Table 3, panel A). Converted to 1872 dollars with the David-Solar
+    consumer price index. Read from NBER Working Paper 20467, September 2014; the published article
+    is unread. [verified]
+  standing: inference
+links:
+  - target: ../market-response/capitalization.yml
+    relationship: supports
+  - target: ../market-measure/assessed-land-value.yml
+    relationship: measures
+  - target: ../jurisdiction/boston.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-aer-20141707.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
