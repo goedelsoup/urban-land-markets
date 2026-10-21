@@ -1,0 +1,40 @@
+class: finding
+label: Henderson, Su, Zhang and Zheng 2022 — Chinese cities sold residential land at a median 2.2 times the price of comparable industrial land
+description: |
+  Across 266 Chinese prefectures in 2008–2015, residential land sold at auction fetched a
+  median 2.2 times the price per square metre of industrial land of the same size, density
+  allowance, quality tier, sale format and distance from the centre in the same district,
+  estimated city by city on 120,019 industrial and commercial and 60,753 residential sales.
+  [verified] The ratio runs from 0.68 to 8.7. It is near 1 in some small ordinary prefectures
+  and rises with city size and rank, to 3.8 in Shanghai, 7.9 in Beijing and 8.7 in Nanjing.
+  [verified] So where the city government fixes each plot's use before selling it, the use is
+  priced, and land sold for industry goes for far less than comparable land in the same
+  district sold for housing. [inference] The authors read the wedge, through
+  their general-equilibrium model, as the weight each city's leader puts on measured GDP over
+  residents' welfare. That weight is the ratio restated by the model's equation (16a), and
+  their reforms that would raise welfare 13.7% are the model's own. [inference]
+properties:
+  identification: hedonic
+  effect_value: 2.2
+  effect_unit: ratio of residential to industrial land sale price per square metre of land for comparable plots, median across 266 prefectures (exponentiated city-specific residential dummy)
+  place: Leasehold land sold at auction in 266 prefectures of Han China, 2008–2015
+  conditions: |
+    Section 4.1, equation (22), run separately for each city: log sale price per square metre
+    of land on a residential dummy, parcel area, maximum floor-area ratio, land quality tier,
+    auction format, distance to the centre and its interaction with area, and year and district
+    effects. Industrial includes the few commercial sales; negotiated sales, zero prices and
+    prices above 100,000 yuan a square metre are dropped. Deyang's ratio of 0.49 is set to the
+    next lowest, 0.68. Every city has more than 40 sales. The text reports no standard errors
+    for the ratios, and they are shown city by city only in Figure 1, whose points are not read
+    here. Read from the authors' accepted version of July 2022; the published article is unread.
+    [verified]
+  standing: inference
+links:
+  - target: ../market-measure/land-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/china.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jpubeco-2022-104730.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
