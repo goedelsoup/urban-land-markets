@@ -33,6 +33,8 @@ Sorted by: kind, then alphabetically.
 | [baum-snow-et-al-2017-china-radial-highways-central-city-population.yml](finding/baum-snow-et-al-2017-china-radial-highways-central-city-population.yml) | finding | Baum-Snow et al. 2017 — radial highways and the population of Chinese central cities | 4 | 7v / 0i / 1o | — | 45 |
 | [bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml](finding/bayer-ferreira-mcmillan-2007-bay-area-school-premium.yml) | finding | Bayer, Ferreira and McMillan 2007 — School Quality Premium at Bay Area Attendance-Zone Boundaries | 7 | 3v / 3i / 1o | — | 51 |
 | [black-1999-school-boundary-premium.yml](finding/black-1999-school-boundary-premium.yml) | finding | Black 1999 — School Quality Premium at Attendance-Zone Boundaries | 8 | 5v / 2i / 1o | — | 50 |
+| [brinkman-lin-2024-chicago-freeway-disamenity.yml](finding/brinkman-lin-2024-chicago-freeway-disamenity.yml) | finding | Brinkman and Lin 2024 — the amenity cost of a freeway in Chicago | 5 | 4v / 2i / 1o | — | 44 |
+| [brinkman-lin-2024-us-freeway-proximity-central-tract-population.yml](finding/brinkman-lin-2024-us-freeway-proximity-central-tract-population.yml) | finding | Brinkman and Lin 2024 — freeway proximity and the growth of central and outlying US tracts | 4 | 6v / 3i / 2o | — | 48 |
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
 | [cheshire-hilber-koster-2018-england-vacancy-commuting.yml](finding/cheshire-hilber-koster-2018-england-vacancy-commuting.yml) | finding | Cheshire, Hilber and Koster 2018 — Empty Homes, Longer Commutes | 4 | 5v / 0i / 1o | — | 37 |
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 7 | 6v / 3i / 2o | — | 63 |
@@ -88,7 +90,7 @@ Sorted by: kind, then alphabetically.
 | [san-francisco.yml](jurisdiction/san-francisco.yml) | jurisdiction | San Francisco | 3 | 1v / 1i / 1o | — | 18 |
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 4v / 1i / 1o | — | 21 |
 | [taiwan.yml](jurisdiction/taiwan.yml) | jurisdiction | Taiwan | 2 | 2v / 1i / 1o | — | 20 |
-| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 2v / 3i / 1o | — | 28 |
+| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 6 | 3v / 3i / 1o | — | 32 |
 | [us-metropolitan-residential-land-value.yml](land-value/us-metropolitan-residential-land-value.yml) | land-value | Residential Land Value, US Metropolitan Areas | 11 | 10v / 10i / 4o | 0v / 1i / 0o | 88 |
 | [residential-location-choice.yml](location-choice/residential-location-choice.yml) | location-choice | Residential Location Choice | 3 | 0v / 2i / 1o | — | 25 |
 | [low-income-renter-households.yml](market-agent/low-income-renter-households.yml) | market-agent | Low-Income Renter Households | 2 | 0v / 3i / 0o | — | 19 |
@@ -96,7 +98,7 @@ Sorted by: kind, then alphabetically.
 | [residential-landlords.yml](market-agent/residential-landlords.yml) | market-agent | Residential Landlords | 2 | 0v / 2i / 1o | — | 20 |
 | [young-college-educated-households.yml](market-agent/young-college-educated-households.yml) | market-agent | Young College-Educated Households | 2 | 3v / 1i / 1o | — | 24 |
 | [central-consumption-amenities.yml](market-driver/central-consumption-amenities.yml) | market-driver | Central Consumption Amenities | 2 | 0v / 2i / 1o | — | 17 |
-| [highway-access.yml](market-driver/highway-access.yml) | market-driver | Highway Access | 2 | 0v / 7i / 1o | — | 28 |
+| [highway-access.yml](market-driver/highway-access.yml) | market-driver | Highway Access | 2 | 0v / 10i / 1o | — | 35 |
 | [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 3 | 0v / 6i / 1o | — | 27 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 2 | 2v / 3i / 0o | — | 23 |
@@ -109,7 +111,7 @@ Sorted by: kind, then alphabetically.
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
-| [suburbanization.yml](market-response/suburbanization.yml) | market-response | Suburbanization | 8 | 12v / 12i / 1o | — | 106 |
+| [suburbanization.yml](market-response/suburbanization.yml) | market-response | Suburbanization | 9 | 14v / 15i / 1o | — | 123 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city.yml](model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml) | model | Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model | 5 | 4v / 1i / 1o | — | 44 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 8 | 4v / 5i / 1o | — | 69 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
