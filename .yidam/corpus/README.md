@@ -78,6 +78,7 @@ Sorted by: kind, then alphabetically.
 | [gyourko-saiz-summers-2008-wharton-index.yml](finding/gyourko-saiz-summers-2008-wharton-index.yml) | finding | Gyourko, Saiz and Summers 2008 — The Wharton Residential Land Use Regulatory Index | 3 | 7v / 2i / 1o | — | 44 |
 | [heblich-redding-sturm-2020-london-commuting-gravity.yml](finding/heblich-redding-sturm-2020-london-commuting-gravity.yml) | finding | Heblich, Redding and Sturm 2020 — the 1921 commuting gravity of Greater London | 4 | 3v / 1i / 1o | — | 36 |
 | [heblich-redding-sturm-2020-london-railway-parish-population.yml](finding/heblich-redding-sturm-2020-london-railway-parish-population.yml) | finding | Heblich, Redding and Sturm 2020 — steam railways and the population of London's parishes | 4 | 4v / 2i / 1o | — | 41 |
+| [henderson-su-zhang-zheng-2022-china-residential-industrial-land-ratio.yml](finding/henderson-su-zhang-zheng-2022-china-residential-industrial-land-ratio.yml) | finding | Henderson, Su, Zhang and Zheng 2022 — Chinese cities sold residential land at a median 2.2 times the price of comparable industrial land | 4 | 3v / 2i / 0o | — | 40 |
 | [hilber-vermeulen-2016-england-planning-constraints.yml](finding/hilber-vermeulen-2016-england-planning-constraints.yml) | finding | Hilber and Vermeulen 2016 — The Impact of Supply Constraints on House Prices in England | 5 | 4v / 1i / 1o | — | 41 |
 | [ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml](finding/ho-hsieh-hsu-luo-2026-use-zoning-wedges.yml) | finding | Ho, Hsieh, Hsu and Luo 2026 — Residential–Commercial Zoning Wedges in US Cities and Taipei | 5 | 5v / 2i / 1o | — | 48 |
 | [hornbeck-keniston-2017-boston-fire-burned-land-values.yml](finding/hornbeck-keniston-2017-boston-fire-burned-land-values.yml) | finding | Hornbeck and Keniston 2017 — assessed land values in the area burned by Boston's Great Fire of 1872 | 5 | 6v / 5i / 0o | — | 46 |
@@ -107,7 +108,7 @@ Sorted by: kind, then alphabetically.
 | [wu-gyourko-deng-2012-china-price-to-rent.yml](finding/wu-gyourko-deng-2012-china-price-to-rent.yml) | finding | Wu, Gyourko and Deng 2012 — price-to-rent ratios in eight large Chinese housing markets, 2007 to early 2010 | 5 | 4v / 3i / 0o | — | 42 |
 | [acayucan.yml](jurisdiction/acayucan.yml) | jurisdiction | Acayucan | 2 | 3v / 1i / 0o | — | 19 |
 | [boston.yml](jurisdiction/boston.yml) | jurisdiction | Boston | 2 | 3v / 1i / 0o | — | 19 |
-| [china.yml](jurisdiction/china.yml) | jurisdiction | China | 6 | 8v / 5i / 1o | — | 56 |
+| [china.yml](jurisdiction/china.yml) | jurisdiction | China | 7 | 9v / 6i / 1o | — | 66 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 1o | — | 36 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 2v / 1i / 1o | — | 19 |
@@ -130,7 +131,7 @@ Sorted by: kind, then alphabetically.
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 5 | 6v / 6i / 0o | — | 50 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
-| [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 8 | 7v / 7i / 0o | — | 57 |
+| [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 9 | 8v / 8i / 0o | — | 65 |
 | [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 11 | 12v / 10i / 2o | — | 103 |
