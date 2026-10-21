@@ -1,0 +1,42 @@
+class: finding
+label: Brueckner, Fu, Gu and Zhang 2017 — Beijing's land price rises most steeply with permitted density near Tiananmen
+description: |
+  Across 327 residential land leases sold at auction in Beijing from 2002 to 2011, the log land
+  price rises with the log maximum floor area ratio, 0.647 (SE 0.151) by OLS and 0.984 (SE 0.135)
+  instrumented with 17 district dummies, whose first-stage F of 3.43 the authors flag as weak.
+  [verified] Interacted with log distance to Tiananmen, the slope falls by 0.306 (SE 0.093) per
+  log point of distance by OLS, and by 0.194 (SE 0.101) by 2SLS. [verified] With year effects and
+  site distances, land price falls 0.381 per log point of distance to the CBD and 0.319 per log
+  point of distance to the nearest park. [verified]
+  The authors read the steeper slope near the historic centre as tighter limits there, around
+  the Forbidden City and the seat of government, which the city's planned FARs agree with.
+  [inference] The regression alone does not separate a tight limit from land valued for
+  something more floor space does not buy, and the authors read low FAR around Xi'an's historic
+  wall as pulling a slope down rather than up. [inference] The CBD and park gradients are
+  cross-sectional evidence that Beijing's lease prices capitalize access and amenity. [inference]
+properties:
+  identification: hedonic
+  effect_value: -0.306
+  effect_unit: change in the elasticity of land price with respect to maximum floor area ratio per log point of distance from Tiananmen, residential leases in Beijing (OLS, SE 0.093, clustered by district); −0.194 (SE 0.101) by 2SLS
+  place: Residential land-use-right leases sold at auction in the Beijing metropolitan area, 2002–2011
+  conditions: |
+    Table 4, columns 3 and 4: log unit land price on log FAR, its interaction with log distance to
+    Tiananmen, log distances to the CBD, the nearest major road, high school and park, and year
+    dummies; 327 leases located from their online maps. The 2SLS instruments are 17 district
+    dummies, log distance to Tiananmen and their interactions, Sargan p-value 0.084. Grouping
+    leases by address leaves 53 in 22 clusters, with the same sign and imprecise estimates. Read
+    from the authors' working paper of March 2016; the published article is unread. [verified]
+  standing: inference
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+  - target: ../market-measure/land-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/china.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1162-rest-a-00650.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

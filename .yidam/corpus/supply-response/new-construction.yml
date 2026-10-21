@@ -56,6 +56,17 @@ description: |
   ratio zoning came in 1957. [verified] So where land is dear developers build up, by less than
   one for one, and the response grew as building tall got cheaper and shrank where rules capped
   it; that is the authors' reading, from OLS, which their IV checks match in sign. [inference]
+  Where a limit caps that response, the market prices the cap. Across Chinese cities in
+  2002–2011, the auction price of a residential land lease rose 0.357 log points (SE 0.078) per
+  log point of the floor area ratio it permitted, among leases at nearly the same address, and
+  0.364 for commercial ones (Brueckner, Fu, Gu and Zhang 2017). [verified] A limit that did not
+  bind would not be priced, so in China step 3 binds at the permitted density, as in Manhattan,
+  though how far below the free-market density is rests on the authors' model and is unsettled.
+  [inference] Permission can move with demand. Between Beijing's 1999 and 2006 plans, permitted
+  FAR on central residential parcels rose 0.0186 log points per log point by which the nearest
+  subway station came closer, and rose least near Tiananmen. [verified] That is step 2 easing
+  where access improved, by about 1.3% for a halving of the distance, though stations may have
+  gone where FAR was already due to rise. [inference]
   It changes residential rent: added units absorb demand that would otherwise bid for
   existing homes, which is what Asquith, Mast and Reed (2023) report near new buildings.
   [inference]
@@ -94,6 +105,8 @@ links:
   - target: ../../catalog/doi-10-1016-j-jue-2008-07-007.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-00734.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00650.md
     relationship: cites
   - target: ../supply-response.ont.yml
     relationship: instance-of

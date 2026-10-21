@@ -10,15 +10,23 @@ description: |
   controlled. Urban land and industry were owned by the state, the land of the surrounding
   rural counties by local collectives, and there was no formal way for a city resident or firm
   to acquire rural land rights and move out. [verified] The study treats the market response to
-  transport as beginning with the reforms of the 1990s. [verified] No price of land is observed
-  here, and how land came to be priced after the reforms, and so whether capitalization runs as
-  it does where land is held freehold, is [open]. Prices observed here are stated in renminbi
+  transport as beginning with the reforms of the 1990s. [verified] Land is now priced through
+  leases. Local governments acquire rural land at the urban fringe and lease the right to use it
+  to developers for a fixed term, by auction since 2004; leases have come to provide around half
+  of local government revenue, and each lease fixes the use and the permitted floor area ratio
+  (Brueckner, Fu, Gu and Zhang 2017). [verified] Those lease prices rise with the density a
+  lease permits, and in Beijing fall with distance to the CBD and to parks. [verified] So the
+  price of land in China carries both the regulation and the location, as elsewhere.
+  [inference] Whether capitalization runs as it does where land is held freehold, when the
+  seller of the land also sets its density and keeps the revenue, is [open]. Prices observed here are stated in renminbi
   (yuan).
 properties:
   level: national
   currency: CNY
 links:
   - target: ../../catalog/doi-10-1162-rest-a-00660.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00650.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
