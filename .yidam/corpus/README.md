@@ -25,6 +25,8 @@ Sorted by: kind, then alphabetically.
 | [ahern-giacoletti-2022-st-paul-rent-control-property-values.yml](finding/ahern-giacoletti-2022-st-paul-rent-control-property-values.yml) | finding | Ahern and Giacoletti 2022 — Saint Paul's rent control and property values | 5 | 4v / 3i / 0o | — | 38 |
 | [ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml](finding/ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml) | finding | Ahlfeldt, Redding, Sturm and Wolf 2015 — localized agglomeration within Berlin | 6 | 3v / 2i / 0o | — | 42 |
 | [ahlfeldt-et-al-2015-berlin-division-floor-prices.yml](finding/ahlfeldt-et-al-2015-berlin-division-floor-prices.yml) | finding | Ahlfeldt, Redding, Sturm and Wolf 2015 — Berlin's division and West Berlin floor prices | 5 | 4v / 3i / 0o | — | 42 |
+| [ahlfeldt-mcmillen-2018-chicago-height-land-price-elasticity.yml](finding/ahlfeldt-mcmillen-2018-chicago-height-land-price-elasticity.yml) | finding | Ahlfeldt and McMillen 2018 — the height of Chicago's tall buildings and the price of the land beneath them | 6 | 5v / 3i / 0o | — | 48 |
+| [ahlfeldt-mcmillen-2018-chicago-land-price-gradient.yml](finding/ahlfeldt-mcmillen-2018-chicago-land-price-gradient.yml) | finding | Ahlfeldt and McMillen 2018 — Chicago's land price gradient from the centre, 1873–2010 | 6 | 3v / 4i / 0o | — | 44 |
 | [albouy-2016-land-rents-productivity.yml](finding/albouy-2016-land-rents-productivity.yml) | finding | Albouy 2016 — Land Rents, Local Productivity and the Total Value of Amenities | 5 | 7v / 2i / 1o | — | 49 |
 | [albouy-ehrlich-2018-housing-productivity.yml](finding/albouy-ehrlich-2018-housing-productivity.yml) | finding | Albouy and Ehrlich 2018 — Housing Productivity and the Social Cost of Land-Use Restrictions | 8 | 9v / 1i / 1o | — | 58 |
 | [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 6 | 2v / 2i / 0o | — | 46 |
@@ -118,19 +120,19 @@ Sorted by: kind, then alphabetically.
 | [highway-access.yml](market-driver/highway-access.yml) | market-driver | Highway Access | 3 | 0v / 16i / 1o | — | 50 |
 | [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 3 | 0v / 6i / 1o | — | 27 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
-| [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 4 | 4v / 5i / 0o | — | 39 |
+| [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 5 | 6v / 6i / 0o | — | 50 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 5 | 3v / 4i / 0o | — | 32 |
 | [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
 | [residential-rent.yml](market-measure/residential-rent.yml) | market-measure | Residential Rent | 2 | 0v / 3i / 0o | — | 17 |
 | [agglomeration.yml](market-response/agglomeration.yml) | market-response | Agglomeration | 11 | 12v / 10i / 2o | — | 103 |
-| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 18 | 19v / 20i / 1o | — | 154 |
+| [capitalization.yml](market-response/capitalization.yml) | market-response | Capitalization | 19 | 20v / 21i / 1o | — | 164 |
 | [displacement.yml](market-response/displacement.yml) | market-response | Displacement | 3 | 0v / 5i / 3o | 0v / 0i / 1o | 63 |
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
 | [suburbanization.yml](market-response/suburbanization.yml) | market-response | Suburbanization | 11 | 18v / 21i / 1o | — | 152 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city.yml](model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml) | model | Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model | 5 | 4v / 1i / 1o | — | 44 |
-| [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 8 | 4v / 5i / 1o | — | 69 |
+| [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 9 | 5v / 7i / 1o | — | 82 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [heblich-redding-sturm-commuting-gravity-city.yml](model/heblich-redding-sturm-commuting-gravity-city.yml) | model | Heblich–Redding–Sturm Commuting-Gravity City Model | 6 | 4v / 3i / 0o | — | 50 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 5 | 2v / 4i / 1o | — | 42 |
@@ -166,7 +168,7 @@ Sorted by: kind, then alphabetically.
 | [saint-paul-rent-control.yml](policy-instrument/saint-paul-rent-control.yml) | policy-instrument | Saint Paul Rent Control (2021 ordinance) | 4 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [san-francisco-rent-control.yml](policy-instrument/san-francisco-rent-control.yml) | policy-instrument | San Francisco Rent Control | 8 | 5v / 2i / 2o | 0v / 1i / 2o | 54 |
 | [filtering.yml](supply-response/filtering.yml) | supply-response | Filtering | 2 | 1v / 2i / 1o | — | 26 |
-| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 11 | 9v / 9i / 2o | 0v / 1i / 0o | 89 |
+| [new-construction.yml](supply-response/new-construction.yml) | supply-response | New Construction | 12 | 11v / 10i / 2o | 0v / 1i / 0o | 99 |
 | [rental-withdrawal.yml](supply-response/rental-withdrawal.yml) | supply-response | Rental Withdrawal | 6 | 3v / 4i / 1o | 0v / 1i / 1o | 43 |
 <!-- /REGEN -->
 
