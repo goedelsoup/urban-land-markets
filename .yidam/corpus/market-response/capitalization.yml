@@ -25,7 +25,17 @@ description: |
   sales, houses within 300 m of the road lost 0.036 and houses within 1 km of an interchange
   0.030, and around the road that added little access prices fell. [verified] So buyers priced
   the access before it arrived, and the nuisance only where they would bear it. [inference]
-  The design reports no pre-trend test and observes houses, not land. [verified] A whole network was priced in Victorian London. As steam
+  The design reports no pre-trend test and observes houses, not land. [verified] The one
+  experiment in the corpus prices the smallest change of access. In Acayucan, Mexico, the city
+  paved 28 of 56 candidate residential streets drawn at random, and by 2009 a bank appraiser's
+  value of the land beside a paved street had risen 0.54 log points (SE 0.10) against unpaved
+  ones, the whole property 0.16, and rents 0.31 (SE 0.13, 56 dwellings) (Gonzalez-Navarro and
+  Quintana-Domeque 2016). [verified] Streets assigned but not yet paved had not risen, and
+  households did not move in or out in response. [verified] On land worth about a quarter of
+  the property, the land gain is nearly the whole property gain, as step 4 has it, and the rise
+  in rents shows the value was paid by tenants as well as banked by owners. [inference] One
+  appraiser, with a "paved street" box on the form, valued every plot, so the land result rests
+  partly on how that appraiser prices paving. [inference] A whole network was priced in Victorian London. As steam
   railways let workers live far from the City after 1851, its night population fell about 90%.
   Its share of Greater London's rateable value, the annual rent of land and buildings together,
   rose from 9% to 11% and then fell again (Heblich, Redding and Sturm, 2018 discussion paper).
@@ -107,6 +117,8 @@ links:
   - target: ../../catalog/doi-10-1093-qje-qjaa014.md
     relationship: cites
   - target: ../../catalog/doi-10-1007-s11116-015-9580-7.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00553.md
     relationship: cites
   - target: ../market-response.ont.yml
     relationship: instance-of

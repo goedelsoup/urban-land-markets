@@ -10,14 +10,22 @@ description: |
   and Wolf report that the committee's 2006 values correlate highly with values they compute
   from 2000–2012 sales. [verified] An assessed value covers parcels that never sell, which a
   sale price cannot, but it is only as recent as the transactions behind it and only as
-  accurate as an unpublished method. [inference] It is held with its place, its valuation date
-  and the use the zone is assessed for. [inference]
+  accurate as an unpublished method. [inference] A professional appraiser's valuation of the
+  land of a single plot is held here too, since it is likewise a valuation rather than a sale. In
+  Acayucan, Mexico, one appraiser contracted by local banks valued the land and the whole
+  property of 578 plots in 2006 and 2009, from outside, on a form whose method the article leaves
+  to its appendix (Gonzalez-Navarro and Quintana-Domeque 2016). [verified] Such a value is
+  plot by plot rather than by zone, but it rests on one person's judgement, and how it splits
+  land from structure is that person's. [inference] It is held with its place, its valuation
+  date and the use the zone or plot is assessed for. [inference]
 properties:
   measure_kind: price
   unit: currency per square metre of land
   indexing: Place of the zone or street and the valuation date, which is its price-year.
 links:
   - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00553.md
     relationship: cites
   - target: ../market-measure.ont.yml
     relationship: instance-of
