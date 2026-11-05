@@ -1,0 +1,22 @@
+class: parameter
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Floor-Space Share in Household Spending (1 − β)
+description: |
+  The authors set the share of consumer expenditure on residential floor space, 1 − β, to 0.25,
+  consistent with Davis and Ortalo-Magné (2011). It is chosen from the literature, not
+  estimated, and the paper reports no spread for it. [verified] The six fitted parameters are
+  estimated conditional on α, β and µ, and the paper gives no other values for them, so the
+  pooled, division and reunification estimates were each fitted with this share. [inference]
+properties:
+  symbol: "1 − β"
+  value: 0.25
+  unit: dimensionless
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: parameter-of
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

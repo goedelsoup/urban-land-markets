@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: a47a87566a26b0df04f9cde1d5e7c7147971b4b9ac3ade351546e9ceeb844fe1
+input_state: 6de7e69182a7f38540ae651b895d95482a2d1aad17b86e74fb7ae50deb65b10a
 input:
-  commit: ea0ecdb47f0ca28cd83b3b48b4b5985b6a78edf2
+  commit: 05c3e9719eac96deffb79de0371c25047a1f13e3
   manifest_sha256: da3bfc7916c5f6763ec77b922ad857d27d90b63de44075be488390a890f8701f
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -26,11 +26,11 @@ input:
   - .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 226e236346283cfb27df2710f5a7571b29f69df5bf22316f18f7c93dc72ec44f
+    sha256: 45d0f5cefe49d7d76ae16d0b08c99cb1940a5a028e9aa78ecea261ad16808e9f
   - path: .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
     sha256: 5c5a1e6f0f5ec2e065f6714c89bec16f809360f1906d1bc2f49d3d8f57326ab2
   - path: .yidam/corpus/finding/black-1999-school-boundary-premium.yml
-    sha256: b0014b9f8bef667dd3e7b5f974a3a962937a0530f312b9092e4c15a3a3d0d0f8
+    sha256: a929e0c31e8ad3e60fd29339b9768d03b10bff33aea1924c470a088b8db9badd
   - path: .yidam/corpus/market-driver/school-quality.yml
     sha256: 58a0efcb8b26576f021eff06567af39669cef378e07a42d4c25709f6ee8d51df
   - path: .yidam/corpus/market-measure/house-sale-price.yml
@@ -38,23 +38,71 @@ input:
   - path: .yidam/corpus/market-measure/residential-rent.yml
     sha256: 8974aa33aa13704441ccb7539a6b50e4d032eb08eb71373c61bbb720b5c4a09f
   - path: .yidam/corpus/market-response/capitalization.yml
-    sha256: d5f2d0ef9dc30e826fcbc2f8521710e6f33b308c4ce67318a0b4c31a1539e2c1
+    sha256: 42e2c82a1a182ba683d678e34de40a36c40a18861ade7f43fea2307a752b19d9
   - path: .yidam/corpus/model/ACTIONS.md
     sha256: 65dee8194c557eabea6b3906f0e2b35363c4a1b827fe1b86041e44e125ffaab4
   - path: .yidam/corpus/model/README.md
     sha256: 28d7c1a618e9411d8efa35585f174ba14e8f8e9bf0eafc74656684edbd3eacd3
+  - path: .yidam/corpus/model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    sha256: 04bd1fce9fb822c97d6369f4e8c7919244d814cd4ad641aeb7d86b16376b7e84
   - path: .yidam/corpus/model/alonso-muth-mills-bid-rent.yml
-    sha256: 3598ad54423fc4fff1a9b21741844ad5244f6b926651d3f53e1d4bddd4fe40b0
+    sha256: 22e26be531a190ecc8b0a2cac731c5f8119e6ea1e497358bdc829398da1aa792
   - path: .yidam/corpus/model/ciccone-hall-density-production.yml
     sha256: 7b7e75fde709f2fc92376494a63373c6aebebbd6b35e502464df59c34ad6bfc5
+  - path: .yidam/corpus/model/heblich-redding-sturm-commuting-gravity-city.yml
+    sha256: 5214baee9ed8c3cc19bff331952acce74ec22906d1584be6ecb4bbf3d0a57852
   - path: .yidam/corpus/model/hedonic-price-function.yml
-    sha256: 34de0202906a09c68d3e2589dc2e6f66dec23e918b649ab0cba54df225be1b8f
+    sha256: 6046bb2c4c442f798820a274569718bba8a1251151cdfd4db8b07ba645a3d637
   - path: .yidam/corpus/model/residual-land-value-pro-forma.yml
-    sha256: 22d43dac2dc7f004314a113d842b202c7f0b2a184156ce85decbbece968b2817
+    sha256: ce9ec3a7a3a555d2fc45cb6c176043468fe51d31cf9bc62df18326aa40a520ae
+  - path: .yidam/corpus/model/rosen-roback-spatial-equilibrium.yml
+    sha256: df88a4c4f153d35bf479c55d525fce15f4be5a0834d9754c647568676ad62bcb
   - path: .yidam/corpus/parameter/ACTIONS.md
     sha256: 02088865c0f76f758bf258ef935f1d3e0881596e5b1ff0bafd953c8835d21c4f
   - path: .yidam/corpus/parameter/README.md
     sha256: d1daf403180b75932786f0d7cecf4c132d310888cd317233c7fe207c6f56bcc7
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-division.yml
+    sha256: abbcf285e9e9c8c77239d18ef2f3c1d6e1887c6b5fe3c9cddb711da556a0aecd
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-reunification.yml
+    sha256: 63213f0ee36cff6953d486579fda554fab868a5bc63a339063b832f89b809a40
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml
+    sha256: a809345f6aa74c6a5837a6fc9b6086e729adaa07815cd8eb294fa73a66e7a8e5
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon-division.yml
+    sha256: a580e16b8a181a0155b5f7439c004a59419cca5965afdfb2604009bc0b600735
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon-reunification.yml
+    sha256: 542687b6717cc0bbfec5e56b71ce3d42946b4c5233f13d79860da434aa6eeef6
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon.yml
+    sha256: 066824e527e215e672e26e951fa0cfe01916bf32bcd92d5674a4eb147275e9f4
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-eta-division.yml
+    sha256: 05e02149c0587e75a4033e066a60a4d219cc8d4b4847f16e8e7471caefc10d51
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-eta-reunification.yml
+    sha256: 86da9ba44b26a12603a9033b16f9687f505a37ac107d929e6a3a330d43108215
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-eta.yml
+    sha256: e73e20210dd0925005bbaecedf241f5cc977c249575ab163545f147b93571070
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-lambda-division.yml
+    sha256: 2a14a24e025fed1b5fe76794364105f0b8ad6771156245939d0126233e54a046
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-lambda-reunification.yml
+    sha256: a0e4e1303469a7c838e3094208e6f7cb2a77946f3dfe5caed26f0019a1cce73b
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-lambda.yml
+    sha256: 6c3ef46c7bd1882c6bc1b23215d60901882c946927fc8f771e3e262ec3e9665e
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-nu-division.yml
+    sha256: f8874b2a44e97a5995ff416ac38ac5dcdf4f5109f2459ddde87dccd9ad298ca6
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-nu-reunification.yml
+    sha256: c26f63474dfb2db4cc8174ffaee5e5d4c6b27f28f7fce78c53048d115076676c
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-nu.yml
+    sha256: 3229f56d35bd9febd31638ffa3e1e6fbb55f7906b45e5803df107aa106056fe8
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-alpha.yml
+    sha256: 2b76697c36b8c7cf99bbfe31ce0c3af1c50d0496997faf9b7e8c64d6e8480e52
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-beta.yml
+    sha256: a57f86eddda948c8838b058b2a10398144c0d563a403df45cc813d9913f462a7
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml
+    sha256: 1733c1c6f9792c4f5d7e1c7473e17bcc1156dad286051f0be83279bac17a335c
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho-division.yml
+    sha256: cf3a103eb5f1a92a44208e521cfb9bdaaa0f940f28b679e275a74f51301d473b
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho-reunification.yml
+    sha256: 3906c90af0abd1e6fdf39b8264a52ffbddf5ebc90d8ed3e8832f034d9cc70297
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho.yml
+    sha256: 0dc82f39b42ee038f2695a84296ad754f1bbb814c3cbf5b12fff5509c4b2fe93
   - path: .yidam/corpus/parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml
     sha256: 4f9482299300deb658d92df485a6918db71b387d34a891d833bf5c4ea655b5fa
   - path: .yidam/corpus/parameter/alonso-muth-mills-bid-rent-t-money.yml
@@ -69,10 +117,20 @@ input:
     sha256: 9a127b25a2575a7978131de4a5a5e811335e3d2b331786f10c3ceeb689e8b22d
   - path: .yidam/corpus/parameter/ciccone-hall-density-production-theta.yml
     sha256: 50f51dfd81eeabda25b2442227140b62ef6e696249fafd42be0fd665a6df6fbe
+  - path: .yidam/corpus/parameter/heblich-redding-sturm-commuting-gravity-city-epsilon-phi.yml
+    sha256: 705a5e340a42d5d987b05cb832a4a0eb56142cbe5a03278fcdd6a3a4c77360b2
+  - path: .yidam/corpus/parameter/heblich-redding-sturm-commuting-gravity-city-epsilon.yml
+    sha256: d51e9776e317620873a47480c536decd97190a96700f77d19bab10a9aeb321bb
+  - path: .yidam/corpus/parameter/heblich-redding-sturm-commuting-gravity-city-eta.yml
+    sha256: eac554455063f26cbb7ef7a0e4eb03f685d3b153a693222022f51f5973a02d83
+  - path: .yidam/corpus/parameter/heblich-redding-sturm-commuting-gravity-city-mu.yml
+    sha256: beeb9e0060e0b190c87f87729d8e487c5423046c5714e06462940250163ffff2
+  - path: .yidam/corpus/parameter/heblich-redding-sturm-commuting-gravity-city-psi.yml
+    sha256: c7cf0aa2d5e40388a60fd577759a876c5728638e710a5de2d0541ed94cdfbb59
   - path: .yidam/corpus/parameter/hedonic-price-function-beta-k.yml
     sha256: f44c0e0dd98c0fc16411d5649b9a0cd45bd3cf8219caec2e45e0bf7c954e7837
   - path: .yidam/corpus/parameter/hedonic-price-function-beta-test-score.yml
-    sha256: 0ee4c0a900acbfb0bb6c01f03304c7698af77933eef1391688e069b4b64170f8
+    sha256: 329e20392b6b62b9256ba97c046677209427c0a5a202355ffab73f360d1d8760
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-build-period.yml
     sha256: 9b3896ea74aee8b94e07de424f62b17872001decd84a49038b264d83fb836866
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-construction-cost.yml
@@ -84,19 +142,19 @@ input:
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-gdv.yml
     sha256: cb3dbb3039bafa79780179d1e6342e9f434ed02c0fcd5288aeb262b7b81f5f53
   - path: .yidam/corpus/policy-instrument/land-use-regulation.yml
-    sha256: 31752655e803d72d138f330669f67c7c5d4a8bc03da9ea90bdf95f6038db397a
+    sha256: 35465483a8f1a3da4469e3481eeec01f45e11f985315f81b6e6434d1413cef35
   - path: .yidam/corpus/policy-instrument/san-francisco-rent-control.yml
-    sha256: 68fe211f03c08bc78e50801df3ed75e59fb1381b8450a6d990b9ccae95c67b4d
+    sha256: 3a5a0e1bf60a58c27c0eb03d3605848a01dbe828087746daa1e7d9644c2c3b1c
   - path: .yidam/corpus/supply-response/new-construction.yml
-    sha256: 6aa8cbc06c3b0ef21a7444e578b61a9ad3ef516fabab6931311a85e6807385f8
+    sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
-    sha256: 9d3b4a641f86cfefb6e2d15c4043bd37474d2daab0aef7298b0bd4340dbba270
-  resolved_graph_sha256: b5e300350c1188e5ecdfb9817e87e61e7705600b662f6d1bf329444c5b19d371
+    sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
+  resolved_graph_sha256: 248b65fbdd1433e83ee2d90d03d62bd9acc0a446e3d39f64fc1b42b42e5b5df4
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 870d9074b843361e9d70937f8a033ffdc30da2565bb89137f810194060cd0a6f
+  sha256: fd5ef398d3c2f6a71252172828f00fbada1aef5fff98af7d83cf69349151fdae
 - path: .yidam/computed/engine-pack.json
-  sha256: fe3f0873d0038e6e3aa4df4f58e10640634d7810ced46b8b3b03731425606227
+  sha256: 225b8b2e8a00d14304e63ada1c38054fdcc08987c7e6adbd3e7761333df0fb04

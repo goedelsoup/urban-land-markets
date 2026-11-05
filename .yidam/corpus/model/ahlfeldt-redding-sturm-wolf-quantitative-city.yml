@@ -13,23 +13,30 @@ description: |
   agglomeration as spillovers that decay with travel time, and capitalization as floor prices
   that move with access to employment and to residents. [inference] Whether the spillover
   parameters estimated in Berlin hold in other cities is [open].
+  Travel time τ is in minutes, Berlin's fastest connection between two blocks by public
+  transport and walking, weighted with car times by district mode share in 1986 and 2006. The
+  same times discount the spillovers and the commute. [verified] Berlin's blocks average about
+  50,000 square metres, so the times between neighbouring blocks were likely a few minutes or
+  less. [inference] The time a block's own density was discounted by, in Υ and Ω, is not in the
+  text read, and is [open].
 properties:
   model_family: spatial-equilibrium
   formulation: |
     Workers draw Fréchet-distributed idiosyncratic utility (shape ε) for each pair of residence i
     and workplace j. Utility is Cobb-Douglas in goods and floor space (floor-space share 1 − β),
     times amenity Bᵢ, divided by a commuting cost dᵢⱼ = e^(κτᵢⱼ), where τᵢⱼ is travel time in
-    minutes. Commuting flows follow a gravity equation with semi-elasticity ν = εκ in travel time.
+    minutes. Commuting flows follow a gravity equation with semi-elasticity ν = εκ in travel time. [verified]
     Firms produce with Cobb-Douglas technology in labour and floor space (floor-space share 1 − α)
     at productivity Aⱼ. Floor space is built from capital and land with land share 1 − µ, so
-    floor price Q = χR^(1−µ) for land price R.
+    floor price Q = χR^(1−µ) for land price R. [verified]
     Productivity is Aⱼ = aⱼ·Υⱼ^λ, with Υⱼ the sum of workplace employment densities discounted
     by e^(−δτ). Amenity is Bᵢ = bᵢ·Ωᵢ^η, with Ωᵢ the sum of residence employment densities
     discounted by e^(−ρτ). aⱼ and bᵢ are fundamentals; λ and η the agglomeration elasticities;
-    δ and ρ their decay per minute. A block's floor space goes to commercial use only where the
+    δ and ρ their decay per minute. [verified] A block's floor space goes to commercial use only where the
     commercial price exceeds ξᵢ times the residential price, ξᵢ ≥ 1 being one plus the tax
     equivalent of land-use rules that restrict commercial use. Population moves freely between
-    the city and the wider economy at a reservation utility.
+    the city and the wider economy at a reservation utility. [verified]
+    Each line is the paper's equations (1)–(2), (9)–(10), (13)–(16), (20) and (21), restated. [verified]
   standing: inference
 links:
   - target: ../market-response/agglomeration.yml

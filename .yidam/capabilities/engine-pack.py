@@ -12,8 +12,7 @@ Two parts, held to one rule:
   traffic-design's engine-pack.
 - Effects are curated below. The corpus states each direction as prose in a finding or a
   pathway node, so each entry quotes the text it rests on. No scenario or fixture is curated:
-  the one exported model, Ciccone and Hall's density production function, has no observed target
-  the engine's scenarios can express. The corpus holds no source terms, so the pack has none.
+  no exported model has an observed target the engine's scenarios can express. The corpus holds no source terms, so the pack has none.
 Every source the pack records, generated or curated, is checked as city-engine's check-spans
 checks it: the span appears verbatim in the node file, a text carrying the tier's tag lies
 within 600 bytes of it, and no span carries [open]. A curated entry that fails stops the run; a
@@ -33,14 +32,21 @@ REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 # below map to the schema's spelling of the same unit (city-engine 097b804). Only the `unit`
 # field changes; nothing is converted and the cited span stays the node's text. Any other unit,
 # including one that merely contains a listed word ("percent of gross development value"), is
-# omitted with the unit as the reason.
+# omitted with the unit as the reason. The list is city-engine 25a78f19's.
 SCHEMA_UNITS = ["1", "m", "s", "m/s", "km/h", "m/s^2", "1/m^2", "1/(m*s)", "1/s", "veh", "persons",
                 "%", "ft", "mi", "d", "yr", "degC", "ug/m^3", "dB", "dB/degC", "g/(veh*km)",
-                "min/week"]
+                "min/week", "1/in", "1/ft", "1/yr", "K", "persons/veh", "ln", "index", "count",
+                "thousands", "ln/index", "1/(1000 ft^2 GFA)", "1/(1000 ft^2 GLA)", "1/dwelling",
+                "ft^2", "acre", "min", "h/d", "1/min", "1/(min/mi)", "1/(veh/worker)",
+                "1/(employees/mi^2)", "1/(cents/1000 dollars)", "1/(km/h)", "1/(1000 USD1990)", "1/m",
+                "veh/h", "1/(h*km)", "1/(km*yr)", "m^2/s^2", "deg"]
 SPELLINGS = {
     "dimensionless": "1", "percent": "%", "mile": "mi", "days": "d", "years": "yr", "°C": "degC",
     "µg/m3": "ug/m^3", "µg/m³": "ug/m^3", "dB/°C": "dB/degC", "g km-1 vehicle-1": "g/(veh*km)",
     "minutes/week": "min/week",
+    # A rate per minute, as travel-demand's pack spells it; "of travel time" names which minute,
+    # the time that τ measures in the quantitative city, and changes nothing about the unit.
+    "per minute": "1/min", "per minute of travel time": "1/min",
 }
 UNITS = dict({u: u for u in SCHEMA_UNITS}, **SPELLINGS)
 
@@ -293,6 +299,11 @@ def parameter(path, node):
     stem = os.path.splitext(os.path.basename(path))[0]
     model_stem = os.path.splitext(os.path.basename(model))[0]
     name = stem[len(model_stem) + 1:] if stem.startswith(model_stem + "-") else stem
+    # A last word of the stem that names the node's set is cut, so `delta-division` in the
+    # `division of Berlin, efficient GMM` set is that set's `delta`, as the pooled `delta` is.
+    head, _, last = name.rpartition("-")
+    if head and last in slug(props.get("parameter_set", "")).split("-"):
+        name = head
     name = name.replace("-", "_")
     if not re.fullmatch(r"[a-z][a-z0-9_]*", name):
         return None, f"name {name!r} does not fit the schema's pattern"
@@ -498,7 +509,7 @@ def main():
             "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
             "note": (
                 "Models and parameter sets are generated from the parameter class; effects are curated "
-                "in the capability. No scenario or fixture is curated, because the one exported model has no "
+                "in the capability. No scenario or fixture is curated, because no exported model has an "
                 "observed target the engine's scenarios can express. The corpus holds no source terms. Every span is checked against the corpus at corpus_commit before the pack "
                 "is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
             ),

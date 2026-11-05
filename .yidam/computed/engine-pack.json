@@ -1,13 +1,441 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "ea0ecdb47f0ca28cd83b3b48b4b5985b6a78edf2",
+  "corpus_commit": "05c3e9719eac96deffb79de0371c25047a1f13e3",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
-    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because the one exported model has no observed target the engine's scenarios can express. The corpus holds no source terms. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because no exported model has an observed target the engine's scenarios can express. The corpus holds no source terms. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
   },
   "models": [
+    {
+      "node": "model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml",
+      "label": "Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml",
+        "span": "Workers draw Fréchet-distributed idiosyncratic utility (shape ε) for each pair of residence i",
+        "tier_span": "minutes. Commuting flows follow a gravity equation with semi-elasticity ν = εκ in travel time. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "division-of-berlin-efficient-gmm",
+          "label": "division of Berlin, efficient GMM (doi-10-3982-ecta10876)",
+          "parameters": [
+            {
+              "name": "delta",
+              "symbol": "delta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.3576,
+                "sd": 0.0945
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-division.yml",
+                "span": "value: 0.3576\n  spread: 0.0945",
+                "tier_span": "error 0.0945. [verified]"
+              }
+            },
+            {
+              "name": "epsilon",
+              "symbol": "epsilon",
+              "distribution": {
+                "kind": "normal",
+                "mean": 7.6278,
+                "sd": 0.1085
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon-division.yml",
+                "span": "value: 7.6278\n  spread: 0.1085",
+                "tier_span": "standard error 0.1085. [verified]"
+              }
+            },
+            {
+              "name": "eta",
+              "symbol": "eta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.1441,
+                "sd": 0.008
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-eta-division.yml",
+                "span": "value: 0.1441\n  spread: 0.0080",
+                "tier_span": "density is 0.1441, standard error 0.0080. [verified]"
+              }
+            },
+            {
+              "name": "lambda",
+              "symbol": "lambda",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.0738,
+                "sd": 0.0056
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-lambda-division.yml",
+                "span": "value: 0.0738\n  spread: 0.0056",
+                "tier_span": "density is 0.0738, standard error 0.0056. [verified]"
+              }
+            },
+            {
+              "name": "nu",
+              "symbol": "nu",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.0951,
+                "sd": 0.0016
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-nu-division.yml",
+                "span": "value: 0.0951\n  spread: 0.0016",
+                "tier_span": "error 0.0016. [verified]"
+              }
+            },
+            {
+              "name": "rho",
+              "symbol": "rho",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.8872,
+                "sd": 0.2774
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho-division.yml",
+                "span": "value: 0.8872\n  spread: 0.2774",
+                "tier_span": "error 0.2774. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_alpha",
+              "symbol": "1 − α",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-alpha.yml",
+                "span": "value: 0.20",
+                "tier_span": "and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_beta",
+              "symbol": "1 − β",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-beta.yml",
+                "span": "value: 0.25",
+                "tier_span": "estimated, and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_mu",
+              "symbol": "1 − µ",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml",
+                "span": "value: 0.25",
+                "tier_span": "no spread for it. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reunification-of-berlin-efficient-gmm",
+          "label": "reunification of Berlin, efficient GMM (doi-10-3982-ecta10876)",
+          "parameters": [
+            {
+              "name": "delta",
+              "symbol": "delta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.8896,
+                "sd": 0.3339
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-reunification.yml",
+                "span": "value: 0.8896\n  spread: 0.3339",
+                "tier_span": "error 0.3339. [verified]"
+              }
+            },
+            {
+              "name": "epsilon",
+              "symbol": "epsilon",
+              "distribution": {
+                "kind": "normal",
+                "mean": 7.7926,
+                "sd": 0.1152
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon-reunification.yml",
+                "span": "value: 7.7926\n  spread: 0.1152",
+                "tier_span": "7.7926, standard error 0.1152. [verified]"
+              }
+            },
+            {
+              "name": "eta",
+              "symbol": "eta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.074,
+                "sd": 0.0287
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-eta-reunification.yml",
+                "span": "value: 0.0740\n  spread: 0.0287",
+                "tier_span": "employment density is 0.0740, standard error 0.0287. [verified]"
+              }
+            },
+            {
+              "name": "lambda",
+              "symbol": "lambda",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.0449,
+                "sd": 0.0071
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-lambda-reunification.yml",
+                "span": "value: 0.0449\n  spread: 0.0071",
+                "tier_span": "density is 0.0449, standard error 0.0071. [verified]"
+              }
+            },
+            {
+              "name": "nu",
+              "symbol": "nu",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.1011,
+                "sd": 0.0016
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-nu-reunification.yml",
+                "span": "value: 0.1011\n  spread: 0.0016",
+                "tier_span": "standard error 0.0016. [verified]"
+              }
+            },
+            {
+              "name": "rho",
+              "symbol": "rho",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.5532,
+                "sd": 0.3699
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho-reunification.yml",
+                "span": "value: 0.5532\n  spread: 0.3699",
+                "tier_span": "error 0.3699. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_alpha",
+              "symbol": "1 − α",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-alpha.yml",
+                "span": "value: 0.20",
+                "tier_span": "and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_beta",
+              "symbol": "1 − β",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-beta.yml",
+                "span": "value: 0.25",
+                "tier_span": "estimated, and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_mu",
+              "symbol": "1 − µ",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml",
+                "span": "value: 0.25",
+                "tier_span": "no spread for it. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "pooled-efficient-gmm-division-and-reunification-of-berlin",
+          "label": "pooled efficient GMM, division and reunification of Berlin (doi-10-3982-ecta10876)",
+          "parameters": [
+            {
+              "name": "delta",
+              "symbol": "delta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.3594,
+                "sd": 0.0724
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml",
+                "span": "value: 0.3594\n  spread: 0.0724",
+                "tier_span": "reunification alone 0.8896. [verified]"
+              }
+            },
+            {
+              "name": "epsilon",
+              "symbol": "epsilon",
+              "distribution": {
+                "kind": "normal",
+                "mean": 7.7143,
+                "sd": 0.1049
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon.yml",
+                "span": "value: 7.7143\n  spread: 0.1049",
+                "tier_span": "residence and workplace pairs is 7.7143, standard error 0.1049. [verified]"
+              }
+            },
+            {
+              "name": "eta",
+              "symbol": "eta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.1444,
+                "sd": 0.0073
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-eta.yml",
+                "span": "value: 0.1444\n  spread: 0.0073",
+                "tier_span": "alone gives 0.1441 and reunification alone 0.0740. [verified]"
+              }
+            },
+            {
+              "name": "lambda",
+              "symbol": "lambda",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.0657,
+                "sd": 0.0048
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-lambda.yml",
+                "span": "value: 0.0657\n  spread: 0.0048",
+                "tier_span": "standard error 0.0048. Division alone gives 0.0738 and reunification alone 0.0449. [verified]"
+              }
+            },
+            {
+              "name": "nu",
+              "symbol": "nu",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.0987,
+                "sd": 0.0016
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-nu.yml",
+                "span": "value: 0.0987\n  spread: 0.0016",
+                "tier_span": "travel time is 0.0987 per minute, standard error 0.0016. [verified]"
+              }
+            },
+            {
+              "name": "rho",
+              "symbol": "rho",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.7376,
+                "sd": 0.1622
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho.yml",
+                "span": "value: 0.7376\n  spread: 0.1622",
+                "tier_span": "reunification alone 0.5532, which is not significant. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_alpha",
+              "symbol": "1 − α",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-alpha.yml",
+                "span": "value: 0.20",
+                "tier_span": "and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_beta",
+              "symbol": "1 − β",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-beta.yml",
+                "span": "value: 0.25",
+                "tier_span": "estimated, and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_mu",
+              "symbol": "1 − µ",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml",
+                "span": "value: 0.25",
+                "tier_span": "no spread for it. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
     {
       "node": "model/ciccone-hall-density-production.yml",
       "label": "Ciccone–Hall Density Production Function",
