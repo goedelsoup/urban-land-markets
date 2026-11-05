@@ -14,6 +14,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-05
     from: 0
+    readings:
+      - sha256: 5fc92b162ece77c1e42e3574743548d6e015efc838e304e1f85212a80abd66ff
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # GLA Development Appraisal Toolkit — Guidance Notes (2015)
