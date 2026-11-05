@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://www.local.gov.uk/sites/default/files/documents/viability-testing-local-p-42b.pdf
     description: the PDF on the Local Government Association's site
+artifacts:
+  - sha256: 48b8262f6a3f3f187b2e6c80c40f69f56f00485479920c7db22802823b5f44ec
+    bytes: 7148825
+    media_type: application/pdf
+    retrieved: 2026-11-05
+    from: 0
 ---
 
 # Viability Testing Local Plans (the Harman report)
