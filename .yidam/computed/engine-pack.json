@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "fc5f7e77ddf5651c67c9cf2f0911986c7cc3755c",
+  "corpus_commit": "adfab44c79a2bcbc817d25b766ea869a366feff0",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
@@ -492,7 +492,7 @@
       "formulation": {
         "node": "model/residual-land-value-pro-forma.yml",
         "span": "RLV = GDV − (construction cost + professional fees + finance cost + developer profit),",
-        "tier_span": "[inference]"
+        "tier_span": "period. [inference]"
       },
       "parameter_sets": [
         {
@@ -529,7 +529,7 @@
               "source": {
                 "node": "parameter/residual-land-value-pro-forma-landowner-premium.yml",
                 "span": "lower: 10\n  upper: 20",
-                "tier_span": "[inference]",
+                "tier_span": "read. [inference]",
                 "note": "A band guidance prescribes for appraisals, not a range observed; bounds only, with no central value and nothing saying values inside it are equally likely."
               }
             },

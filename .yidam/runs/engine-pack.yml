@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 5ec73d5f371ef75de676ef9f7b8616f772793449c792ec92086ddb98616ab2db
+input_state: f9a920f215fd24a46291dd6670b6f44807b8446f30e5697fb96494f53d8851c8
 input:
-  commit: fc5f7e77ddf5651c67c9cf2f0911986c7cc3755c
+  commit: adfab44c79a2bcbc817d25b766ea869a366feff0
   manifest_sha256: da3bfc7916c5f6763ec77b922ad857d27d90b63de44075be488390a890f8701f
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -54,7 +54,7 @@ input:
   - path: .yidam/corpus/model/hedonic-price-function.yml
     sha256: 6046bb2c4c442f798820a274569718bba8a1251151cdfd4db8b07ba645a3d637
   - path: .yidam/corpus/model/residual-land-value-pro-forma.yml
-    sha256: 880fcf2373693072e15da2d349a2793691dfb9096012563e173c23d1efc7d340
+    sha256: bb52253568893cfd36731805d8de1317c9e7c8d8e9b5510c25fbf8720d4f5333
   - path: .yidam/corpus/model/rosen-roback-spatial-equilibrium.yml
     sha256: df88a4c4f153d35bf479c55d525fce15f4be5a0834d9754c647568676ad62bcb
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -144,7 +144,7 @@ input:
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-gdv.yml
     sha256: cb3dbb3039bafa79780179d1e6342e9f434ed02c0fcd5288aeb262b7b81f5f53
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-landowner-premium.yml
-    sha256: 815a5db90c1d24457d80706cc4b066c20a00258f421946c67e13e348cee88577
+    sha256: 6f6862242c22f5fbd8ae8b7ea33104f16df86656135265aedd869a8607a44efd
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-professional-fees.yml
     sha256: 79a08b885aaf444d143959a9a41b88376bdc00a1d7f3b302a847babbce70ee05
   - path: .yidam/corpus/policy-instrument/land-use-regulation.yml
@@ -155,12 +155,12 @@ input:
     sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
     sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
-  resolved_graph_sha256: 810b2020940209193406f7a025bab30b29ca52eb0e7e80197166f68c681a7d62
+  resolved_graph_sha256: c5911e9ef467547c4bb785835b06a33ff9f4979aa43ae4b5b3f1d70e904d87b6
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: c9d3e4d2ea37a578205b7ce03df880f92d24bd09544d8f7fb3d59d909aef3c88
+  sha256: 07f73c74613635d00ad83f0ad79d8a2ccd135c9b1c24b257c0938819445325f1
 - path: .yidam/computed/engine-pack.json
-  sha256: 729abd60d431ea851f7a92cac0d1a309ac38983f175a5275531dd6a50cb1f9c8
+  sha256: 403fb4b4c0d9950d0b0159027e0722d5b4ddb79a007b8efa9bd59d132c7b3784
