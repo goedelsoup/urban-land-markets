@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "05c3e9719eac96deffb79de0371c25047a1f13e3",
+  "corpus_commit": "adfab44c79a2bcbc817d25b766ea869a366feff0",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
@@ -477,6 +477,77 @@
                 "node": "parameter/ciccone-hall-density-production-theta.yml",
                 "span": "value: 1.052\n  spread: 0.010",
                 "tier_span": "Across US states in 1988–1989, the IV estimate of θ is 1.052, standard error .010. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/residual-land-value-pro-forma.yml",
+      "label": "Residual Land Value Pro Forma",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/residual-land-value-pro-forma.yml",
+        "span": "RLV = GDV − (construction cost + professional fees + finance cost + developer profit),",
+        "tier_span": "period. [inference]"
+      },
+      "parameter_sets": [
+        {
+          "id": "english-viability-guidance",
+          "label": "English viability guidance (uk-ppg-viability)",
+          "parameters": [
+            {
+              "name": "developer_profit",
+              "symbol": "developer_profit",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 20
+              },
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-developer-profit.yml",
+                "span": "lower: 15\n  upper: 20",
+                "tier_span": "affordable housing sold at a known value. [verified]",
+                "note": "A band guidance prescribes for appraisals, not a range observed; bounds only, with no central value and nothing saying values inside it are equally likely."
+              }
+            },
+            {
+              "name": "landowner_premium",
+              "symbol": "landowner_premium",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 10,
+                "max": 20
+              },
+              "unit": "%",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-landowner-premium.yml",
+                "span": "lower: 10\n  upper: 20",
+                "tier_span": "read. [inference]",
+                "note": "A band guidance prescribes for appraisals, not a range observed; bounds only, with no central value and nothing saying values inside it are equally likely."
+              }
+            },
+            {
+              "name": "professional_fees",
+              "symbol": "professional_fees",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 8,
+                "max": 20
+              },
+              "unit": "%",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-professional-fees.yml",
+                "span": "lower: 8\n  upper: 20",
+                "tier_span": "read here as a share of construction cost. [inference]",
+                "note": "A band guidance prescribes for appraisals, not a range observed; bounds only, with no central value and nothing saying values inside it are equally likely."
               }
             }
           ]

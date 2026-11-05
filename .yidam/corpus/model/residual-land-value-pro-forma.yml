@@ -18,15 +18,47 @@ description: |
   of gross floor area in 2014, about 2,000–3,800 per square metre of usable space, while Beijing
   sold for over 35,000 by 2016 and its land for 23,385 per square metre of floor area in 2014
   (Glaeser, Huang, Ma and Shleifer 2017). [verified] Read as a residual, land took about
-  two-thirds of Beijing's price, though the figures are of different years. [inference] The model is used in practice more than it is tested as an account of when
-  building happens; how well it predicts actual construction is [open].
+  two-thirds of Beijing's price, though the figures are of different years. [inference] The
+  model is used in practice more than it is tested as an account of when building happens; how
+  well it predicts actual construction is [open].
+  Practice times the flows in different ways. Homes England's appraisal tool runs a monthly cash
+  flow. Costs and revenues are spread evenly between their entered dates, and building fees are
+  paid half at construction start and half across the build. Land is paid at the appraisal date
+  and profit is taken at the end. Interest is charged each month on the cumulative negative
+  balance, and the surplus at completion is discounted to the start at the same rate.
+  [verified] The GLA's basic toolkit instead charges a yearly rate over the build period on half
+  the build cost. The Harman report calls it a common error to charge interest on build costs
+  alone, leaving out land and infrastructure. [verified] For costs spread evenly over a period,
+  interest on half of them for the whole period comes to the same first-order cost as on all of
+  them from its midpoint. Monthly and continuous compounding differ little at single-digit
+  rates. [inference] No source held says when costs fall other than evenly, or gives the monthly
+  rate's relation to the annual one, so the cost profile beyond an even spread is [open].
+  Where prices are known only against cost, Glaeser and Gyourko (2018) measure them against a
+  minimum profitable production cost: land plus construction, times 1.17, with land at 20% of
+  the sum. [verified] That cost is 1.4625 times construction alone. A ratio of 1 on their
+  measure is a price about 1.46 times the cost of building, and their 17% margin on cost is
+  14.5% of price, just under the guidance's 15–20% of GDV. [inference] In 2013, 40.3% of US
+  single-family homes stood at 0.75 of that cost or below, 33.3% at 0.75–1.25, 16.2% at 1.25–2
+  and 10.2% above 2. [verified] Manhattan condominiums sold for over twice an upper bound on the
+  marginal cost of building up in 2001–2002 (Glaeser, Gyourko and Saks 2005). In China's typical
+  cities, construction was under 30% of price (Glaeser, Huang, Ma and Shleifer 2017). [verified]
+  The model says whether new floor pays, not how much is built. [inference] The nearest the
+  corpus holds at the scale of a building is the elasticity of a tall building's height to the
+  land price beneath it in Chicago: 0.311 for residential and 0.478 for commercial buildings in
+  2000 (Ahlfeldt and McMillen 2018). [verified] That compares buildings standing across the
+  city, not the rate at which a block adds floor once building pays. [inference] At the scale of
+  a metro, metros priced at 1.5 times cost or more built under 15% of their 2000 stock over
+  2000–2013. [verified] How fast a block adds floor when its residual turns positive is [open].
 properties:
   model_family: pro-forma
   formulation: |
     RLV = GDV − (construction cost + professional fees + finance cost + developer profit),
-    with each outflow and inflow discounted to the date of land purchase over the build period.
+    with each outflow and inflow discounted to the date of land purchase over the build
+    period. [inference]
     Development proceeds when RLV exceeds the site's existing-use value plus a premium the
-    landowner requires to sell.
+    landowner requires to sell. [inference]
+    The residual and the existing-use-plus-premium benchmark are English viability practice's
+    (PPG paragraphs 012–016; Homes England's appraisal tool in its residual mode). [verified]
   standing: inference
 links:
   - target: ../../catalog/uk-ppg-viability.md
@@ -36,6 +68,18 @@ links:
   - target: ../../catalog/doi-10-1162-rest-a-00650.md
     relationship: cites
   - target: ../../catalog/doi-10-1257-jep-31-1-93.md
+    relationship: cites
+  - target: ../../catalog/lhdg-2012-viability-testing-local-plans.md
+    relationship: cites
+  - target: ../../catalog/homes-england-2023-dat-user-manual.md
+    relationship: cites
+  - target: ../../catalog/gla-2015-toolkit-guidance-notes.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-jep-32-1-3.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1086-429979.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1162-rest-a-00734.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

@@ -31,8 +31,8 @@ REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 # Corpus unit → schema unit. A unit that is the schema's own maps to itself, and the spellings
 # below map to the schema's spelling of the same unit (city-engine 097b804). Only the `unit`
 # field changes; nothing is converted and the cited span stays the node's text. Any other unit,
-# including one that merely contains a listed word ("percent of gross development value"), is
-# omitted with the unit as the reason. The list is city-engine 25a78f19's.
+# including one that merely contains a listed word, is omitted with the unit as the reason; a
+# "percent of" maps to % only where it is listed below. The list is city-engine 25a78f19's.
 SCHEMA_UNITS = ["1", "m", "s", "m/s", "km/h", "m/s^2", "1/m^2", "1/(m*s)", "1/s", "veh", "persons",
                 "%", "ft", "mi", "d", "yr", "degC", "ug/m^3", "dB", "dB/degC", "g/(veh*km)",
                 "min/week", "1/in", "1/ft", "1/yr", "K", "persons/veh", "ln", "index", "count",
@@ -47,7 +47,15 @@ SPELLINGS = {
     # A rate per minute, as travel-demand's pack spells it; "of travel time" names which minute,
     # the time that τ measures in the quantitative city, and changes nothing about the unit.
     "per minute": "1/min", "per minute of travel time": "1/min",
+    # A percent of one of the pro forma's own terms. The base is the formulation's, which the
+    # pack exports beside it, and the schema's % carries a percent as stated.
+    "percent of gross development value": "%", "percent of construction cost": "%",
+    "percent of existing-use value": "%",
 }
+# The note a prescribed band carries. The schema has no kind for a band guidance sets, and its
+# observed-range is the one that gives bounds and is never sampled as if uniform.
+STATED_RANGE_NOTE = ("A band guidance prescribes for appraisals, not a range observed; bounds only, "
+                     "with no central value and nothing saying values inside it are equally likely.")
 UNITS = dict({u: u for u in SCHEMA_UNITS}, **SPELLINGS)
 
 # model.ont.yml model_family → the levels the model serves (the schema's fidelity values).
@@ -323,6 +331,9 @@ def parameter(path, node):
     elif dist == "swept" and "value" in props:
         entry["value"] = props["value"]
         span = value_span(text, ["value"])
+    elif dist == "stated-range" and "lower" in props and "upper" in props:
+        entry["distribution"] = {"kind": "observed-range", "min": props["lower"], "max": props["upper"]}
+        span = value_span(text, ["lower", "upper"])
     else:
         return None, f"distribution {dist} without the values the schema needs for it"
     if span is None:
@@ -330,7 +341,8 @@ def parameter(path, node):
     governing = tag_span(text, tier, span)
     if governing is None:
         return None, f"no [{tier}] within {REACH} bytes of its value"
-    entry.update({"unit": unit, "tier": tier, "source": src(path, span, governing)})
+    note = STATED_RANGE_NOTE if dist == "stated-range" else None
+    entry.update({"unit": unit, "tier": tier, "source": src(path, span, governing, note)})
     if dist == "swept" and "lower" in props and "upper" in props:
         range_span = value_span(text, ["lower", "upper"])
         range_tag = tag_span(text, tier, range_span) if range_span else None

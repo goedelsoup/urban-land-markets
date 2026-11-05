@@ -9,6 +9,7 @@ description: |
   require is [open]. It gives no central value, and nothing in it says values inside the band
   are equally likely. [inference]
 properties:
+  parameter_set: English viability guidance
   symbol: developer_profit
   lower: 15
   upper: 20

@@ -1,0 +1,34 @@
+class: parameter
+label: Pro Forma — Professional Fees
+description: |
+  Design, planning and other professional fees "can range from 8-10% for straightforward sites
+  to 20% for the most complex, multi-phase sites", in the Harman report's advice on testing
+  Local Plans in England (../../catalog/lhdg-2012-viability-testing-local-plans.md, Appendix
+  B). [verified] Homes England's appraisal tool and the GLA's toolkit both take fees as a
+  percentage of building cost, and the GLA's notes use 12% as their example
+  (../../catalog/homes-england-2023-dat-user-manual.md section 4.9,
+  ../../catalog/gla-2015-toolkit-guidance-notes.md C8.1). [verified] The Harman sentence states
+  no base. It follows a passage on fees set as a share of house-building costs, so the band is
+  read here as a share of construction cost. [inference] Like the developer's profit, it is
+  advice for appraisals, not a measure of fees paid. It gives no central value and does not say
+  that values inside the band are equally likely. [inference]
+properties:
+  parameter_set: English viability guidance
+  symbol: professional_fees
+  lower: 8
+  upper: 20
+  unit: percent of construction cost
+  distribution: stated-range
+  basis: standard
+  standing: inference
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../../catalog/lhdg-2012-viability-testing-local-plans.md
+    relationship: cites
+  - target: ../../catalog/homes-england-2023-dat-user-manual.md
+    relationship: cites
+  - target: ../../catalog/gla-2015-toolkit-guidance-notes.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
