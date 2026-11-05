@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/646b8a11a726f60013cebbcc/Development_Appraisal_Tool_User_Manual__version_4.1.pdf
     description: the PDF on GOV.UK's asset store
+artifacts:
+  - sha256: 5cd6a8d90c0e64b243fd80490ca57f13d3e9f24c1427d421507f90b15073d013
+    bytes: 787410
+    media_type: application/pdf
+    retrieved: 2026-11-05
+    from: 0
 ---
 
 # Homes England Development Appraisal Tool — User Manual v4.1
