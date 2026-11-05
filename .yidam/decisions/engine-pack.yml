@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating parameters from the parameter class and holding every quoted span to the corpus before it writes; against city-engine 25a78f19 it exports two models, the quantitative city in three Berlin sets of nine, and four effects, one with a magnitude
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating parameters from the parameter class and holding every quoted span to the corpus before it writes; against city-engine 25a78f19 it exports three models (the quantitative city in three Berlin sets of nine, and the residual land value pro forma with three bands from English viability guidance) and four effects, one with a magnitude
 context: |
   city-engine lists urban-land-markets among its corpora and checks every span a pack quotes
   against the corpus at the pack's commit. traffic-design already publishes its pack through an
@@ -57,11 +57,16 @@ decision: |
       1/min as travel-demand's pack maps it, and so on). `per minute of travel time` is mapped to
       1/min too: the qualifier names the minute τ measures and converts nothing. Only the unit
       field changes.
-      Nothing is converted, and a unit that merely contains a listed word, such as "percent of
-      gross development value", does not map. A parameter in any other unit is omitted, with the
-      unit as the reason;
+      A percent of one of the pro forma's own terms (`percent of gross development value`, `of
+      construction cost`, `of existing-use value`) maps to %. The schema's % carries a percent as
+      stated, and its base is the formulation's, exported beside it. Nothing is converted, and a
+      unit that merely contains a listed word does not map unless it is listed. A parameter in
+      any other unit is omitted, with the unit as the reason;
     - its distribution has what the schema needs. Point gives a value, normal a mean and sd, and
-      uniform a min and max. Swept with a value gives that value. Anything else is omitted.
+      uniform a min and max. Swept with a value gives that value. A stated-range, a band a
+      source prescribes, gives a min and max as `observed-range`. That is the schema's only kind
+      that gives bounds and is never sampled as uniform. Its source carries a note that the band
+      is prescribed, not observed. Anything else is omitted.
     Its source span is its own value lines, governed by the first line carrying its tag within
     600 bytes. Its name is its file stem after the model's. A last word that names its
     `parameter_set` is cut, so `delta-division`, in the division set, is that set's `delta`.
@@ -95,20 +100,23 @@ decision: |
     the run, and a generated parameter that fails is omitted and listed. The models the pack
     names, and their sets, are checked to exist before it is written.
 
-  Against city-engine 25a78f19, the run exports 2 models, 4 parameter sets, 29 parameters,
+  Against city-engine 25a78f19, the run exports 3 models, 5 parameter sets, 32 parameters,
   0 scenarios, 0 fixtures, 0 source terms and 4 effects, 1 with a magnitude. The models are
   Ciccone and Hall's density production function, one set of 2, and Ahlfeldt, Redding, Sturm
   and Wolf's quantitative city, three sets of 9. Its sets are the pooled, division and
   reunification fits of Table 5. Each holds ν, ε, λ, δ, η and ρ as normal distributions, ν, δ
   and ρ in 1/min, and the three chosen shares 1 − α, 1 − β and 1 − µ. The shares carry no
-  parameter_set and so join every set. It omits 12 of the 40 parameter nodes:
-  - standing is open: 10;
-  - unit 'log house price per point of 4th-grade MEAP reading-plus-mathematics score': 1;
-  - unit 'percent of gross development value': 1.
-  It omits 5 models. heblich-redding-sturm-commuting-gravity-city is left out because no
-  formulation line carries a tag. alonso-muth-mills-bid-rent, hedonic-price-function,
-  residual-land-value-pro-forma and rosen-roback-spatial-equilibrium are left out because no
-  parameter of theirs is exported.
+  parameter_set and so join every set. The residual land value pro forma has one set,
+  English viability guidance. It holds developer profit at 15–20% of GDV, professional fees at
+  8–20% of construction cost and the landowner's premium at 10–20% of existing-use value, each
+  as an observed-range of bounds. GDV, construction cost, finance rate, build period and
+  existing-use value stay open and out. It omits 12 of the 43 parameter nodes:
+  - standing is open: 11;
+  - unit 'log house price per point of 4th-grade MEAP reading-plus-mathematics score': 1.
+  It omits 4 models. heblich-redding-sturm-commuting-gravity-city is left out because no
+  formulation line carries a tag. alonso-muth-mills-bid-rent, hedonic-price-function and
+  rosen-roback-spatial-equilibrium are left out because no parameter of theirs is
+  exported.
 rationale: |
   A pack the engine can check is worth more small than large. Each entry it carries is a
   sentence in the corpus at a named commit, so when the text moves, the run fails rather than
