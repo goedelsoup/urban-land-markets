@@ -53,8 +53,8 @@ properties:
   model_family: pro-forma
   formulation: |
     RLV = GDV − (construction cost + professional fees + finance cost + developer profit),
-    with each outflow and inflow discounted to the date of land purchase over the build period.
-    [inference]
+    with each outflow and inflow discounted to the date of land purchase over the build
+    period. [inference]
     Development proceeds when RLV exceeds the site's existing-use value plus a premium the
     landowner requires to sell. [inference]
     The residual and the existing-use-plus-premium benchmark are English viability practice's

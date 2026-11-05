@@ -9,9 +9,9 @@ description: |
   unreasonable". In the other, a scheme yielding "less than 12% above the existing use value"
   was "8% below the generally accepted margin"
   (../../catalog/gla-2015-toolkit-guidance-notes.md, pages 11–12). [verified] So two
-  inspectors accepted a premium of 10% and implied one of 20%. That is two site decisions quoted
-  second-hand, not a measure of what landowners require, and the appeals were not read.
-  [inference] The band is the span between them. It has no central value. [inference]
+  inspectors accepted a premium of 10% and implied one of 20%. That is two site decisions
+  quoted second-hand, not a measure of what landowners require, and the appeals were not
+  read. [inference] The band is the span between them, with no central value. [inference]
 properties:
   parameter_set: English viability guidance
   symbol: landowner_premium
