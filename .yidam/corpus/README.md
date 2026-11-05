@@ -145,7 +145,7 @@ Sorted by: kind, then alphabetically.
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 2 | 6v / 2i / 1o | — | 28 |
 | [heblich-redding-sturm-commuting-gravity-city.yml](model/heblich-redding-sturm-commuting-gravity-city.yml) | model | Heblich–Redding–Sturm Commuting-Gravity City Model | 6 | 4v / 3i / 0o | — | 50 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 5 | 2v / 4i / 1o | — | 42 |
-| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 5 | 3v / 5i / 1o | — | 41 |
+| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 11 | 11v / 11i / 3o | — | 85 |
 | [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 9 | 9v / 4i / 1o | — | 73 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-delta-division.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-division.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ), Division | 4 | 1v / 1i / 0o | — | 25 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-delta-reunification.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-reunification.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ), Reunification | 4 | 1v / 1i / 0o | — | 25 |
@@ -184,9 +184,12 @@ Sorted by: kind, then alphabetically.
 | [hedonic-price-function-beta-test-score.yml](parameter/hedonic-price-function-beta-test-score.yml) | parameter | Hedonic Price Function — Coefficient on Elementary Test Score (β_test) | 5 | 3v / 3i / 1o | — | 34 |
 | [residual-land-value-pro-forma-build-period.yml](parameter/residual-land-value-pro-forma-build-period.yml) | parameter | Pro Forma — Build Period | 2 | 0v / 1i / 1o | — | 17 |
 | [residual-land-value-pro-forma-construction-cost.yml](parameter/residual-land-value-pro-forma-construction-cost.yml) | parameter | Pro Forma — Construction Cost | 3 | 1v / 1i / 1o | — | 23 |
-| [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 25 |
-| [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 2 | 0v / 0i / 1o | — | 18 |
+| [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 26 |
+| [residual-land-value-pro-forma-existing-use-value.yml](parameter/residual-land-value-pro-forma-existing-use-value.yml) | parameter | Pro Forma — Existing-Use Value | 4 | 1v / 0i / 1o | — | 23 |
+| [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 4 | 2v / 0i / 1o | — | 27 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
+| [residual-land-value-pro-forma-landowner-premium.yml](parameter/residual-land-value-pro-forma-landowner-premium.yml) | parameter | Pro Forma — Landowner Premium | 5 | 2v / 2i / 0o | — | 34 |
+| [residual-land-value-pro-forma-professional-fees.yml](parameter/residual-land-value-pro-forma-professional-fees.yml) | parameter | Pro Forma — Professional Fees | 5 | 2v / 2i / 0o | — | 34 |
 | [german-rent-brake.yml](policy-instrument/german-rent-brake.yml) | policy-instrument | German Rent Brake (Mietpreisbremse) | 6 | 7v / 3i / 1o | 0v / 2i / 0o | 51 |
 | [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 25 | 39v / 29i / 9o | — | 244 |
 | [saint-paul-rent-control.yml](policy-instrument/saint-paul-rent-control.yml) | policy-instrument | Saint Paul Rent Control (2021 ordinance) | 4 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |
