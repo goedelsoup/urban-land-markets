@@ -3,8 +3,13 @@ label: Pro Forma — Finance Rate
 description: |
   No source gives a value for the finance rate at which outflows and inflows are discounted
   over the build period; its value is [open]. The formulation names finance cost in words and
-  gives no symbol. The old parameter list wrote its dimension as an annual interest rate. No
-  catalog entry is cited; none is held.
+  gives no symbol. The old parameter list wrote its dimension as an annual interest rate.
+  Homes England's appraisal tool leaves the rate to the user. Where costs and values are
+  current, it cites RICS for a rate net of inflation, "much lower than a bank rate"
+  (../../catalog/homes-england-2023-dat-user-manual.md, section 4.12). [verified] The GLA's
+  toolkit discounts its cash flow at about 3%, the rate of inflation, and leaves the interest
+  rate to the user (../../catalog/gla-2015-toolkit-guidance-notes.md, AN7). [verified] How
+  either charges interest over the build period is on the model node.
 properties:
   symbol: finance_rate
   unit: unstated
@@ -14,5 +19,9 @@ properties:
 links:
   - target: ../model/residual-land-value-pro-forma.yml
     relationship: parameter-of
+  - target: ../../catalog/homes-england-2023-dat-user-manual.md
+    relationship: cites
+  - target: ../../catalog/gla-2015-toolkit-guidance-notes.md
+    relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
