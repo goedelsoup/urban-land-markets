@@ -1,0 +1,25 @@
+class: parameter
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Residential Decay (ρ), Division
+description: |
+  Estimated by efficient GMM on Berlin's division alone, 1936 to 1986 (Table 5, column 1), the
+  rate at which residential spillovers decay with travel time is 0.8872 per minute, standard
+  error 0.2774. [verified] Reading the standard error as a normal spread is conventional, not
+  stated. [inference]
+properties:
+  symbol: rho
+  parameter_set: division of Berlin, efficient GMM
+  value: 0.8872
+  spread: 0.2774
+  unit: per minute of travel time
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: parameter-of
+  - target: ../finding/ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

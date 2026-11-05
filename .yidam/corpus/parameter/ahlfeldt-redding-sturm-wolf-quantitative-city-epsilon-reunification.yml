@@ -1,0 +1,25 @@
+class: parameter
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Commuting Heterogeneity (ε), Reunification
+description: |
+  Estimated by efficient GMM on Berlin's reunification alone, 1986 to 2006 (Table 5, column 2),
+  the Fréchet shape of workers' idiosyncratic utility over residence and workplace pairs is
+  7.7926, standard error 0.1152. [verified] Reading the standard error as a normal spread is
+  conventional, not stated. [inference]
+properties:
+  symbol: epsilon
+  parameter_set: reunification of Berlin, efficient GMM
+  value: 7.7926
+  spread: 0.1152
+  unit: dimensionless
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: parameter-of
+  - target: ../finding/ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

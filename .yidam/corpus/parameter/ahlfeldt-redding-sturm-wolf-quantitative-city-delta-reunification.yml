@@ -1,0 +1,25 @@
+class: parameter
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ), Reunification
+description: |
+  Estimated by efficient GMM on Berlin's reunification alone, 1986 to 2006 (Table 5, column 2),
+  the rate at which production spillovers decay with travel time is 0.8896 per minute, standard
+  error 0.3339. [verified] Reading the standard error as a normal spread is conventional, not
+  stated. [inference]
+properties:
+  symbol: delta
+  parameter_set: reunification of Berlin, efficient GMM
+  value: 0.8896
+  spread: 0.3339
+  unit: per minute of travel time
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: parameter-of
+  - target: ../finding/ahlfeldt-et-al-2015-berlin-agglomeration-gmm.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
