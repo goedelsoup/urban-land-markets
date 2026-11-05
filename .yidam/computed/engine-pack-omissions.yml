@@ -1,24 +1,30 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: ea0ecdb47f0ca28cd83b3b48b4b5985b6a78edf2
+input_commit: 05c3e9719eac96deffb79de0371c25047a1f13e3
 exported:
-  models: 1
-  parameter_sets: 1
-  parameters: 2
+  models: 2
+  parameter_sets: 4
+  parameters: 29
   scenarios: 0
   fixtures: 0
   effects: 4
   effect_magnitudes: 1
   source_terms: 0
 models:
+  - model: model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    sets: [division-of-berlin-efficient-gmm, reunification-of-berlin-efficient-gmm, pooled-efficient-gmm-division-and-reunification-of-berlin]
   - model: model/ciccone-hall-density-production.yml
     sets: [nonlinear-iv-1988-1989]
 omitted_models:
   - node: model/alonso-muth-mills-bid-rent.yml
     reason: "no parameter of it is exported"
+  - node: model/heblich-redding-sturm-commuting-gravity-city.yml
+    reason: "no formulation line carries [verified] or [inference]"
   - node: model/hedonic-price-function.yml
     reason: "no parameter of it is exported"
   - node: model/residual-land-value-pro-forma.yml
+    reason: "no parameter of it is exported"
+  - node: model/rosen-roback-spatial-equilibrium.yml
     reason: "no parameter of it is exported"
 omitted_parameters:
   - node: parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml
