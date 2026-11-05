@@ -14,6 +14,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-05
     from: 0
+    readings:
+      - sha256: d320738999bd3266d37684b414215b709a95600caa45c916505d4b484b7aec73
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # Viability Testing Local Plans (the Harman report)
