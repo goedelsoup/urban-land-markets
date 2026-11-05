@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 6de7e69182a7f38540ae651b895d95482a2d1aad17b86e74fb7ae50deb65b10a
+input_state: 5ec73d5f371ef75de676ef9f7b8616f772793449c792ec92086ddb98616ab2db
 input:
-  commit: 05c3e9719eac96deffb79de0371c25047a1f13e3
+  commit: fc5f7e77ddf5651c67c9cf2f0911986c7cc3755c
   manifest_sha256: da3bfc7916c5f6763ec77b922ad857d27d90b63de44075be488390a890f8701f
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -26,7 +26,7 @@ input:
   - .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 45d0f5cefe49d7d76ae16d0b08c99cb1940a5a028e9aa78ecea261ad16808e9f
+    sha256: 32fc857cd0874671437425fd4772a21505770d44509cf9a4e3d9b884fbea94f9
   - path: .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
     sha256: 5c5a1e6f0f5ec2e065f6714c89bec16f809360f1906d1bc2f49d3d8f57326ab2
   - path: .yidam/corpus/finding/black-1999-school-boundary-premium.yml
@@ -54,7 +54,7 @@ input:
   - path: .yidam/corpus/model/hedonic-price-function.yml
     sha256: 6046bb2c4c442f798820a274569718bba8a1251151cdfd4db8b07ba645a3d637
   - path: .yidam/corpus/model/residual-land-value-pro-forma.yml
-    sha256: ce9ec3a7a3a555d2fc45cb6c176043468fe51d31cf9bc62df18326aa40a520ae
+    sha256: 880fcf2373693072e15da2d349a2793691dfb9096012563e173c23d1efc7d340
   - path: .yidam/corpus/model/rosen-roback-spatial-equilibrium.yml
     sha256: df88a4c4f153d35bf479c55d525fce15f4be5a0834d9754c647568676ad62bcb
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -136,11 +136,17 @@ input:
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-construction-cost.yml
     sha256: 192d7f62e85b8932d303761eaed0061063ed8e5fe2109dff88c5e3e90a8d0bdf
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-developer-profit.yml
-    sha256: 4ba2e61dce5dc43d71b4ef4708fe37138f2cbf42f51bfee541212d2f53c34bac
+    sha256: 8eb61617fb9afde07f6584d60c6229cf2c763ae5b28cb528f1e1bc034d65acb9
+  - path: .yidam/corpus/parameter/residual-land-value-pro-forma-existing-use-value.yml
+    sha256: 76332139b9d628410fec58ac077117af32d17cdc105b281a43e662bd48343999
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-finance-rate.yml
-    sha256: 39d24f8ba750e9e2dc6daacca24bd09c67fd9c8a6833c8f7ef95eca2bc31989a
+    sha256: 2144f17031b2029ad19064a4fb930137a08422e53ae86115e1cb39afa69706f1
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-gdv.yml
     sha256: cb3dbb3039bafa79780179d1e6342e9f434ed02c0fcd5288aeb262b7b81f5f53
+  - path: .yidam/corpus/parameter/residual-land-value-pro-forma-landowner-premium.yml
+    sha256: 815a5db90c1d24457d80706cc4b066c20a00258f421946c67e13e348cee88577
+  - path: .yidam/corpus/parameter/residual-land-value-pro-forma-professional-fees.yml
+    sha256: 79a08b885aaf444d143959a9a41b88376bdc00a1d7f3b302a847babbce70ee05
   - path: .yidam/corpus/policy-instrument/land-use-regulation.yml
     sha256: 35465483a8f1a3da4469e3481eeec01f45e11f985315f81b6e6434d1413cef35
   - path: .yidam/corpus/policy-instrument/san-francisco-rent-control.yml
@@ -149,12 +155,12 @@ input:
     sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
     sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
-  resolved_graph_sha256: 248b65fbdd1433e83ee2d90d03d62bd9acc0a446e3d39f64fc1b42b42e5b5df4
+  resolved_graph_sha256: 810b2020940209193406f7a025bab30b29ca52eb0e7e80197166f68c681a7d62
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: fd5ef398d3c2f6a71252172828f00fbada1aef5fff98af7d83cf69349151fdae
+  sha256: c9d3e4d2ea37a578205b7ce03df880f92d24bd09544d8f7fb3d59d909aef3c88
 - path: .yidam/computed/engine-pack.json
-  sha256: 225b8b2e8a00d14304e63ada1c38054fdcc08987c7e6adbd3e7761333df0fb04
+  sha256: 729abd60d431ea851f7a92cac0d1a309ac38983f175a5275531dd6a50cb1f9c8

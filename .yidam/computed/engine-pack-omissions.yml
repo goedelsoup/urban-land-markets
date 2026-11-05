@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 05c3e9719eac96deffb79de0371c25047a1f13e3
+input_commit: fc5f7e77ddf5651c67c9cf2f0911986c7cc3755c
 exported:
-  models: 2
-  parameter_sets: 4
-  parameters: 29
+  models: 3
+  parameter_sets: 5
+  parameters: 32
   scenarios: 0
   fixtures: 0
   effects: 4
@@ -15,14 +15,14 @@ models:
     sets: [division-of-berlin-efficient-gmm, reunification-of-berlin-efficient-gmm, pooled-efficient-gmm-division-and-reunification-of-berlin]
   - model: model/ciccone-hall-density-production.yml
     sets: [nonlinear-iv-1988-1989]
+  - model: model/residual-land-value-pro-forma.yml
+    sets: [english-viability-guidance]
 omitted_models:
   - node: model/alonso-muth-mills-bid-rent.yml
     reason: "no parameter of it is exported"
   - node: model/heblich-redding-sturm-commuting-gravity-city.yml
     reason: "no formulation line carries [verified] or [inference]"
   - node: model/hedonic-price-function.yml
-    reason: "no parameter of it is exported"
-  - node: model/residual-land-value-pro-forma.yml
     reason: "no parameter of it is exported"
   - node: model/rosen-roback-spatial-equilibrium.yml
     reason: "no parameter of it is exported"
@@ -45,8 +45,8 @@ omitted_parameters:
     reason: "standing is open"
   - node: parameter/residual-land-value-pro-forma-construction-cost.yml
     reason: "standing is open"
-  - node: parameter/residual-land-value-pro-forma-developer-profit.yml
-    reason: "unit 'percent of gross development value' has no engine unit"
+  - node: parameter/residual-land-value-pro-forma-existing-use-value.yml
+    reason: "standing is open"
   - node: parameter/residual-land-value-pro-forma-finance-rate.yml
     reason: "standing is open"
   - node: parameter/residual-land-value-pro-forma-gdv.yml
