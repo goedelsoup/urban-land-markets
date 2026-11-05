@@ -14,6 +14,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-05
     from: 0
+    readings:
+      - sha256: e1880ab2b12da99b7e4f3ff6f3d50bd5fbd726078f31c4ceca519750deb73bc0
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # Homes England Development Appraisal Tool — User Manual v4.1
