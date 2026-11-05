@@ -1,0 +1,23 @@
+class: parameter
+label: Pro Forma — Existing-Use Value
+description: |
+  The value of the site in its current use, disregarding its development potential, against
+  which the residual is compared (../../catalog/uk-ppg-viability.md,
+  ../../catalog/gla-2015-toolkit-guidance-notes.md). [verified] It belongs to a site, and no
+  source gives a general value or a ratio of it to GDV or to construction cost; its value is
+  [open].
+properties:
+  symbol: existing_use_value
+  unit: unstated
+  distribution: unset
+  basis: unset
+  standing: open
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../../catalog/uk-ppg-viability.md
+    relationship: cites
+  - target: ../../catalog/gla-2015-toolkit-guidance-notes.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

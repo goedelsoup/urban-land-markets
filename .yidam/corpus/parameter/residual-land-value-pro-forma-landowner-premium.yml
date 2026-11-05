@@ -1,0 +1,34 @@
+class: parameter
+label: Pro Forma — Landowner Premium
+description: |
+  The premium over existing-use value at which a landowner will sell. English guidance gives no
+  figure. PPG sets the benchmark as existing-use value plus a premium, and the Harman report
+  says the premium "should be determined locally"
+  (../../catalog/uk-ppg-viability.md, ../../catalog/lhdg-2012-viability-testing-local-plans.md).
+  [verified] The GLA's toolkit notes quote two planning appeals. In one, a 10% premium was "not
+  unreasonable". In the other, a scheme yielding "less than 12% above the existing use value"
+  was "8% below the generally accepted margin"
+  (../../catalog/gla-2015-toolkit-guidance-notes.md, pages 11–12). [verified] So two
+  inspectors accepted a premium of 10% and implied one of 20%. That is two site decisions quoted
+  second-hand, not a measure of what landowners require, and the appeals were not read.
+  [inference] The band is the span between them. It has no central value. [inference]
+properties:
+  parameter_set: English viability guidance
+  symbol: landowner_premium
+  lower: 10
+  upper: 20
+  unit: percent of existing-use value
+  distribution: stated-range
+  basis: standard
+  standing: inference
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../../catalog/gla-2015-toolkit-guidance-notes.md
+    relationship: cites
+  - target: ../../catalog/lhdg-2012-viability-testing-local-plans.md
+    relationship: cites
+  - target: ../../catalog/uk-ppg-viability.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
