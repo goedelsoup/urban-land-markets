@@ -4,8 +4,8 @@ The domain is **urban land markets** — how rents, land values and household an
 locations respond to accessibility, amenity and policy.
 
 This is a yidam-derived repository: a living knowledge artifact whose git history is the
-knowledge graph. It has already been bootstrapped — there is no bootstrap mode here, and
-`.yidam/.vendor/prelude/skills/bootstrap.md` is history, not an instruction.
+knowledge graph. It has already been bootstrapped — there is no bootstrap mode here. The
+prelude's bootstrap skill was removed at re-vendor, and its trace in history is not an instruction.
 
 Read [AGENTS.md](../AGENTS.md) before taking substantive action. It names the prelude files
 that govern conduct here and the gate that CI runs.
