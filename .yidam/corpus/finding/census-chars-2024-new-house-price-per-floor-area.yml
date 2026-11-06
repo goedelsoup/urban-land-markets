@@ -13,6 +13,22 @@ description: |
   thousand houses sold, and it includes Texas. The table gives nothing for a state or metro, and
   nothing for multifamily or commercial floor. Whether Dallas–Fort Worth's figure is near the
   South's is [open].
+  This price should not be divided by NAHB's 2024 construction cost of about $162 per square
+  foot (nahb-2024-construction-cost-and-price-breakdown). Taken at face value the quotient is
+  0.91, a price below the cost of building. By their own definitions the two cover nested
+  parts of a house: this price is net of the lot and so holds construction, fees, finance,
+  overhead, marketing, commission and profit, while NAHB's cost leaves out everything after
+  fees. A price below cost therefore says the two describe different houses. [inference] NAHB's
+  own sample sold at $216.94 a square foot net of its lot ($665,298 less $91,057, over 2,647
+  square feet), against a Census US average of $168.86 and a South median of $146.94. [inference]
+  The gap within one concept is about 1.28 times the US average, more than the region (US
+  median $155.51 against the South's $146.94) or the statistic (South average $153.96 against
+  its median) accounts for. So the 0.91 comes mostly from the sample: 41 builders' typical
+  homes are larger and dearer than the houses Census counts sold, as the report itself warns.
+  [inference] Two further differences are not resolved by anything held. The Census lot value
+  and NAHB's finished-lot cost, which includes the lot's financing, may not be measured alike.
+  Whether Census's floor area and NAHB's finished area count the same floor is also unknown.
+  Both are [open].
 properties:
   identification: panel-descriptive
   effect_value: 146.94
