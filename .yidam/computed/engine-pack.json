@@ -1,11 +1,11 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "b61256ae8a96a59655e596c3ef7b95c153f0c9b8",
+  "corpus_commit": "22ff2f8faa5b85b17e3587f043e1657d52d30ca6",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
-    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because no exported model has an observed target the engine's scenarios can express. The corpus holds no source terms. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because no exported model has an observed target the engine's scenarios can express. The corpus holds no source terms. Values and costs are curated per .yidam/decisions/dwelling-value-export.yml; a construction cost is never a value, and no ratio of value to cost is exported. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
   },
   "models": [
     {
@@ -620,5 +620,94 @@
     }
   ],
   "scenarios": [],
-  "fixtures": []
+  "fixtures": [],
+  "values": [
+    {
+      "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+      "label": "Fort Worth single-family average market value, 2025 roll",
+      "measure": "market-measure/assessed-property-value.yml",
+      "value": 305370,
+      "unit": "USD2024/dwelling",
+      "year_note": "On Tarrant's 2025 certified roll, which held residential market values at their 2024 level except for new construction and improvements, so its prices are of 2024.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+        "span": "single-family residential parcels had an average market value of $305,370 and",
+        "tier_span": "an average net taxable value, for the city, of $233,538. [verified]",
+        "note": "An average over single-family residential parcels, each taken as one dwelling."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+        "span": "USD per single-family residential parcel, average market value, City of Fort Worth taxing unit, 2025 certified roll",
+        "tier_span": "2024 levels for 2025. Net taxable is after the exemptions of the named taxing unit. [verified]",
+        "note": "Market value is the appraiser's estimate of price, land and buildings together, before any cap or exemption."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+      "label": "Fort Worth single-family average net taxable value for the city, 2025 roll",
+      "measure": "market-measure/assessed-property-value.yml",
+      "value": 233538,
+      "unit": "USD2024/dwelling",
+      "year_note": "On Tarrant's 2025 certified roll, which held residential market values at their 2024 level except for new construction and improvements, so its prices are of 2024.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+        "span": "an average net taxable value, for the city, of $233,538. [verified]",
+        "note": "An average over single-family residential parcels, each taken as one dwelling."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+        "span": "2024 levels for 2025. Net taxable is after the exemptions of the named taxing unit. [verified]",
+        "note": "After the homestead cap and the City of Fort Worth's own exemptions; another taxing unit's net taxable value for the same parcels differs. Not an assessment ratio times market value."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/census-chars-2024-new-house-price-per-floor-area.yml",
+      "label": "New single-family house price per square foot of floor, census South, lot excluded",
+      "measure": "market-measure/house-sale-price.yml",
+      "value": 146.94,
+      "unit": "USD2024/ft^2",
+      "year_note": "Current dollars of the year of sale, 2024.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/census-chars-2024-new-house-price-per-floor-area.yml",
+        "span": "New single-family houses sold in 2024 in the census South fetched a median $146.94 per square",
+        "tier_span": "[verified] The South median was $146.64 in 2023 and $144.89 in 2025. [verified]",
+        "note": "Median."
+      },
+      "scope": {
+        "node": "finding/census-chars-2024-new-house-price-per-floor-area.yml",
+        "span": "USD per square foot of floor area, median, new single-family houses sold, census South region, lot value excluded",
+        "tier_span": "single-family; attached South median $162.42, detached $145.41. [verified]",
+        "note": "The value of the improved lot is excluded: structure and the builder's margin, net of land."
+      },
+      "jurisdiction": "Census South region of the United States"
+    }
+  ],
+  "costs": [
+    {
+      "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+      "label": "Construction cost per square foot of finished floor, typical new single-family home",
+      "value": 162,
+      "unit": "USD2024/ft^2",
+      "price_year_note": "Current dollars of homes built in 2024, from a fall 2024 survey; not adjusted for inflation.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+        "span": "$162 per square foot, the highest in the series. The finished lot was $91,057 (13.7%) and",
+        "tier_span": "floor. [inference]",
+        "note": "About $162, as the report rounds it. Inference, the node's standing: 41 builders, national, and by the report's own caveat not representative of the average new home."
+      },
+      "scope": {
+        "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+        "span": "USD per square foot of finished floor area, average construction cost, typical single-family home of the surveyed builders, United States",
+        "tier_span": "are in current dollars, not adjusted for inflation. [verified]",
+        "note": "Includes permit, impact and utility fees and architecture and engineering; excludes the lot, financing, overhead, marketing, commission and profit."
+      },
+      "jurisdiction": "United States, national average of 41 responding builders"
+    }
+  ]
 }
