@@ -1,0 +1,38 @@
+class: market-measure
+label: Assessed Property Value
+description: |
+  The value a tax appraiser assigns to a whole property, land and buildings together, for one
+  valuation date. It is held apart from assessed land value, which values land alone as if
+  undeveloped. Here the building is in the figure, and the split between land and building is
+  the appraiser's, if it is published at all. [inference] Rateable value is the English
+  counterpart, but it is an annual rent and not a capital value. [inference]
+  In Texas every property is appraised at market value as of January 1, except as otherwise
+  provided by law. Market value is the Tax Code's definition: the price at which the property
+  would transfer for cash under prevailing market conditions after reasonable exposure. The
+  Tarrant Appraisal District values residential property mainly from sales, using about 22,000
+  a year, with cost schedules beside them (2025 mass appraisal report). [verified] So the
+  district's market value is an estimate of a sale price, held for every parcel and not only
+  for those that sold. [inference]
+  Three figures must be kept apart. **Market value** is the appraiser's estimate of price.
+  **Appraised value** is market value less any limitation: a Texas homestead's appraised value
+  may rise by at most 10% a year, and a circuit-breaker property's by 20%. **Net taxable
+  value** is appraised value less the exemptions a taxing unit grants, so it differs by taxing
+  unit for the same parcel. [verified] Net taxable value over market value is not a statutory
+  assessment ratio. Texas statute sets that ratio at one. The gap comes from caps and
+  exemptions. [inference]
+  A value on a roll can also lag the market. Tarrant held every 2025 residential market value
+  at its 2024 level except for new construction and new improvements, so a 2025 roll states
+  2024 prices. [verified] The value is held with its place, its taxing unit, its valuation
+  date, the year whose prices it states, and the property type. [inference]
+properties:
+  measure_kind: price
+  unit: currency per property (land and buildings together)
+  indexing: Place, taxing unit, valuation date, the year whose prices the roll carries (which can precede the tax year), and property type.
+links:
+  - target: ../land-value/us-metropolitan-residential-land-value.yml
+    relationship: proxies
+    claim_tag: inference
+  - target: ../../catalog/tad-2025-mass-appraisal-report.md
+    relationship: cites
+  - target: ../market-measure.ont.yml
+    relationship: instance-of

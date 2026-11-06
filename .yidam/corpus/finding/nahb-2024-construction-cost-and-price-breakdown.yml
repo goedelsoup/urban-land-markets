@@ -1,0 +1,46 @@
+class: finding
+label: NAHB 2024 — Construction Cost and Sale Price Breakdown of a Typical New Home
+description: |
+  For 41 builders' typical 2024 single-family home, of 2,647 square feet on a 20,907-square-foot
+  lot, the average sale price was $665,298. Construction cost was $428,215 (64.4%), or about
+  $162 per square foot, the highest in the series. The finished lot was $91,057 (13.7%) and
+  profit $72,971 (11.0%). Financing, overhead, marketing and commission took the remaining
+  10.8%. [verified] Construction cost includes permit, impact and utility fees and
+  architecture and engineering. [verified] $162 per square foot is about $1,744 per m² of
+  floor. [inference]
+  Within this one sample, sale price over construction cost is 1.55, and sale price less lot
+  over construction cost is 1.34. [inference] So a value over cost near 1.3 is what a new
+  house sells for net of its land, against what it cost to build, in a year when builders were
+  profitable. The 1.34 includes about 11% profit and 10.8% of other soft costs and fees. [inference]
+  Glaeser and Gyourko's minimum profitable production cost carries a 17% margin on land plus
+  construction, from R. S. Means economy-quality costs. That is lower than NAHB's 2024 cost,
+  which is for a larger house of the builder's own typical quality. [inference] The report
+  itself warns that its sample is not representative of the average new home, that its average
+  price runs roughly $150,000 above the Census figure, and that it has no geographic breakdown.
+  So its $162 should not be divided into the Census's South price per foot as if they described
+  one house. [verified] What a Fort Worth builder pays per m² is [open]: R. S. Means and Marshall
+  & Swift-CoreLogic, which the report names, are fee-based and not held.
+properties:
+  identification: panel-descriptive
+  effect_value: 162
+  effect_unit: USD per square foot of finished floor area, average construction cost, typical single-family home of the surveyed builders, United States
+  price_year: "2024"
+  place: United States, national average of 41 responding builders
+  conditions: |
+    NAHB Construction Cost survey, fall 2024, a questionnaire to 4,000 builders stratified by
+    size and census region; 41 usable responses after outlier analysis. Table 1 shares are of
+    the sale price, and construction cost is broken down further in Tables 2 and 3. The figures
+    are in current dollars, not adjusted for inflation. [verified]
+  standing: inference
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/nahb-2024-cost-of-constructing-a-home.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

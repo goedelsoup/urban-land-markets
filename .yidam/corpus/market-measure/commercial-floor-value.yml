@@ -1,0 +1,24 @@
+class: market-measure
+label: "? What a square metre of office or shop floor is worth in money"
+description: |
+  Commercial floor value is within this corpus's scope. The corpus covers firms' location
+  choices and floor-space supply as well as households', and a commercial rent or capital value
+  per m² of floor is the price that clears that market. [inference] No figure is held: no
+  sale price, appraised value or rent per m² of office, retail or industrial floor, for any
+  place or year. [verified] The Tarrant Appraisal District values commercial property in a
+  separate division, chiefly by the income and cost approaches, and its 2025 mass appraisal
+  report publishes no value per unit of floor. [verified] So the question is open. What would
+  answer it is a source giving value or rent per m² of office and of shop floor, with place,
+  year and building class. Ideally that is a Dallas–Fort Worth or Tarrant County figure near
+  2025, read from an appraisal roll that carries floor area or from a market report. [inference]
+  It is held as a measure because an answer would be a value of one: currency per square metre
+  of commercial floor, indexed by place, price-year and use. [inference]
+properties:
+  measure_kind: price
+  unit: currency per square metre of commercial floor space
+  indexing: Place, price-year, use (office, retail, industrial) and building class, and whether the figure is a sale price, an appraised value or a capitalised rent.
+links:
+  - target: ../../catalog/tad-2025-mass-appraisal-report.md
+    relationship: cites
+  - target: ../market-measure.ont.yml
+    relationship: instance-of

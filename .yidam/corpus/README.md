@@ -44,6 +44,7 @@ Sorted by: kind, then alphabetically.
 | [brueckner-fu-gu-zhang-2017-china-far-land-price-elasticity.yml](finding/brueckner-fu-gu-zhang-2017-china-far-land-price-elasticity.yml) | finding | Brueckner, Fu, Gu and Zhang 2017 — how China's land lease prices rise with the floor area ratio a lease permits | 6 | 3v / 3i / 0o | — | 44 |
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
 | [cai-henderson-zhang-2013-china-two-stage-auction-price.yml](finding/cai-henderson-zhang-2013-china-two-stage-auction-price.yml) | finding | Cai, Henderson and Zhang 2013 — China's two-stage land auctions sold leaseholds for less than English auctions at the same reserve | 4 | 4v / 2i / 0o | — | 42 |
+| [census-chars-2024-new-house-price-per-floor-area.yml](finding/census-chars-2024-new-house-price-per-floor-area.yml) | finding | Census Characteristics of New Housing 2024 — Price per Square Foot of Floor, Lot Excluded | 4 | 3v / 3i / 1o | — | 35 |
 | [cheshire-hilber-koster-2018-england-vacancy-commuting.yml](finding/cheshire-hilber-koster-2018-england-vacancy-commuting.yml) | finding | Cheshire, Hilber and Koster 2018 — Empty Homes, Longer Commutes | 4 | 5v / 0i / 1o | — | 37 |
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 7 | 6v / 3i / 2o | — | 63 |
 | [collins-shester-2013-us-urban-renewal-property-values.yml](finding/collins-shester-2013-us-urban-renewal-property-values.yml) | finding | Collins and Shester 2013 — urban renewal grants and US cities' property values | 6 | 4v / 3i / 0o | — | 44 |
@@ -94,6 +95,7 @@ Sorted by: kind, then alphabetically.
 | [melo-graham-noland-2009-agglomeration-meta-analysis.yml](finding/melo-graham-noland-2009-agglomeration-meta-analysis.yml) | finding | Melo, Graham and Noland 2009 — Meta-Analysis of Urban Agglomeration Elasticities | 3 | 7v / 1i / 1o | — | 39 |
 | [mense-michelsen-kholodilin-2019-rent-brake-bavarian-land-values.yml](finding/mense-michelsen-kholodilin-2019-rent-brake-bavarian-land-values.yml) | finding | Mense, Michelsen and Kholodilin 2019 — the rent brake and Bavarian land prices | 5 | 3v / 3i / 1o | — | 41 |
 | [mense-michelsen-kholodilin-2023-rent-brake-free-market-spillover.yml](finding/mense-michelsen-kholodilin-2023-rent-brake-free-market-spillover.yml) | finding | Mense, Michelsen and Kholodilin 2023 — the rent brake's free-market spillover | 5 | 7v / 1i / 1o | — | 39 |
+| [nahb-2024-construction-cost-and-price-breakdown.yml](finding/nahb-2024-construction-cost-and-price-breakdown.yml) | finding | NAHB 2024 — Construction Cost and Sale Price Breakdown of a Typical New Home | 5 | 4v / 4i / 1o | 0v / 1i / 0o | 46 |
 | [pennington-2025-sf-construction-spillovers.yml](finding/pennington-2025-sf-construction-spillovers.yml) | finding | Pennington 2025 — Rents, Movers, and Stayers in San Francisco | 7 | 3v / 1i / 0o | — | 42 |
 | [qiang-timmins-wang-2021-la-environmental-gentrification.yml](finding/qiang-timmins-wang-2021-la-environmental-gentrification.yml) | finding | Qiang, Timmins and Wang 2021 — Displacement and the Consequences of Gentrification, Los Angeles | 4 | 3v / 1i / 0o | — | 38 |
 | [rosenthal-2014-repeat-income-filtering.yml](finding/rosenthal-2014-repeat-income-filtering.yml) | finding | Rosenthal 2014 — Filtering Measured by a Repeat-Income Model | 4 | 1v / 1i / 1o | — | 28 |
@@ -102,6 +104,7 @@ Sorted by: kind, then alphabetically.
 | [shertzer-twinam-walsh-2018-chicago-zoning.yml](finding/shertzer-twinam-walsh-2018-chicago-zoning.yml) | finding | Shertzer, Twinam and Walsh 2018 — Zoning and the Economic Geography of Cities | 5 | 4v / 0i / 1o | — | 38 |
 | [song-2025-minimum-lot-size-borders.yml](finding/song-2025-minimum-lot-size-borders.yml) | finding | Song 2025 — Minimum Lot Sizes at US Municipal Borders | 6 | 5v / 3i / 1o | — | 46 |
 | [song-2026-minimum-lot-size-panel.yml](finding/song-2026-minimum-lot-size-panel.yml) | finding | Song 2026 — Measuring Minimum Lot Size Regulation from the Housing Stock | 3 | 6v / 1i / 0o | — | 37 |
+| [tad-2025-fort-worth-single-family-value.yml](finding/tad-2025-fort-worth-single-family-value.yml) | finding | Tarrant Appraisal District 2025 — Fort Worth Single-Family Value | 5 | 5v / 1i / 1o | — | 39 |
 | [turner-haughwout-van-der-klaauw-2014-border-land-prices.yml](finding/turner-haughwout-van-der-klaauw-2014-border-land-prices.yml) | finding | Turner, Haughwout and van der Klaauw 2014 — Land Use Regulation and Welfare | 5 | 5v / 0i / 1o | — | 39 |
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
 | [wu-gyourko-deng-2012-beijing-constant-quality-land-price.yml](finding/wu-gyourko-deng-2012-beijing-constant-quality-land-price.yml) | finding | Wu, Gyourko and Deng 2012 — Beijing's constant-quality residential land price, 2003 to early 2010 | 5 | 4v / 3i / 0o | — | 44 |
@@ -110,6 +113,7 @@ Sorted by: kind, then alphabetically.
 | [boston.yml](jurisdiction/boston.yml) | jurisdiction | Boston | 2 | 3v / 1i / 0o | — | 19 |
 | [china.yml](jurisdiction/china.yml) | jurisdiction | China | 7 | 9v / 6i / 1o | — | 66 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 1o | — | 36 |
+| [fort-worth.yml](jurisdiction/fort-worth.yml) | jurisdiction | Fort Worth | 2 | 1v / 1i / 0o | — | 18 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 2v / 1i / 1o | — | 19 |
 | [richmond.yml](jurisdiction/richmond.yml) | jurisdiction | Richmond | 2 | 3v / 1i / 0o | — | 18 |
@@ -130,6 +134,8 @@ Sorted by: kind, then alphabetically.
 | [rail-station-access.yml](market-driver/rail-station-access.yml) | market-driver | Rail Station Access | 3 | 0v / 7i / 1o | — | 30 |
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 5 | 6v / 6i / 0o | — | 50 |
+| [assessed-property-value.yml](market-measure/assessed-property-value.yml) | market-measure | Assessed Property Value | 3 | 3v / 5i / 0o | 0v / 1i / 0o | 38 |
+| [commercial-floor-value.yml](market-measure/commercial-floor-value.yml) | market-measure | ? What a square metre of office or shop floor is worth in money | 2 | 2v / 3i / 0o | — | 24 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 9 | 8v / 8i / 0o | — | 65 |
 | [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
@@ -183,11 +189,11 @@ Sorted by: kind, then alphabetically.
 | [hedonic-price-function-beta-k.yml](parameter/hedonic-price-function-beta-k.yml) | parameter | Hedonic Price Function — Implicit Price Coefficient (β_k) | 2 | 0v / 1i / 1o | — | 20 |
 | [hedonic-price-function-beta-test-score.yml](parameter/hedonic-price-function-beta-test-score.yml) | parameter | Hedonic Price Function — Coefficient on Elementary Test Score (β_test) | 5 | 3v / 3i / 1o | — | 34 |
 | [residual-land-value-pro-forma-build-period.yml](parameter/residual-land-value-pro-forma-build-period.yml) | parameter | Pro Forma — Build Period | 2 | 0v / 1i / 1o | — | 17 |
-| [residual-land-value-pro-forma-construction-cost.yml](parameter/residual-land-value-pro-forma-construction-cost.yml) | parameter | Pro Forma — Construction Cost | 3 | 1v / 1i / 1o | — | 23 |
+| [residual-land-value-pro-forma-construction-cost.yml](parameter/residual-land-value-pro-forma-construction-cost.yml) | parameter | Pro Forma — Construction Cost | 4 | 2v / 3i / 1o | 0v / 0i / 1o | 32 |
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 26 |
 | [residual-land-value-pro-forma-existing-use-value.yml](parameter/residual-land-value-pro-forma-existing-use-value.yml) | parameter | Pro Forma — Existing-Use Value | 4 | 1v / 0i / 1o | — | 23 |
 | [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 4 | 2v / 0i / 1o | — | 27 |
-| [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 2 | 0v / 1i / 1o | — | 18 |
+| [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 3 | 1v / 2i / 1o | 0v / 0i / 1o | 26 |
 | [residual-land-value-pro-forma-landowner-premium.yml](parameter/residual-land-value-pro-forma-landowner-premium.yml) | parameter | Pro Forma — Landowner Premium | 5 | 2v / 2i / 0o | — | 34 |
 | [residual-land-value-pro-forma-professional-fees.yml](parameter/residual-land-value-pro-forma-professional-fees.yml) | parameter | Pro Forma — Professional Fees | 5 | 2v / 2i / 0o | — | 34 |
 | [german-rent-brake.yml](policy-instrument/german-rent-brake.yml) | policy-instrument | German Rent Brake (Mietpreisbremse) | 6 | 7v / 3i / 1o | 0v / 2i / 0o | 51 |
