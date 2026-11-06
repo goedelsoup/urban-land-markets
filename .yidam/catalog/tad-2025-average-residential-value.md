@@ -2,7 +2,7 @@
 name: tad-2025-average-residential-value
 description: Tarrant Appraisal District, Average Value of Single-Family Residential Property, certified July 25, 2025 — parcel count, average market value and average net taxable value of single-family property by taxing jurisdiction in Tarrant County, Texas, for tax year 2025.
 type: dataset
-obtained: false
+obtained: true
 ttl_days: 365
 location:
   - kind: url
@@ -22,4 +22,27 @@ artifacts:
 
 # Tarrant Appraisal District — Average Value of Single-Family Residential Property, 2025
 
-Not yet read.
+## What it is
+
+A one-page table (two pages as printed) from the Tarrant Appraisal District (TAD), dated July 25,
+2025, the date the 2025 appraisal roll was certified. For each taxing jurisdiction in Tarrant
+County, Texas — cities, the county, special districts and school districts — it gives the count
+of single-family residential parcels, their average market value and their average net taxable
+value. It states no method; the district's 2025 mass appraisal report is its method.
+
+## What was read
+
+The whole of artifact 0 (PDF), from the layout text.
+
+## What it establishes
+
+- City of Fort Worth (code 026): 250,004 single-family parcels, average market value $305,370,
+  average net taxable value $233,538.
+- Tarrant County (code 220): 589,314 parcels, average market value $357,388, average net taxable
+  value $276,966. The hospital district (224) carries the same three figures; the college district
+  (225) the same count and market value but $322,849 taxable.
+- Fort Worth ISD (905): 135,290 parcels, $287,212 market and $182,921 taxable.
+- Net taxable value differs by jurisdiction for the same parcels because each grants its own
+  exemptions; the report does not break the difference down.
+- Averages are over parcels, not sales, and are of single-family property only; the report gives
+  nothing for multifamily, commercial floor or land alone, and no floor area.
