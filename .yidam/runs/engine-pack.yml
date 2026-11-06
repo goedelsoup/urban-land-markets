@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: b0ca41648791ee778fcf1ac6424b9a6c6b4482238f8b8050361836baf500064c
+input_state: 5c1bb5692ef21654efcda177b784dc3874eac936de18c1d2e30e552fc7b975d0
 input:
-  commit: 22ff2f8faa5b85b17e3587f043e1657d52d30ca6
+  commit: 20294f3e46f8758cd97c3c4e08cad9786090d86d
   manifest_sha256: aa9067ac7283feb2250fb16d32c8151258beb261d27ddb29e7c64e96585dd9c6
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -30,15 +30,15 @@ input:
   - .yidam/corpus/market-measure/assessed-property-value.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 97f11787ce46cf252090255c44f527abfbd90d770e8ef6ff3e6b85e91a9b74d4
+    sha256: aaa1fd83ce0a6609baadd8c025c6d26606c7280e2b6fa6ebba782852e32b45ec
   - path: .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
     sha256: 5c5a1e6f0f5ec2e065f6714c89bec16f809360f1906d1bc2f49d3d8f57326ab2
   - path: .yidam/corpus/finding/black-1999-school-boundary-premium.yml
     sha256: a929e0c31e8ad3e60fd29339b9768d03b10bff33aea1924c470a088b8db9badd
   - path: .yidam/corpus/finding/census-chars-2024-new-house-price-per-floor-area.yml
-    sha256: ebbbea270f5cdf81eda52f28d7480f3fb857ea884fcf6d9f2ca87d7bf290663f
+    sha256: a84e41a340ad9a7f77454a36de0b1650245d8c41e2170462b4a917473aadbaa8
   - path: .yidam/corpus/finding/nahb-2024-construction-cost-and-price-breakdown.yml
-    sha256: 6db6ff92fbffb896c93ec3af352a0cfaf10dbc5e562538a52b241bc5cdd5854e
+    sha256: 78fdfbd2ae6cf2477d5304ba46e6c737b3afe63e1e172e1af57650c03b1d898e
   - path: .yidam/corpus/finding/tad-2025-fort-worth-single-family-value.yml
     sha256: de647eca78502d4670e101f2c2c9644152e036c2223b93df2f18c7216aa37d9a
   - path: .yidam/corpus/market-driver/school-quality.yml
@@ -146,7 +146,7 @@ input:
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-build-period.yml
     sha256: 9b3896ea74aee8b94e07de424f62b17872001decd84a49038b264d83fb836866
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-construction-cost.yml
-    sha256: 0af226155d6534a78a20307ea1feca0dcdf2f21b3c7db24f41cd1ac97067da01
+    sha256: a2b1bab02b4c46f63e7559771e9d64c071eda1958a200008283b0429fb841a71
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-developer-profit.yml
     sha256: 8eb61617fb9afde07f6584d60c6229cf2c763ae5b28cb528f1e1bc034d65acb9
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-existing-use-value.yml
@@ -154,7 +154,7 @@ input:
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-finance-rate.yml
     sha256: 2144f17031b2029ad19064a4fb930137a08422e53ae86115e1cb39afa69706f1
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-gdv.yml
-    sha256: 316756ae4a855712a24b22654ed42c762099addd6956f46ac26c02163b58adda
+    sha256: e69d3ef0ba3b01ff075e67de5c800cdcd1d74c355b0e9b9e68809a4f7f80ea52
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-landowner-premium.yml
     sha256: 6f6862242c22f5fbd8ae8b7ea33104f16df86656135265aedd869a8607a44efd
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-professional-fees.yml
@@ -167,12 +167,12 @@ input:
     sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
     sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
-  resolved_graph_sha256: 1463a320a924ed9b46d65fd3e0b0a67943cd81e569656681324546380bfd8b26
+  resolved_graph_sha256: a53aec82763879a66cb6f3456dab75fa1014a6bd241a8b470e78f8c031a2ede9
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: fc3ac6839c35728dddc17d8cb85957d4b89b75e21a1637a2b49fb2f84ffa9f7c
+  sha256: 3c62739ebade4c8dd0f5c677a49968a0473530078bbc39a49e7c465a051babe9
 - path: .yidam/computed/engine-pack.json
-  sha256: 246699c6c7df52237e846ae96727013045e0f4534fcbb7d2ddfd2c40eaf994d9
+  sha256: 024ca9adf2f93d2ee6a694820d2ba0526fbb07a6086f7de3739c6676575e5670
