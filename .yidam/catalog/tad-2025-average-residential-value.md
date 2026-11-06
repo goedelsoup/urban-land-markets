@@ -14,6 +14,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-06
     from: 0
+    readings:
+      - sha256: 8ea29572df5f96cd5ad7fa84d2f8cffa06d96431aff4d17896103926e50f3078
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # Tarrant Appraisal District — Average Value of Single-Family Residential Property, 2025
