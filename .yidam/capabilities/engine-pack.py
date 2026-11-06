@@ -140,7 +140,8 @@ FIXTURES = []
 
 # Values and costs, curated per .yidam/decisions/dwelling-value-export.yml. A value is a stock: what
 # a dwelling or a square foot of floor would fetch. A cost is what building it takes. NAHB's
-# construction cost goes out as a cost and never as a value. Each line carries its node's own
+# construction cost goes out as a cost and never as a value; its own sample's sale price, lot included,
+# goes out as a value beside it, and each scope says what a line may be set over. Each line carries its node's own
 # figure in the unit the source counts it in. The ratio of value to cost is never exported; it is
 # the engine's to set. Every scope is the node's own statement of what the figure is.
 TAD = "finding/tad-2025-fort-worth-single-family-value.yml"
@@ -182,8 +183,24 @@ VALUES = [
      "scope": src(CENSUS, "USD per square foot of floor area, median, new single-family houses sold, census South "
                           "region, lot value excluded",
                   "single-family; attached South median $162.42, detached $145.41. [verified]",
-                  "The value of the improved lot is excluded: structure and the builder's margin, net of land."),
+                  "The value of the improved lot is excluded: structure and the builder's margin, net of land. "
+                  "Not GDV, which includes the land. Do not set it over the NAHB construction cost line: the two "
+                  "describe different houses, and the quotient (0.91) falls below what either definition allows."),
      "jurisdiction": "Census South region of the United States"},
+    {"node": NAHB, "label": "Sale price per square foot of finished floor, lot included, typical new single-family home",
+     "measure": SALE_PRICE, "value": 251.34, "unit": "USD2024/ft^2",
+     "year_note": "Current dollars of homes built in 2024, from a fall 2024 survey; not adjusted for inflation.",
+     "tier": "inference",
+     "source": src(NAHB, "Per square foot of finished floor, the same sample sold at $251.34 with its lot and $216.94",
+                   "without it, against $161.77 of construction cost. [inference]",
+                   "$665,298 over 2,647 square feet. Inference: 41 builders, national, and by the report's own "
+                   "caveat not representative of the average new home."),
+     "scope": src(NAHB, "is the land, the gross development value is the sale price with its lot: 1.55 times",
+                  "[inference] The construction cost here includes the permit, impact and design fees that the",
+                  "The lot is included: the pro forma's GDV, the value with land in it. The same sample as the NAHB "
+                  "construction cost line, which it may be set over (1.55); a reading within one sample, not a "
+                  "city's ratio."),
+     "jurisdiction": "United States, national average of 41 responding builders"},
 ]
 
 COSTS = [
@@ -199,7 +216,8 @@ COSTS = [
                         "single-family home of the surveyed builders, United States",
                   "are in current dollars, not adjusted for inflation. [verified]",
                   "Includes permit, impact and utility fees and architecture and engineering; excludes the lot, "
-                  "financing, overhead, marketing, commission and profit."),
+                  "financing, overhead, marketing, commission and profit. Set it over the NAHB sale price line only, "
+                  "its own sample; never over the Census South price."),
      "jurisdiction": "United States, national average of 41 responding builders"},
 ]
 

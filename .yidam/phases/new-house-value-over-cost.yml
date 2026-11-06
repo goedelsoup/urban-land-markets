@@ -1,0 +1,9 @@
+format_version: 1
+phase: new-house-value-over-cost
+type: Synthesis
+input:
+  commit: e8fc603f319e8c63e3e212af904cddd2ac19fb09
+  manifest_sha256: aa9067ac7283feb2250fb16d32c8151258beb261d27ddb29e7c64e96585dd9c6
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
