@@ -1,5 +1,5 @@
 id: dwelling-value-export
-summary: A dwelling or floor value leaves this corpus as city-engine's value line, in dated US dollars per dwelling or per square foot of floor, with its scope quoted verbatim, and a construction cost as a cost line; since city-engine 6375237c gave the schema a values section and a money unit over dwelling and ft^2, engine-pack exports Fort Worth's market and net taxable values, the Census South price per floor and NAHB's construction cost, and never a ratio of value to cost; the assessment ratio belongs to civic-infrastructure
+summary: A dwelling or floor value leaves this corpus as city-engine's value line, in dated US dollars per dwelling or per square foot of floor, with its scope quoted verbatim, and a construction cost as a cost line; since city-engine 6375237c gave the schema a values section and a money unit over dwelling and ft^2, engine-pack exports Fort Worth's market and net taxable values, the Census South price per floor, NAHB's construction cost and, from the same NAHB sample, its sale price per floor with the lot, and never a ratio of value to cost; each money line's scope names what it may and may not be set over; the assessment ratio belongs to civic-infrastructure
 context: |
   On 2026-11-06 city-engine asked five things. Does the corpus hold what a dwelling sells for or
   is assessed at? Does it hold a structure cost per m² of floor? Does it hold commercial floor
@@ -75,6 +75,26 @@ decision: |
   another's. This corpus records both as TAD prints them and carries neither as a ratio.
   **A whole-property assessment** has its own measure, market-measure/assessed-property-value,
   apart from assessed land value, which is of land alone.
+
+  **Amended the same day, after city-engine read the pack at 22ff2f8.** The engine divided the
+  Census South price by NAHB's cost and got 0.91, a value below cost. It asked whether the two
+  lines cover the same part of a house. They do not describe the same houses. The Census price
+  is net of the lot and so contains the cost by definition. NAHB's own sample sold at $216.94
+  a square foot net of its lot, 1.28 times the Census US average
+  (finding/census-chars-2024-new-house-price-per-floor-area). [inference] The pack changes in
+  two ways:
+  - **A same-sample value line.** NAHB's sale price per square foot of finished floor with the
+    lot, $251.34 at USD2024/ft^2, goes out with measure house-sale-price and tier inference.
+    It is the pro forma's GDV in the formulation's sense, the value with land in it
+    (parameter/residual-land-value-pro-forma-gdv). Set over the NAHB cost line, it gives 1.55.
+    That is a reading within one sample and the engine's to take or leave; it is not a city's
+    ratio. The lot-excluded $216.94 does not go out. It is the same sample less the residual,
+    and an engine that subtracts land itself would subtract it twice.
+  - **Scopes that say what a line may be divided by.** The Census line's note says it may not
+    be set over the NAHB cost. The NAHB cost's note says it may be set over the NAHB sale price
+    only.
+  The ratio itself is still not exported. "Only a finding's own value" now covers a figure the
+  finding states, tagged, in the unit of the line, and not only its effect_value.
 rationale: |
   The engine prices what it builds in cost lines and what it charges in revenue lines. A value
   is a third thing: what an asset would fetch. It is what a tax rate multiplies and what a pro
