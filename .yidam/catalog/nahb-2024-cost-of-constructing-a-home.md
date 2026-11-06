@@ -14,6 +14,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-06
     from: 0
+    readings:
+      - sha256: cf29b9a229fd0793b5feb20b464c2fc53bc057d6b2bb5e6b6dfc744127cca58d
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # NAHB — Cost of Constructing a Home, 2024
