@@ -14,6 +14,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-06
     from: 0
+    readings:
+      - sha256: 7e6f890bf2a3b3510513008141d91fbe529e96ba7a96e75034329137cebba0de
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # Tarrant Appraisal District — 2025 Mass Appraisal Report
