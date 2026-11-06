@@ -1,5 +1,5 @@
 id: dwelling-value-export
-summary: A dwelling or floor value would leave this corpus the way city-engine carries cost and revenue lines, in dated US dollars per dwelling or per square foot of floor, by key, with its scope quoted verbatim; nothing is exported yet, because city-engine's pack schema at cabfbd43 has no slot for a value and no money unit per dwelling or per floor area, and the assessment ratio belongs to civic-infrastructure
+summary: A dwelling or floor value leaves this corpus as city-engine's value line, in dated US dollars per dwelling or per square foot of floor, with its scope quoted verbatim, and a construction cost as a cost line; since city-engine 6375237c gave the schema a values section and a money unit over dwelling and ft^2, engine-pack exports Fort Worth's market and net taxable values, the Census South price per floor and NAHB's construction cost, and never a ratio of value to cost; the assessment ratio belongs to civic-infrastructure
 context: |
   On 2026-11-06 city-engine asked five things. Does the corpus hold what a dwelling sells for or
   is assessed at? Does it hold a structure cost per m² of floor? Does it hold commercial floor
@@ -47,9 +47,26 @@ decision: |
   cost is the engine's to set. The corpus would say only that 1.34 is what that sample shows,
   not that it is a city's equilibrium.
 
-  **Nothing is built now.** No calculator change and no engine-pack line, until city-engine's
-  schema gains a value slot and a money unit over dwelling and floor area. That change is
-  city-engine's to make. This record is what the corpus would fill.
+  **Built from city-engine 6375237c.** The record first said nothing would be built until
+  city-engine's schema had a value slot and a money unit over dwelling and floor area. City-engine
+  added both in 7e4cbb59, merged at 6375237c: a `values` section (`$defs/value`, which needs a
+  `measure` and takes a `year_note`) and a `moneyUnit` over dwelling or ft^2. engine-pack now
+  curates its values and costs the way it curates effects, and checks each span as city-engine
+  does. The lines are:
+  - Fort Worth's average single-family **market value**, $305,370, and its **net taxable value for
+    the city**, $233,538. Both have measure assessed-property-value, unit USD2024/dwelling and a
+    year_note for the 2025 roll at 2024 prices. They go out as **two lines, not one keyed by
+    measure**. A `by_key` line shares one scope, and these two figures differ in what they
+    include: one is before caps and exemptions and the other after the city's. A value leaves
+    with its own scope. A parcel is taken as a dwelling, and the source note says so.
+  - The Census South median, $146.94, with measure house-sale-price and unit USD2024/ft^2. Its
+    scope is the node's statement that the lot value is excluded.
+  - NAHB's construction cost, about $162, at USD2024/ft^2, as a **cost line**. Its tier is
+    inference, the node's standing, because the sample is 41 builders and by the report's own
+    caveat not representative, even though the reading of the figure is verified.
+  Nothing else in the four nodes goes out: not Tarrant County's or the school district's
+  averages, not the Census averages or other regions, not NAHB's lot, profit or price. Each could
+  be added as a line or a key when the engine asks for it.
 
   **The assessment ratio.** It is a term of the tax instrument, so it belongs in
   civic-infrastructure beside the rate. Texas appraises at market value, a statutory ratio of
