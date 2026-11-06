@@ -1,0 +1,35 @@
+class: finding
+label: Census Characteristics of New Housing 2024 — Price per Square Foot of Floor, Lot Excluded
+description: |
+  New single-family houses sold in 2024 in the census South fetched a median $146.94 per square
+  foot of floor area, and an average $153.96, with the value of the improved lot excluded. The
+  US median was $155.51, the Northeast $211.96, the Midwest $154.04 and the West $210.98.
+  [verified] The South median was $146.64 in 2023 and $144.89 in 2025. [verified] At 10.764
+  square feet to the square metre, the 2024 South median is about $1,582 per m² of floor. [inference]
+  Because the lot is excluded, this is a sale price for structure and margin together: what a
+  buyer paid for the building and the builder's return on it, net of the land. [inference] So
+  it is the nearest public figure to a pro forma's gross development value per m² of floor less
+  its land. It is not a construction cost. [inference] The South holds 413 thousand of 686
+  thousand houses sold, and it includes Texas. The table gives nothing for a state or metro, and
+  nothing for multifamily or commercial floor. Whether Dallas–Fort Worth's figure is near the
+  South's is [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 146.94
+  effect_unit: USD per square foot of floor area, median, new single-family houses sold, census South region, lot value excluded
+  price_year: "2024"
+  place: Census South region of the United States
+  conditions: |
+    Survey of Construction, Characteristics of New Housing, sheet SoldMedAvgPPSF of
+    soldpricesqft_cust.xls, rows 2023–2025, current dollars of the year of sale. All
+    single-family; attached South median $162.42, detached $145.41. [verified]
+  standing: verified
+links:
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/census-chars-sold-price-per-square-foot.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
