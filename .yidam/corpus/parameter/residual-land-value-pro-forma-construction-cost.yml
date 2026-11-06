@@ -1,13 +1,19 @@
 class: parameter
 label: Pro Forma — Construction Cost
 description: |
-  No source held gives a value for construction cost; its value is [open]. UK Planning Practice
+  No source held gives construction cost for the English set; its value there is [open]. UK Planning Practice
   Guidance on viability says build costs should rest on appropriate data and names the Building
   Cost Information Service as an example, without giving a figure (paragraph 012,
   10-012-20180724, at ../../catalog/uk-ppg-viability.md). [verified] BCIS is a subscription
   service and is not held. [inference] The formulation names construction cost in words and
   gives it no symbol; the old parameter list wrote its dimension as currency per square metre
-  of gross floor space.
+  of gross floor space. One US figure is now held (nahb-2024-construction-cost-and-price-breakdown).
+  The 41 builders surveyed in 2024 spent about $162 per square foot of finished floor, about
+  $1,744 per m², for their typical single-family home, including permit and impact fees.
+  [verified] Within that sample, sale price less lot is 1.34 times construction cost. [inference]
+  The figure is national, for one dwelling type, and by the report's own caveat not
+  representative, so the standing stays open. R. S. Means, the source Glaeser and Gyourko used,
+  is fee-based and not held, as BCIS is not. [inference]
 properties:
   symbol: construction_cost
   unit: unstated
@@ -19,5 +25,8 @@ links:
     relationship: parameter-of
   - target: ../../catalog/uk-ppg-viability.md
     relationship: cites
+  - target: ../finding/nahb-2024-construction-cost-and-price-breakdown.yml
+    relationship: estimated-by
+    claim_tag: open
   - target: ../parameter.ont.yml
     relationship: instance-of
