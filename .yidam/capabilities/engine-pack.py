@@ -10,7 +10,7 @@ Two parts, held to one rule:
   `verified` or `inference` whose unit and distribution the schema can carry, grouped by the
   model it is a parameter-of and by its `parameter_set`. The generated half follows
   traffic-design's engine-pack.
-- Effects are curated below. The corpus states each direction as prose in a finding or a
+- Effects, values and costs are curated below. The corpus states each direction as prose in a finding or a
   pathway node, so each entry quotes the text it rests on. No scenario or fixture is curated:
   no exported model has an observed target the engine's scenarios can express. The corpus holds no source terms, so the pack has none.
 Every source the pack records, generated or curated, is checked as city-engine's check-spans
@@ -138,6 +138,71 @@ MAGNITUDE_OMITTED = {
 SCENARIOS = []
 FIXTURES = []
 
+# Values and costs, curated per .yidam/decisions/dwelling-value-export.yml. A value is a stock: what
+# a dwelling or a square foot of floor would fetch. A cost is what building it takes. NAHB's
+# construction cost goes out as a cost and never as a value. Each line carries its node's own
+# figure in the unit the source counts it in. The ratio of value to cost is never exported; it is
+# the engine's to set. Every scope is the node's own statement of what the figure is.
+TAD = "finding/tad-2025-fort-worth-single-family-value.yml"
+CENSUS = "finding/census-chars-2024-new-house-price-per-floor-area.yml"
+NAHB = "finding/nahb-2024-construction-cost-and-price-breakdown.yml"
+ASSESSED = "market-measure/assessed-property-value.yml"
+TAD_PLACE = "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+TAD_YEAR = ("On Tarrant's 2025 certified roll, which held residential market values at their 2024 "
+            "level except for new construction and improvements, so its prices are of 2024.")
+PARCEL = "An average over single-family residential parcels, each taken as one dwelling."
+
+VALUES = [
+    {"node": TAD, "label": "Fort Worth single-family average market value, 2025 roll",
+     "measure": ASSESSED, "value": 305370, "unit": "USD2024/dwelling", "year_note": TAD_YEAR,
+     "tier": "verified",
+     "source": src(TAD, "single-family residential parcels had an average market value of $305,370 and",
+                   "an average net taxable value, for the city, of $233,538. [verified]", PARCEL),
+     "scope": src(TAD, "USD per single-family residential parcel, average market value, City of Fort Worth "
+                       "taxing unit, 2025 certified roll",
+                  "2024 levels for 2025. Net taxable is after the exemptions of the named taxing unit. [verified]",
+                  "Market value is the appraiser's estimate of price, land and buildings together, "
+                  "before any cap or exemption."),
+     "jurisdiction": TAD_PLACE},
+    {"node": TAD, "label": "Fort Worth single-family average net taxable value for the city, 2025 roll",
+     "measure": ASSESSED, "value": 233538, "unit": "USD2024/dwelling", "year_note": TAD_YEAR,
+     "tier": "verified",
+     "source": src(TAD, "an average net taxable value, for the city, of $233,538. [verified]", None, PARCEL),
+     "scope": src(TAD, "2024 levels for 2025. Net taxable is after the exemptions of the named taxing unit. [verified]",
+                  None,
+                  "After the homestead cap and the City of Fort Worth's own exemptions; another taxing unit's "
+                  "net taxable value for the same parcels differs. Not an assessment ratio times market value."),
+     "jurisdiction": TAD_PLACE},
+    {"node": CENSUS, "label": "New single-family house price per square foot of floor, census South, lot excluded",
+     "measure": SALE_PRICE, "value": 146.94, "unit": "USD2024/ft^2",
+     "year_note": "Current dollars of the year of sale, 2024.", "tier": "verified",
+     "source": src(CENSUS, "New single-family houses sold in 2024 in the census South fetched a median $146.94 per square",
+                   "[verified] The South median was $146.64 in 2023 and $144.89 in 2025. [verified]",
+                   "Median."),
+     "scope": src(CENSUS, "USD per square foot of floor area, median, new single-family houses sold, census South "
+                          "region, lot value excluded",
+                  "single-family; attached South median $162.42, detached $145.41. [verified]",
+                  "The value of the improved lot is excluded: structure and the builder's margin, net of land."),
+     "jurisdiction": "Census South region of the United States"},
+]
+
+COSTS = [
+    {"node": NAHB, "label": "Construction cost per square foot of finished floor, typical new single-family home",
+     "value": 162, "unit": "USD2024/ft^2",
+     "price_year_note": "Current dollars of homes built in 2024, from a fall 2024 survey; not adjusted for inflation.",
+     "tier": "inference",
+     "source": src(NAHB, "$162 per square foot, the highest in the series. The finished lot was $91,057 (13.7%) and",
+                   "floor. [inference]",
+                   "About $162, as the report rounds it. Inference, the node's standing: 41 builders, national, "
+                   "and by the report's own caveat not representative of the average new home."),
+     "scope": src(NAHB, "USD per square foot of finished floor area, average construction cost, typical "
+                        "single-family home of the surveyed builders, United States",
+                  "are in current dollars, not adjusted for inflation. [verified]",
+                  "Includes permit, impact and utility fees and architecture and engineering; excludes the lot, "
+                  "financing, overhead, marketing, commission and profit."),
+     "jurisdiction": "United States, national average of 41 responding builders"},
+]
+
 # ── the graph ─────────────────────────────────────────────────────────────────
 
 
@@ -226,6 +291,10 @@ def cited(pack):
             yield from cited_param(f"scenario/{s['id']}/{p['name']}", p)
     for e in pack["effects"]:
         yield f"effect/{e['id']}", e["source"], e["tier"]
+    for kind in ("values", "costs"):
+        for v in pack[kind]:
+            yield f"{kind[:-1]}/{v['node']} {v['label']}", v["source"], v["tier"]
+            yield f"{kind[:-1]}/{v['node']} {v['label']} scope", v["scope"], None
     for f in pack["fixtures"]:
         t = f["target"]
         yield f"fixture/{f['id']}/target", t["source"], t["tier"]
@@ -460,6 +529,19 @@ def check(pack, graph):
         named |= {e["cause"], e["mechanism"], e["measure"], e["source"]["node"]}
     for f in pack["fixtures"]:
         named |= {f["finding"], f["model"]}
+    for kind in ("values", "costs"):
+        for v in pack[kind]:
+            named |= {v["node"], v["source"]["node"], v["scope"]["node"]} | ({v["measure"]} if "measure" in v else set())
+            if v["tier"] not in ("verified", "inference"):
+                problems.append(f"{kind} {v['label']}: tier {v['tier']!r} is not the schema's")
+            per = ("dwelling", "ft^2") if kind == "values" else ("lane-mi*in", "lane-mi", "ft", "mi", "dwelling", "ft^2")
+            m = re.fullmatch(r"(1000 )?USD(19|20)[0-9]{2}/(.+)", v["unit"])
+            if not m or m.group(3) not in per:
+                problems.append(f"{kind} {v['label']}: unit {v['unit']!r} is not the schema's for a {kind[:-1]}")
+            if not v.get("value", 0) >= 0:
+                problems.append(f"{kind} {v['label']}: a {kind[:-1]} is 0 or more")
+    labels = [v["label"] for v in pack["values"] + pack["costs"]]
+    problems += [f"label {l!r} appears twice" for l in sorted(set(labels)) if labels.count(l) > 1]
     problems += [f"{n}: not a node in the input tree" for n in sorted(named) if n not in graph]
     sets = {m["node"]: {s["id"] for s in m["parameter_sets"]} for m in pack["models"]}
     scenarios = {s["id"] for s in pack["scenarios"]}
@@ -522,7 +604,9 @@ def main():
             "note": (
                 "Models and parameter sets are generated from the parameter class; effects are curated "
                 "in the capability. No scenario or fixture is curated, because no exported model has an "
-                "observed target the engine's scenarios can express. The corpus holds no source terms. Every span is checked against the corpus at corpus_commit before the pack "
+                "observed target the engine's scenarios can express. The corpus holds no source terms. Values and "
+                "costs are curated per .yidam/decisions/dwelling-value-export.yml; a construction cost is never "
+                "a value, and no ratio of value to cost is exported. Every span is checked against the corpus at corpus_commit before the pack "
                 "is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
             ),
         },
@@ -530,6 +614,8 @@ def main():
         "effects": EFFECTS,
         "scenarios": SCENARIOS,
         "fixtures": FIXTURES,
+        "values": VALUES,
+        "costs": COSTS,
     }
     problems = check(pack, graph)
     if problems:
@@ -554,6 +640,8 @@ def main():
         f"  fixtures: {len(pack['fixtures'])}",
         f"  effects: {len(pack['effects'])}",
         f"  effect_magnitudes: {sum('magnitude' in e for e in pack['effects'])}",
+        f"  values: {len(pack['values'])}",
+        f"  costs: {len(pack['costs'])}",
         "  source_terms: 0",
         "models:" + ("" if pack["models"] else " []"),
     ]
