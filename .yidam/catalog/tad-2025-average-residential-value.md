@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://www.tad.org/content/reports/2025/July-25-2025-Average-Residential-Value.pdf
     description: the PDF on the Tarrant Appraisal District's reports page
+artifacts:
+  - sha256: 378bf4320262a6928ca85d6fc78a4661319887f6d9b4c13007a345ffb55ec80f
+    bytes: 69836
+    media_type: application/pdf
+    retrieved: 2026-11-06
+    from: 0
 ---
 
 # Tarrant Appraisal District — Average Value of Single-Family Residential Property, 2025
