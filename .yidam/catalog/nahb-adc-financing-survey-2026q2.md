@@ -78,5 +78,7 @@ brackets. [verified]
 - **A rate that annualizes like a contract rate.** The effective rate folds the points into a
   loan repaid within 8–13 months under the assumed schedule. On a real loan of the reported
   term, 16–24 months, the points would weigh less. [inference]
-- **Representativeness.** 100 respondents, NAHB members, national only, with no regional
-  breakdown. [verified]
+- **Representativeness.** 100 responses from builders and developers, whom the summary calls
+  "NAHB builders and developers". The loan terms are national; region appears only in the
+  respondents' profile (Exhibit 33), not against the rates. [verified] How the respondents were
+  drawn is not stated in what was read. [open]
