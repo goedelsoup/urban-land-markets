@@ -44,6 +44,7 @@ Sorted by: kind, then alphabetically.
 | [brueckner-fu-gu-zhang-2017-china-far-land-price-elasticity.yml](finding/brueckner-fu-gu-zhang-2017-china-far-land-price-elasticity.yml) | finding | Brueckner, Fu, Gu and Zhang 2017 — how China's land lease prices rise with the floor area ratio a lease permits | 6 | 3v / 3i / 0o | — | 44 |
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
 | [cai-henderson-zhang-2013-china-two-stage-auction-price.yml](finding/cai-henderson-zhang-2013-china-two-stage-auction-price.yml) | finding | Cai, Henderson and Zhang 2013 — China's two-stage land auctions sold leaseholds for less than English auctions at the same reserve | 4 | 4v / 2i / 0o | — | 42 |
+| [census-acs-2025-fort-worth-gross-rent.yml](finding/census-acs-2025-fort-worth-gross-rent.yml) | finding | ACS 2025 — Fort Worth Median Gross and Contract Rent | 4 | 4v / 3i / 1o | — | 35 |
 | [census-chars-2024-new-house-price-per-floor-area.yml](finding/census-chars-2024-new-house-price-per-floor-area.yml) | finding | Census Characteristics of New Housing 2024 — Price per Square Foot of Floor, Lot Excluded | 4 | 3v / 6i / 2o | — | 51 |
 | [census-soc-2025-start-to-completion.yml](finding/census-soc-2025-start-to-completion.yml) | finding | Census Survey of Construction 2025 — Months from Start to Completion of New Residential Buildings | 4 | 3v / 3i / 1o | 0v / 1i / 0o | 37 |
 | [cheshire-hilber-koster-2018-england-vacancy-commuting.yml](finding/cheshire-hilber-koster-2018-england-vacancy-commuting.yml) | finding | Cheshire, Hilber and Koster 2018 — Empty Homes, Longer Commutes | 4 | 5v / 0i / 1o | — | 37 |
@@ -91,6 +92,7 @@ Sorted by: kind, then alphabetically.
 | [levkovich-rouwendal-van-marwijk-2016-netherlands-highway-access-noise.yml](finding/levkovich-rouwendal-van-marwijk-2016-netherlands-highway-access-noise.yml) | finding | Levkovich, Rouwendal and van Marwijk 2016 — highway access priced, with discounts next to the road | 6 | 5v / 2i / 0o | — | 42 |
 | [levkovich-rouwendal-van-marwijk-2016-netherlands-highway-house-prices.yml](finding/levkovich-rouwendal-van-marwijk-2016-netherlands-highway-house-prices.yml) | finding | Levkovich, Rouwendal and van Marwijk 2016 — new Dutch highways and nearby house prices | 5 | 3v / 2i / 0o | — | 40 |
 | [liu-mcmanus-yannopoulos-2022-filtering-variation.yml](finding/liu-mcmanus-yannopoulos-2022-filtering-variation.yml) | finding | Liu, McManus and Yannopoulos 2022 — Variation in Filtering Rates | 4 | 3v / 1i / 2o | — | 40 |
+| [matthews-2026q1-dfw-apartment-price-and-cap-rate.yml](finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml) | finding | Matthews 2026 Q1 — DFW Apartment Price per Unit and Cap Rate | 6 | 2v / 5i / 1o | 0v / 1i / 0o | 40 |
 | [mayer-somerville-2000-regulation-new-construction.yml](finding/mayer-somerville-2000-regulation-new-construction.yml) | finding | Mayer and Somerville 2000 — Land Use Regulation and New Construction | 4 | 5v / 1i / 1o | — | 41 |
 | [mckinnish-walsh-white-2010-who-gentrifies.yml](finding/mckinnish-walsh-white-2010-who-gentrifies.yml) | finding | McKinnish, Walsh and White 2010 — Who Gentrifies Low-Income Neighborhoods? | 4 | 4v / 1i / 0o | — | 42 |
 | [melo-graham-noland-2009-agglomeration-meta-analysis.yml](finding/melo-graham-noland-2009-agglomeration-meta-analysis.yml) | finding | Melo, Graham and Noland 2009 — Meta-Analysis of Urban Agglomeration Elasticities | 3 | 7v / 1i / 1o | — | 39 |
@@ -107,6 +109,7 @@ Sorted by: kind, then alphabetically.
 | [song-2025-minimum-lot-size-borders.yml](finding/song-2025-minimum-lot-size-borders.yml) | finding | Song 2025 — Minimum Lot Sizes at US Municipal Borders | 6 | 5v / 3i / 1o | — | 46 |
 | [song-2026-minimum-lot-size-panel.yml](finding/song-2026-minimum-lot-size-panel.yml) | finding | Song 2026 — Measuring Minimum Lot Size Regulation from the Housing Stock | 3 | 6v / 1i / 0o | — | 37 |
 | [tad-2025-fort-worth-single-family-value.yml](finding/tad-2025-fort-worth-single-family-value.yml) | finding | Tarrant Appraisal District 2025 — Fort Worth Single-Family Value | 5 | 5v / 1i / 1o | — | 39 |
+| [transwestern-2026h1-dfw-office-rent-and-cap-rate.yml](finding/transwestern-2026h1-dfw-office-rent-and-cap-rate.yml) | finding | Transwestern 2026 H1 — DFW Office Asking Rent and Cap Rate | 5 | 3v / 3i / 1o | 0v / 1i / 0o | 38 |
 | [turner-haughwout-van-der-klaauw-2014-border-land-prices.yml](finding/turner-haughwout-van-der-klaauw-2014-border-land-prices.yml) | finding | Turner, Haughwout and van der Klaauw 2014 — Land Use Regulation and Welfare | 5 | 5v / 0i / 1o | — | 39 |
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
 | [voa-2019-england-land-values-by-use.yml](finding/voa-2019-england-land-values-by-use.yml) | finding | VOA 2019 — Typical Land Values by Use in England | 5 | 5v / 2i / 1o | 0v / 2i / 0o | 46 |
@@ -115,6 +118,7 @@ Sorted by: kind, then alphabetically.
 | [acayucan.yml](jurisdiction/acayucan.yml) | jurisdiction | Acayucan | 2 | 3v / 1i / 0o | — | 19 |
 | [boston.yml](jurisdiction/boston.yml) | jurisdiction | Boston | 2 | 3v / 1i / 0o | — | 19 |
 | [china.yml](jurisdiction/china.yml) | jurisdiction | China | 7 | 9v / 6i / 1o | — | 66 |
+| [dallas-fort-worth.yml](jurisdiction/dallas-fort-worth.yml) | jurisdiction | Dallas–Fort Worth | 2 | 1v / 2i / 0o | — | 19 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 1o | — | 36 |
 | [fort-worth.yml](jurisdiction/fort-worth.yml) | jurisdiction | Fort Worth | 2 | 1v / 1i / 0o | — | 18 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 5 | 4v / 3i / 0o | — | 29 |
@@ -138,7 +142,7 @@ Sorted by: kind, then alphabetically.
 | [school-quality.yml](market-driver/school-quality.yml) | market-driver | Public School Quality | 2 | 0v / 2i / 1o | — | 16 |
 | [assessed-land-value.yml](market-measure/assessed-land-value.yml) | market-measure | Assessed Land Value | 5 | 6v / 6i / 0o | — | 50 |
 | [assessed-property-value.yml](market-measure/assessed-property-value.yml) | market-measure | Assessed Property Value | 3 | 3v / 5i / 0o | 0v / 1i / 0o | 38 |
-| [commercial-floor-value.yml](market-measure/commercial-floor-value.yml) | market-measure | ? What a square metre of office or shop floor is worth in money | 2 | 2v / 3i / 0o | — | 24 |
+| [commercial-floor-value.yml](market-measure/commercial-floor-value.yml) | market-measure | ? What a square metre of office or shop floor is worth in money | 3 | 3v / 5i / 0o | — | 33 |
 | [house-sale-price.yml](market-measure/house-sale-price.yml) | market-measure | House Sale Price | 2 | 0v / 3i / 0o | — | 16 |
 | [land-sale-price.yml](market-measure/land-sale-price.yml) | market-measure | Land Sale Price | 9 | 8v / 8i / 0o | — | 65 |
 | [rateable-value.yml](market-measure/rateable-value.yml) | market-measure | Rateable Value | 2 | 3v / 2i / 0o | — | 23 |
