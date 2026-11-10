@@ -1,0 +1,38 @@
+class: finding
+label: Transwestern 2026 H1 — DFW Office Asking Rent and Cap Rate
+description: |
+  Transwestern's review of Dallas–Fort Worth offices in the first half of 2026, from CoStar and
+  its own data, gives an average asking rent of $37.61 a square foot a year, down from $38.17 at
+  the end of 2025, and a prime asking rent of $75.33. The average cap rate was 6.8% and the prime
+  6.3%, with direct vacancy at 18.2%. [verified] In metric terms the average rent is about $405 a
+  square metre a year. [inference] Capitalized at the average rate, the average rent is $553 a
+  square foot, about $5,950 a square metre; prime rent at the prime rate gives about $1,196 a
+  foot. [inference] These are ceilings on a floor value, not values. The cap rate divides net
+  income, and the report states no rent basis. DFW office rents are commonly quoted
+  full-service, with operating costs and taxes inside, which would have to come out before the
+  division. [inference] Asking rent is also before concessions, and nearly a fifth of the stock
+  is vacant. [verified] What an office foot in Fort Worth is worth net of costs is [open]; the
+  report is the metro's and gives no price per foot traded.
+properties:
+  identification: panel-descriptive
+  effect_value: 37.61
+  effect_unit: USD per square foot of office floor per year, average asking rent, Dallas–Fort Worth, H1 2026, rent basis unstated
+  price_year: "2026"
+  place: Dallas–Fort Worth metro office market, 306 million square feet, with no figure for Fort Worth city
+  conditions: |
+    A Transwestern analysis published by BNP Paribas Real Estate, September 2026, charts credited
+    to CoStar and Transwestern. Metro averages and a prime tier; no method, sample or rent basis
+    stated. Offices only, so retail floor is not covered. [verified]
+  standing: inference
+links:
+  - target: ../market-measure/commercial-floor-value.yml
+    relationship: measures
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/dallas-fort-worth.yml
+    relationship: observed-in
+  - target: ../../catalog/transwestern-2026h1-dfw-office-market.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
