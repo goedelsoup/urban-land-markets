@@ -14,6 +14,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-10
     from: 0
+    readings:
+      - sha256: 5d3b957cdc3fb897c1ce96dd631f37340623cc8bf7c467e12c276e3df2b964cb
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # Matthews — Dallas-Fort Worth Multifamily Market Report, Q1 2026
