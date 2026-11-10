@@ -14,6 +14,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-10
     from: 0
+    readings:
+      - sha256: d1ed39696970cf6739d9bd8e445dcc5ea5b8dfab9151faddb37511ce4236fd75
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # NAHB Survey on AD&C Financing — Second Quarter 2026
