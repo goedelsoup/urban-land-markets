@@ -1,0 +1,40 @@
+class: finding
+label: Matthews 2026 Q1 — DFW Apartment Price per Unit and Cap Rate
+description: |
+  Matthews' report on Dallas–Fort Worth apartments in the first quarter of 2026, from CoStar,
+  gives an average price of $183K a unit at a cap rate of 5.8%, with asking rent of $1.5K a
+  month and vacancy of 12.2%. Asking rent was $1,779 for Class A, $1,339 for B and $1,183 for C.
+  [verified] Ten 2025 sales of 275–480-unit complexes went for $138–$266 a square foot. Their
+  median is about $179. [inference] The report states no method, and its quarter's sales volume,
+  $43.3M, is below the price of any sale it lists. So the price and cap rate may rest on few
+  trades. [inference] Read as an income approach, the cap rate is net income over price. $183K at
+  5.8% is about $10,600 a year, 59% of a year's asking rent at $1.5K. [inference] The other 41%
+  stands for vacancy, concessions and operating costs, and it is a plausible share for
+  apartments. [inference] Fort Worth's own median contract rent, $1,541, capitalized the same
+  way gives about $188K a flat, near the metro's price. [inference] Whether Fort Worth's flats
+  trade at the metro's cap rate is [open]; no figure here is for the city.
+properties:
+  identification: panel-descriptive
+  effect_value: 183000
+  effect_unit: USD per apartment unit, average sale price, Dallas–Fort Worth multifamily, Q1 2026, as reported from CoStar
+  price_year: "2026"
+  place: Dallas–Fort Worth metro, all apartment classes, with ten named submarkets and no figure for Fort Worth city
+  conditions: |
+    A brokerage's four-page market summary, every figure credited to CoStar Group, unverified
+    by the publisher, with no stated sample, weighting or definition of income. Asking rent is
+    before concessions, which the report calls widespread. [verified]
+  standing: inference
+links:
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../market-measure/residential-rent.yml
+    relationship: measures
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/dallas-fort-worth.yml
+    relationship: observed-in
+  - target: ../../catalog/matthews-2026q1-dfw-multifamily-market-report.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
