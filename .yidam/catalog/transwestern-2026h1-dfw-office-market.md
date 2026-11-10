@@ -1,0 +1,15 @@
+---
+name: transwestern-2026h1-dfw-office-market
+description: Transwestern Commercial Services for BNP Paribas Real Estate, Dallas / Fort Worth Office Market Review, H1 2026, September 2026 — metro office inventory, absorption, vacancy, average and prime asking rent, investment volume and cap rates, with a fifteen-market comparison, sourced to CoStar and Transwestern.
+type: document
+obtained: false
+ttl_days: 180
+location:
+  - kind: url
+    value: https://www.realestate.bnpparibas.com/media/com/2026-09/Dallas%20Office%20Q2%202026.pdf
+    description: the PDF on BNP Paribas Real Estate's site, linked from its Dallas market research page
+---
+
+# Transwestern — Dallas / Fort Worth Office Market Review, H1 2026
+
+Not yet read.
