@@ -1,0 +1,35 @@
+class: finding
+label: ACS 2025 — Fort Worth Median Gross and Contract Rent
+description: |
+  In the American Community Survey's 2025 1-year estimates, Fort Worth's renter-occupied units
+  paying cash rent had a median gross rent of $1,726 a month, ±$39, and a median contract rent
+  of $1,541, ±$47. [verified] By bedrooms the median gross rent ran from $1,399 for one bedroom
+  and $1,733 for two to $2,135 for three. Tarrant County's medians were $1,728 and $1,515, the
+  Dallas–Fort Worth metro's $1,744 and $1,555, and the nation's $1,557 and $1,371. [verified]
+  Fort Worth's renters pay about 11% above the national median gross rent, and its city, county
+  and metro medians lie within their margins of each other. [inference] The figures are rents
+  paid by sitting tenants, houses and flats together, not rents asked for vacant flats, and not
+  what an owner nets after vacancy and costs. [verified] For a flat, the one- and two-bedroom
+  medians are the nearer reading, since the tables do not split by structure type. [inference]
+  What a new flat in Fort Worth lets for is [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 1726
+  effect_unit: USD per month, median gross rent, renter-occupied housing units paying cash rent, Fort Worth city, ACS 2025 1-year
+  price_year: "2025"
+  place: City of Fort Worth, Texas (Census place 4827000), with Tarrant County, the Dallas–Fort Worth–Arlington MSA and the United States beside it
+  conditions: |
+    ACS 2025 1-year estimates, table-based summary file, tables B25064, B25031 and B25058,
+    estimate with 90% margin of error. Universe: renter-occupied housing units paying cash
+    rent. [verified] Gross rent adds to contract rent the utilities the renter pays, by the
+    ACS's definition, which was not read. [inference]
+  standing: verified
+links:
+  - target: ../market-measure/residential-rent.yml
+    relationship: measures
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: observed-in
+  - target: ../../catalog/census-acs-2025-1yr-gross-rent.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
