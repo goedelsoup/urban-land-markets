@@ -35,6 +35,20 @@ description: |
   rate's relation to the annual one, so the cost profile beyond an even spread is [open]. The
   tool lists the even spread among its limitations: "All Cash flows are modelled as 'linear'
   across the specified period (though phasing can be used to approximate curves)". [verified]
+  The build period and finance rate are held in US measures. The Census Survey of Construction
+  puts the mean time from start to completion in 2025 at 7.4 months for one-unit buildings and
+  19.1 for buildings of 20 or more units, construction alone. [verified] NAHB's AD&C survey puts
+  builders' debt in mid-2026 at contract rates of 7.0–8.1% plus about one point, on loans of
+  16–24 months covering 66–76% of value. [verified] So two years exceeds every structure type's
+  construction time, and 6% a year is below the cost of builders' debt before the equity behind
+  it is priced. [inference] NAHB computes its effective rate on a front-loaded draw schedule for
+  construction, 12% in month one and the rest by month seven. It is an assumption, not an
+  observed profile. [verified]
+  The existing-use side is held for England. The VOA's typical values for 2019 put industrial
+  land outside London at a median of £600,000 a hectare and agricultural at £23,000. A
+  residential residual on its hypothetical scheme is £2.13 million, which the VOA expects to
+  exceed market prices. [verified] These are benchmarks for a typical site, and none prices the
+  premium a landowner requires, which stays [open]. [inference]
   English guidance bands the developer's profit and professional fees, and one held tool sets
   a point in each. The GLA's 2015 toolkit "takes a composite benchmark of 20% Developer Return
   on the market element of the scheme". That replaced its earlier 17% return plus 6% internal
@@ -92,6 +106,12 @@ links:
   - target: ../../catalog/doi-10-1086-429979.md
     relationship: cites
   - target: ../../catalog/doi-10-1162-rest-a-00734.md
+    relationship: cites
+  - target: ../../catalog/census-soc-length-of-time-start-to-completion.md
+    relationship: cites
+  - target: ../../catalog/nahb-adc-financing-survey-2026q2.md
+    relationship: cites
+  - target: ../../catalog/voa-2019-land-value-estimates-for-policy-appraisal.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
