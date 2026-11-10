@@ -9,7 +9,7 @@ description: |
   far below one. How the ratio varies by place and over the cycle is [open].
 properties:
   symbol: value_over_cost
-  parameter_set: NAHB 2024 construction cost survey
+  parameter_set: NAHB 2024 new-home price breakdown
   value: 1.34
   unit: dimensionless
   distribution: point
