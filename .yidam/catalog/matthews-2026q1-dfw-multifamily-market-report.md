@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://cms.matthews.com/wp-content/uploads/2026/04/Q126-Dallas-Fort-Worth-Multifamily-Market-Report.pdf
     description: the PDF on Matthews' content server, linked from its insights pages
+artifacts:
+  - sha256: e4394ab63fb94f4b6e1b96b3d7e6d73523b33a49d52f8193c5a8910b27827b89
+    bytes: 12766719
+    media_type: application/pdf
+    retrieved: 2026-11-10
+    from: 0
 ---
 
 # Matthews — Dallas-Fort Worth Multifamily Market Report, Q1 2026
