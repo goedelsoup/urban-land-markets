@@ -11,6 +11,13 @@ description: |
   Classing it equilibrium-analytical is a choice: it is a closed-form relation, and the paper's
   equilibrium argument is verbal. [inference] Whether the form holds outside US states in
   1988–1989 is [open].
+  Its two exported elasticities answer different relations. γ, 1.036 at the IV estimate, is
+  the exponent of the county relation itself. θ, 1.052, is the elasticity on the density index
+  summed to a state, with capital at a common rental price answering density as well, which is
+  why it sits above γ. [verified] So a model that applies the relation zone by zone and has no
+  capital to move reads γ, and θ belongs to a state-level regression in which capital moves.
+  [inference] The gap of 0.016 is about one and a half of θ's standard errors, 0.010.
+  [inference]
 properties:
   model_family: equilibrium-analytical
   formulation: |
@@ -24,5 +31,7 @@ properties:
 links:
   - target: ../market-response/agglomeration.yml
     relationship: formalizes
+  - target: ../../catalog/doi-10-3386-w4313.md
+    relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
