@@ -1,0 +1,37 @@
+class: finding
+label: Census Survey of Construction 2025 — Months from Start to Completion of New Residential Buildings
+description: |
+  New privately owned residential buildings completed in the United States in 2025 took an
+  average of 7.4 months from the start of construction to completion if of one unit, and 6.1
+  if built for sale. Buildings of two or more units took 16.5 months, and of 20 or more 19.1.
+  In the South the figures were 6.6, 5.5, 14.7 and 18.4. [verified] Built-for-sale houses took
+  7.5 months in 2023 and 6.3 in 2024; buildings of 20 or more units, 18.9 and 19.4. [verified]
+  Read against the residual pro forma, this is the construction stage of its build period: a
+  year or less for a house, a year and a half for a large apartment building. [inference] It
+  leaves out site acquisition, permission and the time to sell or let. NAHB's AD&C survey puts
+  the typical land-development loan at about 24 months, a stage before construction starts.
+  [inference] A build period of two years exceeds the mean construction time of every structure
+  type the survey reports. It is nearer construction plus land development, or construction
+  plus sales, than construction alone. [inference] How long Fort Worth's buildings take is
+  [open]; the survey's finest place is the census region.
+properties:
+  identification: panel-descriptive
+  effect_value: 7.4
+  effect_unit: months, average from start of construction to completion, new privately owned one-unit residential buildings completed in 2025, United States
+  place: United States and its four census regions, all new privately owned residential buildings completed in the year
+  conditions: |
+    US Census Bureau and HUD, Survey of Construction, annual averages 1971–2025, by units in the
+    building, by purpose of construction for single-family, and by census region. Means only,
+    with relative standard errors; up to 1998 the multi-unit series is of five or more units.
+    [verified]
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/census-soc-length-of-time-start-to-completion.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

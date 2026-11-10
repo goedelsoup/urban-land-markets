@@ -17,9 +17,13 @@ description: |
   transport and walking, weighted with car times by district mode share in 1986 and 2006. The
   same times discount the spillovers and the commute. [verified] Berlin's blocks average about
   50,000 square metres, so the times between neighbouring blocks were likely a few minutes or
-  less. [inference] The time a block's own density was discounted by, in Υ and Ω, is not in the
-  text read, and is [open]. The accepted version sends the details of the travel times to the
-  web appendix, which is not held, so that is where the answer would be. [inference]
+  less. [inference] No travel time within a block is given; times run between block
+  centroids. In estimating λ, δ, η and ρ the authors leave the block itself out of Υ and Ω, "to
+  rule out a mechanical correlation through own-region workplace employment", and likewise for
+  residence employment (supplement S.4.1). [verified] So the estimates rest on neighbours'
+  density alone, and counting a block's own density at full weight, a time of zero, is not the
+  specification estimated. [inference] Whether the counterfactuals put the own block back is
+  not said in what was read. [open]
   Of the three estimated sets, division, reunification and pooled, the authors take the pooled
   one. Reunification is the smaller shock and gives larger standard errors, so "to exploit all
   of the variation in the data, we focus in what follows on the parameter estimates pooling
@@ -32,8 +36,8 @@ description: |
   the paper's own practice. Replacing a mode that carries many trips with another does not.
   [inference] Their transport counterfactual shows the scale of that: run on 2006 times by
   public transport alone, without the car, the average time between blocks rises from 51 to 70
-  minutes. The city's population falls about 11%, its output 10% and floor prices 16%
-  (subsection 7.8). [verified] What a city without transit may use in place of Berlin's mixed
+  minutes. The city's population falls about 14%, its output 12% and floor prices 20% in the
+  published supplement's Table S.I. The accepted version gave 11%, 10% and 16%. [verified] What a city without transit may use in place of Berlin's mixed
   times is not something the paper addresses. Car times weighted by the trips that drive are
   the measure it built, with transit's share at none. [inference]
   The model fixes neither the city's population nor how it grows. Each counterfactual sets the

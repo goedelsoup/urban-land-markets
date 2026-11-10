@@ -1,0 +1,46 @@
+class: finding
+label: VOA 2019 — Typical Land Values by Use in England
+description: |
+  At April 2019 the Valuation Office Agency valued a typical hectare of industrial land at a
+  median of £600,000 across England's 293 authorities outside London (quartiles £425,000 and
+  £1,075,000), and £4.5 million across London's 33 boroughs. Agricultural land was a median of
+  £23,000 a hectare across 38 LEPs, between £16,000 and £26,000. Land for private housing,
+  valued as a residual on a hypothetical 35-house scheme with permission, no affordable housing
+  and no CIL, was a median of £2.13 million outside London (quartiles £1.17 million and £3.77
+  million) and £21.3 million in London. [verified] The medians and quartiles are the catalog's
+  arithmetic on the VOA's rows. [verified]
+  In the pro forma's comparison these are the two sides apart. Industrial and agricultural land
+  in its use is a typical existing-use value for a brownfield and a greenfield site. The
+  residential residual is what the site would fetch for housing. [inference] Outside London,
+  the median residential residual is about 3.6 times the median industrial value and industrial
+  about 26 times agricultural. [inference] The VOA itself says its residential values are
+  hypothetical and that "we would expect the market price to be substantially lower", so the
+  ratio overstates the uplift a real scheme gives. [verified] It never calls any of its values
+  an existing-use value, and it prices no landowner premium. [verified] So the premium above
+  existing use is still [open], and these are benchmarks for a typical site in England, not a
+  value for any particular one.
+properties:
+  identification: panel-descriptive
+  effect_value: 600000
+  effect_unit: GBP per hectare, median VOA typical industrial land value across 293 English local authorities outside London, April 2019
+  price_year: "2019"
+  place: England, by local authority (residential, industrial) and Local Enterprise Partnership (agricultural)
+  conditions: |
+    MHCLG and VOA, Land value estimates for policy appraisal 2019: desk-based valuations of
+    hypothetical typical sites, for use with the MHCLG Appraisal Guide under the Green Book.
+    Residential by a truncated residual valuation model; a floor of £370,000 a hectare outside
+    London. Values for a known site are to be preferred to these. [verified]
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../market-measure/assessed-land-value.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+  - target: ../../catalog/voa-2019-land-value-estimates-for-policy-appraisal.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
