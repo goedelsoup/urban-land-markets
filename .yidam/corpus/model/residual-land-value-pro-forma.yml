@@ -32,7 +32,19 @@ description: |
   interest on half of them for the whole period comes to the same first-order cost as on all of
   them from its midpoint. Monthly and continuous compounding differ little at single-digit
   rates. [inference] No source held says when costs fall other than evenly, or gives the monthly
-  rate's relation to the annual one, so the cost profile beyond an even spread is [open].
+  rate's relation to the annual one, so the cost profile beyond an even spread is [open]. The
+  tool lists the even spread among its limitations: "All Cash flows are modelled as 'linear'
+  across the specified period (though phasing can be used to approximate curves)". [verified]
+  English guidance bands the developer's profit and professional fees, and one held tool sets
+  a point in each. The GLA's 2015 toolkit "takes a composite benchmark of 20% Developer Return
+  on the market element of the scheme". That replaced its earlier 17% return plus 6% internal
+  overhead on build costs, and the notes call 20% "competitive in current market
+  circumstances", to be amended for the site. Its 12% professional fee is one of the benchmark
+  values the toolkit "provides" for each development cost (C8.1). [verified] They are London's
+  appraisal defaults in 2015. The return sits at the top of PPG's 15–20% band and folds in
+  overhead, which the Harman report puts separately at 5–10% of GDV. The fee sits inside
+  Harman's 8–20%. So they are benchmarks practice uses, not centres of either band or
+  measures of returns or fees paid. [inference]
   Where prices are known only against cost, Glaeser and Gyourko (2018) measure them against a
   minimum profitable production cost: land plus construction, times 1.17, with land at 20% of
   the sum. [verified] That cost is 1.4625 times construction alone. A ratio of 1 on their
