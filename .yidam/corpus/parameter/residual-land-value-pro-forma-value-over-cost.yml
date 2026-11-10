@@ -1,0 +1,27 @@
+class: parameter
+label: Pro Forma — Value over Construction Cost, Net of Land
+description: |
+  NAHB's 2024 typical new home sold for 1.34 times its construction cost once the finished lot
+  is taken out: $665,298 less $91,057, over $428,215. [inference] It is one national sample
+  of 41 builders' houses that were built, in a profitable year. The 1.34 includes about 11%
+  profit and 10.8% of financing, overhead, marketing and commission, and construction cost
+  includes permit, impact and design fees. [inference] A sample of what got built cannot fall
+  far below one. How the ratio varies by place and over the cycle is [open].
+properties:
+  symbol: value_over_cost
+  parameter_set: NAHB 2024 construction cost survey
+  value: 1.34
+  unit: dimensionless
+  distribution: point
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../finding/nahb-2024-construction-cost-and-price-breakdown.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../../catalog/nahb-2024-cost-of-constructing-a-home.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
