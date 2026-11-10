@@ -45,6 +45,7 @@ Sorted by: kind, then alphabetically.
 | [brummet-reed-2019-gentrification-out-migration.yml](finding/brummet-reed-2019-gentrification-out-migration.yml) | finding | Brummet and Reed 2019 — Gentrification and Moves by Original Residents | 4 | 4v / 0i / 2o | — | 35 |
 | [cai-henderson-zhang-2013-china-two-stage-auction-price.yml](finding/cai-henderson-zhang-2013-china-two-stage-auction-price.yml) | finding | Cai, Henderson and Zhang 2013 — China's two-stage land auctions sold leaseholds for less than English auctions at the same reserve | 4 | 4v / 2i / 0o | — | 42 |
 | [census-chars-2024-new-house-price-per-floor-area.yml](finding/census-chars-2024-new-house-price-per-floor-area.yml) | finding | Census Characteristics of New Housing 2024 — Price per Square Foot of Floor, Lot Excluded | 4 | 3v / 6i / 2o | — | 51 |
+| [census-soc-2025-start-to-completion.yml](finding/census-soc-2025-start-to-completion.yml) | finding | Census Survey of Construction 2025 — Months from Start to Completion of New Residential Buildings | 4 | 3v / 3i / 1o | 0v / 1i / 0o | 37 |
 | [cheshire-hilber-koster-2018-england-vacancy-commuting.yml](finding/cheshire-hilber-koster-2018-england-vacancy-commuting.yml) | finding | Cheshire, Hilber and Koster 2018 — Empty Homes, Longer Commutes | 4 | 5v / 0i / 1o | — | 37 |
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 7 | 6v / 3i / 2o | — | 63 |
 | [collins-shester-2013-us-urban-renewal-property-values.yml](finding/collins-shester-2013-us-urban-renewal-property-values.yml) | finding | Collins and Shester 2013 — urban renewal grants and US cities' property values | 6 | 4v / 3i / 0o | — | 44 |
@@ -96,6 +97,7 @@ Sorted by: kind, then alphabetically.
 | [mense-michelsen-kholodilin-2019-rent-brake-bavarian-land-values.yml](finding/mense-michelsen-kholodilin-2019-rent-brake-bavarian-land-values.yml) | finding | Mense, Michelsen and Kholodilin 2019 — the rent brake and Bavarian land prices | 5 | 3v / 3i / 1o | — | 41 |
 | [mense-michelsen-kholodilin-2023-rent-brake-free-market-spillover.yml](finding/mense-michelsen-kholodilin-2023-rent-brake-free-market-spillover.yml) | finding | Mense, Michelsen and Kholodilin 2023 — the rent brake's free-market spillover | 5 | 7v / 1i / 1o | — | 39 |
 | [nahb-2024-construction-cost-and-price-breakdown.yml](finding/nahb-2024-construction-cost-and-price-breakdown.yml) | finding | NAHB 2024 — Construction Cost and Sale Price Breakdown of a Typical New Home | 5 | 4v / 9i / 1o | 0v / 1i / 0o | 57 |
+| [nahb-adc-2026q2-loan-terms-and-rates.yml](finding/nahb-adc-2026q2-loan-terms-and-rates.yml) | finding | NAHB AD&C Financing Survey Q2 2026 — Terms and Effective Rates of Builders' Loans | 4 | 3v / 4i / 0o | 0v / 1i / 0o | 42 |
 | [pennington-2025-sf-construction-spillovers.yml](finding/pennington-2025-sf-construction-spillovers.yml) | finding | Pennington 2025 — Rents, Movers, and Stayers in San Francisco | 7 | 3v / 1i / 0o | — | 42 |
 | [qiang-timmins-wang-2021-la-environmental-gentrification.yml](finding/qiang-timmins-wang-2021-la-environmental-gentrification.yml) | finding | Qiang, Timmins and Wang 2021 — Displacement and the Consequences of Gentrification, Los Angeles | 4 | 3v / 1i / 0o | — | 38 |
 | [rosenthal-2014-repeat-income-filtering.yml](finding/rosenthal-2014-repeat-income-filtering.yml) | finding | Rosenthal 2014 — Filtering Measured by a Repeat-Income Model | 4 | 1v / 1i / 1o | — | 28 |
@@ -107,6 +109,7 @@ Sorted by: kind, then alphabetically.
 | [tad-2025-fort-worth-single-family-value.yml](finding/tad-2025-fort-worth-single-family-value.yml) | finding | Tarrant Appraisal District 2025 — Fort Worth Single-Family Value | 5 | 5v / 1i / 1o | — | 39 |
 | [turner-haughwout-van-der-klaauw-2014-border-land-prices.yml](finding/turner-haughwout-van-der-klaauw-2014-border-land-prices.yml) | finding | Turner, Haughwout and van der Klaauw 2014 — Land Use Regulation and Welfare | 5 | 5v / 0i / 1o | — | 39 |
 | [twinam-2018-seattle-zoning-hysteresis.yml](finding/twinam-2018-seattle-zoning-hysteresis.yml) | finding | Twinam 2018 — The Long-Run Impact of Zoning in Seattle, 1920–2015 | 3 | 4v / 0i / 1o | — | 31 |
+| [voa-2019-england-land-values-by-use.yml](finding/voa-2019-england-land-values-by-use.yml) | finding | VOA 2019 — Typical Land Values by Use in England | 5 | 5v / 2i / 1o | 0v / 2i / 0o | 46 |
 | [wu-gyourko-deng-2012-beijing-constant-quality-land-price.yml](finding/wu-gyourko-deng-2012-beijing-constant-quality-land-price.yml) | finding | Wu, Gyourko and Deng 2012 — Beijing's constant-quality residential land price, 2003 to early 2010 | 5 | 4v / 3i / 0o | — | 44 |
 | [wu-gyourko-deng-2012-china-price-to-rent.yml](finding/wu-gyourko-deng-2012-china-price-to-rent.yml) | finding | Wu, Gyourko and Deng 2012 — price-to-rent ratios in eight large Chinese housing markets, 2007 to early 2010 | 5 | 4v / 3i / 0o | — | 42 |
 | [acayucan.yml](jurisdiction/acayucan.yml) | jurisdiction | Acayucan | 2 | 3v / 1i / 0o | — | 19 |
@@ -146,12 +149,12 @@ Sorted by: kind, then alphabetically.
 | [gentrification.yml](market-response/gentrification.yml) | market-response | Gentrification | 5 | 2v / 3i / 2o | 0v / 0i / 2o | 46 |
 | [misallocation.yml](market-response/misallocation.yml) | market-response | Misallocation | 5 | 2v / 6i / 1o | — | 56 |
 | [suburbanization.yml](market-response/suburbanization.yml) | market-response | Suburbanization | 11 | 18v / 21i / 1o | — | 152 |
-| [ahlfeldt-redding-sturm-wolf-quantitative-city.yml](model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml) | model | Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model | 5 | 14v / 5i / 3o | — | 74 |
+| [ahlfeldt-redding-sturm-wolf-quantitative-city.yml](model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml) | model | Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model | 5 | 15v / 5i / 3o | — | 78 |
 | [alonso-muth-mills-bid-rent.yml](model/alonso-muth-mills-bid-rent.yml) | model | Alonso–Muth–Mills Bid-Rent Model | 9 | 5v / 7i / 1o | — | 82 |
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 3 | 7v / 4i / 1o | — | 37 |
 | [heblich-redding-sturm-commuting-gravity-city.yml](model/heblich-redding-sturm-commuting-gravity-city.yml) | model | Heblich–Redding–Sturm Commuting-Gravity City Model | 6 | 4v / 3i / 0o | — | 50 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 5 | 2v / 4i / 1o | — | 42 |
-| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 11 | 13v / 12i / 3o | — | 97 |
+| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 14 | 17v / 14i / 4o | — | 117 |
 | [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 9 | 9v / 4i / 1o | — | 73 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-delta-division.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-division.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ), Division | 4 | 1v / 1i / 0o | — | 25 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-delta-reunification.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-reunification.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ), Reunification | 4 | 1v / 1i / 0o | — | 25 |
