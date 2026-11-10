@@ -14,6 +14,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-10
     from: 0
+    readings:
+      - sha256: d1d522e8cd019841dee30f23f80dde4ad69fe6eb344b9bac2938a43128072312
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # Transwestern — Dallas / Fort Worth Office Market Review, H1 2026
