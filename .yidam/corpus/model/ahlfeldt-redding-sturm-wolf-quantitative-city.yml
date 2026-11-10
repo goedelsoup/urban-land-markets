@@ -18,7 +18,30 @@ description: |
   same times discount the spillovers and the commute. [verified] Berlin's blocks average about
   50,000 square metres, so the times between neighbouring blocks were likely a few minutes or
   less. [inference] The time a block's own density was discounted by, in Υ and Ω, is not in the
-  text read, and is [open].
+  text read, and is [open]. The accepted version sends the details of the travel times to the
+  web appendix, which is not held, so that is where the answer would be. [inference]
+  Of the three estimated sets, division, reunification and pooled, the authors take the pooled
+  one. Reunification is the smaller shock and gives larger standard errors, so "to exploit all
+  of the variation in the data, we focus in what follows on the parameter estimates pooling
+  both division and reunification" (subsection 7.5). Their counterfactuals with agglomeration
+  run on the pooled set. A rerun of reunification on the division set comes out close to the
+  pooled one (subsection 7.8, Table 7). [verified]
+  Each mode's times stand for the city's network in the year measured. For 1936 the authors
+  use public transport alone, because "commuting to work by car was rare", under a tenth of
+  journeys (footnote 33). [verified] So leaving out a mode that carries almost no trips follows
+  the paper's own practice. Replacing a mode that carries many trips with another does not.
+  [inference] Their transport counterfactual shows the scale of that: run on 2006 times by
+  public transport alone, without the car, the average time between blocks rises from 51 to 70
+  minutes. The city's population falls about 11%, its output 10% and floor prices 16%
+  (subsection 7.8). [verified] What a city without transit may use in place of Berlin's mixed
+  times is not something the paper addresses. Car times weighted by the trips that drive are
+  the measure it built, with transit's share at none. [inference]
+  The model fixes neither the city's population nor how it grows. Each counterfactual sets the
+  reservation utility. For division and reunification the authors choose it so that the
+  city's population equals its observed total, which makes the total an input. For the
+  transport counterfactual they hold it constant and let population move (subsection 7.8).
+  [verified] How many workers the wider economy sends a city from one period to the next is
+  outside the model and held by no node here. [open]
 properties:
   model_family: spatial-equilibrium
   formulation: |

@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 5c1bb5692ef21654efcda177b784dc3874eac936de18c1d2e30e552fc7b975d0
+input_state: 14342904dbd0966b609559455ea1f83417eb98ea82b1229c3aa5aff1abbf793c
 input:
-  commit: 20294f3e46f8758cd97c3c4e08cad9786090d86d
+  commit: 70a23045e8065226d361662ce400a9bb9b901be5
   manifest_sha256: aa9067ac7283feb2250fb16d32c8151258beb261d27ddb29e7c64e96585dd9c6
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -56,17 +56,17 @@ input:
   - path: .yidam/corpus/model/README.md
     sha256: 28d7c1a618e9411d8efa35585f174ba14e8f8e9bf0eafc74656684edbd3eacd3
   - path: .yidam/corpus/model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
-    sha256: 04bd1fce9fb822c97d6369f4e8c7919244d814cd4ad641aeb7d86b16376b7e84
+    sha256: 8a6756bcc89ff08ae9e640e9f719399aa3b204a7242d2fad4e9b5d02909796b4
   - path: .yidam/corpus/model/alonso-muth-mills-bid-rent.yml
     sha256: 22e26be531a190ecc8b0a2cac731c5f8119e6ea1e497358bdc829398da1aa792
   - path: .yidam/corpus/model/ciccone-hall-density-production.yml
-    sha256: 7b7e75fde709f2fc92376494a63373c6aebebbd6b35e502464df59c34ad6bfc5
+    sha256: 5c3bdde455a48e4dc259a40ff3794fa9d2fefcf20ca1f7859aa47aa652cb7909
   - path: .yidam/corpus/model/heblich-redding-sturm-commuting-gravity-city.yml
     sha256: 5214baee9ed8c3cc19bff331952acce74ec22906d1584be6ecb4bbf3d0a57852
   - path: .yidam/corpus/model/hedonic-price-function.yml
     sha256: 6046bb2c4c442f798820a274569718bba8a1251151cdfd4db8b07ba645a3d637
   - path: .yidam/corpus/model/residual-land-value-pro-forma.yml
-    sha256: bb52253568893cfd36731805d8de1317c9e7c8d8e9b5510c25fbf8720d4f5333
+    sha256: 608282455497cb3032630655ebb46c5ea4e7932acac75722635cff74c88cab5a
   - path: .yidam/corpus/model/rosen-roback-spatial-equilibrium.yml
     sha256: df88a4c4f153d35bf479c55d525fce15f4be5a0834d9754c647568676ad62bcb
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -167,12 +167,12 @@ input:
     sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
     sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
-  resolved_graph_sha256: a53aec82763879a66cb6f3456dab75fa1014a6bd241a8b470e78f8c031a2ede9
+  resolved_graph_sha256: 1b7ad362d9e0f9392a6d1b03a0f8265efbfca12e796d587644b2479f816126f6
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 3c62739ebade4c8dd0f5c677a49968a0473530078bbc39a49e7c465a051babe9
+  sha256: 1b1de359133f097d312c59a9817844cf113705839de2268e4153ef12c514017c
 - path: .yidam/computed/engine-pack.json
-  sha256: 024ca9adf2f93d2ee6a694820d2ba0526fbb07a6086f7de3739c6676575e5670
+  sha256: ad3b316397b41413316a3af441c5a4b419a2a375ed655d1b27e59db4b42546af
