@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://www.realestate.bnpparibas.com/media/com/2026-09/Dallas%20Office%20Q2%202026.pdf
     description: the PDF on BNP Paribas Real Estate's site, linked from its Dallas market research page
+artifacts:
+  - sha256: 7b9568390937c0fdec6ee8f34a0d83dd2f4aa8ca0c52ba7d647ca37f40420e6a
+    bytes: 1008909
+    media_type: application/pdf
+    retrieved: 2026-11-10
+    from: 0
 ---
 
 # Transwestern — Dallas / Fort Worth Office Market Review, H1 2026
