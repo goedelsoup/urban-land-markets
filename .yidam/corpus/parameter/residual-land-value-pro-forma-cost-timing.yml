@@ -1,0 +1,41 @@
+class: parameter
+label: Pro Forma — Construction Cost Timing
+description: |
+  When within the build period the construction cost falls, summarised as the share of the
+  period elapsed at the mean construction dollar; an even spread is 0.5. The Census Bureau
+  spreads a new single-family house's value by a fixed monthly pattern from its start. The mean
+  outlay falls 2.84–2.98 months in, by month of start, against a mean start-to-completion time
+  of 7.4 months in 2025 (../finding/census-c30-single-family-progress-pattern.yml,
+  ../finding/census-soc-2025-start-to-completion.yml). [verified] So the mean construction
+  dollar is spent at
+  0.38
+  to
+  0.40
+  of the period from start to completion, front-loaded against an even spread, so it bears
+  finance for longer. [inference] The pattern spreads a cohort and not one house, and the two
+  figures come from different tables. It is the US house-building pattern; no pattern is
+  published for apartment buildings, so for them the timing is [open].
+properties:
+  parameter_set: US Census 2025 permit-to-start and start-to-completion
+  symbol: cost_timing
+  lower: 0.38
+  upper: 0.40
+  unit: dimensionless
+  distribution: observed-range
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../finding/census-c30-single-family-progress-pattern.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../finding/census-soc-2025-start-to-completion.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../../catalog/census-c30-construction-spending-methodology.md
+    relationship: cites
+  - target: ../../catalog/census-soc-length-of-time-start-to-completion.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
