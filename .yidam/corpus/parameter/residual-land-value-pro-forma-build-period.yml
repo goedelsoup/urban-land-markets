@@ -1,17 +1,49 @@
 class: parameter
 label: Pro Forma — Build Period
 description: |
-  No source gives a value for the build period; its value is [open]. It varies with scheme
-  size. [inference] The old parameter list wrote its dimension in years. No catalog entry is
-  cited; none is held.
+  The build period is the sum of stages, and the Census surveys time three of them for new US
+  buildings in 2025. From permit to start of construction: 1.4 months for a house, 2.6 for a
+  building of 20 or more units. From start to completion: 6.1 months for a house built for
+  sale, 19.1 for 20 or more units. [verified] After completion, 58% of new houses sold in 2025
+  were sold only once finished, and the finished stock still unsold had been for sale a median
+  2.8 months. [verified] So from permit to completion is about
+  7.5
+  months for a house built for sale and
+  21.7
+  for a large apartment building, means of different buildings added, not one building's
+  timeline. [inference] A house sold after completion adds a few months more, bounded by that
+  2.8-month age of the unsold stock; one sold before completion adds none. [inference] The span
+  is across structure types, not uncertainty about one. [inference] Two stages are not held: the
+  time to win zoning or planning consent and obtain the permit, before the Census clock starts,
+  and the time to let an apartment building once finished. Both are [open]. The old parameter
+  list wrote its dimension in years; a two-year period exceeds every type's permit-to-completion
+  time, and is nearer a large building's than a house's. [inference]
 properties:
+  parameter_set: US Census 2025 permit-to-start and start-to-completion
   symbol: build_period
-  unit: unstated
-  distribution: unset
-  basis: unset
-  standing: open
+  lower: 7.5
+  upper: 21.7
+  unit: months
+  distribution: observed-range
+  basis: derived
+  standing: inference
 links:
   - target: ../model/residual-land-value-pro-forma.yml
     relationship: parameter-of
+  - target: ../finding/census-soc-2025-authorization-to-start.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../finding/census-soc-2025-start-to-completion.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../finding/census-nrs-2025-houses-sold-by-stage.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../../catalog/census-nrc-length-of-time-authorization-to-start.md
+    relationship: cites
+  - target: ../../catalog/census-soc-length-of-time-start-to-completion.md
+    relationship: cites
+  - target: ../../catalog/census-nrs-houses-sold-by-stage-of-construction.md
+    relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
