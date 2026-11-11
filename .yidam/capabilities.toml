@@ -74,6 +74,11 @@ reads  = [
   ".yidam/corpus/finding/nahb-2024-construction-cost-and-price-breakdown.yml",
   ".yidam/corpus/finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml",
   ".yidam/corpus/market-measure/assessed-property-value.yml",
+  ".yidam/corpus/market-measure/commercial-floor-value.yml",
+  ".yidam/corpus/finding/tad-2025-fort-worth-commercial-floor-value.yml",
+  ".yidam/corpus/finding/tad-2025-fort-worth-apartment-floor-value.yml",
+  ".yidam/corpus/finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+  ".yidam/corpus/finding/census-bps-2025-fort-worth-permit-valuation.yml",
 ]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"

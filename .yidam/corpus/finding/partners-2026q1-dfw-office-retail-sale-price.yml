@@ -1,0 +1,30 @@
+class: finding
+label: Partners Real Estate Q1 2026 — Dallas–Fort Worth Office and Retail Sale Prices
+description: |
+  Over the twelve months to the first quarter of 2026, Dallas–Fort Worth offices sold at an
+  average $320 a square foot and an average cap rate of 8.4%, over 205 deals and $1.8 billion.
+  [verified] Retail sold at an average $372 a square foot at 6.9%, over 991 deals and $1.5
+  billion. [verified] Both are CoStar's figures as a brokerage restates them, with no stated
+  weighting or definition of floor area. [verified] They are the metro's, not Fort Worth's,
+  and an average of what traded, not of the stock. [inference] Per square metre they are about
+  $3,444 and $4,004. [inference] Fort Worth's 2025 roll values its offices and shops at about a
+  third of these (../finding/tad-2025-fort-worth-commercial-floor-value.yml). [verified]
+properties:
+  identification: panel-descriptive
+  effect_value: 320
+  effect_unit: USD per square foot, average transaction price, Dallas–Fort Worth office, 12 months to Q1 2026, as reported from CoStar
+  price_year: "2026"
+  place: Dallas–Fort Worth metro, all office and all retail property
+  conditions: |
+    Two quarterly market reports by a brokerage, each crediting CoStar, read whole. Trailing
+    twelve-month sales. No sample, weighting or floor-area basis is stated. [verified]
+  standing: inference
+links:
+  - target: ../market-measure/commercial-floor-value.yml
+    relationship: measures
+  - target: ../jurisdiction/dallas-fort-worth.yml
+    relationship: observed-in
+  - target: ../../catalog/partners-2026q1-dfw-office-retail.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

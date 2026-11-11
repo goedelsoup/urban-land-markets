@@ -1,0 +1,50 @@
+class: finding
+label: Tarrant Appraisal District 2025 — Fort Worth Apartment Value and Taxable Value
+description: |
+  On Tarrant's 2025 certified roll, apartment complexes in the City of Fort Worth taxing unit
+  have an appraised value of $144.32 per square foot of gross building area for the
+  individually metered class, total value over total floor across 594 complexes and 81.0
+  million square feet. [verified] The median over complexes is $137.08, high rises come to
+  $151.64, master-metered complexes $93.89, tax-credit complexes $64.92, and all classes but
+  the exempt $135.17. Land is 6% of the value of the individually metered class. [verified]
+  The figures are computed here from the roll's BC records, as the commercial ones are; the
+  roll counts no units, so it gives no value per flat. [verified]
+  Taxable value is close to appraised value for a rented flat. A homestead needs an owner living
+  in the home, so a rented flat has none, and the circuit breaker's 20% cap reached only
+  parcels of $5.16 million or less in 2025, and expires at the end of 2026. [inference] Most complexes
+  are above that, and over Fort Worth ISD the 215 multifamily parcels above $11 million hold
+  $6.5 billion of the $9.0 billion roll. [verified] A taxing unit's own exemptions, and
+  abatements, are not read here. [verified] Against the state's estimate the roll runs high:
+  the Comptroller puts Fort Worth ISD's multifamily roll at 1.1019 of its own value, and
+  1.17–1.26 for the strata above $11 million. [verified] So the roll does not understate a
+  complex. [inference] Per flat, the figure needs a gross area per unit, which the roll lacks:
+  at 1,000 gross square feet a flat the individually metered class gives about $144,000, and
+  the metro's average sale price of $183,000 would imply 1,270. [inference] Fort Worth's
+  gross area per unit is [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 144.32
+  effect_unit: USD per square foot of gross building area, appraised value, Apartment-Individual Meter, City of Fort Worth taxing unit, 2025 certified roll
+  price_year: "2025"
+  place: City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas
+  conditions: |
+    TAD's 2025 certified commercial roll, state use code BC (multifamily), read whole by script
+    and joined to the supplemental file's site class. Records with no gross area, about one in
+    seventeen, are left out. Taxability is read from the Comptroller's homestead and circuit-breaker
+    guidance, not from any taxing unit's rolls. Values as of January 1, 2025. [verified]
+  standing: verified
+links:
+  - target: ../market-measure/assessed-property-value.yml
+    relationship: measures
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: observed-in
+  - target: ../finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml
+    relationship: related-to
+  - target: ../../catalog/tad-2025-certified-roll-commercial.md
+    relationship: cites
+  - target: ../../catalog/texas-comptroller-2025-pvs-fort-worth-isd.md
+    relationship: cites
+  - target: ../../catalog/texas-comptroller-property-tax-rules.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

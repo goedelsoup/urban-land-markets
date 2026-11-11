@@ -1,0 +1,31 @@
+class: finding
+label: USACE Area Cost Factors 2026 — Fort Worth Against the National Average
+description: |
+  The Defense Department's area cost factors for FY 2028 construction estimates, dated
+  18 August 2026, give Fort Worth 0.84 and Texas 0.82 against a national average of 1.00.
+  [verified] A factor prices a basket of 8 labour crafts, 18 materials and 4 equipment items
+  for military facilities, and the newsletter says it is not meant for commercial cost data.
+  [verified] So for housing it is a proxy for local labour and materials, not a housing cost.
+  [inference] Fort Worth's permit valuations stand at 0.88 of the nation's for single-family and
+  0.92 for apartments (../finding/census-bps-2025-fort-worth-permit-valuation.yml), close to it.
+  [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 0.84
+  effect_unit: ratio of Fort Worth's construction cost to the US national average, military facility basket, Table 4-1, FY 2028
+  price_year: "2026"
+  place: Fort Worth, Texas, as a location in the CONUS table
+  conditions: |
+    PAX Newsletter 3.2.1, superseding that of 15 May 2025. National average 1.00. Labour,
+    materials and equipment; no land and no fees. [verified]
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: observed-in
+  - target: ../../catalog/usace-acf-pax-3-2-1.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

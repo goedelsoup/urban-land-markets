@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: fd7da56c9ad813f33bf6994cd4fe7b491c49b865
+input_commit: adfc721cc76a2eb4b85566d856f6a56468095822
 exported:
   models: 3
   parameter_sets: 13
@@ -9,8 +9,8 @@ exported:
   fixtures: 0
   effects: 4
   effect_magnitudes: 1
-  values: 5
-  costs: 2
+  values: 11
+  costs: 4
   source_terms: 0
 models:
   - model: model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml

@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: dd268be57e07c88275c08398b9a22cb8dec43e50d034d992d4951722d2fb1863
+input_state: 374a861ed0c211313005fa532e943abf384a56a52c033cee434a05ceecf03899
 input:
-  commit: fd7da56c9ad813f33bf6994cd4fe7b491c49b865
-  manifest_sha256: 87752bad506c7b73f7a0c3710522aec52638dd231f0315387b6622b6f942eac8
+  commit: adfc721cc76a2eb4b85566d856f6a56468095822
+  manifest_sha256: 66c781323791721fbb9714821e24b6406999e34e3277972c18dea885438029bc
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -29,25 +29,40 @@ input:
   - .yidam/corpus/finding/nahb-2024-construction-cost-and-price-breakdown.yml
   - .yidam/corpus/finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml
   - .yidam/corpus/market-measure/assessed-property-value.yml
+  - .yidam/corpus/market-measure/commercial-floor-value.yml
+  - .yidam/corpus/finding/tad-2025-fort-worth-commercial-floor-value.yml
+  - .yidam/corpus/finding/tad-2025-fort-worth-apartment-floor-value.yml
+  - .yidam/corpus/finding/partners-2026q1-dfw-office-retail-sale-price.yml
+  - .yidam/corpus/finding/census-bps-2025-fort-worth-permit-valuation.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: c9eb4abefeed71d04b81057709c09e1ba8957de0054b2dc286dafeb6f4ca86f6
+    sha256: 8d551ac3976ead4f54c0d284b6a1fcf8cd5bca3ee6bf2c3405721606772917e1
   - path: .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
     sha256: 5c5a1e6f0f5ec2e065f6714c89bec16f809360f1906d1bc2f49d3d8f57326ab2
   - path: .yidam/corpus/finding/black-1999-school-boundary-premium.yml
     sha256: a929e0c31e8ad3e60fd29339b9768d03b10bff33aea1924c470a088b8db9badd
+  - path: .yidam/corpus/finding/census-bps-2025-fort-worth-permit-valuation.yml
+    sha256: 4b91a1099ded4818490f337b45ce4d104a7ac533bbc7605609d159c466fc942a
   - path: .yidam/corpus/finding/census-chars-2024-new-house-price-per-floor-area.yml
     sha256: a84e41a340ad9a7f77454a36de0b1650245d8c41e2170462b4a917473aadbaa8
   - path: .yidam/corpus/finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml
     sha256: 5f5a633d02002aa0cd4b798560d5ede81b732a345b3df150ca26a2506f854a33
   - path: .yidam/corpus/finding/nahb-2024-construction-cost-and-price-breakdown.yml
     sha256: 78fdfbd2ae6cf2477d5304ba46e6c737b3afe63e1e172e1af57650c03b1d898e
+  - path: .yidam/corpus/finding/partners-2026q1-dfw-office-retail-sale-price.yml
+    sha256: 505fce54368edb904c65807f0cdd500b3e174975a815f706eeff108946706b65
+  - path: .yidam/corpus/finding/tad-2025-fort-worth-apartment-floor-value.yml
+    sha256: e3b3a3681380e996fa0beed6026063074eb4f7f70f18e3d9bf6c35ddc4045f50
+  - path: .yidam/corpus/finding/tad-2025-fort-worth-commercial-floor-value.yml
+    sha256: f569137356f7ef22ad514568612949426dc287e1cc9b48fe42ca5183f91a66a6
   - path: .yidam/corpus/finding/tad-2025-fort-worth-single-family-value.yml
     sha256: de647eca78502d4670e101f2c2c9644152e036c2223b93df2f18c7216aa37d9a
   - path: .yidam/corpus/market-driver/school-quality.yml
     sha256: 58a0efcb8b26576f021eff06567af39669cef378e07a42d4c25709f6ee8d51df
   - path: .yidam/corpus/market-measure/assessed-property-value.yml
-    sha256: b987fe64897db91b18a5d7d706f9fe7611170a22df889244ee5420c8a473597a
+    sha256: 36cedf3200e284e81b3923c5d9ca4479b84245c15f30d94f19db2585dc8bd406
+  - path: .yidam/corpus/market-measure/commercial-floor-value.yml
+    sha256: b1eef63aea18e8310c6d723f18d8077971d4674e7cf3ee13819849e61a4124ce
   - path: .yidam/corpus/market-measure/house-sale-price.yml
     sha256: 807826621b16c5abf5837e2bf67807ffd1a2e6c9fd50e979f5d07d22b7884fe3
   - path: .yidam/corpus/market-measure/residential-rent.yml
@@ -153,7 +168,7 @@ input:
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-build-period.yml
     sha256: 07265acc90066db5e7b6ae82303efe91d433d66407786b1fe57c511e65a024c7
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-construction-cost.yml
-    sha256: a2b1bab02b4c46f63e7559771e9d64c071eda1958a200008283b0429fb841a71
+    sha256: 4f3d48f8618600bdcbf9733e37dcf3cb7be7bc6c00c7acf769270e5de3acc8ef
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-cost-timing.yml
     sha256: dd2ba338e5cb9ea597fe70be753f26a72d99406a6121919d4ec89c98129c6380
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-developer-profit-gla.yml
@@ -161,13 +176,13 @@ input:
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-developer-profit.yml
     sha256: 8eb61617fb9afde07f6584d60c6229cf2c763ae5b28cb528f1e1bc034d65acb9
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-existing-use-value.yml
-    sha256: 6784e645805d89573d81277f24b5508cb05a9aeb7c4e21f5564e9d553519dc42
+    sha256: 5d2e678dbaf9651b16d95d9f673a24c5f36a4de68fadce0ba3ff62621af498c0
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-finance-rate.yml
     sha256: cea25488a74b3864dee9b84b582238ac18063ecf4d8e7b610bcc1392e07b2def
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-floor-supply-elasticity.yml
     sha256: 31c887b588f1a870790dd7c920139aa5b965e2e39b66fd2d7a6a17dc9979ffbb
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-gdv.yml
-    sha256: e69d3ef0ba3b01ff075e67de5c800cdcd1d74c355b0e9b9e68809a4f7f80ea52
+    sha256: 34b839d62180e9393ea54c77717ec234c7529c343e4d444403e727d5578533a1
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-landowner-premium.yml
     sha256: 357ebd7efd958a94f4ac15805b9b8422e2cc5e487dcddae98c7b9f8e0904ac9c
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-professional-fees-gla.yml
@@ -184,12 +199,12 @@ input:
     sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
     sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
-  resolved_graph_sha256: b318720697e399e299ac578c01e571f9b310c1eb126e2d82269a79fa75c049ca
+  resolved_graph_sha256: 527c58d575a99d824513916b3a9c591e1762f2b9c1dc92e94bbd929768d6f6f9
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 922a310a5294c6e15e54fc75b129410991ba720419646ebc0232c75fc3afab52
+  sha256: 114dcf21a7b054c7805944156fb9bb3556f214578b0224224a960f3d7f07a858
 - path: .yidam/computed/engine-pack.json
-  sha256: 3cf0994ea0d3f798ed8d263be313aebb28cca752f3d65b716726dc96dc006587
+  sha256: 21d9077770928b3b97bc58cc11d4c2d898ca4ad02d35c10f696eb5e694f7e2c4
