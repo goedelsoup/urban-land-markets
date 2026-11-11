@@ -154,6 +154,16 @@ decision: |
   is open, among them the pro forma's GDV, construction cost and existing-use value, and the
   MEAP coefficient for its unit. The counts above are this run's, and they supersede the count
   paragraph written against 25a78f19.
+  At 3cab468 the run exports 3 models, 11 parameter sets and 40 parameters, with no change to
+  the capability. The pro forma gains three sets: the GLA 2015 toolkit, with developer profit
+  at 20% of GDV and professional fees at 12% of construction cost as points beside the
+  guidance's bands; Baum-Snow and Han's US census tracts, with the floor supply elasticity as
+  a normal of 0.42 and 0.16; and the US redevelopment option, with existing-use value as 0.88–0.96
+  of market value in current use. The Census set gains the cost timing, 0.38–0.40 of the build
+  period. The landowner premium's band widens to 10–25%. It omits 9 parameter nodes, the
+  existing-use value no longer among them. [verified] Where two sets give one symbol, both are
+  exported and the model node says which is a band and which a point; choosing between them is
+  the engine's. [inference]
 rationale: |
   A pack the engine can check is worth more small than large. Each entry it carries is a
   sentence in the corpus at a named commit, so when the text moves, the run fails rather than
