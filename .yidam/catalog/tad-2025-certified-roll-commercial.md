@@ -20,6 +20,11 @@ artifacts:
     media_type: application/zip
     retrieved: 2026-11-11
     from: 0
+  - sha256: fcc9dac01efd971a62bf3588a6ecab19ff938f1ec218507bbf82096b139715be
+    bytes: 5818172
+    media_type: application/zip
+    retrieved: 2026-11-11
+    from: 1
 ---
 
 # Tarrant Appraisal District 2025 certified roll — commercial
