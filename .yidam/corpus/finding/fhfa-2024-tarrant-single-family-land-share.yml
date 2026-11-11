@@ -1,0 +1,38 @@
+class: finding
+label: FHFA 2024 — Land's Share of Single-Family Property Value in Tarrant County and Dallas–Fort Worth
+description: |
+  On FHFA's appraisal-based land values (Davis, Larson, Oliner and Shui, data release of June
+  2024), land is 19.6% of single-family property value in Tarrant County, Texas, pooled over
+  2012–2022. [verified] The share was 22.3% in 2012, 20.8% in 2015 and 25.1% in 2022, when the
+  average as-is property was worth $380,900. [verified] Across Dallas–Fort Worth–Arlington it is
+  24.6% pooled, 27.5% in 2012 and 31.4% in 2022. Dallas County is 33.6% pooled. The nation is
+  35.6% pooled and 39.9% in 2022, and the median county 18.2% in the paper's pooled 2012–2019
+  sample. [verified] So a Tarrant single-family house in current use is about four-fifths
+  structure by value and a fifth land. [inference] Land is appraised value less depreciated
+  replacement cost, from houses fifteen years old or less, so the split is of value in current
+  use for newer houses. For older houses near teardown it overstates the structure.
+  [inference] How land divides from building on multifamily or commercial sites is [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 19.6
+  effect_unit: percent of single-family property value attributed to land, aggregate as-is land value over aggregate as-is property value, Tarrant County, Texas, pooled 2012–2022
+  price_year: "2015"
+  place: Tarrant County, Texas (FIPS 48439), all single-family parcels; with Dallas County, the Dallas–Fort Worth–Arlington CBSA and the United States
+  conditions: |
+    Cost-approach appraisals submitted to Fannie Mae and Freddie Mac, land as appraised value
+    less depreciated replacement cost, from houses of effective age 15 years or less, spatially
+    interpolated to every single-family parcel in CoreLogic's assessor file. The pooled
+    cross-section has base year 2015. FHFA working papers are the authors' own. [verified]
+  standing: verified
+links:
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/dallas-fort-worth.yml
+    relationship: observed-in
+  - target: ../../catalog/fhfa-wp-19-01-residential-land-prices.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
