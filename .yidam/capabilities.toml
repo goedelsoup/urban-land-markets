@@ -72,6 +72,7 @@ reads  = [
   ".yidam/corpus/finding/tad-2025-fort-worth-single-family-value.yml",
   ".yidam/corpus/finding/census-chars-2024-new-house-price-per-floor-area.yml",
   ".yidam/corpus/finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+  ".yidam/corpus/finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml",
   ".yidam/corpus/market-measure/assessed-property-value.yml",
 ]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
