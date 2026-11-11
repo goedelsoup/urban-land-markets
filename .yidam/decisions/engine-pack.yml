@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating parameters from the parameter class and holding every quoted span to the corpus before it writes; against city-engine 25a78f19 it exports three models (the quantitative city in three Berlin sets of nine, and the residual land value pro forma with three bands from English viability guidance) and four effects, one with a magnitude
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating parameters from the parameter class and holding every quoted span to the corpus before it writes; against city-engine 25a78f19 it exports three models (the quantitative city in three Berlin sets of nine, and the residual land value pro forma with three bands from English viability guidance) and four effects, one with a magnitude; since 2026-11-10 a parameter set may carry a curated context that says which set or symbol a model's own node says an engine should read, held to a span like every other source
 context: |
   city-engine lists urban-land-markets among its corpora and checks every span a pack quotes
   against the corpus at the pack's commit. traffic-design already publishes its pack through an
@@ -117,6 +117,23 @@ decision: |
   formulation line carries a tag. alonso-muth-mills-bid-rent, hedonic-price-function and
   rosen-roback-spatial-equilibrium are left out because no parameter of theirs is
   exported.
+  **Amended 2026-11-10: a set's context.** city-engine asked twice for the pack to name what the
+  model nodes already say. The pack exports division, reunification and pooled for the
+  quantitative city and names none for an engine's use (`arsw-set`). It exports γ and θ for
+  Ciccone and Hall and names neither (`ciccone-hall-elasticity`). Its ParameterSet has an
+  optional `context`, a string, and nothing else could carry it. The elector chose to write it.
+  - The context is curated in the capability, one entry per model and set, like an effect.
+    Each is a sentence that restates the model node and is held to a span of that node and a
+    tagged text within 600 bytes. The pack writes the sentence, then the node and tier in
+    brackets. A span that does not hold stops the run, as a curated effect's does.
+  - The pooled set's context says the authors take it and run their counterfactuals with
+    agglomeration on it. [verified] The division and reunification sets say each is fitted on
+    one shock, and reunification's errors are larger. [verified]
+  - The Ciccone–Hall set's context says a model that applies the county relation zone by zone,
+    with no capital to move, reads gamma. theta belongs to a state-level regression in which
+    capital moves. [inference]
+  A context names no set as the corpus's own preference over the authors'. It reports what the
+  model node holds, at that node's tag. [inference]
 rationale: |
   A pack the engine can check is worth more small than large. Each entry it carries is a
   sentence in the corpus at a named commit, so when the text moves, the run fails rather than

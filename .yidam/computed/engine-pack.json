@@ -1,11 +1,11 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "f9467248cc3c2210ccfeb448ce56caaa5a2a0568",
+  "corpus_commit": "1ecfe22bf2a212c2b63efb24121b3d140ec2df47",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
-    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because no exported model has an observed target the engine's scenarios can express. The corpus holds no source terms. Values and costs are curated per .yidam/decisions/dwelling-value-export.yml; a construction cost is never a value, and no ratio of value to cost is exported. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because no exported model has an observed target the engine's scenarios can express. The corpus holds no source terms. Values and costs are curated per .yidam/decisions/dwelling-value-export.yml; a construction cost is never a value, and no value line is a ratio of value to cost. A set's context is curated, and held to its model node like every other source. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
   },
   "models": [
     {
@@ -23,6 +23,7 @@
         {
           "id": "division-of-berlin-efficient-gmm",
           "label": "division of Berlin, efficient GMM (doi-10-3982-ecta10876)",
+          "context": "Fitted on division alone. The authors take the pooled set, not this one, for their counterfactuals. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified])",
           "parameters": [
             {
               "name": "delta",
@@ -161,6 +162,7 @@
         {
           "id": "reunification-of-berlin-efficient-gmm",
           "label": "reunification of Berlin, efficient GMM (doi-10-3982-ecta10876)",
+          "context": "Fitted on reunification alone, the smaller shock, with larger standard errors. The authors take the pooled set, not this one, for their counterfactuals. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified])",
           "parameters": [
             {
               "name": "delta",
@@ -299,6 +301,7 @@
         {
           "id": "pooled-efficient-gmm-division-and-reunification-of-berlin",
           "label": "pooled efficient GMM, division and reunification of Berlin (doi-10-3982-ecta10876)",
+          "context": "The set the authors use: they take the pooled estimates to exploit all the variation in division and reunification, and run their counterfactuals with agglomeration on it. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified])",
           "parameters": [
             {
               "name": "delta",
@@ -450,6 +453,7 @@
         {
           "id": "nonlinear-iv-1988-1989",
           "label": "nonlinear IV, 1988–1989 (doi-10-3386-w4313)",
+          "context": "A model that applies q/a = (n/a)^gamma zone by zone, with no capital to move, reads gamma. theta is the elasticity on the state density index with capital moving, and belongs to a state-level regression. (model/ciccone-hall-density-production.yml, [inference])",
           "parameters": [
             {
               "name": "gamma",
@@ -725,6 +729,28 @@
         "note": "The lot is included: the pro forma's GDV, the value with land in it. The same sample as the NAHB construction cost line, which it may be set over (1.55); a reading within one sample, not a city's ratio."
       },
       "jurisdiction": "United States, national average of 41 responding builders"
+    },
+    {
+      "node": "finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml",
+      "label": "Dallas–Fort Worth apartment average sale price per unit, Q1 2026",
+      "measure": "market-measure/house-sale-price.yml",
+      "value": 183000,
+      "unit": "USD2026/dwelling",
+      "year_note": "Sales in the first quarter of 2026, as the report gives them; no deflator applied.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml",
+        "span": "gives an average price of $183K a unit at a cap rate of 5.8%, with asking rent of $1.5K a",
+        "tier_span": "trades. [inference] Read as an income approach, the cap rate is net income over price. $183K at",
+        "note": "$183K as the report rounds it. Inference, the node's standing: a broker's summary credited to CoStar, with no stated method or sample, whose quarter's sales volume is below any sale it lists."
+      },
+      "scope": {
+        "node": "finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml",
+        "span": "USD per apartment unit, average sale price, Dallas–Fort Worth multifamily, Q1 2026, as reported from CoStar",
+        "tier_span": "before concessions, which the report calls widespread. [verified]",
+        "note": "A flat's price, land and building together, averaged over all classes in the metro. It is not Fort Worth's: the node infers about $188K for a Fort Worth flat from the city's contract rent at the metro's 5.8% cap rate, and whether the city trades at that rate is open. Not a new flat's price, and not to be set over NAHB's single-family cost."
+      },
+      "jurisdiction": "Dallas–Fort Worth–Arlington metro, Texas (CBSA 19100), all apartment classes"
     }
   ],
   "costs": [
@@ -746,6 +772,27 @@
         "span": "USD per square foot of finished floor area, average construction cost, typical single-family home of the surveyed builders, United States",
         "tier_span": "are in current dollars, not adjusted for inflation. [verified]",
         "note": "Includes permit, impact and utility fees and architecture and engineering; excludes the lot, financing, overhead, marketing, commission and profit. Set it over the NAHB sale price line only, its own sample; never over the Census South price."
+      },
+      "jurisdiction": "United States, national average of 41 responding builders"
+    },
+    {
+      "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+      "label": "Construction cost per dwelling, typical new single-family home",
+      "value": 428215,
+      "unit": "USD2024/dwelling",
+      "price_year_note": "Current dollars of homes built in 2024, from a fall 2024 survey; not adjusted for inflation.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+        "span": "lot, the average sale price was $665,298. Construction cost was $428,215 (64.4%), or about",
+        "tier_span": "floor. [inference]",
+        "note": "Inference, the node's standing: 41 builders, national, and by the report's own caveat not representative of the average new home."
+      },
+      "scope": {
+        "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+        "span": "For 41 builders' typical 2024 single-family home, of 2,647 square feet on a 20,907-square-foot",
+        "tier_span": "10.8%. [verified] Construction cost includes permit, impact and utility fees and",
+        "note": "One house of 2,647 square feet: the per-square-foot cost line times that floor. Includes permit, impact and utility fees and architecture and engineering; excludes the lot, financing, overhead, marketing, commission and profit. It is the cost value_over_cost divides by. A national builder's single-family house, not a Fort Worth dwelling and not a flat; set it over neither the Fort Worth roll nor the Dallas–Fort Worth apartment price."
       },
       "jurisdiction": "United States, national average of 41 responding builders"
     }

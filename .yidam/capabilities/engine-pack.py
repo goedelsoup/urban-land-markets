@@ -142,11 +142,13 @@ FIXTURES = []
 # a dwelling or a square foot of floor would fetch. A cost is what building it takes. NAHB's
 # construction cost goes out as a cost and never as a value; its own sample's sale price, lot included,
 # goes out as a value beside it, and each scope says what a line may be set over. Each line carries its node's own
-# figure in the unit the source counts it in. The ratio of value to cost is never exported; it is
-# the engine's to set. Every scope is the node's own statement of what the figure is.
+# figure in the unit the source counts it in. No value line is a ratio of value to cost; NAHB's 1.34
+# goes out as the pro forma's value_over_cost parameter, from its own node, by the record's
+# 2026-11-10 amendment. Every scope is the node's own statement of what the figure is.
 TAD = "finding/tad-2025-fort-worth-single-family-value.yml"
 CENSUS = "finding/census-chars-2024-new-house-price-per-floor-area.yml"
 NAHB = "finding/nahb-2024-construction-cost-and-price-breakdown.yml"
+MATTHEWS = "finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml"
 ASSESSED = "market-measure/assessed-property-value.yml"
 TAD_PLACE = "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
 TAD_YEAR = ("On Tarrant's 2025 certified roll, which held residential market values at their 2024 "
@@ -201,6 +203,22 @@ VALUES = [
                   "construction cost line, which it may be set over (1.55); a reading within one sample, not a "
                   "city's ratio."),
      "jurisdiction": "United States, national average of 41 responding builders"},
+    {"node": MATTHEWS, "label": "Dallas–Fort Worth apartment average sale price per unit, Q1 2026",
+     "measure": SALE_PRICE, "value": 183000, "unit": "USD2026/dwelling",
+     "year_note": "Sales in the first quarter of 2026, as the report gives them; no deflator applied.",
+     "tier": "inference",
+     "source": src(MATTHEWS, "gives an average price of $183K a unit at a cap rate of 5.8%, with asking rent of $1.5K a",
+                   "trades. [inference] Read as an income approach, the cap rate is net income over price. $183K at",
+                   "$183K as the report rounds it. Inference, the node's standing: a broker's summary credited to "
+                   "CoStar, with no stated method or sample, whose quarter's sales volume is below any sale it lists."),
+     "scope": src(MATTHEWS, "USD per apartment unit, average sale price, Dallas–Fort Worth multifamily, Q1 2026, as "
+                            "reported from CoStar",
+                  "before concessions, which the report calls widespread. [verified]",
+                  "A flat's price, land and building together, averaged over all classes in the metro. It is not "
+                  "Fort Worth's: the node infers about $188K for a Fort Worth flat from the city's contract rent "
+                  "at the metro's 5.8% cap rate, and whether the city trades at that rate is open. Not a new "
+                  "flat's price, and not to be set over NAHB's single-family cost."),
+     "jurisdiction": "Dallas–Fort Worth–Arlington metro, Texas (CBSA 19100), all apartment classes"},
 ]
 
 COSTS = [
@@ -219,7 +237,49 @@ COSTS = [
                   "financing, overhead, marketing, commission and profit. Set it over the NAHB sale price line only, "
                   "its own sample; never over the Census South price."),
      "jurisdiction": "United States, national average of 41 responding builders"},
+    {"node": NAHB, "label": "Construction cost per dwelling, typical new single-family home",
+     "value": 428215, "unit": "USD2024/dwelling",
+     "price_year_note": "Current dollars of homes built in 2024, from a fall 2024 survey; not adjusted for inflation.",
+     "tier": "inference",
+     "source": src(NAHB, "lot, the average sale price was $665,298. Construction cost was $428,215 (64.4%), or about",
+                   "floor. [inference]",
+                   "Inference, the node's standing: 41 builders, national, and by the report's own caveat not "
+                   "representative of the average new home."),
+     "scope": src(NAHB, "For 41 builders' typical 2024 single-family home, of 2,647 square feet on a 20,907-square-foot",
+                  "10.8%. [verified] Construction cost includes permit, impact and utility fees and",
+                  "One house of 2,647 square feet: the per-square-foot cost line times that floor. Includes permit, "
+                  "impact and utility fees and architecture and engineering; excludes the lot, financing, overhead, "
+                  "marketing, commission and profit. It is the cost value_over_cost divides by. A national builder's "
+                  "single-family house, not a Fort Worth dwelling and not a flat; set it over neither the Fort Worth "
+                  "roll nor the Dallas–Fort Worth apartment price."),
+     "jurisdiction": "United States, national average of 41 responding builders"},
 ]
+
+# A set's context, curated per the 2026-11-10 amendment to .yidam/decisions/engine-pack.yml: what
+# the model node says an engine should read of the set, restated, and held to the node.
+ARSW = "model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml"
+CICCONE_HALL = "model/ciccone-hall-density-production.yml"
+ARSW_SETS = src(ARSW, "Of the three estimated sets, division, reunification and pooled, the authors take the pooled",
+                "pooled one (subsection 7.8, Table 7). [verified]")
+CONTEXTS = {
+    (ARSW, "pooled-efficient-gmm-division-and-reunification-of-berlin"): (
+        "The set the authors use: they take the pooled estimates to exploit all the variation in division "
+        "and reunification, and run their counterfactuals with agglomeration on it.", "verified", ARSW_SETS),
+    (ARSW, "division-of-berlin-efficient-gmm"): (
+        "Fitted on division alone. The authors take the pooled set, not this one, for their counterfactuals.",
+        "verified", ARSW_SETS),
+    (ARSW, "reunification-of-berlin-efficient-gmm"): (
+        "Fitted on reunification alone, the smaller shock, with larger standard errors. The authors take the "
+        "pooled set, not this one, for their counterfactuals.", "verified",
+        src(ARSW, "one. Reunification is the smaller shock and gives larger standard errors, so \"to exploit all",
+            "pooled one (subsection 7.8, Table 7). [verified]")),
+    (CICCONE_HALL, "nonlinear-iv-1988-1989"): (
+        "A model that applies q/a = (n/a)^gamma zone by zone, with no capital to move, reads gamma. theta is the "
+        "elasticity on the state density index with capital moving, and belongs to a state-level regression.",
+        "inference",
+        src(CICCONE_HALL, "capital to move reads γ, and θ belongs to a state-level regression in which capital moves.",
+            "[inference] The gap of 0.016 is about one and a half of θ's standard errors, 0.010.")),
+}
 
 # ── the graph ─────────────────────────────────────────────────────────────────
 
@@ -307,6 +367,8 @@ def cited(pack):
     for s in pack["scenarios"]:
         for p in s["parameters"]:
             yield from cited_param(f"scenario/{s['id']}/{p['name']}", p)
+    for (model, key), (_, tier, source) in CONTEXTS.items():
+        yield f"{model}#{key} context", source, tier
     for e in pack["effects"]:
         yield f"effect/{e['id']}", e["source"], e["tier"]
     for kind in ("values", "costs"):
@@ -522,10 +584,14 @@ def models(graph, omitted):
         if form is None:
             omitted["models"].append({"node": model, "reason": reason})
             continue
-        parameter_sets = [
-            {"id": key, "label": s["label"], "parameters": [e for _, e in s["params"].values()]}
-            for key, s in sets[model].items()
-        ]
+        parameter_sets = []
+        for key, s in sets[model].items():
+            entry = {"id": key, "label": s["label"]}
+            if (model, key) in CONTEXTS:
+                text, tier, source = CONTEXTS[(model, key)]
+                entry["context"] = f"{text} ({source['node']}, [{tier}])"
+            entry["parameters"] = [e for _, e in s["params"].values()]
+            parameter_sets.append(entry)
         out.append({"node": model, "label": node["label"], "fidelity": fidelity, "formulation": form,
                     "parameter_sets": parameter_sets})
     for model in sorted(set(sets) - {p for p, n in graph.items() if n["class"] == "model"}):
@@ -562,6 +628,7 @@ def check(pack, graph):
     problems += [f"label {l!r} appears twice" for l in sorted(set(labels)) if labels.count(l) > 1]
     problems += [f"{n}: not a node in the input tree" for n in sorted(named) if n not in graph]
     sets = {m["node"]: {s["id"] for s in m["parameter_sets"]} for m in pack["models"]}
+    problems += [f"context for {m}#{k}: no such set in the pack" for m, k in CONTEXTS if k not in sets.get(m, set())]
     scenarios = {s["id"] for s in pack["scenarios"]}
     for f in pack["fixtures"]:
         if f["model"] not in sets:
@@ -624,7 +691,8 @@ def main():
                 "in the capability. No scenario or fixture is curated, because no exported model has an "
                 "observed target the engine's scenarios can express. The corpus holds no source terms. Values and "
                 "costs are curated per .yidam/decisions/dwelling-value-export.yml; a construction cost is never "
-                "a value, and no ratio of value to cost is exported. Every span is checked against the corpus at corpus_commit before the pack "
+                "a value, and no value line is a ratio of value to cost. A set's context is curated, and held to "
+                "its model node like every other source. Every span is checked against the corpus at corpus_commit before the pack "
                 "is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
             ),
         },

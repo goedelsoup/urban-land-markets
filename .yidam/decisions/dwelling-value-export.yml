@@ -1,5 +1,5 @@
 id: dwelling-value-export
-summary: A dwelling or floor value leaves this corpus as city-engine's value line, in dated US dollars per dwelling or per square foot of floor, with its scope quoted verbatim, and a construction cost as a cost line; since city-engine 6375237c gave the schema a values section and a money unit over dwelling and ft^2, engine-pack exports Fort Worth's market and net taxable values, the Census South price per floor, NAHB's construction cost and, from the same NAHB sample, its sale price per floor with the lot, and, since 2026-11-10 by the elector's decision, NAHB's ratio of value net of land to construction cost, 1.34, as a pro forma parameter; each money line's scope names what it may and may not be set over; the assessment ratio belongs to civic-infrastructure
+summary: A dwelling or floor value leaves this corpus as city-engine's value line, in dated US dollars per dwelling or per square foot of floor, with its scope quoted verbatim, and a construction cost as a cost line; since city-engine 6375237c gave the schema a values section and a money unit over dwelling and ft^2, engine-pack exports Fort Worth's market and net taxable values, the Census South price per floor, NAHB's construction cost and, from the same NAHB sample, its sale price per floor with the lot, and, since 2026-11-10 by the elector's decision, NAHB's ratio of value net of land to construction cost, 1.34, as a pro forma parameter, and, since a second 2026-11-10 decision, NAHB's construction cost per dwelling and Matthews' Dallas–Fort Worth apartment price per unit; each money line's scope names what it may and may not be set over; the assessment ratio belongs to civic-infrastructure
 context: |
   On 2026-11-06 city-engine asked five things. Does the corpus hold what a dwelling sells for or
   is assessed at? Does it hold a structure cost per m² of floor? Does it hold commercial floor
@@ -108,6 +108,21 @@ decision: |
   national sample of 41 builders' houses that were built, in a profitable year, so it is not a
   city's equilibrium, and it cannot fall far below one. [inference] The value and cost lines
   stay as they were. Their scopes still say the Census price may not be set over NAHB's cost.
+  **Amended again 2026-11-10: a cost per dwelling and a flat's value.** city-engine said the
+  pack gives Fort Worth's average single-family parcel and no value for a flat, and no cost of
+  building a dwelling (`property-tax-base`, `levy-dwelling-value`). The elector chose two lines.
+  - A cost line: NAHB's construction cost of its typical house, $428,215, in USD2024/dwelling,
+    tier inference, from the node that already gives the cost per square foot. It is the same
+    cost the value_over_cost parameter divides by, for a 2,647-square-foot house, lot excluded.
+    Its scope says it is a national builder's house and not a Fort Worth dwelling or a flat.
+  - A value line: Matthews' average Dallas–Fort Worth apartment price, $183,000 a unit in
+    USD2026/dwelling, tier inference, measuring house-sale-price. It is a metro figure from a
+    broker's CoStar summary with no stated method, and its scope says so. It also says that
+    Fort Worth's own contract rent, capitalized at the metro's rate, gives about $188K a flat,
+    which is the node's inference and not a line. [inference]
+  Transwestern's office figure stays out. Capitalizing its rent gives about $553 a foot, which
+  the node reads as a ceiling on a floor value and not a value, because the rent basis is
+  unstated. So commercial floor still has no value line. [inference]
 rationale: |
   The engine prices what it builds in cost lines and what it charges in revenue lines. A value
   is a third thing: what an asset would fetch. It is what a tax rate multiplies and what a pro
