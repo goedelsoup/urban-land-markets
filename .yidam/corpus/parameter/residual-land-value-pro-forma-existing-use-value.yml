@@ -3,9 +3,20 @@ label: Pro Forma — Existing-Use Value
 description: |
   The value of the site in its current use, disregarding its development potential, against
   which the residual is compared (../../catalog/uk-ppg-viability.md,
-  ../../catalog/gla-2015-toolkit-guidance-notes.md). [verified] It belongs to a site, and no
-  source gives a general value or a ratio of it to GDV or to construction cost; its value is
-  [open].
+  ../../catalog/gla-2015-toolkit-guidance-notes.md). [verified] For a site already built on,
+  the option-value literature splits a sale price the same way: use value, "the value of the
+  land and existing structures in current use", plus the value of the option to redevelop
+  (../finding/alvayay-torrejon-skidmore-anderson-2024-detroit-option-value.yml). [verified] So
+  a built-on site's existing-use value is its land and its building together, the sale price
+  less the option, not the land's value alone. [inference] The option is small for most
+  properties: about 4% of price across all sales in Munneke and Womack (2020), about 12% for the
+  38% of properties with any, and 2–6% of price in the typical Connecticut town, as the Detroit
+  paper restates them. [inference] It grows as the building wears out and the site's best use
+  moves away from it, until at a teardown the price is mostly option and the land's value.
+  [inference] A building whose site is far from its best use is the case the residual can
+  outbid, and there the gap between price and use value is widest. [inference] In England the
+  VOA's typical values per hectare by use are on the model node. The value belongs to a site,
+  and no source gives a ratio of it to GDV or to construction cost; a general value is [open].
 properties:
   symbol: existing_use_value
   unit: unstated
@@ -15,9 +26,14 @@ properties:
 links:
   - target: ../model/residual-land-value-pro-forma.yml
     relationship: parameter-of
+  - target: ../finding/alvayay-torrejon-skidmore-anderson-2024-detroit-option-value.yml
+    relationship: estimated-by
+    claim_tag: open
   - target: ../../catalog/uk-ppg-viability.md
     relationship: cites
   - target: ../../catalog/gla-2015-toolkit-guidance-notes.md
+    relationship: cites
+  - target: ../../catalog/lincoln-2024-alvayay-torrejon-skidmore-detroit-option-value.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
