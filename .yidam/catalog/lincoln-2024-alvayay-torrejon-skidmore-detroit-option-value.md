@@ -14,6 +14,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-11
     from: 0
+    readings:
+      - sha256: f9c32b805bd7c67c6750201123ea7e7b8558f0224ea06e069fa92b04326e7fae
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # Valuing Land in Detroit Using the Option Value Approach
