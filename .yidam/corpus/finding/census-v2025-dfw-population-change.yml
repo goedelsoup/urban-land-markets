@@ -1,0 +1,30 @@
+class: finding
+label: Census Vintage 2025 — Dallas–Fort Worth Adds 124,000 People in the Year to July 2025
+description: |
+  The Dallas–Fort Worth–Arlington MSA grew from 8,353,600 to 8,477,157 residents between July
+  2024 and July 2025, by 123,557 or 1.48%. Net migration was 73,641 of it, 55,444
+  international and 18,197 domestic, and natural increase 50,819. [verified] The three years
+  before added 194,808, 191,488 and 189,460, growth of 2.50%, 2.40% and 2.32%, with net
+  migration of 138,500–149,714 a year. [verified] So the metro's growth halved in 2025, almost
+  all through migration, both international and domestic, while natural increase held at about
+  51,000. [inference] These are residents, not workers. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 123557
+  effect_unit: persons, change in resident population, July 1, 2024 to July 1, 2025, Dallas–Fort Worth–Arlington MSA
+  place: Dallas–Fort Worth–Arlington, TX metropolitan statistical area (CBSA 19100)
+  conditions: |
+    Census Bureau Vintage 2025 population estimates, CBSA all-data file and the release of
+    March 26, 2026. Each year runs July 1 to July 1. [verified] Later vintages revise
+    earlier years. [inference]
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/dallas-fort-worth.yml
+    relationship: observed-in
+  - target: ../../catalog/census-popest-v2025-metro-totals.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
