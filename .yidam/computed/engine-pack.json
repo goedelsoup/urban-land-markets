@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "ef1f9f09f5611da1ab720e3c779f92cb08bc0bfb",
+  "corpus_commit": "a435a94547ee67d82a5206275db57365ea33070b",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
@@ -516,7 +516,7 @@
               "source": {
                 "node": "parameter/residual-land-value-pro-forma-build-period.yml",
                 "span": "lower: 7.5\n  upper: 21.7",
-                "tier_span": "stages overstates finance. [inference]"
+                "tier_span": "nearer a large building's than a house's. [inference]"
               }
             }
           ]

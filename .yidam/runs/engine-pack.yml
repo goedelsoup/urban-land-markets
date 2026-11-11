@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 9bbb139d99666dfb808ff86c8904a759b77fd0f91b8baf0c2b351d92918bb257
+input_state: 9a129463864516d650107f938fb7c9c11cd977bc3e32233b72080637292f0b12
 input:
-  commit: ef1f9f09f5611da1ab720e3c779f92cb08bc0bfb
+  commit: a435a94547ee67d82a5206275db57365ea33070b
   manifest_sha256: 87752bad506c7b73f7a0c3710522aec52638dd231f0315387b6622b6f942eac8
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -147,7 +147,7 @@ input:
   - path: .yidam/corpus/parameter/hedonic-price-function-beta-test-score.yml
     sha256: 329e20392b6b62b9256ba97c046677209427c0a5a202355ffab73f360d1d8760
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-build-period.yml
-    sha256: a60ea2c0d7f1a2b43827bce96b2c4a7d26346efe71e0e66cc6287b1bedb4750f
+    sha256: 4575602aef86b52ca01d019d0b62f1f1c174d01566f3a15fa7089dadc28a476a
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-construction-cost.yml
     sha256: a2b1bab02b4c46f63e7559771e9d64c071eda1958a200008283b0429fb841a71
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-developer-profit.yml
@@ -178,6 +178,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: c75fe68f5e25c372baa134f26a60a04f60944e90dd01ca1d89465db01f72fe9b
+  sha256: be67272baac19a00b103eb49c82f4e2092e8cfc3b113b9b9b9919f332cd86b26
 - path: .yidam/computed/engine-pack.json
-  sha256: a6a26b86d80724aa4842bac4eb79266bc468a57342ff369b96dcafbdc3157888
+  sha256: abede831c475a279b5b7c505d2bba90fb6b62805a61c4d01c2852403b593087c
