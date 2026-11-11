@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 6fd9d823f96170e6ec96110363330efa9be60421
+input_commit: f9467248cc3c2210ccfeb448ce56caaa5a2a0568
 exported:
   models: 3
-  parameter_sets: 5
-  parameters: 32
+  parameter_sets: 6
+  parameters: 33
   scenarios: 0
   fixtures: 0
   effects: 4
@@ -18,7 +18,7 @@ models:
   - model: model/ciccone-hall-density-production.yml
     sets: [nonlinear-iv-1988-1989]
   - model: model/residual-land-value-pro-forma.yml
-    sets: [english-viability-guidance]
+    sets: [english-viability-guidance, nahb-2024-new-home-price-breakdown]
 omitted_models:
   - node: model/alonso-muth-mills-bid-rent.yml
     reason: "no parameter of it is exported"

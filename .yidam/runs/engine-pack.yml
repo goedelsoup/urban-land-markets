@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 60a686aa8f316cf898256ed61904f6a7991ac5a25a82bd7aee092033276ff8c9
+input_state: dd8a09d3686c6ad2ccb64a6494ea0df1a314dd5a9c7d5b0626451efaecadc634
 input:
-  commit: 6fd9d823f96170e6ec96110363330efa9be60421
+  commit: f9467248cc3c2210ccfeb448ce56caaa5a2a0568
   manifest_sha256: aa9067ac7283feb2250fb16d32c8151258beb261d27ddb29e7c64e96585dd9c6
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -159,6 +159,8 @@ input:
     sha256: 6f6862242c22f5fbd8ae8b7ea33104f16df86656135265aedd869a8607a44efd
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-professional-fees.yml
     sha256: 79a08b885aaf444d143959a9a41b88376bdc00a1d7f3b302a847babbce70ee05
+  - path: .yidam/corpus/parameter/residual-land-value-pro-forma-value-over-cost.yml
+    sha256: f0ce31fd14fbc95f74f3b58eded3c4754a0a05e4aeaf83e58d79c310a3515797
   - path: .yidam/corpus/policy-instrument/land-use-regulation.yml
     sha256: 35465483a8f1a3da4469e3481eeec01f45e11f985315f81b6e6434d1413cef35
   - path: .yidam/corpus/policy-instrument/san-francisco-rent-control.yml
@@ -167,12 +169,12 @@ input:
     sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
     sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
-  resolved_graph_sha256: f1af01626aa214e0992a263688641cf620fe2502dd45649c649683721d436630
+  resolved_graph_sha256: 990ca00835aa765b5329c38f2b5975aa60110f1e999ff2de8686737df6ddbe1a
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 5312df7a140476649a695707374bcd4903a063528e18ee5d52220721ea8943cf
+  sha256: 76cb113cc325969088a6ad8da1260893e9b946671da1ab15e1d9df1073d3a08d
 - path: .yidam/computed/engine-pack.json
-  sha256: 1f109c5b10cce913ff84ada01c667ae61dc9ad32f1688e3d9ceb657c84350031
+  sha256: 90018a73caddad20c7f9013df2596989be4918ae86e118cecd89f48c61cf539f
