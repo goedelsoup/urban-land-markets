@@ -17,6 +17,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-11
     from: 0
+  - sha256: 4b007ca3ed3b6bef9f61534e07bd423c8410de5e3d547cb8231d0dd71e89b564
+    bytes: 3051
+    media_type: application/json
+    retrieved: 2026-11-11
+    from: 1
 ---
 
 # BLS Current Employment Statistics — Dallas–Fort Worth total nonfarm
