@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "b6b3d0b844233d27ca99e1c601f2fe4943fe4544",
+  "corpus_commit": "ef1f9f09f5611da1ab720e3c779f92cb08bc0bfb",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
@@ -500,6 +500,28 @@
       },
       "parameter_sets": [
         {
+          "id": "us-census-2025-permit-to-start-and-start-to-completion",
+          "label": "US Census 2025 permit-to-start and start-to-completion (census-nrc-length-of-time-authorization-to-start)",
+          "parameters": [
+            {
+              "name": "build_period",
+              "symbol": "build_period",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 7.5,
+                "max": 21.7
+              },
+              "unit": "mo",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-build-period.yml",
+                "span": "lower: 7.5\n  upper: 21.7",
+                "tier_span": "stages overstates finance. [inference]"
+              }
+            }
+          ]
+        },
+        {
           "id": "english-viability-guidance",
           "label": "English viability guidance (uk-ppg-viability)",
           "parameters": [
@@ -552,6 +574,28 @@
                 "span": "lower: 8\n  upper: 20",
                 "tier_span": "read here as a share of construction cost. [inference]",
                 "note": "A band guidance prescribes for appraisals, not a range observed; bounds only, with no central value and nothing saying values inside it are equally likely."
+              }
+            }
+          ]
+        },
+        {
+          "id": "nahb-ad-c-financing-survey-q2-2026",
+          "label": "NAHB AD&C financing survey Q2 2026 (nahb-adc-financing-survey-2026q2)",
+          "parameters": [
+            {
+              "name": "finance_rate",
+              "symbol": "finance_rate",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 7.01,
+                "max": 8.09
+              },
+              "unit": "%/yr",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-finance-rate.yml",
+                "span": "lower: 7.01\n  upper: 8.09",
+                "tier_span": "NAHB rates are nominal, so they go with costs and values that rise over the build. [inference]"
               }
             }
           ]
