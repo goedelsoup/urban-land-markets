@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: ea7287ecb494821a28293561e79e0dc97ad1aa03
+input_commit: b6b3d0b844233d27ca99e1c601f2fe4943fe4544
 exported:
   models: 3
   parameter_sets: 6
@@ -44,13 +44,13 @@ omitted_parameters:
   - node: parameter/hedonic-price-function-beta-test-score.yml
     reason: "unit 'log house price per point of 4th-grade MEAP reading-plus-mathematics score' has no engine unit"
   - node: parameter/residual-land-value-pro-forma-build-period.yml
-    reason: "unit 'months' has no engine unit"
+    reason: "distribution observed-range without the values the schema needs for it"
   - node: parameter/residual-land-value-pro-forma-construction-cost.yml
     reason: "standing is open"
   - node: parameter/residual-land-value-pro-forma-existing-use-value.yml
     reason: "standing is open"
   - node: parameter/residual-land-value-pro-forma-finance-rate.yml
-    reason: "unit 'percent a year' has no engine unit"
+    reason: "distribution observed-range without the values the schema needs for it"
   - node: parameter/residual-land-value-pro-forma-gdv.yml
     reason: "standing is open"
 omitted_effect_magnitudes:

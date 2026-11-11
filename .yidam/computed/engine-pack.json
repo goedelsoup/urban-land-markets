@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "ea7287ecb494821a28293561e79e0dc97ad1aa03",
+  "corpus_commit": "b6b3d0b844233d27ca99e1c601f2fe4943fe4544",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
