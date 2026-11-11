@@ -23,6 +23,13 @@ description: |
   The figures are restated second-hand and for US residential sales; in England the VOA's
   typical values per hectare by use are on the model node. How far the ratio holds for
   commercial or multifamily sites is [open].
+  The market value it is a share of is held for Fort Worth's commercial and apartment blocks
+  per square foot of floor. On the 2025 roll offices are appraised at $115.88 a foot low-rise
+  and $69.70 in towers, retail at $117.20
+  (../finding/tad-2025-fort-worth-commercial-floor-value.yml), and individually metered
+  apartments at $144.32 (../finding/tad-2025-fort-worth-apartment-floor-value.yml). [verified]
+  A block's floor times its class's figure is the market value in its current state that the
+  ratio is applied to. [inference]
 properties:
   parameter_set: Redevelopment option, US sales restated in the Detroit paper
   symbol: existing_use_value
@@ -39,6 +46,12 @@ links:
     relationship: estimated-by
     claim_tag: inference
   - target: ../finding/fhfa-2024-tarrant-single-family-land-share.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../finding/tad-2025-fort-worth-commercial-floor-value.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../finding/tad-2025-fort-worth-apartment-floor-value.yml
     relationship: estimated-by
     claim_tag: inference
   - target: ../../catalog/uk-ppg-viability.md

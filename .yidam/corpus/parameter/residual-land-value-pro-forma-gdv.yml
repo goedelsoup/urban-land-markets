@@ -20,6 +20,10 @@ description: |
   samples of houses, and the quotient, 0.91, falls below what either source's own definitions
   allow. [inference] The NAHB sample is national, of houses that were built, and by its own
   caveat not representative, so the standing stays open here too. [inference]
+  For a commercial scheme in Dallas–Fort Worth, what trades sells at an average $320 a square
+  foot for offices and $372 for retail, over the year to Q1 2026
+  (partners-2026q1-dfw-office-retail-sale-price). [verified] That is an average of the
+  buildings that traded, metro-wide, and not a new scheme's price. [inference]
 properties:
   symbol: GDV
   unit: unstated
@@ -35,5 +39,10 @@ links:
   - target: ../finding/nahb-2024-construction-cost-and-price-breakdown.yml
     relationship: estimated-by
     claim_tag: open
+  - target: ../finding/partners-2026q1-dfw-office-retail-sale-price.yml
+    relationship: estimated-by
+    claim_tag: open
+  - target: ../../catalog/partners-2026q1-dfw-office-retail.md
+    relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
