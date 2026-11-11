@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: ab8eb620e5b5d26e1721b35433efd501a4a65749124ad6ae719fa1e9606fb01e
+input_state: dd268be57e07c88275c08398b9a22cb8dec43e50d034d992d4951722d2fb1863
 input:
-  commit: 3cab468a287656faf6f75ed967bb8fb7c857d697
+  commit: fd7da56c9ad813f33bf6994cd4fe7b491c49b865
   manifest_sha256: 87752bad506c7b73f7a0c3710522aec52638dd231f0315387b6622b6f942eac8
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -59,7 +59,7 @@ input:
   - path: .yidam/corpus/model/README.md
     sha256: 28d7c1a618e9411d8efa35585f174ba14e8f8e9bf0eafc74656684edbd3eacd3
   - path: .yidam/corpus/model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
-    sha256: a6a906b156574da1653e07c205a97c32a4d0b39afe8cd58e6177e7d50c60565f
+    sha256: 01a0476d77051e50c337708eb5b6fca9943e2dd3235261ad850b333183348e3e
   - path: .yidam/corpus/model/alonso-muth-mills-bid-rent.yml
     sha256: 22e26be531a190ecc8b0a2cac731c5f8119e6ea1e497358bdc829398da1aa792
   - path: .yidam/corpus/model/ciccone-hall-density-production.yml
@@ -112,6 +112,10 @@ input:
     sha256: a57f86eddda948c8838b058b2a10398144c0d563a403df45cc813d9913f462a7
   - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml
     sha256: 1733c1c6f9792c4f5d7e1c7473e17bcc1156dad286051f0be83279bac17a335c
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-own-block-travel-time.yml
+    sha256: 1087184e827ffd662e6a9f9368caa937020359e1959bd4d35b12b3a2b84643c0
+  - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-regional-growth.yml
+    sha256: 3fa071f01715e638f6ee2998ab74a9de0c57e9d05a2b5b2a8ab99c77fd63e9a7
   - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho-division.yml
     sha256: cf3a103eb5f1a92a44208e521cfb9bdaaa0f940f28b679e275a74f51301d473b
   - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho-reunification.yml
@@ -180,12 +184,12 @@ input:
     sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
     sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
-  resolved_graph_sha256: 27bd7abcd25be39a1697aafbb23cd514f21a6d4becf008633080651ba8a891be
+  resolved_graph_sha256: b318720697e399e299ac578c01e571f9b310c1eb126e2d82269a79fa75c049ca
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: db7784bf274e46973c8e7a57a4ba9145412db85a477ed795724bccfc31ca346b
+  sha256: 922a310a5294c6e15e54fc75b129410991ba720419646ebc0232c75fc3afab52
 - path: .yidam/computed/engine-pack.json
-  sha256: 8cf9d0fbfcedb48e19b0c6468d6cc9ac137ccc41fafc718c2191603944783bf1
+  sha256: 3cf0994ea0d3f798ed8d263be313aebb28cca752f3d65b716726dc96dc006587

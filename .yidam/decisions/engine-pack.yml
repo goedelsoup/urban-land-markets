@@ -164,6 +164,14 @@ decision: |
   existing-use value no longer among them. [verified] Where two sets give one symbol, both are
   exported and the model node says which is a band and which a point; choosing between them is
   the engine's. [inference]
+  At fd7da56 the run exports 3 models, 13 parameter sets and 48 parameters, with no change to
+  the capability. The quantitative city gains two sets: Berlin's 2006 replication matrix, with
+  a block's travel time to itself, tau_ii, as a point of 0.916 minutes, the median of the
+  matrix's diagonal; and Dallas–Fort Worth payroll jobs 2024–2026, with regional_growth as
+  0.84–1.10% a year. Each set carries the model's three set-less shares beside its own. It
+  omits 9 parameter nodes, as before. [verified] tau_ii is the counterfactuals' own term, not
+  the estimation's, and regional_growth is one metro's recent rate, not a forecast; the model
+  node says both. [inference]
 rationale: |
   A pack the engine can check is worth more small than large. Each entry it carries is a
   sentence in the corpus at a named commit, so when the text moves, the run fails rather than

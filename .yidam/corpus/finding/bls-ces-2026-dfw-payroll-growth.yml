@@ -1,0 +1,31 @@
+class: finding
+label: BLS CES — Dallas–Fort Worth Adds About 1% a Year in Payroll Jobs, 2024–2026
+description: |
+  Total nonfarm employment in the Dallas–Fort Worth–Arlington MSA averaged 4,262.5 thousand in
+  2024 and 4,309.4 in 2025, not seasonally adjusted, a gain of 46.9 thousand (1.10%). [verified]
+  Seasonally adjusted, September to September, it rose 42.1 thousand (0.98%) to 4,318.6 in 2025
+  and 36.2 (0.84%) to a preliminary 4,354.8 thousand in September 2026. [verified] So jobs
+  located in the metro grow about 1% a year, slowing, while residents grew 1.5–2.5%.
+  [inference] They count jobs, not workers: a
+  worker with two jobs counts twice, and the self-employed not at all. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 1.1
+  effect_unit: percent, change in annual average total nonfarm employment, 2024 to 2025, not seasonally adjusted
+  place: Dallas–Fort Worth–Arlington, TX metropolitan statistical area
+  conditions: |
+    BLS Current Employment Statistics, State and Metro Area, series SMU48191000000000001 and
+    SMS48191000000000001, monthly January 2024 to September 2026 from the public API, with
+    BLS's annual averages (period M13) for the unadjusted series; the latest month is
+    preliminary and benchmarked each March. [verified]
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/dallas-fort-worth.yml
+    relationship: observed-in
+  - target: ../../catalog/bls-ces-dfw-total-nonfarm.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

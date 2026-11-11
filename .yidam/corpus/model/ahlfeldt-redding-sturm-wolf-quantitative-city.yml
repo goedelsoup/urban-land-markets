@@ -11,8 +11,18 @@ description: |
   parameters, each block's productivity and amenity fundamentals are recovered exactly from
   floor prices, employment by workplace and residence, and travel times. [verified] It formalizes
   agglomeration as spillovers that decay with travel time, and capitalization as floor prices
-  that move with access to employment and to residents. [inference] Whether the spillover
-  parameters estimated in Berlin hold in other cities is [open].
+  that move with access to employment and to residents. [inference] No other city in the corpus
+  re-estimates the decay. London's boroughs and Bogotá's tracts each put spillovers in a unit's
+  own density alone, citing Berlin's fast decay. London's give production 0.086 and residence
+  0.172 by 2SLS over 1831–1921, and Fréchet ε = 5.25
+  (../finding/heblich-redding-sturm-2020-london-borough-agglomeration.yml). [verified]
+  Bogotá's give production 0.242 (SE 0.128), with amenities driven by college share rather
+  than density (../finding/tsivanidis-2023-bogota-own-tract-spillovers.yml). [verified]
+  Detroit borrows β = 0.80 from Berlin and estimates no spillover decay
+  (../finding/owens-rossi-hansberg-sarte-2020-detroit-driving-time-gravity.yml). [verified]
+  So the strength of the spillovers holds in the same order elsewhere, 0.07–0.24 for
+  production, on units larger than a block and at full weight. Berlin's δ and ρ have no test
+  outside Berlin, and a decayed sum's λ and an own-unit λ are not the same parameter. [inference]
   Travel time τ is in minutes, Berlin's fastest connection between two blocks by public
   transport and walking, weighted with car times by district mode share in 1986 and 2006. The
   same times discount the spillovers and the commute. [verified] Berlin's blocks average about
@@ -22,8 +32,13 @@ description: |
   rule out a mechanical correlation through own-region workplace employment", and likewise for
   residence employment (supplement S.4.1). [verified] So the estimates rest on neighbours'
   density alone, and counting a block's own density at full weight, a time of zero, is not the
-  specification estimated. [inference] Whether the counterfactuals put the own block back is
-  not said in what was read. [open]
+  specification estimated. [inference] The counterfactuals put it back. The replication code
+  zeroes the diagonal of the decay matrices in estimation and not in the counterfactuals, where
+  a block's own density enters at the weight of its travel time to itself, a median 0.92 minutes
+  in the 2006 matrix and never zero, about 0.72 in production and 0.50 in residence at the
+  pooled δ and ρ (../finding/ahlfeldt-et-al-2015-own-block-in-counterfactuals.yml). [verified]
+  The paper does not discuss the difference. Which an engine follows is its choice, and the
+  counterfactuals' is the one the published results were run on. [inference]
   Of the three estimated sets, division, reunification and pooled, the authors take the pooled
   one. Reunification is the smaller shock and gives larger standard errors, so "to exploit all
   of the variation in the data, we focus in what follows on the parameter estimates pooling
@@ -39,13 +54,25 @@ description: |
   minutes. The city's population falls about 14%, its output 12% and floor prices 20% in the
   published supplement's Table S.I. The accepted version gave 11%, 10% and 16%. [verified] What a city without transit may use in place of Berlin's mixed
   times is not something the paper addresses. Car times weighted by the trips that drive are
-  the measure it built, with transit's share at none. [inference]
+  the measure it built, with transit's share at none. [inference] That is what car-dependent US
+  applications do. Detroit's model takes "the fastest driving route suggested by the API",
+  Google's, with historical traffic, and its gravity fits best on time rather than distance
+  (../finding/owens-rossi-hansberg-sarte-2020-detroit-driving-time-gravity.yml). [verified] In
+  Berlin, the authors' own street-network car times correlate 0.94 with Google's (supplement
+  S.6.3). [verified] So a city without transit can use driving times by the fastest route, with
+  traffic, in minutes. A block's own time is its own, not zero. [inference]
   The model fixes neither the city's population nor how it grows. Each counterfactual sets the
   reservation utility. For division and reunification the authors choose it so that the
   city's population equals its observed total, which makes the total an input. For the
   transport counterfactual they hold it constant and let population move (subsection 7.8).
   [verified] How many workers the wider economy sends a city from one period to the next is
-  outside the model and held by no node here. [open]
+  outside the model. For Dallas–Fort Worth, payroll jobs grew 1.10% from 2024 to 2025 on annual
+  averages, and 0.84% in the year to September 2026
+  (../finding/bls-ces-2026-dfw-payroll-growth.yml).
+  Residents grew 2.3–2.5% a year to 2024 and 1.48% to July 2025, with migration falling by
+  half (../finding/census-v2025-dfw-population-change.yml). [verified] Held as a regional inflow
+  of 0.84–1.10% of the city's workers a year, it is one metro's recent and slowing rate, not a
+  forecast. [inference]
 properties:
   model_family: spatial-equilibrium
   formulation: |
@@ -63,6 +90,10 @@ properties:
     commercial price exceeds ξᵢ times the residential price, ξᵢ ≥ 1 being one plus the tax
     equivalent of land-use rules that restrict commercial use. Population moves freely between
     the city and the wider economy at a reservation utility. [verified]
+    In the counterfactuals Υ and Ω sum over every block including the block itself, whose own
+    term is discounted by its travel time to itself, tau_ii. [verified]
+    Between periods the city's total of workers grows by regional_growth a year, set outside
+    the model. [inference]
     Each line is the paper's equations (1)–(2), (9)–(10), (13)–(16), (20) and (21), restated. [verified]
   standing: inference
 links:
@@ -73,6 +104,18 @@ links:
   - target: ../location-choice/residential-location-choice.yml
     relationship: represents
   - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../../catalog/ecta-10876-data-and-programs.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-aer-20190874.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-pol-20180651.md
+    relationship: cites
+  - target: ../../catalog/census-popest-v2025-metro-totals.md
+    relationship: cites
+  - target: ../../catalog/bls-ces-dfw-total-nonfarm.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

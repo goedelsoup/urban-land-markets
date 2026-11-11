@@ -1,0 +1,32 @@
+class: finding
+label: Owens, Rossi-Hansberg and Sarte 2020 — Detroit's Commuting Elasticity on Google Driving Time
+description: |
+  Across Detroit's census tracts, a commuting gravity equation with home and work fixed effects
+  gives θ = 8.34 (standard error 0.022) on Google driving time, 6.57 on straight-line distance
+  and 4.62 on Google road distance, from 1,187,423 tract pairs. [verified] The times are "the
+  fastest driving route suggested by the API", with "historical traffic patterns" and no
+  restriction on highways or tolls; the authors take the time-based 8.34 for their benchmark,
+  as "more pertinent within a city". [verified] They borrow β = 0.80 from Ahlfeldt et al. (2015).
+  [verified] Their externalities are residential, within a neighbourhood, with no decay across
+  tracts estimated. [inference] So a
+  car-dependent US city times its commutes by driving alone, with transit's share left out. On
+  Berlin's own measure, car times correlate 0.94 with Google's. [inference]
+properties:
+  identification: structural
+  effect_value: 8.34
+  effect_unit: theta, elasticity of tract-pair commuting flows to Google driving time
+  place: Detroit metropolitan area census tracts
+  conditions: |
+    The published AEJ Policy article, Tables 1 and 2: a gravity equation with work and home
+    fixed effects; Google Maps Distance API driving times with historical traffic. [verified]
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-pol-20180651.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
