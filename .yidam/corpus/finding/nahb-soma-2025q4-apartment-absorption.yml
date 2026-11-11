@@ -1,0 +1,36 @@
+class: finding
+label: Census SOMA via NAHB — Share of New US Apartments Let within Three to Twelve Months of Completion, Q4 2025
+description: |
+  Of new US apartments in buildings of five or more units completed in the fourth quarter of
+  2025, 49% were let within three months, the sixth quarter in a row below half. Of earlier
+  cohorts, 68% were let at six months, 80% at nine and 90% at twelve. [verified] The figures
+  are the Census Bureau's Survey of Market Absorption as NAHB restates them; the Census tables
+  were not read. [verified] So the median new apartment is let about three months after
+  completion, and the stock of a quarter's completions is nine-tenths let after about a year.
+  [inference] Read against the residual pro forma, an apartment building's lease-up after
+  completion runs about three months to half let and about twelve to 90%, in a market where
+  absorption has been slow since 2024. [inference] The shares count units across all new
+  buildings, not one building's path to stabilisation, and 90% is short of the occupancy a
+  lender may treat as stabilised. [inference] Lease-up in Dallas–Fort Worth, and the
+  concessions that buy it, are [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 49
+  effect_unit: percent of new apartments completed in Q4 2025, in buildings of five or more units, absorbed (let) within three months of completion, United States
+  place: United States, new apartments in buildings of five or more units
+  conditions: |
+    Census Bureau, Survey of Market Absorption of New Multifamily Units, latest release as of
+    May 2026, as restated by NAHB's Eye on Housing. Six-, nine- and twelve-month shares are for
+    earlier, undated cohorts of 97,210, 93,140 and 92,760 units. National figures only.
+    [verified]
+  standing: inference
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/nahb-2026-soma-q4-2025-absorption.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

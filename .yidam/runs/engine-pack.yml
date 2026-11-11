@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 664ec7ed83ed4f4466c2f0178ff15c2a5143d5cdb27ca64dd9434aba8e94bddb
+input_state: 55be3a8f3b161b4119f4888a096c883adcc3215555e11c9271802b2da969ece6
 input:
-  commit: ea7287ecb494821a28293561e79e0dc97ad1aa03
+  commit: 9f57c527f7b2784e632f418d2e844ba380f12613
   manifest_sha256: 87752bad506c7b73f7a0c3710522aec52638dd231f0315387b6622b6f942eac8
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -31,7 +31,7 @@ input:
   - .yidam/corpus/market-measure/assessed-property-value.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: e3b9fd31690d8dc7d64b904a55e7eb55b97e428fe0aa5b90c9d2d451155305b1
+    sha256: c9eb4abefeed71d04b81057709c09e1ba8957de0054b2dc286dafeb6f4ca86f6
   - path: .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
     sha256: 5c5a1e6f0f5ec2e065f6714c89bec16f809360f1906d1bc2f49d3d8f57326ab2
   - path: .yidam/corpus/finding/black-1999-school-boundary-premium.yml
@@ -69,7 +69,7 @@ input:
   - path: .yidam/corpus/model/hedonic-price-function.yml
     sha256: 6046bb2c4c442f798820a274569718bba8a1251151cdfd4db8b07ba645a3d637
   - path: .yidam/corpus/model/residual-land-value-pro-forma.yml
-    sha256: 1fec29ec90b5185dc89ae6c796cc087f02d66a8e1d815d4764de5dd9d11eca24
+    sha256: eba22299256375bf0e2ccddb79b6c303bb6152c738979b5e5432749e84763ba9
   - path: .yidam/corpus/model/rosen-roback-spatial-equilibrium.yml
     sha256: df88a4c4f153d35bf479c55d525fce15f4be5a0834d9754c647568676ad62bcb
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -147,7 +147,7 @@ input:
   - path: .yidam/corpus/parameter/hedonic-price-function-beta-test-score.yml
     sha256: 329e20392b6b62b9256ba97c046677209427c0a5a202355ffab73f360d1d8760
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-build-period.yml
-    sha256: 2892e2d80bac90798b4d0b1661d37bf6b262fbf7004ab4a2403ba7ae1dc31845
+    sha256: 07265acc90066db5e7b6ae82303efe91d433d66407786b1fe57c511e65a024c7
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-construction-cost.yml
     sha256: a2b1bab02b4c46f63e7559771e9d64c071eda1958a200008283b0429fb841a71
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-developer-profit.yml
@@ -172,12 +172,12 @@ input:
     sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
     sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
-  resolved_graph_sha256: 8a8e65b2c8a08466332a97e562d52ed409af2d90eb05a3f7fa002f33d992f66c
+  resolved_graph_sha256: 4750375cac0bfd36b45bd9a143d7810646f17d3f7d172247615580de2cacb17f
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: fe912cc575ced1a6b73acffec2abfa184c2274212ba29feec24422fda8de2b28
+  sha256: 9f618790f288b54c092d580ce079b91f2c2b98a84c3cbed71cfd7e2a8fc8f39e
 - path: .yidam/computed/engine-pack.json
-  sha256: d774b0e0d60e367cb311c33887faf8aa54191f8735a9ea4908962f6c170e63bf
+  sha256: e90c09330e271f371ec76f218e18eff1d90acde103f605838ab13fb3d16554e8
