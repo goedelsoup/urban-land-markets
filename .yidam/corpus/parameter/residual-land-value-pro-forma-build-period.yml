@@ -19,16 +19,17 @@ description: |
   overstates finance. [inference] Adding approval in a middling community, 5.0 months, makes
   application to completion about 12.5 months for a house and 26.7 for a large apartment
   building, and adding a year's lease-up makes it about 39 to nine-tenths let. Those are means
-  of different surveys, years and buildings added. [inference] The old parameter list wrote its
-  dimension in years; a two-year period exceeds every type's permit-to-completion time, and is
-  nearer a large building's than a house's. [inference] A house sold after completion adds a
-  few months more, bounded by that 2.8-month age of the unsold stock; one sold before
-  completion adds none. [inference] So from permit to completion is about
+  of different surveys, years and buildings added. [inference] So from permit to completion is
+  about
   7.5
   months for a house built for sale and
   21.7
   for a large apartment building, means of different buildings added, not one building's
-  timeline. The span is across structure types, not uncertainty about one. [inference]
+  timeline. The span is across structure types, not uncertainty about one. [inference] A house
+  sold after completion adds a few months more, bounded by that 2.8-month age of the unsold
+  stock; one sold before completion adds none. The old parameter list wrote its dimension in
+  years; a two-year period exceeds every type's permit-to-completion time, and is nearer a
+  large building's than a house's. [inference]
 properties:
   parameter_set: US Census 2025 permit-to-start and start-to-completion
   symbol: build_period
