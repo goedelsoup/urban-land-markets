@@ -11,8 +11,9 @@ description: |
   exists in Munneke and Womack (2020), and 9–17% for full redevelopment potential across 30
   American cities. [inference] Read against the residual pro forma, a built-on site's
   existing-use value is the value of its land and structure in their current use, which is the
-  sale price less the option, not the land alone. A teardown is the limiting case, where the
-  structure is worth little and the existing-use value falls toward the land's. [inference] The
+  sale price less the option, not the land alone. A teardown is the limiting case: the
+  structure is worth little, the price is mostly option, and the option nears the land's
+  value, so use value falls below the land's. [inference] The
   option a market prices is not the premium a landowner requires to sell, which this study does
   not measure. [inference]
 properties:
