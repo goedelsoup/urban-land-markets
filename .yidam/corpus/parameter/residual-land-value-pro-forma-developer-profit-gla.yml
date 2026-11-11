@@ -10,8 +10,8 @@ description: |
   band, the value practice uses rather than its centre, and it folds in overhead.
   So the return is held at
   20
-  percent of the market element's GDV, London's appraisal convention, not a measured return.
-  [verified] The affordable element takes 6–10% of its value in the same appeals. [verified]
+  percent of the market element's GDV, London's convention, not a measured return. [verified]
+  The affordable element takes 6–10% of its value in the same appeals. [verified]
 properties:
   parameter_set: GLA 2015 toolkit
   symbol: developer_profit
