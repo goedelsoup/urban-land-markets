@@ -1,0 +1,40 @@
+class: finding
+label: Baum-Snow and Han 2024 — Housing Unit and Floorspace Supply Elasticities of US Census Tracts
+description: |
+  Across residential census tracts in 167 US metro regions, floorspace grew over 2000–2010 by
+  0.42 log points per log point of 2000–2006 house price growth (standard error 0.16), and
+  housing units by 0.35 (0.12). [verified] The responses to the same shocks measured over
+  2000–2006 alone are 0.26 and 0.24, which the authors put down to construction lags. [verified]
+  New construction carries 0.19 of the 0.35 unit response and fewer teardowns and conversions
+  the rest; redevelopment is 0.03 and not significant. New floorspace is 0.29 of the 0.42, and
+  developed land 0.09, not significant. [verified] Predicted across all US urban tracts, the
+  elasticities average 0.5 for floorspace and 0.3 for units, and vary more within metros than
+  between them. They rise with distance from the centre, with undeveloped and flatter land and
+  lighter regulation. [verified] So floor answers price within a tract, slowly, about
+  two-thirds of a decade's response within six years. Where land must be cleared first it
+  hardly answers at all. [inference] It is a tract's response to price across tracts, not one
+  block's pace once its residual turns positive. How fast a single block builds out is [open].
+properties:
+  identification: instrumental-variables
+  effect_value: 0.42
+  effect_unit: elasticity of a census tract's floorspace growth over 2000–2010 to its house price growth over 2000–2006
+  place: residential census tracts in 167 US metropolitan regions
+  conditions: |
+    ZTRAX assessor and deed data for units and floorspace, USGS land cover for developed land;
+    prices instrumented with Bartik-type labour demand shocks to commuting destinations,
+    aggregated through a quantitative spatial model; standard errors corrected for spatial
+    autocorrelation to 16 km. Residential only. Read through the authors' accepted version of
+    September 2023. [verified]
+  standing: verified
+links:
+  - target: ../supply-response/new-construction.yml
+    relationship: supports
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1086-728110.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
