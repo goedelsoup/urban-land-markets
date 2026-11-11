@@ -14,6 +14,12 @@ location:
   - kind: url
     value: https://www.tad.org/content/forms/PropertyData&PropertyLocationLayouts.pdf
     description: the record layout
+artifacts:
+  - sha256: 6273d0c1a40db8e8ce10038e0eb424d5950cc75cbb5acdf9ab5901967841a36b
+    bytes: 5350763
+    media_type: application/zip
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # Tarrant Appraisal District 2025 certified roll — commercial
