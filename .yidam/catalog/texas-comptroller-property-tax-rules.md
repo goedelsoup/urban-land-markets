@@ -17,6 +17,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-11-11
     from: 0
+  - sha256: 4209586055e19f754a77aab735f9375aefcb1aad2a8e48958205451c10d8edb1
+    bytes: 92645
+    media_type: text/html
+    retrieved: 2026-11-11
+    from: 1
 ---
 
 # Texas Comptroller — property tax exemptions and valuing property
