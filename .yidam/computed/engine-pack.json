@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "3cab468a287656faf6f75ed967bb8fb7c857d697",
+  "corpus_commit": "fe0b30b6042045fbeed60ef8ffa5b7abd3cfdb34",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
@@ -397,6 +397,64 @@
                 "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho.yml",
                 "span": "value: 0.7376\n  spread: 0.1622",
                 "tier_span": "reunification alone 0.5532, which is not significant. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_alpha",
+              "symbol": "1 − α",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-alpha.yml",
+                "span": "value: 0.20",
+                "tier_span": "and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_beta",
+              "symbol": "1 − β",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-beta.yml",
+                "span": "value: 0.25",
+                "tier_span": "estimated, and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_mu",
+              "symbol": "1 − µ",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml",
+                "span": "value: 0.25",
+                "tier_span": "no spread for it. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dallas-fort-worth-payroll-jobs-2024-2026",
+          "label": "Dallas–Fort Worth payroll jobs 2024–2026 (bls-ces-dfw-total-nonfarm)",
+          "parameters": [
+            {
+              "name": "regional_growth",
+              "symbol": "regional_growth",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 0.84,
+                "max": 1.1
+              },
+              "unit": "%/yr",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-regional-growth.yml",
+                "span": "lower: 0.84\n  upper: 1.1",
+                "tier_span": "to the city's total each year. [inference]"
               }
             },
             {
