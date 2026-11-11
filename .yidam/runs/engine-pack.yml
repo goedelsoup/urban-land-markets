@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 66f992e1303e50dc047af61913d736ea5e5c17b5566b0a7e91d2105a8dd42115
+input_state: dd268be57e07c88275c08398b9a22cb8dec43e50d034d992d4951722d2fb1863
 input:
-  commit: fe0b30b6042045fbeed60ef8ffa5b7abd3cfdb34
+  commit: fd7da56c9ad813f33bf6994cd4fe7b491c49b865
   manifest_sha256: 87752bad506c7b73f7a0c3710522aec52638dd231f0315387b6622b6f942eac8
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -113,7 +113,7 @@ input:
   - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml
     sha256: 1733c1c6f9792c4f5d7e1c7473e17bcc1156dad286051f0be83279bac17a335c
   - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-own-block-travel-time.yml
-    sha256: 4a44e0348627d51d98e0176baab3d1b0edc36a38f5f7b17cbce4ac30e4dc822a
+    sha256: 1087184e827ffd662e6a9f9368caa937020359e1959bd4d35b12b3a2b84643c0
   - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-regional-growth.yml
     sha256: 3fa071f01715e638f6ee2998ab74a9de0c57e9d05a2b5b2a8ab99c77fd63e9a7
   - path: .yidam/corpus/parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho-division.yml
@@ -190,6 +190,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: a76108504a506b2a1cbe36719c32721d0388c80ba5e1495cb9d0def72a95f662
+  sha256: 922a310a5294c6e15e54fc75b129410991ba720419646ebc0232c75fc3afab52
 - path: .yidam/computed/engine-pack.json
-  sha256: 475e67b361490257f03c040437d5d86f85ec41e09d6dff59edd70bdabc37ca71
+  sha256: 3cf0994ea0d3f798ed8d263be313aebb28cca752f3d65b716726dc96dc006587

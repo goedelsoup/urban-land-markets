@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "fe0b30b6042045fbeed60ef8ffa5b7abd3cfdb34",
+  "corpus_commit": "fd7da56c9ad813f33bf6994cd4fe7b491c49b865",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
@@ -397,6 +397,60 @@
                 "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho.yml",
                 "span": "value: 0.7376\n  spread: 0.1622",
                 "tier_span": "reunification alone 0.5532, which is not significant. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_alpha",
+              "symbol": "1 − α",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-alpha.yml",
+                "span": "value: 0.20",
+                "tier_span": "and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_beta",
+              "symbol": "1 − β",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-beta.yml",
+                "span": "value: 0.25",
+                "tier_span": "estimated, and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_mu",
+              "symbol": "1 − µ",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml",
+                "span": "value: 0.25",
+                "tier_span": "no spread for it. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "berlin-2006-replication-matrix",
+          "label": "Berlin 2006 replication matrix (ecta-10876-data-and-programs)",
+          "parameters": [
+            {
+              "name": "own_block_travel_time",
+              "symbol": "tau_ii",
+              "value": 0.916,
+              "unit": "min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-own-block-travel-time.yml",
+                "span": "value: 0.916",
+                "tier_span": "(../finding/ahlfeldt-et-al-2015-own-block-in-counterfactuals.yml). [verified]"
               }
             },
             {
