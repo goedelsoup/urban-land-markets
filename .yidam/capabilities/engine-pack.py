@@ -483,7 +483,9 @@ def parameter(path, node):
     elif dist == "swept" and "value" in props:
         entry["value"] = props["value"]
         span = value_span(text, ["value"])
-    elif dist == "stated-range" and "lower" in props and "upper" in props:
+    elif dist in ("stated-range", "observed-range") and "lower" in props and "upper" in props:
+        # A range the node observed is the schema's kind as it stands; a band guidance states
+        # is carried by the same kind, and its note says which it is.
         entry["distribution"] = {"kind": "observed-range", "min": props["lower"], "max": props["upper"]}
         span = value_span(text, ["lower", "upper"])
     else:
