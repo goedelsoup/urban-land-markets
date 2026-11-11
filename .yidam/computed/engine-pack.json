@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "fd7da56c9ad813f33bf6994cd4fe7b491c49b865",
+  "corpus_commit": "adfc721cc76a2eb4b85566d856f6a56468095822",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
@@ -753,7 +753,7 @@
               "source": {
                 "node": "parameter/residual-land-value-pro-forma-existing-use-value.yml",
                 "span": "lower: 0.88\n  upper: 0.96",
-                "tier_span": "across all sales, one less the option. [inference]"
+                "tier_span": "ratio is applied to. [inference]"
               }
             }
           ]
@@ -997,6 +997,137 @@
         "note": "A flat's price, land and building together, averaged over all classes in the metro. It is not Fort Worth's: the node infers about $188K for a Fort Worth flat from the city's contract rent at the metro's 5.8% cap rate, and whether the city trades at that rate is open. Not a new flat's price, and not to be set over NAHB's single-family cost."
       },
       "jurisdiction": "Dallas–Fort Worth–Arlington metro, Texas (CBSA 19100), all apartment classes"
+    },
+    {
+      "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+      "label": "Fort Worth low-rise office appraised value per square foot of gross floor, 2025 roll",
+      "measure": "market-measure/commercial-floor-value.yml",
+      "value": 115.88,
+      "unit": "USD2025/ft^2",
+      "year_note": "Appraisals as of January 1, 2025, on Tarrant's 2025 certified roll; the freeze at 2024 levels covered residential market values only.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "$115.88 for low-rise offices over 10.4 million square feet",
+        "tier_span": "offices over 27.2 million, and $117.20 for all retail classes over 35.8 million. [verified]",
+        "note": "Total over total; the median over parcels is $117.43."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "from every F1 record of the roll with both a gross area and an appraised value, joined to the",
+        "tier_span": "district's site class; it is not a number the district publishes. [verified]",
+        "note": "Appraised value, as the roll carries it, over gross building area, totalled within the site class. Land and building together. Not a sale price: the metro's trades average about three times it, so do not set it beside the Partners lines as if one measure."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+      "label": "Fort Worth mid- to high-rise office appraised value per square foot of gross floor, 2025 roll",
+      "measure": "market-measure/commercial-floor-value.yml",
+      "value": 69.7,
+      "unit": "USD2025/ft^2",
+      "year_note": "Appraisals as of January 1, 2025, on Tarrant's 2025 certified roll; the freeze at 2024 levels covered residential market values only.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "$69.70 for mid- to high-rise",
+        "tier_span": "offices over 27.2 million, and $117.20 for all retail classes over 35.8 million. [verified]",
+        "note": "Total over total; the median over parcels is $70.61."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "from every F1 record of the roll with both a gross area and an appraised value, joined to the",
+        "tier_span": "district's site class; it is not a number the district publishes. [verified]",
+        "note": "Appraised value, as the roll carries it, over gross building area, totalled within the site class. Land and building together. Not a sale price: the metro's trades average about three times it, so do not set it beside the Partners lines as if one measure."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+      "label": "Fort Worth retail appraised value per square foot of gross floor, 2025 roll",
+      "measure": "market-measure/commercial-floor-value.yml",
+      "value": 117.2,
+      "unit": "USD2025/ft^2",
+      "year_note": "Appraisals as of January 1, 2025, on Tarrant's 2025 certified roll; the freeze at 2024 levels covered residential market values only.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "$117.20 for all retail classes over 35.8 million. [verified]",
+        "note": "Every Retail-* site class, total over total; the median over parcels is $126.38."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "from every F1 record of the roll with both a gross area and an appraised value, joined to the",
+        "tier_span": "district's site class; it is not a number the district publishes. [verified]",
+        "note": "Appraised value, as the roll carries it, over gross building area, totalled within the site class. Land and building together. Not a sale price: the metro's trades average about three times it, so do not set it beside the Partners lines as if one measure."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/tad-2025-fort-worth-apartment-floor-value.yml",
+      "label": "Fort Worth apartment appraised value per square foot of gross floor, 2025 roll",
+      "measure": "market-measure/assessed-property-value.yml",
+      "value": 144.32,
+      "unit": "USD2025/ft^2",
+      "year_note": "Appraisals as of January 1, 2025, on Tarrant's 2025 certified roll; the freeze at 2024 levels covered residential market values only.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-apartment-floor-value.yml",
+        "span": "have an appraised value of $144.32 per square foot of gross building area for the",
+        "tier_span": "million square feet. [verified]",
+        "note": "Individually metered complexes, total over total; the median over complexes is $137.08."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-apartment-floor-value.yml",
+        "span": "Taxable value is close to appraised value for a rented flat.",
+        "tier_span": "parcels of $5.16 million or less in 2025, and expires at the end of 2026. [inference]",
+        "note": "Appraised value, and for a rented flat the taxable value too, less any taxing unit's own exemptions or abatements: no homestead, and most complexes above the circuit breaker's threshold. Per square foot of gross building area; the roll counts no units, so a value per flat needs an assumed gross area per unit."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+      "label": "Dallas–Fort Worth office average transaction price per square foot, 12 months to Q1 2026",
+      "measure": "market-measure/commercial-floor-value.yml",
+      "value": 320,
+      "unit": "USD2026/ft^2",
+      "year_note": "Trades in the twelve months to Q1 2026; no deflator applied.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+        "span": "average $320 a square foot and an average cap rate of 8.4%, over 205 deals and $1.8 billion.",
+        "tier_span": "and an average of what traded, not of the stock. [inference]",
+        "note": "Inference, the node's standing: CoStar's figure as a brokerage restates it."
+      },
+      "scope": {
+        "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+        "span": "They are the metro's, not Fort Worth's,",
+        "tier_span": "and an average of what traded, not of the stock. [inference]",
+        "note": "An average over the trailing year's trades, metro-wide, with no stated weighting or floor basis. Not the stock's value and not Fort Worth's roll."
+      },
+      "jurisdiction": "Dallas–Fort Worth metro, all office property"
+    },
+    {
+      "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+      "label": "Dallas–Fort Worth retail average transaction price per square foot, 12 months to Q1 2026",
+      "measure": "market-measure/commercial-floor-value.yml",
+      "value": 372,
+      "unit": "USD2026/ft^2",
+      "year_note": "Trades in the twelve months to Q1 2026; no deflator applied.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+        "span": "Retail sold at an average $372 a square foot at 6.9%, over 991 deals and $1.5",
+        "tier_span": "and an average of what traded, not of the stock. [inference]",
+        "note": "Inference, the node's standing: CoStar's figure as a brokerage restates it."
+      },
+      "scope": {
+        "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+        "span": "They are the metro's, not Fort Worth's,",
+        "tier_span": "and an average of what traded, not of the stock. [inference]",
+        "note": "An average over the trailing year's trades, metro-wide, with no stated weighting or floor basis. Not the stock's value and not Fort Worth's roll."
+      },
+      "jurisdiction": "Dallas–Fort Worth metro, all retail property"
     }
   ],
   "costs": [
@@ -1041,6 +1172,47 @@
         "note": "One house of 2,647 square feet: the per-square-foot cost line times that floor. Includes permit, impact and utility fees and architecture and engineering; excludes the lot, financing, overhead, marketing, commission and profit. It is the cost value_over_cost divides by. A national builder's single-family house, not a Fort Worth dwelling and not a flat; set it over neither the Fort Worth roll nor the Dallas–Fort Worth apartment price."
       },
       "jurisdiction": "United States, national average of 41 responding builders"
+    },
+    {
+      "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+      "label": "Fort Worth permit valuation per new single-family dwelling, 2025",
+      "value": 294051,
+      "unit": "USD2025/dwelling",
+      "price_year_note": "Valuations declared on permits issued in 2025, current dollars.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+        "span": "carried a permit valuation of $294,051",
+        "tier_span": "a single-family unit and $166,349 a unit in buildings of five or more. [verified]",
+        "note": "Valuation over units; $260,230 in 2024, $276,625 over the two years."
+      },
+      "scope": {
+        "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+        "span": "Permit valuation is the cost of construction the builder declares when applying, without the",
+        "tier_span": "land. [inference]",
+        "note": "The construction cost declared on the permit, land excluded, for the units Fort Worth actually permitted in 2025. How far it falls short of the full cost is open. The city's own cost: set it over the Fort Worth roll rather than dividing a Fort Worth value by NAHB's national 1.34."
+      },
+      "jurisdiction": "City of Fort Worth, Texas (Census place 27000)"
+    },
+    {
+      "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+      "label": "Fort Worth permit valuation per new dwelling in buildings of five or more units, 2025",
+      "value": 166349,
+      "unit": "USD2025/dwelling",
+      "price_year_note": "Valuations declared on permits issued in 2025, current dollars.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+        "span": "a single-family unit and $166,349 a unit in buildings of five or more. [verified]",
+        "note": "Valuation over units; $143,109 in 2024, $151,543 over the two years."
+      },
+      "scope": {
+        "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+        "span": "Permit valuation is the cost of construction the builder declares when applying, without the",
+        "tier_span": "land. [inference]",
+        "note": "The construction cost declared on the permit, land excluded, for the units Fort Worth actually permitted in 2025. How far it falls short of the full cost is open. The city's own cost: set it over the Fort Worth roll rather than dividing a Fort Worth value by NAHB's national 1.34."
+      },
+      "jurisdiction": "City of Fort Worth, Texas (Census place 27000)"
     }
   ]
 }
