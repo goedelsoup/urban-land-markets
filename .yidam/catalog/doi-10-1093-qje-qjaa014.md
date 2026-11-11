@@ -25,6 +25,11 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-10-20
     from: 1
+  - sha256: d542d37d16a126e7773c75d9be2e398c1117dac12243ac56c00696cb06754f24
+    bytes: 1744111
+    media_type: application/pdf
+    retrieved: 2026-11-11
+    from: 2
 ---
 
 # Heblich, Redding and Sturm, Quarterly Journal of Economics 135 (2020)
