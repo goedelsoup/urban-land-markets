@@ -11,6 +11,12 @@ location:
   - kind: url
     value: https://comptroller.texas.gov/taxes/property-tax/valuing-property.php
     description: the valuing property page, with the circuit breaker
+artifacts:
+  - sha256: a0d072f214ff5965424d147108b461652b82daef7d9cabdf04cc02e6be51d5c4
+    bytes: 92227
+    media_type: text/html
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # Texas Comptroller — property tax exemptions and valuing property
