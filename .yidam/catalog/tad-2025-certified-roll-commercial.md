@@ -82,7 +82,7 @@ all retail $102.71 and individual-meter apartments $134.73 (median $122.66, 450 
 - **Value per dwelling.** No field counts units, so an apartment's value per dwelling needs an
   assumed gross area per unit. [verified]
 - **That appraisal is market.** Appraised value is market value less any circuit-breaker
-  limitation; for parcels above $5.32 million it is market value. [inference] The Comptroller's
+  limitation; for parcels above the 2025 threshold of $5.16 million it is market value. [inference] The Comptroller's
   study puts Fort Worth ISD's multifamily roll at 1.10 times its own estimate and commercial at
   1.06. [verified]
 

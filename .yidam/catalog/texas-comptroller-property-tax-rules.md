@@ -46,7 +46,8 @@ circuit-breaker sections of the valuing property page.
 - **Circuit breaker.** Under Tax Code Section 23.231 the appraised value of real property other
   than a residence homestead may rise by no more than 20% a year plus new improvements, capped
   at market value. It "applies only to real property that is not a residence homestead and is:
-  valued at $5,320,000 or less", the 2026 threshold, after $5 million in 2024. "The circuit
+  valued at $5,320,000 or less", the 2026 threshold; the page's table gives $5,000,000 for
+  2024 and $5,160,000 for 2025. "The circuit
   breaker limitation expires Dec. 31, 2026." [verified]
 
 ## What it does not establish
