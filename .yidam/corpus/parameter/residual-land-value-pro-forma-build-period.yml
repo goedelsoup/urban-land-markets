@@ -6,29 +6,29 @@ description: |
   building of 20 or more units. From start to completion: 6.1 months for a house built for
   sale, 19.1 for 20 or more units. [verified] After completion, 58% of new houses sold in 2025
   were sold only once finished, and the finished stock still unsold had been for sale a median
-  2.8 months. [verified] So from permit to completion is about
+  2.8 months. [verified] The stages either side are held too. Before the permit, US communities
+  reported 3.7 months from application to decision in the least regulated quarter in 2018, 5.0
+  in the middle half and 8.4 in the most regulated, with 18–24 months in that quarter's upper
+  tail (Gyourko, Hartley and Krimmel 2021). [verified] After completion, 49% of apartments
+  completed in the fourth quarter of 2025 were let within three months, and 90% of an earlier
+  cohort within twelve, as NAHB restates Census SOMA. [inference] Approval for a large apartment
+  building in particular, and either stage in Dallas–Fort Worth, are [open]. The value stays
+  permit to completion, because the stages carry different balances. Before the permit a
+  developer finances at most the land, and while letting it carries the whole cost as rents
+  begin to arrive. A pro forma that charges the full build's interest across all three stages
+  overstates finance. [inference] Adding approval in a middling community, 5.0 months, makes
+  application to completion about 12.5 months for a house and 26.7 for a large apartment
+  building, and adding a year's lease-up makes it about 39 to nine-tenths let. Those are means
+  of different surveys, years and buildings added. [inference] The old parameter list wrote its
+  dimension in years; a two-year period exceeds every type's permit-to-completion time, and is
+  nearer a large building's than a house's. [inference] A house sold after completion adds a
+  few months more, bounded by that 2.8-month age of the unsold stock; one sold before
+  completion adds none. [inference] So from permit to completion is about
   7.5
   months for a house built for sale and
   21.7
   for a large apartment building, means of different buildings added, not one building's
-  timeline. [inference] A house sold after completion adds a few months more, bounded by that
-  2.8-month age of the unsold stock; one sold before completion adds none. [inference] The span
-  is across structure types, not uncertainty about one. [inference] The stages either side are
-  held too. Before the permit, US communities reported 3.7 months from application to decision
-  in the least regulated quarter in 2018, 5.0 in the middle half and 8.4 in the most regulated,
-  with 18–24 months in that quarter's upper tail (Gyourko, Hartley and Krimmel 2021). [verified]
-  After completion, 49% of apartments completed in the fourth quarter of 2025 were let within
-  three months, and 90% of an earlier cohort within twelve, as NAHB restates Census SOMA.
-  [inference] Added to the core, application to completion is about 12.5 months for a house in
-  a middling community and 26.7 for a large apartment building, and to nine-tenths let about 39.
-  [inference] Those are means of different surveys, years and buildings added. [inference] The
-  value below stays permit to completion, because the stages carry different balances. Before
-  the permit a developer finances at most the land, and while letting it carries the whole cost
-  as rents begin to arrive. A pro forma that charges the full build's interest across all three
-  stages overstates finance. [inference] Approval for a large apartment building in particular,
-  and either stage in Dallas–Fort Worth, are [open]. The old parameter
-  list wrote its dimension in years; a two-year period exceeds every type's permit-to-completion
-  time, and is nearer a large building's than a house's. [inference]
+  timeline. The span is across structure types, not uncertainty about one. [inference]
 properties:
   parameter_set: US Census 2025 permit-to-start and start-to-completion
   symbol: build_period
