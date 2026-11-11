@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://s3-eu-west-1.amazonaws.com/assets.henley.ac.uk/legacyUploads/pdf/schools/rep/Viability_and_the_Planning_System_Research_January_2017.pdf
     description: the report, as posted by Henley Business School, University of Reading
+artifacts:
+  - sha256: e584a8121a2612d8c211fe5c7de807156e0d0f634cef587a153634949b61f828
+    bytes: 1824483
+    media_type: application/pdf
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # Sayce, Crosby et al. 2017 — Viability and the planning system in London
