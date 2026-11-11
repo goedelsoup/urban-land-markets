@@ -12,6 +12,16 @@ description: |
   inspectors accepted a premium of 10% and implied one of 20%. That is two site decisions
   quoted second-hand, not a measure of what landowners require, and the appeals were not
   read. [inference] The band is the span between them, with no central value. [inference]
+  What a market pays above use value is measured elsewhere. Where a US property carries a
+  redevelopment option at all, the option is about 12% of its price in Munneke and Womack
+  (2020), as the Detroit paper restates it
+  (../finding/alvayay-torrejon-skidmore-anderson-2024-detroit-option-value.yml). [inference]
+  Twelve percent of price is about 14% of the remaining use value, inside the inspectors'
+  band. [inference] It is not the same quantity. An option is what any buyer pays for the
+  chance to redevelop, while the premium is what an owner holds out for to sell to a developer
+  now, and the Harman report puts it higher where owners are content with the current use.
+  [inference] The agreement is suggestive, not a measure of the premium, which stays a band.
+  [inference]
 properties:
   parameter_set: English viability guidance
   symbol: landowner_premium
@@ -29,6 +39,8 @@ links:
   - target: ../../catalog/lhdg-2012-viability-testing-local-plans.md
     relationship: cites
   - target: ../../catalog/uk-ppg-viability.md
+    relationship: cites
+  - target: ../../catalog/lincoln-2024-alvayay-torrejon-skidmore-detroit-option-value.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
