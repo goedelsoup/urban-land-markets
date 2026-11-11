@@ -203,6 +203,7 @@ Sorted by: kind, then alphabetically.
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 4 | 1v / 6i / 1o | 0v / 0i / 2o | 39 |
 | [residual-land-value-pro-forma-landowner-premium.yml](parameter/residual-land-value-pro-forma-landowner-premium.yml) | parameter | Pro Forma — Landowner Premium | 5 | 2v / 2i / 0o | — | 34 |
 | [residual-land-value-pro-forma-professional-fees.yml](parameter/residual-land-value-pro-forma-professional-fees.yml) | parameter | Pro Forma — Professional Fees | 5 | 2v / 2i / 0o | — | 34 |
+| [residual-land-value-pro-forma-value-over-cost.yml](parameter/residual-land-value-pro-forma-value-over-cost.yml) | parameter | Pro Forma — Value over Construction Cost, Net of Land | 4 | 0v / 2i / 1o | 0v / 1i / 0o | 27 |
 | [german-rent-brake.yml](policy-instrument/german-rent-brake.yml) | policy-instrument | German Rent Brake (Mietpreisbremse) | 6 | 7v / 3i / 1o | 0v / 2i / 0o | 51 |
 | [land-use-regulation.yml](policy-instrument/land-use-regulation.yml) | policy-instrument | Restrictive Land-Use Regulation | 25 | 39v / 29i / 9o | — | 244 |
 | [saint-paul-rent-control.yml](policy-instrument/saint-paul-rent-control.yml) | policy-instrument | Saint Paul Rent Control (2021 ordinance) | 4 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |

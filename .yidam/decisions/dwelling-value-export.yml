@@ -1,5 +1,5 @@
 id: dwelling-value-export
-summary: A dwelling or floor value leaves this corpus as city-engine's value line, in dated US dollars per dwelling or per square foot of floor, with its scope quoted verbatim, and a construction cost as a cost line; since city-engine 6375237c gave the schema a values section and a money unit over dwelling and ft^2, engine-pack exports Fort Worth's market and net taxable values, the Census South price per floor, NAHB's construction cost and, from the same NAHB sample, its sale price per floor with the lot, and never a ratio of value to cost; each money line's scope names what it may and may not be set over; the assessment ratio belongs to civic-infrastructure
+summary: A dwelling or floor value leaves this corpus as city-engine's value line, in dated US dollars per dwelling or per square foot of floor, with its scope quoted verbatim, and a construction cost as a cost line; since city-engine 6375237c gave the schema a values section and a money unit over dwelling and ft^2, engine-pack exports Fort Worth's market and net taxable values, the Census South price per floor, NAHB's construction cost and, from the same NAHB sample, its sale price per floor with the lot, and, since 2026-11-10 by the elector's decision, NAHB's ratio of value net of land to construction cost, 1.34, as a pro forma parameter; each money line's scope names what it may and may not be set over; the assessment ratio belongs to civic-infrastructure
 context: |
   On 2026-11-06 city-engine asked five things. Does the corpus hold what a dwelling sells for or
   is assessed at? Does it hold a structure cost per m² of floor? Does it hold commercial floor
@@ -95,6 +95,19 @@ decision: |
     only.
   The ratio itself is still not exported. "Only a finding's own value" now covers a figure the
   finding states, tagged, in the unit of the line, and not only its effect_value.
+  **Amended 2026-11-10: the ratio goes out, as a parameter.** city-engine asked again what its
+  value over cost of 1.3 should rest on. The elector chose to export NAHB's 1.34, superseding
+  "The ratio 1.34 is not exported" above. It goes out as a parameter of the residual pro forma,
+  not as a value line: parameter/residual-land-value-pro-forma-value-over-cost, symbol
+  value_over_cost, a point at 1.34 in unit 1, basis derived, tier inference, in its own set,
+  nahb-2024-new-home-price-breakdown. engine-pack's existing rules export it; no rule changed.
+  It is sale price less lot over construction cost, $574,241 over $428,215, the ratio an engine
+  that adds land itself should take. The 1.55 with the lot is not exported, for the reason the
+  $216.94 line is not: an engine that adds land would count it twice. [inference] What the
+  earlier refusal guarded against still holds and is now in the parameter's own text. It is one
+  national sample of 41 builders' houses that were built, in a profitable year, so it is not a
+  city's equilibrium, and it cannot fall far below one. [inference] The value and cost lines
+  stay as they were. Their scopes still say the Census price may not be set over NAHB's cost.
 rationale: |
   The engine prices what it builds in cost lines and what it charges in revenue lines. A value
   is a third thing: what an asset would fetch. It is what a tax rate multiplies and what a pro
