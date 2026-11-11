@@ -29,6 +29,7 @@ Sorted by: kind, then alphabetically.
 | [ahlfeldt-mcmillen-2018-chicago-land-price-gradient.yml](finding/ahlfeldt-mcmillen-2018-chicago-land-price-gradient.yml) | finding | Ahlfeldt and McMillen 2018 — Chicago's land price gradient from the centre, 1873–2010 | 6 | 3v / 4i / 0o | — | 44 |
 | [albouy-2016-land-rents-productivity.yml](finding/albouy-2016-land-rents-productivity.yml) | finding | Albouy 2016 — Land Rents, Local Productivity and the Total Value of Amenities | 5 | 7v / 2i / 1o | — | 49 |
 | [albouy-ehrlich-2018-housing-productivity.yml](finding/albouy-ehrlich-2018-housing-productivity.yml) | finding | Albouy and Ehrlich 2018 — Housing Productivity and the Social Cost of Land-Use Restrictions | 8 | 9v / 1i / 1o | — | 58 |
+| [alvayay-torrejon-skidmore-anderson-2024-detroit-option-value.yml](finding/alvayay-torrejon-skidmore-anderson-2024-detroit-option-value.yml) | finding | Alvayay Torrejón, Skidmore and Anderson 2024 — Use Value and Redevelopment Option in Detroit Sales | 5 | 4v / 3i / 0o | 0v / 1i / 0o | 40 |
 | [asquith-mast-reed-2023-new-buildings-nearby-rents.yml](finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml) | finding | Asquith, Mast and Reed 2023 — New Buildings and Nearby Rents | 6 | 2v / 2i / 0o | — | 46 |
 | [autor-palmer-pathak-2014-cambridge-decontrol-spillovers.yml](finding/autor-palmer-pathak-2014-cambridge-decontrol-spillovers.yml) | finding | Autor, Palmer and Pathak 2014 — Cambridge rent decontrol spillovers | 5 | 7v / 2i / 1o | — | 43 |
 | [baum-snow-2007-us-highways-central-city-population.yml](finding/baum-snow-2007-us-highways-central-city-population.yml) | finding | Baum-Snow 2007 — interstate highways and the population of US central cities | 8 | 8v / 2i / 3o | — | 63 |
@@ -46,6 +47,8 @@ Sorted by: kind, then alphabetically.
 | [cai-henderson-zhang-2013-china-two-stage-auction-price.yml](finding/cai-henderson-zhang-2013-china-two-stage-auction-price.yml) | finding | Cai, Henderson and Zhang 2013 — China's two-stage land auctions sold leaseholds for less than English auctions at the same reserve | 4 | 4v / 2i / 0o | — | 42 |
 | [census-acs-2025-fort-worth-gross-rent.yml](finding/census-acs-2025-fort-worth-gross-rent.yml) | finding | ACS 2025 — Fort Worth Median Gross and Contract Rent | 4 | 4v / 3i / 1o | — | 35 |
 | [census-chars-2024-new-house-price-per-floor-area.yml](finding/census-chars-2024-new-house-price-per-floor-area.yml) | finding | Census Characteristics of New Housing 2024 — Price per Square Foot of Floor, Lot Excluded | 4 | 3v / 6i / 2o | — | 51 |
+| [census-nrs-2025-houses-sold-by-stage.yml](finding/census-nrs-2025-houses-sold-by-stage.yml) | finding | Census New Residential Sales 2025 — New Houses Sold by Stage of Construction | 5 | 3v / 3i / 1o | 0v / 1i / 0o | 37 |
+| [census-soc-2025-authorization-to-start.yml](finding/census-soc-2025-authorization-to-start.yml) | finding | Census Survey of Construction 2025 — Months from Permit to Start of New Residential Buildings | 4 | 3v / 1i / 1o | 0v / 1i / 0o | 34 |
 | [census-soc-2025-start-to-completion.yml](finding/census-soc-2025-start-to-completion.yml) | finding | Census Survey of Construction 2025 — Months from Start to Completion of New Residential Buildings | 4 | 3v / 3i / 1o | 0v / 1i / 0o | 37 |
 | [cheshire-hilber-koster-2018-england-vacancy-commuting.yml](finding/cheshire-hilber-koster-2018-england-vacancy-commuting.yml) | finding | Cheshire, Hilber and Koster 2018 — Empty Homes, Longer Commutes | 4 | 5v / 0i / 1o | — | 37 |
 | [ciccone-hall-1996-density-productivity.yml](finding/ciccone-hall-1996-density-productivity.yml) | finding | Ciccone and Hall 1996 — Productivity and the Density of Economic Activity | 7 | 6v / 3i / 2o | — | 63 |
@@ -158,7 +161,7 @@ Sorted by: kind, then alphabetically.
 | [ciccone-hall-density-production.yml](model/ciccone-hall-density-production.yml) | model | Ciccone–Hall Density Production Function | 3 | 7v / 4i / 1o | — | 37 |
 | [heblich-redding-sturm-commuting-gravity-city.yml](model/heblich-redding-sturm-commuting-gravity-city.yml) | model | Heblich–Redding–Sturm Commuting-Gravity City Model | 6 | 4v / 3i / 0o | — | 50 |
 | [hedonic-price-function.yml](model/hedonic-price-function.yml) | model | Hedonic Price Function | 5 | 2v / 4i / 1o | — | 42 |
-| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 14 | 17v / 14i / 4o | — | 117 |
+| [residual-land-value-pro-forma.yml](model/residual-land-value-pro-forma.yml) | model | Residual Land Value Pro Forma | 17 | 20v / 18i / 5o | — | 140 |
 | [rosen-roback-spatial-equilibrium.yml](model/rosen-roback-spatial-equilibrium.yml) | model | Rosen–Roback Spatial Equilibrium | 9 | 9v / 4i / 1o | — | 73 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-delta-division.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-division.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ), Division | 4 | 1v / 1i / 0o | — | 25 |
 | [ahlfeldt-redding-sturm-wolf-quantitative-city-delta-reunification.yml](parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-reunification.yml) | parameter | Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Productivity Decay (δ), Reunification | 4 | 1v / 1i / 0o | — | 25 |
@@ -195,13 +198,13 @@ Sorted by: kind, then alphabetically.
 | [heblich-redding-sturm-commuting-gravity-city-psi.yml](parameter/heblich-redding-sturm-commuting-gravity-city-psi.yml) | parameter | Heblich–Redding–Sturm Commuting-Gravity City — Production Externality (ψ) | 3 | 1v / 0i / 1o | — | 23 |
 | [hedonic-price-function-beta-k.yml](parameter/hedonic-price-function-beta-k.yml) | parameter | Hedonic Price Function — Implicit Price Coefficient (β_k) | 2 | 0v / 1i / 1o | — | 20 |
 | [hedonic-price-function-beta-test-score.yml](parameter/hedonic-price-function-beta-test-score.yml) | parameter | Hedonic Price Function — Coefficient on Elementary Test Score (β_test) | 5 | 3v / 3i / 1o | — | 34 |
-| [residual-land-value-pro-forma-build-period.yml](parameter/residual-land-value-pro-forma-build-period.yml) | parameter | Pro Forma — Build Period | 2 | 0v / 1i / 1o | — | 17 |
+| [residual-land-value-pro-forma-build-period.yml](parameter/residual-land-value-pro-forma-build-period.yml) | parameter | Pro Forma — Build Period | 8 | 2v / 4i / 1o | 0v / 3i / 0o | 49 |
 | [residual-land-value-pro-forma-construction-cost.yml](parameter/residual-land-value-pro-forma-construction-cost.yml) | parameter | Pro Forma — Construction Cost | 4 | 2v / 4i / 1o | 0v / 0i / 1o | 37 |
 | [residual-land-value-pro-forma-developer-profit.yml](parameter/residual-land-value-pro-forma-developer-profit.yml) | parameter | Pro Forma — Developer Profit | 3 | 1v / 1i / 1o | — | 26 |
-| [residual-land-value-pro-forma-existing-use-value.yml](parameter/residual-land-value-pro-forma-existing-use-value.yml) | parameter | Pro Forma — Existing-Use Value | 4 | 1v / 0i / 1o | — | 23 |
-| [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 4 | 2v / 0i / 1o | — | 27 |
+| [residual-land-value-pro-forma-existing-use-value.yml](parameter/residual-land-value-pro-forma-existing-use-value.yml) | parameter | Pro Forma — Existing-Use Value | 6 | 2v / 4i / 1o | 0v / 0i / 1o | 39 |
+| [residual-land-value-pro-forma-finance-rate.yml](parameter/residual-land-value-pro-forma-finance-rate.yml) | parameter | Pro Forma — Finance Rate | 7 | 4v / 4i / 0o | 0v / 1i / 0o | 54 |
 | [residual-land-value-pro-forma-gdv.yml](parameter/residual-land-value-pro-forma-gdv.yml) | parameter | Pro Forma — Gross Development Value (GDV) | 4 | 1v / 6i / 1o | 0v / 0i / 2o | 39 |
-| [residual-land-value-pro-forma-landowner-premium.yml](parameter/residual-land-value-pro-forma-landowner-premium.yml) | parameter | Pro Forma — Landowner Premium | 5 | 2v / 2i / 0o | — | 34 |
+| [residual-land-value-pro-forma-landowner-premium.yml](parameter/residual-land-value-pro-forma-landowner-premium.yml) | parameter | Pro Forma — Landowner Premium | 6 | 2v / 6i / 0o | — | 46 |
 | [residual-land-value-pro-forma-professional-fees.yml](parameter/residual-land-value-pro-forma-professional-fees.yml) | parameter | Pro Forma — Professional Fees | 5 | 2v / 2i / 0o | — | 34 |
 | [residual-land-value-pro-forma-value-over-cost.yml](parameter/residual-land-value-pro-forma-value-over-cost.yml) | parameter | Pro Forma — Value over Construction Cost, Net of Land | 4 | 0v / 2i / 1o | 0v / 1i / 0o | 27 |
 | [german-rent-brake.yml](policy-instrument/german-rent-brake.yml) | policy-instrument | German Rent Brake (Mietpreisbremse) | 6 | 7v / 3i / 1o | 0v / 2i / 0o | 51 |
