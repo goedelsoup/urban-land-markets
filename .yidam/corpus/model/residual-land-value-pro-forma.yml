@@ -40,15 +40,32 @@ description: |
   19.1 for buildings of 20 or more units, construction alone. [verified] NAHB's AD&C survey puts
   builders' debt in mid-2026 at contract rates of 7.0–8.1% plus about one point, on loans of
   16–24 months covering 66–76% of value. [verified] So two years exceeds every structure type's
-  construction time, and 6% a year is below the cost of builders' debt before the equity behind
-  it is priced. [inference] NAHB computes its effective rate on a front-loaded draw schedule for
+  construction time, and 6% a year is below the cost of builders' debt. [inference] The stages
+  either side of construction are held too. A permit preceded the start by 1.4 months for a
+  house and 2.6 for a building of 20 or more units in 2025; 58% of new houses sold only once
+  finished, and the finished stock unsold had stood a median 2.8 months. [verified] From permit
+  to completion is then about 7.5 months for a house built for sale and 21.7 for a large
+  apartment building. [inference] The time to win zoning or planning consent before a permit is
+  issued, and an apartment building's lease-up, are [open]. The Harman report charges finance
+  on "the debt level anticipated during the development" and sets profit "before interest and
+  tax", meeting the return on capital employed through the gross margin. [verified] So the
+  residual prices equity through its profit term, and its finance rate is a debt rate; a rate
+  that also priced equity would count its return twice. [inference] NAHB computes its effective rate on a front-loaded draw schedule for
   construction, 12% in month one and the rest by month seven. It is an assumption, not an
   observed profile. [verified]
   The existing-use side is held for England. The VOA's typical values for 2019 put industrial
   land outside London at a median of £600,000 a hectare and agricultural at £23,000. A
   residential residual on its hypothetical scheme is £2.13 million, which the VOA expects to
   exceed market prices. [verified] These are benchmarks for a typical site, and none prices the
-  premium a landowner requires, which stays [open]. [inference]
+  premium a landowner requires, which stays [open]. [inference] For a site already built on,
+  the option-value literature splits a sale price into use value, the land and existing
+  structures in current use, and an option to redevelop, which in Detroit raised the price of a
+  property with full option value by 18%. [verified] So a built-on site's existing-use value is
+  its land and building together, the price less the option, and only at a teardown does the
+  price approach the land's value, almost all of it option. [inference] The option is about 4%
+  of price across US sales and 12% where one exists, as the Detroit paper restates Munneke and
+  Womack (2020); 12% of price is about 14% of use value, inside the 10–20% the GLA's quoted
+  appeals accepted as a premium, though an option is not a seller's premium. [inference]
   English guidance bands the developer's profit and professional fees, and one held tool sets
   a point in each. The GLA's 2015 toolkit "takes a composite benchmark of 20% Developer Return
   on the market element of the scheme". That replaced its earlier 17% return plus 6% internal
@@ -112,6 +129,12 @@ links:
   - target: ../../catalog/nahb-adc-financing-survey-2026q2.md
     relationship: cites
   - target: ../../catalog/voa-2019-land-value-estimates-for-policy-appraisal.md
+    relationship: cites
+  - target: ../../catalog/census-nrc-length-of-time-authorization-to-start.md
+    relationship: cites
+  - target: ../../catalog/census-nrs-houses-sold-by-stage-of-construction.md
+    relationship: cites
+  - target: ../../catalog/lincoln-2024-alvayay-torrejon-skidmore-detroit-option-value.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
