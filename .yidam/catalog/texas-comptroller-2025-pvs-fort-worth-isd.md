@@ -20,6 +20,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-11-11
     from: 0
+  - sha256: 11a6a6f339271fb7ce930f720b80ab83c333a506473674528642e63e5b3bb003
+    bytes: 86092
+    media_type: text/html
+    retrieved: 2026-11-11
+    from: 1
 ---
 
 # Texas Comptroller 2025 Property Value Study — Fort Worth ISD
