@@ -45,8 +45,12 @@ description: |
   house and 2.6 for a building of 20 or more units in 2025; 58% of new houses sold only once
   finished, and the finished stock unsold had stood a median 2.8 months. [verified] From permit
   to completion is then about 7.5 months for a house built for sale and 21.7 for a large
-  apartment building. [inference] The time to win zoning or planning consent before a permit is
-  issued, and an apartment building's lease-up, are [open]. The Harman report charges finance
+  apartment building. [inference] Approval before the permit averaged 3.7 months from
+  application to decision in the least regulated quarter of US communities in 2018, 5.0 in the
+  middle half and 8.4 in the most regulated. [verified] Of apartments completed in late 2025,
+  49% were let within three months, and of an earlier cohort 90% within twelve. [verified] So a
+  large apartment building runs about 39 months from application to nine-tenths let. Its debt
+  balance differs by stage, so the build period stays permit to completion. [inference] The Harman report charges finance
   on "the debt level anticipated during the development" and sets profit "before interest and
   tax", meeting the return on capital employed through the gross margin. [verified] So the
   residual prices equity through its profit term, and its finance rate is a debt rate; a rate
@@ -135,6 +139,10 @@ links:
   - target: ../../catalog/census-nrs-houses-sold-by-stage-of-construction.md
     relationship: cites
   - target: ../../catalog/lincoln-2024-alvayay-torrejon-skidmore-detroit-option-value.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2021-103337.md
+    relationship: cites
+  - target: ../../catalog/nahb-2026-soma-q4-2025-absorption.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
