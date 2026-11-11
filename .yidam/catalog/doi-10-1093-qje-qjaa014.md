@@ -11,6 +11,9 @@ location:
   - kind: url
     value: https://researchonline.lse.ac.uk/id/eprint/91695/1/Heblich_The-making-of-the-modern-metropolis_Author.pdf
     description: the authors' CEP Discussion Paper 1573 (September 2018), from LSE Research Online
+  - kind: url
+    value: https://www.princeton.edu/~reddings/pubpapers/MMM-QJE-2020.pdf
+    description: the published article, as downloaded from the journal and posted on Redding's website
 artifacts:
   - sha256: 3655219185a3f63a5d63f18b3d45c7c97224294c825260e64780a38e298b40c0
     bytes: 26362
