@@ -17,6 +17,11 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-11
     from: 0
+  - sha256: 6533f59c87dd5ddb76217e297c64fccf91c1ca26a2179dc63c71fb410b593810
+    bytes: 1129990
+    media_type: application/pdf
+    retrieved: 2026-11-11
+    from: 1
 ---
 
 # Partners Real Estate — Dallas–Fort Worth office and retail, Q1 2026
