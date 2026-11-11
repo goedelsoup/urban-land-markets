@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://www.census.gov/construction/c30/pdf/methodology.pdf
     description: the methodology document, as published by the Census Bureau
+artifacts:
+  - sha256: fd14e516ad9aa96e2f122fbd5bf8bdc4dbe0cf396d574ea1bd7a47c453869c82
+    bytes: 469341
+    media_type: application/pdf
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # Census Construction Spending — Methodology
