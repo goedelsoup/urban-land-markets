@@ -2,17 +2,18 @@ class: parameter
 label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — A Block's Travel Time to Itself (τᵢᵢ)
 description: |
   The travel time the spillover sums give a block to itself, and so the weight its own density
-  carries in Υ and Ω. In estimation the authors give the own block no weight at all, and in
-  the counterfactuals the replication code keeps the diagonal of the travel-time matrix it reads
+  carries in Υ and Ω. A time of zero, full weight, is neither the estimated specification nor
+  the counterfactuals'. Whether an engine should leave the own block out, to match estimation,
+  or keep it, to match the counterfactuals, the paper does not say, and it is [open]. At the
+  pooled δ and ρ the median time below weights a block's own density at about 0.72 in
+  production and 0.50 in residence. [inference] In estimation the authors give the own block
+  no weight at all, and in the counterfactuals the replication code keeps the diagonal of the
+  travel-time matrix it reads
   (../finding/ahlfeldt-et-al-2015-own-block-in-counterfactuals.yml). [verified] In the 2006
-  matrix that diagonal runs from 0.37 to 9.6 minutes, with a median of
+  matrix that diagonal runs from 0.37 to 9.6 minutes, about a third of the median time to the
+  nearest other block, 2.42 minutes, with a median of
   0.916
-  minutes, the value a counterfactual on the paper's code gives a typical block. [verified] It
-  is about a third of the median time to the nearest other block, 2.42 minutes. At the pooled δ and ρ, it weights a block's own density at about 0.72 in
-  production and 0.50 in residence. [inference] A time of zero, full weight, is neither the
-  estimated specification nor the counterfactuals'. Whether an engine should leave the own
-  block out, to match estimation, or keep it, to match the counterfactuals, the paper does not
-  say, and it is [open].
+  minutes, the value a counterfactual on the paper's code gives a typical block. [verified]
 properties:
   parameter_set: Berlin 2006 replication matrix
   symbol: tau_ii
