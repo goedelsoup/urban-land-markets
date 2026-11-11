@@ -17,6 +17,11 @@ artifacts:
     media_type: text/csv
     retrieved: 2026-11-11
     from: 0
+  - sha256: 6cdd663a0350e7e7102c20ae36638cdf277fc1dd32ff9648c444413204eaf0f1
+    bytes: 414349
+    media_type: text/html
+    retrieved: 2026-11-11
+    from: 1
 ---
 
 # Census Population Estimates, Vintage 2025 — metro and micro areas
