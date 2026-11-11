@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "72ea5ed1ee7a384b964511d2854e67334de3ffb3",
+  "corpus_commit": "3cab468a287656faf6f75ed967bb8fb7c857d697",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
@@ -550,7 +550,7 @@
               "source": {
                 "node": "parameter/residual-land-value-pro-forma-developer-profit-gla.yml",
                 "span": "value: 20",
-                "tier_span": "[verified]"
+                "tier_span": "percent of the market element's GDV, London's convention, not a measured return. [verified]"
               }
             },
             {
