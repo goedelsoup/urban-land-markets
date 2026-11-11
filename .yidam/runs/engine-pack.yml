@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: dd8a09d3686c6ad2ccb64a6494ea0df1a314dd5a9c7d5b0626451efaecadc634
+input_state: 8230454e21da44de9d7b08ba04815144b1d66cae9ae57ed0e76e417b00e8be55
 input:
-  commit: f9467248cc3c2210ccfeb448ce56caaa5a2a0568
-  manifest_sha256: aa9067ac7283feb2250fb16d32c8151258beb261d27ddb29e7c64e96585dd9c6
+  commit: 1ecfe22bf2a212c2b63efb24121b3d140ec2df47
+  manifest_sha256: 87752bad506c7b73f7a0c3710522aec52638dd231f0315387b6622b6f942eac8
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -27,16 +27,19 @@ input:
   - .yidam/corpus/finding/tad-2025-fort-worth-single-family-value.yml
   - .yidam/corpus/finding/census-chars-2024-new-house-price-per-floor-area.yml
   - .yidam/corpus/finding/nahb-2024-construction-cost-and-price-breakdown.yml
+  - .yidam/corpus/finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml
   - .yidam/corpus/market-measure/assessed-property-value.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: aaa1fd83ce0a6609baadd8c025c6d26606c7280e2b6fa6ebba782852e32b45ec
+    sha256: e3b9fd31690d8dc7d64b904a55e7eb55b97e428fe0aa5b90c9d2d451155305b1
   - path: .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
     sha256: 5c5a1e6f0f5ec2e065f6714c89bec16f809360f1906d1bc2f49d3d8f57326ab2
   - path: .yidam/corpus/finding/black-1999-school-boundary-premium.yml
     sha256: a929e0c31e8ad3e60fd29339b9768d03b10bff33aea1924c470a088b8db9badd
   - path: .yidam/corpus/finding/census-chars-2024-new-house-price-per-floor-area.yml
     sha256: a84e41a340ad9a7f77454a36de0b1650245d8c41e2170462b4a917473aadbaa8
+  - path: .yidam/corpus/finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml
+    sha256: 5f5a633d02002aa0cd4b798560d5ede81b732a345b3df150ca26a2506f854a33
   - path: .yidam/corpus/finding/nahb-2024-construction-cost-and-price-breakdown.yml
     sha256: 78fdfbd2ae6cf2477d5304ba46e6c737b3afe63e1e172e1af57650c03b1d898e
   - path: .yidam/corpus/finding/tad-2025-fort-worth-single-family-value.yml
@@ -169,12 +172,12 @@ input:
     sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
     sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
-  resolved_graph_sha256: 990ca00835aa765b5329c38f2b5975aa60110f1e999ff2de8686737df6ddbe1a
+  resolved_graph_sha256: 17516e4f3f0e7e190fe2300f371f0b737b89ffed1f178fff35657c69ab7b8dee
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 76cb113cc325969088a6ad8da1260893e9b946671da1ab15e1d9df1073d3a08d
+  sha256: 1e81721221011920eebf8b413b817a0ce8d885e36c529446440989f26500fc89
 - path: .yidam/computed/engine-pack.json
-  sha256: 90018a73caddad20c7f9013df2596989be4918ae86e118cecd89f48c61cf539f
+  sha256: f20656dad079ddfdae4794869650f76ff24ec8d16112a9ea65278877c24ff20e
