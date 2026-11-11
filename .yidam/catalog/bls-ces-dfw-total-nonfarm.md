@@ -11,6 +11,12 @@ location:
   - kind: url
     value: https://api.bls.gov/publicAPI/v1/timeseries/data/SMS48191000000000001
     description: the seasonally adjusted series, from the BLS public API v1, latest three years
+artifacts:
+  - sha256: 2d4b799d3e10267adcce30825d90ea338ef294cfb25fd1bc14789e71d60d7442
+    bytes: 3225
+    media_type: application/json
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # BLS Current Employment Statistics — Dallas–Fort Worth total nonfarm
