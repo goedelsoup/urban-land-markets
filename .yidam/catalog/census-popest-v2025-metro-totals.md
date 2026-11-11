@@ -11,6 +11,12 @@ location:
   - kind: url
     value: https://www.census.gov/newsroom/press-releases/2026/2025-popest-metro-micro-counties.html
     description: the press release of March 26, 2026, with its ranked tables
+artifacts:
+  - sha256: bf6fad83753456413d047d1acebeb434bd067eba9d6d0be62b3f737ad1301852
+    bytes: 827252
+    media_type: text/csv
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # Census Population Estimates, Vintage 2025 — metro and micro areas
