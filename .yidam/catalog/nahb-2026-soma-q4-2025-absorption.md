@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://eyeonhousing.org/2026/05/rent-prices-continue-to-rise-while-absorption-remains-low/
     description: the NAHB blog post, as published
+artifacts:
+  - sha256: e9d885f716b2197b51a36a7858ddf681dea47f4ff43a8eaaa53f388c171bc6de
+    bytes: 138866
+    media_type: text/html
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # NAHB Eye on Housing — SOMA absorption of apartments completed in Q4 2025
