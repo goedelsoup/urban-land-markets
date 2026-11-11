@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://usace.contentdm.oclc.org/digital/api/collection/p16021coll8/id/4932/download
     description: the newsletter as a PDF, from the USACE digital library
+artifacts:
+  - sha256: af0a3545dab48f7f80bb0de4980fc21e6e680f24c2a0a2fa46ef0b1b4390cd84
+    bytes: 690027
+    media_type: application/pdf
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # USACE DoD Area Cost Factors, PAX Newsletter 3.2.1
