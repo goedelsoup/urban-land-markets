@@ -1,0 +1,21 @@
+---
+name: partners-2026q1-dfw-office-retail
+description: Partners Real Estate, Dallas–Fort Worth office and retail quarterly market reports for Q1 2026, citing CoStar — sales volume, average transaction price per square foot and average cap rate for each.
+type: report
+obtained: false
+ttl_days: 180
+location:
+  - kind: url
+    value: https://partnersrealestate.com/wp-content/uploads/2026/05/DFW-Q1-2026-Office-Report.pdf
+    description: the Q1 2026 office report
+  - kind: url
+    value: https://partnersrealestate.com/wp-content/uploads/2026/05/Q126_DFW_Retail_QuarterlyReport-1.pdf
+    description: the Q1 2026 retail report
+---
+
+# Partners Real Estate — Dallas–Fort Worth office and retail, Q1 2026
+
+## What it is
+
+A broker's quarterly summaries. Fetched for what office and shop floor sells for per square
+foot in the metro, as a check on the appraisal roll.
