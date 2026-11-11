@@ -1,0 +1,35 @@
+class: finding
+label: Brooks and Lutz 2016 — The Price Premium on Land Sold into Assembly in Los Angeles County
+description: |
+  Following each of Los Angeles County's 2.3 million parcels through boundary changes over
+  1999–2011, Brooks and Lutz find that "assembly land sells at a 15 to 40 percent premium
+  relative to non-assembly land". [verified] Against parcels sold for redevelopment on their
+  own lot, the raw gap is an insignificant 1% below. With tract fixed effects the premium is
+  about 40%, and 35–40% across further controls. [verified] The authors read it as frictions in
+  assembly, holdouts and regulation, not owners' subjective valuations. [verified] Both prices
+  are paid by buyers who mean to redevelop, so the premium is of assembly over single-lot
+  redevelopment, not of a sale over existing-use value. [inference] It bounds what the last
+  sellers into a larger site can extract and is no measure of the pro forma's landowner premium,
+  for which no US estimate is held. [inference]
+properties:
+  identification: hedonic
+  effect_value: 40
+  effect_unit: percent higher price per square foot of land sold into an assembly than of land sold for redevelopment without a change in parcel boundary, with tract fixed effects, Los Angeles County 1999–2011
+  place: Los Angeles County, California, all parcels, 1999–2011
+  conditions: |
+    Assessor parcel cross-sections linked through the county's record of boundary changes;
+    sale prices per square foot of land, with tract or tract-year fixed effects and a
+    repeat-sales check. [verified]
+  standing: verified
+links:
+  - target: ../market-measure/land-sale-price.yml
+    relationship: measures
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-pol-20130399.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
