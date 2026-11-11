@@ -1,0 +1,40 @@
+class: finding
+label: Alvayay Torrejón, Skidmore and Anderson 2024 — Use Value and Redevelopment Option in Detroit Sales
+description: |
+  A built-on property sells for its use value, "the value of the land and existing structures
+  in current use", plus the value of the option to redevelop it. [verified] In Detroit
+  residential sales of 2012–2019, a property with full option value sold for 18% more, in the
+  authors' more conservative estimates. [verified] The option nears the land's value as the
+  structure wears out, and is near zero where buildings are new and the market fully built.
+  [verified] Earlier studies, as the paper restates them, put the option at 2–6% of price for
+  the typical property in Connecticut towns, about 4% across all sales and 12% where an option
+  exists in Munneke and Womack (2020), and 9–17% for full redevelopment potential across 30
+  American cities. [inference] Read against the residual pro forma, a built-on site's
+  existing-use value is the value of its land and structure in their current use, which is the
+  sale price less the option, not the land alone. A teardown is the limiting case: the
+  structure is worth little, the price is mostly option, and the option nears the land's
+  value, so use value falls below the land's. [inference] The
+  option a market prices is not the premium a landowner requires to sell, which this study does
+  not measure. [inference]
+properties:
+  identification: hedonic
+  effect_value: 18
+  effect_unit: percent higher sale price for a property with 100 percent option value, more conservative estimates, Detroit residential sales 2012–2019
+  place: Detroit, residential property sales recorded in Zillow's ZTRAX, 2012–2019
+  conditions: |
+    Hedonic models of sale price with a redevelopment option measured by the intensity of the
+    building on its lot, from building footprints; residential sales only. A Lincoln Institute
+    working paper, not peer-reviewed in the version held. [verified]
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/lincoln-2024-alvayay-torrejon-skidmore-detroit-option-value.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
