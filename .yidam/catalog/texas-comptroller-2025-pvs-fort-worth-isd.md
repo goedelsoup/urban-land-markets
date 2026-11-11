@@ -1,0 +1,25 @@
+---
+name: texas-comptroller-2025-pvs-fort-worth-isd
+description: Texas Comptroller of Public Accounts, 2025 School District Property Value Study (final) for Fort Worth ISD (220-905) — local roll value against the Comptroller's market estimate by property category, with the stratified ratio detail — and the 2025 appraisal district ratio study for Tarrant County.
+type: dataset
+obtained: false
+ttl_days: 365
+location:
+  - kind: url
+    value: https://comptroller.texas.gov/auto-data/PT2/PVS/2025F/2202209051D.php
+    description: the ISD summary worksheet, by property category
+  - kind: url
+    value: https://comptroller.texas.gov/auto-data/PT2/PVS/2025F/2202209051G.php
+    description: the stratified ratio detail
+  - kind: url
+    value: https://comptroller.texas.gov/auto-data/PT2/ratio-study/2025/2200000001A.php
+    description: the 2025 appraisal district ratio study, Tarrant (220)
+---
+
+# Texas Comptroller 2025 Property Value Study — Fort Worth ISD
+
+## What it is
+
+The state's check on how near the local appraisal roll is to market value, by category.
+Fetched for whether Tarrant's appraised value of apartments and commercial property stands
+for market value.
