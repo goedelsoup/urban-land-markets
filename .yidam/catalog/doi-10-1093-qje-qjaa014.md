@@ -51,7 +51,11 @@ the 1921 census matrix of commuting between boroughs.
   and Tables 1–3. Read as extracted text; Figures 1–14 (maps and time series) were read only
   through their captions and the text that describes them.
 - **The published abstract**, from the Crossref record.
-- **Not read:** the published article, which is paywalled, and the web appendix, which holds
+- **The published article** (location 2, artifact d542d37d), as extracted text. Read for the
+  structural estimates in Sections V–VI: the gravity table, the Fréchet calibration, the
+  specification of the agglomeration forces and their 2SLS estimates, and the counterfactual
+  losses. The event study and the backcasting were not re-read against it.
+- **Not read:** the web appendix, which holds
   the isomorphisms, the proofs, the data construction (Section G), the floor-space calibration
   (G.9), the construction costs (G.10) and the closed-city results (E.3).
 
@@ -127,13 +131,23 @@ Everything below is the discussion paper's own report. [verified]
 
 ## What it does not establish
 
-- **What the published article says.** The QJE abstract reports a structural estimate of
-  "substantial agglomeration forces in both production and residence" and counterfactual losses
-  of up to 51.5% of population and 53.3% of the value of land and buildings. [verified] This
-  version's abstract says "20 percent or more"; it estimates no agglomeration parameter and
-  reports 30% and 22% with everything else held. [verified] So the published estimates, and any revision of the event study or the
-  gravity estimates, are unread here; the numbers above are the 2018 version's. Whether
-  they changed is [open].
+- **The 2018 numbers as the published ones.** The published article revises the structural
+  half. [verified]
+  - Gravity is a power of travel time, with elasticity about −4.90 by OLS and −5.20 by 2SLS,
+    against −3.0 and −3.35 above.
+  - The Fréchet shape is no longer borrowed: ε = 5.25 is calibrated by fitting the model's
+    workplace employment to the City of London's day censuses of 1866, 1881, 1891 and 1911.
+  - Agglomeration is estimated, not chosen. Productivity and amenity are each "a constant
+    elasticity function of a borough's own … employment density", "because of the relatively
+    large area of the boroughs in our data, and the typical high rates of spatial decay of
+    agglomeration economies". The 2SLS estimates are 0.086 in production and 0.172 in
+    residence, against 0.148 and 0.248 by OLS. The authors set 0.086 beside the 3%–8% of the
+    literature and 0.172 beside Ahlfeldt et al.'s 0.155.
+  - Removing the railway network with both forces at their estimates lowers Greater London's
+    population by 51.5% and the value of land and buildings by 53.3%. This version's abstract
+    said "20 percent or more", from the 30% and 22% above.
+  So the counterfactual and gravity figures above are the 2018 version's, superseded where the
+  two differ. Whether the event study changed is not checked here. [verified]
 - **That railways caused the population changes.** Railways were privately built where
   shareholders expected returns. [verified] The parish trends and the flat pre-station terms
   rule out a trend that was already there. They do not rule out a change timed with the
@@ -158,8 +172,9 @@ Everything below is the discussion paper's own report. [verified]
   (E.3), Figures F.1–F.2, and Section G's data notes, including G.9 on the floor-space
   elasticity and G.10 on construction costs.
 - Figures 1–14 as images.
-- The published article and its own appendix (Unpaywall lists one at LSE Research Online, eprint
-  104061).
+- The published article's event study, backcasting and robustness sections, read only for the
+  structural estimates; and its online appendix (Unpaywall lists one at LSE Research Online,
+  eprint 104061).
 
 ## Defects
 
@@ -198,11 +213,11 @@ Everything below is the discussion paper's own report. [verified]
 
 The LSE copy may be downloaded for private study or research. It may not be distributed
 further or used commercially. The CEP discussion paper reserves all rights. The published
-article is paywalled under Oxford University Press's licence. The census and rating sources are
+article is under Oxford University Press's licence; the copy read is the one Redding posts. The census and rating sources are
 historical public records; the Henry Poole ledgers were shared privately.
 
 ## Currency
 
 The discussion paper is dated September 2018 and the article published in 2020. The data run
 1801–1921. Crossref records 225 citing works and no correction, erratum or retraction (no
-update-to). Retrieved 2026-10-20.
+update-to). The discussion paper was retrieved 2026-10-20 and the published article 2026-11-11.
