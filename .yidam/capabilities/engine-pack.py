@@ -32,14 +32,14 @@ REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 # below map to the schema's spelling of the same unit (city-engine 097b804). Only the `unit`
 # field changes; nothing is converted and the cited span stays the node's text. Any other unit,
 # including one that merely contains a listed word, is omitted with the unit as the reason; a
-# "percent of" maps to % only where it is listed below. The list is city-engine 25a78f19's.
+# "percent of" maps to % only where it is listed below. The list is city-engine bcdfe582's.
 SCHEMA_UNITS = ["1", "m", "s", "m/s", "km/h", "m/s^2", "1/m^2", "1/(m*s)", "1/s", "veh", "persons",
                 "%", "ft", "mi", "d", "yr", "degC", "ug/m^3", "dB", "dB/degC", "g/(veh*km)",
                 "min/week", "1/in", "1/ft", "1/yr", "K", "persons/veh", "ln", "index", "count",
                 "thousands", "ln/index", "1/(1000 ft^2 GFA)", "1/(1000 ft^2 GLA)", "1/dwelling",
                 "ft^2", "acre", "min", "h/d", "1/min", "1/(min/mi)", "1/(veh/worker)",
                 "1/(employees/mi^2)", "1/(cents/1000 dollars)", "1/(km/h)", "1/(1000 USD1990)", "1/m",
-                "veh/h", "1/(h*km)", "1/(km*yr)", "m^2/s^2", "deg"]
+                "veh/h", "1/(h*km)", "1/(km*yr)", "m^2/s^2", "deg", "mo", "%/yr"]
 SPELLINGS = {
     "dimensionless": "1", "percent": "%", "mile": "mi", "days": "d", "years": "yr", "°C": "degC",
     "µg/m3": "ug/m^3", "µg/m³": "ug/m^3", "dB/°C": "dB/degC", "g km-1 vehicle-1": "g/(veh*km)",
@@ -51,6 +51,9 @@ SPELLINGS = {
     # pack exports beside it, and the schema's % carries a percent as stated.
     "percent of gross development value": "%", "percent of construction cost": "%",
     "percent of existing-use value": "%",
+    # bcdfe582: a loan's rate in the schema's own words, and calendar months, which average a
+    # Julian month, so neither converts anything.
+    "percent a year": "%/yr", "months": "mo",
 }
 # The note a prescribed band carries. The schema has no kind for a band guidance sets, and its
 # observed-range is the one that gives bounds and is never sampled as if uniform.
