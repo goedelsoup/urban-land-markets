@@ -146,6 +146,14 @@ decision: |
   built for sale to a large apartment building, permit to completion, and the finance rate as
   builders' debt. Neither prices what the node says it leaves out, the stages before the permit
   and after completion, or the equity that profit prices. [inference]
+  The capability exported the schema's observed-range only for a band stated as stated-range.
+  It now also exports a node whose own distribution is observed-range, as that kind. At
+  9f57c52 the run exports 3 models, 8 parameter sets and 35 parameters. The pro forma's sets
+  are the Census 2025 build period, English viability guidance, NAHB's AD&C survey for the
+  finance rate and NAHB's 2024 price breakdown. It omits 10 parameter nodes: 9 whose standing
+  is open, among them the pro forma's GDV, construction cost and existing-use value, and the
+  MEAP coefficient for its unit. The counts above are this run's, and they supersede the count
+  paragraph written against 25a78f19.
 rationale: |
   A pack the engine can check is worth more small than large. Each entry it carries is a
   sentence in the corpus at a named commit, so when the text moves, the run fails rather than
