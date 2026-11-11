@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "9f57c527f7b2784e632f418d2e844ba380f12613",
+  "corpus_commit": "3cab468a287656faf6f75ed967bb8fb7c857d697",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
@@ -518,6 +518,52 @@
                 "span": "lower: 7.5\n  upper: 21.7",
                 "tier_span": "timeline. The span is across structure types, not uncertainty about one. [inference]"
               }
+            },
+            {
+              "name": "cost_timing",
+              "symbol": "cost_timing",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 0.38,
+                "max": 0.4
+              },
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-cost-timing.yml",
+                "span": "lower: 0.38\n  upper: 0.40",
+                "tier_span": "finance for longer. [inference]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "gla-2015-toolkit",
+          "label": "GLA 2015 toolkit (gla-2015-toolkit-guidance-notes)",
+          "parameters": [
+            {
+              "name": "developer_profit",
+              "symbol": "developer_profit",
+              "value": 20,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-developer-profit-gla.yml",
+                "span": "value: 20",
+                "tier_span": "percent of the market element's GDV, London's convention, not a measured return. [verified]"
+              }
+            },
+            {
+              "name": "professional_fees",
+              "symbol": "professional_fees",
+              "value": 12,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-professional-fees-gla.yml",
+                "span": "value: 12",
+                "tier_span": "percent of construction cost, the toolkit's benchmark. [verified]"
+              }
             }
           ]
         },
@@ -548,14 +594,14 @@
               "distribution": {
                 "kind": "observed-range",
                 "min": 10,
-                "max": 20
+                "max": 25
               },
               "unit": "%",
               "tier": "inference",
               "source": {
                 "node": "parameter/residual-land-value-pro-forma-landowner-premium.yml",
-                "span": "lower: 10\n  upper: 20",
-                "tier_span": "band. [inference]",
+                "span": "lower: 10\n  upper: 25",
+                "tier_span": "landowners require, with no central value. [inference]",
                 "note": "A band guidance prescribes for appraisals, not a range observed; bounds only, with no central value and nothing saying values inside it are equally likely."
               }
             },
@@ -579,6 +625,28 @@
           ]
         },
         {
+          "id": "redevelopment-option-us-sales-restated-in-the-detroit-paper",
+          "label": "Redevelopment option, US sales restated in the Detroit paper (uk-ppg-viability)",
+          "parameters": [
+            {
+              "name": "existing_use_value",
+              "symbol": "existing_use_value",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 0.88,
+                "max": 0.96
+              },
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-existing-use-value.yml",
+                "span": "lower: 0.88\n  upper: 0.96",
+                "tier_span": "across all sales, one less the option. [inference]"
+              }
+            }
+          ]
+        },
+        {
           "id": "nahb-ad-c-financing-survey-q2-2026",
           "label": "NAHB AD&C financing survey Q2 2026 (nahb-adc-financing-survey-2026q2)",
           "parameters": [
@@ -596,6 +664,28 @@
                 "node": "parameter/residual-land-value-pro-forma-finance-rate.yml",
                 "span": "lower: 7.01\n  upper: 8.09",
                 "tier_span": "NAHB rates are nominal, so they go with costs and values that rise over the build. [inference]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "baum-snow-and-han-2024-us-census-tracts",
+          "label": "Baum-Snow and Han 2024 US census tracts (doi-10-1086-728110)",
+          "parameters": [
+            {
+              "name": "floor_supply_elasticity",
+              "symbol": "floor_supply_elasticity",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.42,
+                "sd": 0.16
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-floor-supply-elasticity.yml",
+                "span": "value: 0.42\n  spread: 0.16",
+                "tier_span": "as the paper estimates it. [verified]"
               }
             }
           ]

@@ -1,0 +1,34 @@
+class: parameter
+label: Pro Forma — Professional Fees (GLA 2015 Toolkit)
+description: |
+  A point inside the Harman report's 8–20% band. The GLA's 2015 toolkit provides a benchmark
+  value for each development cost, and "If, for example, a professional fee of 12% is
+  considered not appropriate for a specific scheme, alternative values can be used"
+  (../../catalog/gla-2015-toolkit-guidance-notes.md, C8.1). Fees are entered as a percentage of
+  build cost. The Crystal Palace Road inspector accepted "a 12% costs allowance" with a 20%
+  return (../finding/sayce-crosby-2017-london-appeal-returns.yml), though which costs it covered
+  is not said. So professional fees are held at
+  12
+  percent of construction cost, the toolkit's benchmark. [verified] It is a default for London
+  appraisals in 2015, not a measure of fees paid, and the Harman report puts simple sites at
+  8–10% and the most complex at 20%. [inference]
+properties:
+  parameter_set: GLA 2015 toolkit
+  symbol: professional_fees
+  value: 12
+  unit: percent of construction cost
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../finding/sayce-crosby-2017-london-appeal-returns.yml
+    relationship: estimated-by
+    claim_tag: open
+  - target: ../../catalog/gla-2015-toolkit-guidance-notes.md
+    relationship: cites
+  - target: ../../catalog/lhdg-2012-viability-testing-local-plans.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

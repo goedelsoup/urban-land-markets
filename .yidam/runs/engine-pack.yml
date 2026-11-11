@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 55be3a8f3b161b4119f4888a096c883adcc3215555e11c9271802b2da969ece6
+input_state: ab8eb620e5b5d26e1721b35433efd501a4a65749124ad6ae719fa1e9606fb01e
 input:
-  commit: 9f57c527f7b2784e632f418d2e844ba380f12613
+  commit: 3cab468a287656faf6f75ed967bb8fb7c857d697
   manifest_sha256: 87752bad506c7b73f7a0c3710522aec52638dd231f0315387b6622b6f942eac8
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -69,7 +69,7 @@ input:
   - path: .yidam/corpus/model/hedonic-price-function.yml
     sha256: 6046bb2c4c442f798820a274569718bba8a1251151cdfd4db8b07ba645a3d637
   - path: .yidam/corpus/model/residual-land-value-pro-forma.yml
-    sha256: eba22299256375bf0e2ccddb79b6c303bb6152c738979b5e5432749e84763ba9
+    sha256: 80c3a84e4e169372b4396349aa7521008b9c1d6d32087360e4154e9ab3ce8000
   - path: .yidam/corpus/model/rosen-roback-spatial-equilibrium.yml
     sha256: df88a4c4f153d35bf479c55d525fce15f4be5a0834d9754c647568676ad62bcb
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -150,16 +150,24 @@ input:
     sha256: 07265acc90066db5e7b6ae82303efe91d433d66407786b1fe57c511e65a024c7
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-construction-cost.yml
     sha256: a2b1bab02b4c46f63e7559771e9d64c071eda1958a200008283b0429fb841a71
+  - path: .yidam/corpus/parameter/residual-land-value-pro-forma-cost-timing.yml
+    sha256: dd2ba338e5cb9ea597fe70be753f26a72d99406a6121919d4ec89c98129c6380
+  - path: .yidam/corpus/parameter/residual-land-value-pro-forma-developer-profit-gla.yml
+    sha256: 0ceada1897da7a30c838d04236acf95a955253d718bfc0f7bbd4203d0e58c7c3
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-developer-profit.yml
     sha256: 8eb61617fb9afde07f6584d60c6229cf2c763ae5b28cb528f1e1bc034d65acb9
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-existing-use-value.yml
-    sha256: 4305e8e9ddd7323851938872370315f82dad3ac25fe36ececcd53778099582e8
+    sha256: 6784e645805d89573d81277f24b5508cb05a9aeb7c4e21f5564e9d553519dc42
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-finance-rate.yml
     sha256: cea25488a74b3864dee9b84b582238ac18063ecf4d8e7b610bcc1392e07b2def
+  - path: .yidam/corpus/parameter/residual-land-value-pro-forma-floor-supply-elasticity.yml
+    sha256: 31c887b588f1a870790dd7c920139aa5b965e2e39b66fd2d7a6a17dc9979ffbb
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-gdv.yml
     sha256: e69d3ef0ba3b01ff075e67de5c800cdcd1d74c355b0e9b9e68809a4f7f80ea52
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-landowner-premium.yml
-    sha256: a9f8c5f56e938feaf872128b308c569997693fbe8175c6f990aab7b63b817352
+    sha256: 357ebd7efd958a94f4ac15805b9b8422e2cc5e487dcddae98c7b9f8e0904ac9c
+  - path: .yidam/corpus/parameter/residual-land-value-pro-forma-professional-fees-gla.yml
+    sha256: 5b930e8406c1653dff54c4f2b17487af89947041ea237c502f6d952ec9799900
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-professional-fees.yml
     sha256: 79a08b885aaf444d143959a9a41b88376bdc00a1d7f3b302a847babbce70ee05
   - path: .yidam/corpus/parameter/residual-land-value-pro-forma-value-over-cost.yml
@@ -172,12 +180,12 @@ input:
     sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
     sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
-  resolved_graph_sha256: 4750375cac0bfd36b45bd9a143d7810646f17d3f7d172247615580de2cacb17f
+  resolved_graph_sha256: 27bd7abcd25be39a1697aafbb23cd514f21a6d4becf008633080651ba8a891be
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 9f618790f288b54c092d580ce079b91f2c2b98a84c3cbed71cfd7e2a8fc8f39e
+  sha256: db7784bf274e46973c8e7a57a4ba9145412db85a477ed795724bccfc31ca346b
 - path: .yidam/computed/engine-pack.json
-  sha256: e90c09330e271f371ec76f218e18eff1d90acde103f605838ab13fb3d16554e8
+  sha256: 8cf9d0fbfcedb48e19b0c6468d6cc9ac137ccc41fafc718c2191603944783bf1
