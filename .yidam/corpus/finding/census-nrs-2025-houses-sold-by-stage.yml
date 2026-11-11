@@ -1,0 +1,37 @@
+class: finding
+label: Census New Residential Sales 2025 — New Houses Sold by Stage of Construction
+description: |
+  Of 678 thousand new single-family houses sold in the United States in 2025, 396 thousand were
+  sold after completion, 215 thousand while under construction and 67 thousand before
+  construction started. The completed houses still for sale had been for sale a median 2.8
+  months, against 2.6 in 2024 and 1.9 in 2022. [verified] So most new houses, about 58%, are
+  sold only once they are finished. [inference] The median counts from completion to now for
+  houses still unsold and excludes houses sold before completion, so it is the age of the
+  unsold stock and likely longer than the typical finished house's wait to sale. [inference] A
+  house counts as sold at contract or deposit, and closing comes after. [verified] Read against
+  the residual pro forma, a builder for sale carries a finished house for a few months more
+  than construction alone in the typical case, and carries none for the 42% sold before
+  completion. [inference] How long a finished apartment building takes to let up is [open]; the
+  survey counts single-family houses only.
+properties:
+  identification: panel-descriptive
+  effect_value: 2.8
+  effect_unit: months, median for sale since completion, new privately owned single-family houses completed and still for sale, United States, 2025
+  place: United States, new privately owned single-family houses
+  conditions: |
+    US Census Bureau and HUD, New Residential Sales, annual, by stage of construction. A sale is
+    a signed contract or accepted deposit; the median months for sale excludes houses sold
+    before completion. [verified]
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/census-nrs-houses-sold-by-stage-of-construction.md
+    relationship: cites
+  - target: ../../catalog/census-nrc-length-of-time-authorization-to-start.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
