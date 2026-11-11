@@ -1,0 +1,19 @@
+class: jurisdiction
+label: Dallas–Fort Worth
+description: |
+  The Dallas–Fort Worth–Arlington metropolitan statistical area, Texas, Census CBSA 19100. It
+  is promoted because broker reports on apartments and offices publish their prices, rents and
+  cap rates for the metro and not for Fort Worth. [verified] It is a statistical area, not a
+  government. Its level is metropolitan because the class allows no finer word, and nothing is
+  enacted here. [inference] It contains Fort Worth and Tarrant County and lies within the United
+  States; this corpus has no edge for nesting jurisdictions, so the containment is stated in
+  prose. How far a metro figure stands for Fort Worth is a question each finding observed here
+  answers for itself. [inference]
+properties:
+  level: metropolitan
+  currency: USD
+links:
+  - target: ../../catalog/matthews-2026q1-dfw-multifamily-market-report.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

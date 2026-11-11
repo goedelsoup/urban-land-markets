@@ -13,12 +13,21 @@ description: |
   2025, read from an appraisal roll that carries floor area or from a market report. [inference]
   It is held as a measure because an answer would be a value of one: currency per square metre
   of commercial floor, indexed by place, price-year and use. [inference]
+  Since November 2026 one reading measures it, and only half answers. Transwestern's H1 2026
+  review gives Dallas–Fort Worth offices an average asking rent of $37.61 a square foot a year
+  and an average cap rate of 6.8%, so the capitalized rent is at most about $553 a foot, or
+  $5,950 a square metre. [inference] It is a ceiling, because the rent basis is unstated and a
+  full-service rent still carries the operating costs that net income leaves out. [inference]
+  The metro is not the city, and no retail or industrial figure is held. [verified] So the
+  question stays open on net value, on Fort Worth, and on shop floor.
 properties:
   measure_kind: price
   unit: currency per square metre of commercial floor space
   indexing: Place, price-year, use (office, retail, industrial) and building class, and whether the figure is a sale price, an appraised value or a capitalised rent.
 links:
   - target: ../../catalog/tad-2025-mass-appraisal-report.md
+    relationship: cites
+  - target: ../../catalog/transwestern-2026h1-dfw-office-market.md
     relationship: cites
   - target: ../market-measure.ont.yml
     relationship: instance-of
