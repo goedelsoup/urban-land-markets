@@ -26,6 +26,12 @@ location:
   - kind: url
     value: https://www2.census.gov/econ/bps/Documentation/cbsaasc.pdf
     description: the record layout of the CBSA ASCII files
+artifacts:
+  - sha256: 6987bd46cbd0a984b2237f03b1afca554262c1159ea4fccbfdb3d9938fab2ab6
+    bytes: 692949
+    media_type: text/plain
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # Census Building Permits Survey — 2024 and 2025 annual files
