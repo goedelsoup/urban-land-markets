@@ -14,6 +14,12 @@ location:
   - kind: url
     value: https://comptroller.texas.gov/auto-data/PT2/ratio-study/2025/2200000001A.php
     description: the 2025 appraisal district ratio study, Tarrant (220)
+artifacts:
+  - sha256: 4b57acca37acbd2e2d46eaba50312b259dd141a907e9a361df4384eddee1a89e
+    bytes: 94064
+    media_type: text/html
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # Texas Comptroller 2025 Property Value Study — Fort Worth ISD
