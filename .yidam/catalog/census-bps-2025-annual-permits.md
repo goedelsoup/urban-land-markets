@@ -32,6 +32,11 @@ artifacts:
     media_type: text/plain
     retrieved: 2026-11-11
     from: 0
+  - sha256: 8eee1221765d3ff8b3830514eee7a7c3eefc3cbdc2425fb3ce2ededbd6c79465
+    bytes: 689490
+    media_type: text/plain
+    retrieved: 2026-11-11
+    from: 1
 ---
 
 # Census Building Permits Survey — 2024 and 2025 annual files
