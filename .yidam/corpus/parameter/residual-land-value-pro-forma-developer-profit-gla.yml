@@ -1,0 +1,34 @@
+class: parameter
+label: Pro Forma — Developer Profit (GLA 2015 Toolkit)
+description: |
+  A point the guidance band does not give. The GLA's 2015 toolkit "takes a composite benchmark of
+  20% Developer Return on the market element of the scheme", in place of its earlier 17% return
+  plus 6% overhead on build costs (../../catalog/gla-2015-toolkit-guidance-notes.md, page 33).
+  In twenty London appeals the returns allowed ran from 16.67% to 25% of value or cost, with
+  "little variation scheme by scheme", and 20% of GDV is the figure that recurs
+  (../finding/sayce-crosby-2017-london-appeal-returns.yml). It sits at the top of PPG's 15–20%
+  band, the value practice uses rather than its centre, and it folds in overhead.
+  So the return is held at
+  20
+  percent of the market element's GDV, London's appraisal convention, not a measured return.
+  [verified] The affordable element takes 6–10% of its value in the same appeals. [verified]
+properties:
+  parameter_set: GLA 2015 toolkit
+  symbol: developer_profit
+  value: 20
+  unit: percent of gross development value
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../finding/sayce-crosby-2017-london-appeal-returns.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../../catalog/gla-2015-toolkit-guidance-notes.md
+    relationship: cites
+  - target: ../../catalog/sayce-crosby-2017-viability-planning-london.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
