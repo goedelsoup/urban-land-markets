@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://www.lincolninst.edu/app/uploads/2024/04/Alvayay-Torrejon_Skidmore-Valuing-Land-in-Detroit-Using-the-Option-Value-Approach.pdf
     description: the PDF on the Lincoln Institute's site
+artifacts:
+  - sha256: c25270871f420127ceac8ecbe7cd95eee1f0ddd6a5d3ebcb205c4ed6bbba14f9
+    bytes: 2914526
+    media_type: application/pdf
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # Valuing Land in Detroit Using the Option Value Approach
