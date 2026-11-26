@@ -1,0 +1,73 @@
+class: finding
+label: Tarrant Roll over ACS Units, 2025 — Fort Worth Apartment Floor and Value per Flat
+description: |
+  Set over the American Community Survey's count of flats, Tarrant's 2025 roll puts Fort Worth's
+  apartment stock at about 1,180 gross square feet and $160,000 of appraised value a flat. The
+  nine apartment classes on the city's BC roll, dormitories left out, hold 119.8 million square
+  feet and $16.25 billion. [verified] The survey counts 103,363 housing units in buildings of
+  five or more in the city, 1,798 of them owner-occupied, which leaves 101,565 flats.
+  [verified] Dividing gives 1,179 square feet and $160,016 a flat. [verified] The roll's area
+  is close to complete: the 50 records without an area hold $8.6 million of the value.
+  [verified]
+  The division assumes the roll's BC accounts and the survey's buildings of five or more are
+  the same stock. [inference] If buildings of five to nine flats were on the residential roll,
+  the BC area would be spread over 10-or-more buildings alone, and that gives 1,479 square
+  feet. [verified] No year's new Southern rental flat has averaged more than 1,181, by the
+  Census Bureau's own gross measure, so that reading is unlikely and the first is taken.
+  [inference] The city reaches into Denton, Parker, Johnson and Wise counties, and Tarrant
+  rolls none of that. So the survey counts flats the roll does not, and the true figure for
+  Tarrant's part is higher. [inference] By how much is [open]. Area still under construction on
+  January 1 pulls the other way. [inference]
+  Three other readings bracket it. New rental flats in the census South averaged 1,085 gross
+  square feet in 2024 and 1,096 in 2025, and between 1,054 and 1,181 in every year since 1999,
+  by exterior dimensions over units. [verified] Ten large DFW complexes sold in 2025 imply 1,292
+  square feet a unit pooled, and 837–1,735 sale by sale, on a floor basis the broker does not
+  state. [verified] Fort Worth's 2025 permit valuation of $166,349 per unit in buildings of five
+  or more, over the city's scaled construction cost of about $143 a foot, gives about 1,160.
+  [inference] All four fall within 1,080–1,300, and the stock figure sits near the top of
+  new-build size. [inference] The roll's area may count clubhouses and garages that the census
+  measure leaves out. [inference]
+  On the individually metered class, the roll's $144.32 a foot becomes about $170,000 a flat at
+  1,180 square feet. [inference] Below the metro's $183,000 average sale price per unit, as an
+  appraisal of every vintage should be if sales lean to newer complexes. The ten the broker
+  lists were built 1998–2024. [inference] The roll values newer complexes at $144–$172 a foot
+  and those built before 1980 at $104. [verified] Fort Worth's gross area per flat, across all vintages, is about 1,180
+  square feet, not the 1,000 assumed before. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 160016
+  effect_unit: USD of appraised value per flat, nine apartment classes on the BC roll over ACS housing units in buildings of five or more less owner-occupied, City of Fort Worth, 2025
+  price_year: "2025"
+  place: City of Fort Worth (TAD jurisdiction code 026; Census place 4827000), Texas
+  conditions: |
+    The numerator is TAD's 2025 certified commercial roll: state use code BC in jurisdiction 026,
+    joined to the supplemental file's site class. It sums Appraised_Value and Living_Area over
+    the classes Individual Meter, Exempt, Tax Credit, High Rise, Master Meter, Senior Living,
+    CHDO, Sub or Mixed Meter and Low Income/Govt Program. The denominator is ACS 2025 1-year
+    B25024 for the four classes of five or more units, less B25032's owner-occupied units in the
+    same classes. It counts vacant flats, which were one in five when surveyed. The numerator
+    stands at January 1, 2025, and the survey spans the year. The survey's margins are about
+    ±7% on the five-or-more total, by root sum of squares. [inference] The roll gives no unit
+    counts. [verified]
+  standing: inference
+links:
+  - target: ../market-measure/assessed-property-value.yml
+    relationship: measures
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: observed-in
+  - target: ../finding/tad-2025-fort-worth-apartment-floor-value.yml
+    relationship: related-to
+  - target: ../finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml
+    relationship: related-to
+  - target: ../finding/census-bps-2025-fort-worth-permit-valuation.yml
+    relationship: related-to
+  - target: ../../catalog/tad-2025-certified-roll-commercial.md
+    relationship: cites
+  - target: ../../catalog/census-acs-2025-1yr-units-in-structure.md
+    relationship: cites
+  - target: ../../catalog/census-chars-multifamily-square-feet.md
+    relationship: cites
+  - target: ../../catalog/matthews-2026q1-dfw-multifamily-market-report.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
