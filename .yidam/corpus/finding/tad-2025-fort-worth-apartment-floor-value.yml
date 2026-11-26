@@ -17,10 +17,11 @@ description: |
   abatements, are not read here. [verified] Against the state's estimate the roll runs high:
   the Comptroller puts Fort Worth ISD's multifamily roll at 1.1019 of its own value, and
   1.17–1.26 for the strata above $11 million. [verified] So the roll does not understate a
-  complex. [inference] Per flat, the figure needs a gross area per unit, which the roll lacks:
-  at 1,000 gross square feet a flat the individually metered class gives about $144,000, and
-  the metro's average sale price of $183,000 would imply 1,270. [inference] Fort Worth's
-  gross area per unit is [open].
+  complex. [inference] Per flat, the figure needs a gross area per unit, which the roll lacks.
+  Set over the survey's count of flats in buildings of five or more, the roll's apartment floor
+  comes to about 1,180 square feet a flat, and $160,000 of value, all classes together
+  (../finding/tad-acs-2025-fort-worth-apartment-value-per-flat.yml). [inference] At that area
+  the individually metered class gives about $170,000 a flat. [inference]
 properties:
   identification: panel-descriptive
   effect_value: 144.32
@@ -39,6 +40,8 @@ links:
   - target: ../jurisdiction/fort-worth.yml
     relationship: observed-in
   - target: ../finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml
+    relationship: related-to
+  - target: ../finding/tad-acs-2025-fort-worth-apartment-value-per-flat.yml
     relationship: related-to
   - target: ../../catalog/tad-2025-certified-roll-commercial.md
     relationship: cites

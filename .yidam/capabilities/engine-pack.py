@@ -162,6 +162,7 @@ TADC = "finding/tad-2025-fort-worth-commercial-floor-value.yml"
 TADA = "finding/tad-2025-fort-worth-apartment-floor-value.yml"
 PARTNERS = "finding/partners-2026q1-dfw-office-retail-sale-price.yml"
 BPS = "finding/census-bps-2025-fort-worth-permit-valuation.yml"
+FLAT = "finding/tad-acs-2025-fort-worth-apartment-value-per-flat.yml"
 ROLL_2025 = ("Appraisals as of January 1, 2025, on Tarrant's 2025 certified roll; the freeze at 2024 levels "
              "covered residential market values only.")
 TADC_SCOPE = src(TADC, "from every F1 record of the roll with both a gross area and an appraised value, joined to the",
@@ -264,8 +265,23 @@ VALUES = [
                   "parcels of $5.16 million or less in 2025, and expires at the end of 2026. [inference]",
                   "Appraised value, and for a rented flat the taxable value too, less any taxing unit's own "
                   "exemptions or abatements: no homestead, and most complexes above the circuit breaker's threshold. "
-                  "Per square foot of gross building area; the roll counts no units, so a value per flat needs an "
-                  "assumed gross area per unit."),
+                  "Per square foot of gross building area; the roll counts no units. The value per flat is its own "
+                  "line, from the roll set over the survey's count of flats."),
+     "jurisdiction": TAD_PLACE},
+    {"node": FLAT, "label": "Fort Worth apartment appraised value per flat, 2025 roll over ACS flats",
+     "measure": ASSESSED, "value": 160016, "unit": "USD2025/dwelling", "year_note": ROLL_2025, "tier": "inference",
+     "source": src(FLAT, "Dividing gives 1,179 square feet and $160,016 a flat.",
+                   "the same stock. [inference]",
+                   "The nine apartment classes' appraised value over ACS 2025 1-year units in buildings of five or "
+                   "more less owner-occupied, vacant flats included. Inference, the node's standing: a division of "
+                   "two sources that it assumes cover the same stock."),
+     "scope": src(FLAT, "The city reaches into Denton, Parker, Johnson and Wise counties, and Tarrant",
+                  "Tarrant's part is higher. [inference]",
+                  "Appraised value per flat, land and building, over every vintage; not a new flat's value and not "
+                  "a sale price, so not Matthews' metro price per unit. The survey counts the city's flats outside "
+                  "Tarrant, which the roll does not hold, so the figure for Tarrant's part is higher by an amount "
+                  "that is open. Do not set it over the BPS cost per 5+ dwelling: a stock of every vintage against "
+                  "what was permitted in 2025."),
      "jurisdiction": TAD_PLACE},
     {"node": PARTNERS, "label": "Dallas–Fort Worth office average transaction price per square foot, 12 months to Q1 2026",
      "measure": COMMERCIAL, "value": 320, "unit": "USD2026/ft^2",

@@ -1,0 +1,67 @@
+id: flat-value-per-dwelling
+supersedes: dwelling-value-export
+summary: A Fort Worth flat's appraised value now leaves this corpus per dwelling as well as per square foot of floor, at $160,016 in USD2025/dwelling, tier inference, from Tarrant's 2025 roll set over the American Community Survey's count of flats; dwelling-value-export's rule that a per-dwelling and a per-floor value are never converted into each other, because no source gave Fort Worth's floor area per dwelling, is superseded for this line only, and every other line, rule and scope of that record stands
+context: |
+  dwelling-value-export said values go per dwelling where the source counts dwellings and per
+  square foot of floor where it measures floor, and that "neither is converted into the other,
+  because no source here gives Fort Worth's floor area per dwelling". Its 2026-11-11 amendment
+  added that the roll counts no units, so no line gave a flat's value per dwelling, and that the
+  gross area per unit the apartment line needed was open. city-engine had asked for a flat's
+  assessed value in its levy (`levy-dwelling-value`).
+
+  The phase fort-worth-floor-per-flat answered the premise. It read four sources:
+  - Tarrant's 2025 certified commercial roll, whose nine apartment classes in the City of Fort
+    Worth hold 119.8 million gross square feet and $16.25 billion, with no unit field filled
+    (catalog/tad-2025-certified-roll-commercial);
+  - the ACS 2025 1-year count of 103,363 housing units in buildings of five or more in the
+    city, 1,798 of them owner-occupied (catalog/census-acs-2025-1yr-units-in-structure);
+  - the Census Bureau's average gross area of a new Southern flat built for rent, 1,054–1,181
+    square feet in every year since 1999 (catalog/census-chars-multifamily-square-feet);
+  - ten DFW apartment sales implying 837–1,735 square feet a unit, 1,292 pooled
+    (catalog/matthews-2026q1-dfw-multifamily-market-report).
+  Set over each other, the roll and the survey give about 1,180 gross square feet and $160,016
+  of appraised value a flat (finding/tad-acs-2025-fort-worth-apartment-value-per-flat). The
+  three other readings, and Fort Worth's permit valuation over its scaled construction cost,
+  bracket it within 1,080–1,300 square feet. [inference] The source the earlier record lacked
+  now exists, as a finding at standing inference.
+decision: |
+  **The line.** One value line goes out:
+  - node finding/tad-acs-2025-fort-worth-apartment-value-per-flat;
+  - measure assessed-property-value, value 160016, unit USD2025/dwelling, tier inference, the
+    node's standing, with the 2025 roll's year_note;
+  - jurisdiction the City of Fort Worth, TAD jurisdiction code 026;
+  - a scope that names its denominator: the survey's units in buildings of five or more less
+    the owner-occupied, vacant flats included. The scope also says that the city's parts in
+    Denton, Parker, Johnson and Wise counties are counted by the survey and rolled by nobody
+    here, so Tarrant's true figure is higher by an amount that is [open]; that it is a value
+    over every vintage, not a new flat's; and that it is an appraisal, not the metro's sale
+    price per unit.
+  It is a division of two sources, not a figure either publishes. That is why its tier is
+  inference while both inputs are verified. [inference]
+
+  **What is superseded.** Only the clause "Neither is converted into the other, because no
+  source here gives Fort Worth's floor area per dwelling", and the 2026-11-11 sentence that no
+  line gives a flat's value per dwelling, for Fort Worth's apartment stock. The conversion is
+  not done in the pack: the line is a finding's own effect_value, which dwelling-value-export's
+  rule on what may be exported already required. The per-square-foot apartment line, $144.32,
+  stays, and its scope now names the per-flat line instead of saying a gross area per unit must
+  be assumed.
+
+  **What is not.** Every other line of dwelling-value-export stays as it was. No other value
+  is converted between dwelling and floor. The single-family lines stay per parcel, the Census
+  and NAHB lines per square foot, and Matthews' $183,000 per unit stays the metro's sale
+  price. The individually metered class at about $170,000 a flat stays in the finding's text,
+  not a line, since it rests on the all-class area. [inference] The engine may set the per-flat
+  line beside Matthews' price or under a tax rate. Dividing it by the BPS cost line, $166,349,
+  mixes a stock appraised at every vintage with what was permitted in 2025, and its scope says
+  so.
+rationale: |
+  The earlier refusal rested on a missing source, not on a principle against converting. With
+  the source held, a per-dwelling line is what the engine's levy multiplies, and leaving it to
+  the engine to assume an area would put an unsourced 1,000 square feet where the corpus now
+  has a sourced 1,180. [inference] Exporting it as a finding's own value, rather than letting
+  the pack divide the per-foot line by an area, keeps the rule that every line cites a span of
+  one node. The node carries the assumptions and the open Denton bias, so the line's scope can
+  quote them. [inference] A new record that names the old one is kept, rather than another
+  amendment, because the old record's opening rule is what changed, and a reader of that rule
+  should find what replaced it by its id. [inference]

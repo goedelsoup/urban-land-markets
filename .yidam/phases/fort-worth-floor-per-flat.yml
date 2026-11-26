@@ -1,0 +1,9 @@
+format_version: 1
+phase: fort-worth-floor-per-flat
+type: Investigation
+input:
+  commit: 8d67ba49b1cb2e7f24eab4ca8a661d216511ae4b
+  manifest_sha256: 66c781323791721fbb9714821e24b6406999e34e3277972c18dea885438029bc
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
