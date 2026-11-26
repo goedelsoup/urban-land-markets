@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "adfc721cc76a2eb4b85566d856f6a56468095822",
+  "corpus_commit": "eb5da7a7f5a88cf002a6f4e3c9b027aea4d2a047",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
@@ -1081,7 +1081,29 @@
         "node": "finding/tad-2025-fort-worth-apartment-floor-value.yml",
         "span": "Taxable value is close to appraised value for a rented flat.",
         "tier_span": "parcels of $5.16 million or less in 2025, and expires at the end of 2026. [inference]",
-        "note": "Appraised value, and for a rented flat the taxable value too, less any taxing unit's own exemptions or abatements: no homestead, and most complexes above the circuit breaker's threshold. Per square foot of gross building area; the roll counts no units, so a value per flat needs an assumed gross area per unit."
+        "note": "Appraised value, and for a rented flat the taxable value too, less any taxing unit's own exemptions or abatements: no homestead, and most complexes above the circuit breaker's threshold. Per square foot of gross building area; the roll counts no units. The value per flat is its own line, from the roll set over the survey's count of flats."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/tad-acs-2025-fort-worth-apartment-value-per-flat.yml",
+      "label": "Fort Worth apartment appraised value per flat, 2025 roll over ACS flats",
+      "measure": "market-measure/assessed-property-value.yml",
+      "value": 160016,
+      "unit": "USD2025/dwelling",
+      "year_note": "Appraisals as of January 1, 2025, on Tarrant's 2025 certified roll; the freeze at 2024 levels covered residential market values only.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/tad-acs-2025-fort-worth-apartment-value-per-flat.yml",
+        "span": "Dividing gives 1,179 square feet and $160,016 a flat.",
+        "tier_span": "the same stock. [inference]",
+        "note": "The nine apartment classes' appraised value over ACS 2025 1-year units in buildings of five or more less owner-occupied, vacant flats included. Inference, the node's standing: a division of two sources that it assumes cover the same stock."
+      },
+      "scope": {
+        "node": "finding/tad-acs-2025-fort-worth-apartment-value-per-flat.yml",
+        "span": "The city reaches into Denton, Parker, Johnson and Wise counties, and Tarrant",
+        "tier_span": "Tarrant's part is higher. [inference]",
+        "note": "Appraised value per flat, land and building, over every vintage; not a new flat's value and not a sale price, so not Matthews' metro price per unit. The survey counts the city's flats outside Tarrant, which the roll does not hold, so the figure for Tarrant's part is higher by an amount that is open. Do not set it over the BPS cost per 5+ dwelling: a stock of every vintage against what was permitted in 2025."
       },
       "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
     },

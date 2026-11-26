@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 374a861ed0c211313005fa532e943abf384a56a52c033cee434a05ceecf03899
+input_state: 2dd20519ee3ddc5918c1c0d9ba4deb030c052b89c55d5c06ef93f64979ab5216
 input:
-  commit: adfc721cc76a2eb4b85566d856f6a56468095822
-  manifest_sha256: 66c781323791721fbb9714821e24b6406999e34e3277972c18dea885438029bc
+  commit: eb5da7a7f5a88cf002a6f4e3c9b027aea4d2a047
+  manifest_sha256: 279b0ae6c9b233e1fde5f209acf29ab1982c08f38b0de973998c4438d2343287
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -34,9 +34,10 @@ input:
   - .yidam/corpus/finding/tad-2025-fort-worth-apartment-floor-value.yml
   - .yidam/corpus/finding/partners-2026q1-dfw-office-retail-sale-price.yml
   - .yidam/corpus/finding/census-bps-2025-fort-worth-permit-valuation.yml
+  - .yidam/corpus/finding/tad-acs-2025-fort-worth-apartment-value-per-flat.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 8d551ac3976ead4f54c0d284b6a1fcf8cd5bca3ee6bf2c3405721606772917e1
+    sha256: 1fb07706f2ca0f4956799b91c7d42049a082aeacfbebc913270228c60946660c
   - path: .yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml
     sha256: 5c5a1e6f0f5ec2e065f6714c89bec16f809360f1906d1bc2f49d3d8f57326ab2
   - path: .yidam/corpus/finding/black-1999-school-boundary-premium.yml
@@ -52,11 +53,13 @@ input:
   - path: .yidam/corpus/finding/partners-2026q1-dfw-office-retail-sale-price.yml
     sha256: 505fce54368edb904c65807f0cdd500b3e174975a815f706eeff108946706b65
   - path: .yidam/corpus/finding/tad-2025-fort-worth-apartment-floor-value.yml
-    sha256: e3b3a3681380e996fa0beed6026063074eb4f7f70f18e3d9bf6c35ddc4045f50
+    sha256: 8696d8c59df449c0462eff105653981d2bac215df3408f553f7536933f031fa4
   - path: .yidam/corpus/finding/tad-2025-fort-worth-commercial-floor-value.yml
     sha256: f569137356f7ef22ad514568612949426dc287e1cc9b48fe42ca5183f91a66a6
   - path: .yidam/corpus/finding/tad-2025-fort-worth-single-family-value.yml
     sha256: de647eca78502d4670e101f2c2c9644152e036c2223b93df2f18c7216aa37d9a
+  - path: .yidam/corpus/finding/tad-acs-2025-fort-worth-apartment-value-per-flat.yml
+    sha256: 8d514b37d715f1b44faf777aad8be0006fc5a3a6f76f2fd120a13fb01364b9e8
   - path: .yidam/corpus/market-driver/school-quality.yml
     sha256: 58a0efcb8b26576f021eff06567af39669cef378e07a42d4c25709f6ee8d51df
   - path: .yidam/corpus/market-measure/assessed-property-value.yml
@@ -64,7 +67,7 @@ input:
   - path: .yidam/corpus/market-measure/commercial-floor-value.yml
     sha256: b1eef63aea18e8310c6d723f18d8077971d4674e7cf3ee13819849e61a4124ce
   - path: .yidam/corpus/market-measure/house-sale-price.yml
-    sha256: 807826621b16c5abf5837e2bf67807ffd1a2e6c9fd50e979f5d07d22b7884fe3
+    sha256: b32016aade2e01c77c5bdefc781093c0353cb8031c2eb8dd1e9006aadac30c77
   - path: .yidam/corpus/market-measure/residential-rent.yml
     sha256: 8974aa33aa13704441ccb7539a6b50e4d032eb08eb71373c61bbb720b5c4a09f
   - path: .yidam/corpus/market-response/capitalization.yml
@@ -199,12 +202,12 @@ input:
     sha256: 279339eb13ba28be2b9dbd9e46af28c53a3721071042ffd3ff0760294d90a0fc
   - path: .yidam/corpus/supply-response/rental-withdrawal.yml
     sha256: 13a6fdc4c45ec5bb756ba63d835fec158a897f8f4b2bf13dd83efb3327fdea69
-  resolved_graph_sha256: 527c58d575a99d824513916b3a9c591e1762f2b9c1dc92e94bbd929768d6f6f9
+  resolved_graph_sha256: b8a86ea120cb227f5b881a282a6d663ce207b9007e669f08745df51cce049c99
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 114dcf21a7b054c7805944156fb9bb3556f214578b0224224a960f3d7f07a858
+  sha256: 6dc2156f81b69df0fbfaba288a914f04be2bef6a88886f1a905a4d8742abd001
 - path: .yidam/computed/engine-pack.json
-  sha256: 21d9077770928b3b97bc58cc11d4c2d898ca4ad02d35c10f696eb5e694f7e2c4
+  sha256: 5e421f69c6427a9f5cb5b212f372c9f875405db136143f56f5f72e363f6aecb0
