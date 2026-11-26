@@ -40,6 +40,8 @@ Artifact 0 (Excel 97), read whole by xlrd: every row of the four sheets, with th
 - **South, built for rent, average square feet:** 1,139 in 2019, 1,154 in 2020, 1,106 in 2021,
   1,084 in 2022, 1,095 in 2023, 1,085 in 2024 and 1,096 in 2025. Medians run 1,043–1,119 over
   the same years: 1,050 in 2024, 1,065 in 2025. [verified]
+- **South, built for rent, average, every year 1999–2025:** between 1,054 (1999) and 1,181
+  (2011). [verified]
 - **United States, built for rent, average:** 1,027 in 2024 and 1,044 in 2025; medians 1,001
   and 1,000. Built for sale averages 1,344 and 1,383. [verified]
 - **South, all units, average:** 1,103 in 2024 and 1,117 in 2025. [verified]
