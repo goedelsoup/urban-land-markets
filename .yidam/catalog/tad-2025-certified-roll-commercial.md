@@ -52,6 +52,11 @@ each site class the script sums `Appraised_Value` and `Living_Area` over records
 positive, and takes the median of each record's ratio. The layout was read for the fields
 used.
 
+A second pass, over the BC records in the City of Fort Worth only, sums `Living_Area` and
+`Appraised_Value` by site class over every record, with or without an area, and splits the
+individually metered class by `Year_Built`; and it counts the records that fill
+`Num_Bedrooms`, `Num_Bathrooms` and `Structure_Count`.
+
 ## What it establishes
 
 Appraised value per square foot of gross building area, City of Fort Worth taxing unit, 2025
@@ -73,6 +78,27 @@ certified roll, computed here: [verified]
 Over Fort Worth ISD the same classes give office low rise $113.33, mid to high rise $73.92,
 all retail $102.71 and individual-meter apartments $134.73 (median $122.66, 450 records).
 [verified] Land share is land value over total value on the same records.
+
+The nine apartment classes, dormitories left out, hold 938 BC records in the city: 888 with a
+gross area, summing to 119.8 million square feet, and $16.25 billion of appraised value, of
+which the 50 records without an area hold $8.6 million. [verified] So a record with no area is
+not a complex with the field left blank, and the area of the city's rolled apartments is close
+to complete. [inference] The exempt class is 16.1 million square feet and $2.23 billion of it;
+the rest come to $135.19 a square foot. [verified]
+
+Individually metered apartments, City of Fort Worth, by year built: [verified]
+
+| Built | Records | Gross area | Appraised per sq ft |
+|---|---|---|---|
+| before 1980 | 207 | 9.81M | $103.83 |
+| 1980–1999 | 168 | 26.45M | $136.84 |
+| 2000–2009 | 41 | 10.60M | $154.70 |
+| 2010–2019 | 112 | 17.83M | $171.88 |
+| 2020 on | 66 | 16.36M | $143.92 |
+
+`Num_Bedrooms`, `Num_Bathrooms` and `Structure_Count` are empty on every BC record. [verified]
+Every BC account in the city is coded BC on the commercial roll; which state use code a
+building of five to nine flats carries is not on this roll. [verified]
 
 ## What it does not establish
 
