@@ -1,0 +1,39 @@
+class: finding
+label: Fang, Gu, Xiong and Zhou 2016 — new-home prices in China's first-tier cities grew 13.1% a year in real terms, twice income, 2003–2013
+description: |
+  Across Beijing, Shanghai, Guangzhou and Shenzhen, an index of new-home prices built within
+  developments from one bank's mortgage contracts grew a mean 13.1% a year in real terms from
+  January 2003 to March 2013, against 6.6% for per-capita urban disposable income and 6.7% for
+  per-capita GRP. [verified] In 31 second-tier cities it grew 10.5% against 9.0% for income, and
+  in 85 third-tier cities 7.9% against 8.9%. Beijing's index ended at 7.6 times its 2003 level.
+  [verified] Bottom-income borrowers paid between 7.2 and just under 9 times their annual household
+  income in the second and third tiers, and up to 10.7 in the first tier in 2011, and put down over 38% of the price.
+  [verified] So outside the four largest cities new homes for this bank's buyers rose about as
+  fast as income, and the gap the decade opened between price and income was a first-tier
+  gap. [inference] The authors read the boom as sustained by expected income growth and a
+  belief that government would not let the market fall; neither is measured. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 0.131
+  effect_unit: mean annual real growth rate of the new-home price index across the four first-tier cities, January 2003 – March 2013 (6.6% for per-capita urban disposable income, 6.7% for per-capita GRP)
+  place: Beijing, Shanghai, Guangzhou and Shenzhen, with 31 second-tier and 85 third-tier Chinese cities, 2003–2013
+  conditions: |
+    Table 1, Panel B: city indices from over one million mortgage contracts of one commercial
+    bank, about 15% of the mortgage market, for new homes only. Each city's monthly index comes
+    from a regression of log price on month dummies, unit area and its square, floor and room
+    dummies, and development fixed effects, and assumes a month's change is common to projects
+    and that developers do not change pricing within a project. Means are across cities in each
+    tier, with no standard errors; Table 1's columns were reassembled here from garbled
+    extraction and agree with the text. Price-to-income and down payment from Figures 11–12, read
+    through the text. Read from NBER Working Paper 21112 of April 2015; the published article is
+    unread. [verified]
+  standing: inference
+links:
+  - target: ../market-measure/house-sale-price.yml
+    relationship: measures
+  - target: ../jurisdiction/china.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1086-685953.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

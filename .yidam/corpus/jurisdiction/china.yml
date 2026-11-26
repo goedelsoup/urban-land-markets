@@ -43,7 +43,18 @@ description: |
   (Henderson, Su, Zhang and Zheng 2022). [verified] The authors read the wedge as leaders
   selling industrial land cheaply to raise measured GDP at residents' expense. That weight is
   their model's restatement of the ratio, and the model's reform lowers house prices almost
-  everywhere. [inference] Whether capitalization runs as it does where land is held freehold, when the
+  everywhere. [inference] House prices rose with the land. An index of new-home prices within
+  developments, from one bank's mortgage contracts in 120 cities, grew 13.1% a year in real terms
+  in the four first-tier cities in 2003–2013, against 6.6% for income, and stayed within 1.5
+  points of income growth in the second and third tiers. Bottom-income borrowers paid about 8
+  times household income, up to 10.7 in the first tier, with over 38% down. Land revenue
+  relative to city budgets passed 70% in 2010–2011, and future land revenue secured 37% of local
+  government debt by mid-2013. From 2011 Shanghai and Chongqing taxed some homes while held, at
+  0.6% and 0.5% of the purchase price (Fang, Gu, Xiong and Zhou 2016). [verified] Henderson and
+  coauthors name Chengdu rather than Chongqing. [verified] Which is right is not settled here.
+  [inference] So the government that sells the land also depends on its price staying up, which
+  the authors read as the source of a belief that the market is too important to fall.
+  [inference] Whether capitalization runs as it does where land is held freehold, when the
   seller of the land also sets its density and keeps the revenue, is [open]. Prices observed here are stated in renminbi
   (yuan).
 properties:
@@ -61,6 +72,8 @@ links:
   - target: ../../catalog/doi-10-1111-1756-2171-12028.md
     relationship: cites
   - target: ../../catalog/doi-10-1016-j-jpubeco-2022-104730.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1086-685953.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
