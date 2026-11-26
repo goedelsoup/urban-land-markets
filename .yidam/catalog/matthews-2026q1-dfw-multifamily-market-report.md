@@ -49,6 +49,10 @@ As the report states them, for the DFW metro in Q1 2026, from CoStar. [verified]
   Arlington, in Tarrant County, is $1,339 at 11.8% vacancy. No submarket is named Fort Worth.
 - **Ten significant sales**, all dated in 2025, of 275–480-unit complexes built 1998–2024, at
   $62.4M–$114M and $138–$266 per square foot.
+  Price over units over price per square foot gives the floor each sale implies per unit:
+  837 square feet (301 Mercedes St) to 1,735 (555 Promenade Pky), median 1,277, and 1,292 over
+  the ten pooled, at $239,910 a unit and $185.66 a foot. [verified] Which floor the report's
+  price per square foot is over, gross or rentable, is not stated. [verified]
 
 ## What it does not establish
 
