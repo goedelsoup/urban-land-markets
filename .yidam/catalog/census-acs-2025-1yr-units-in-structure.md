@@ -14,6 +14,20 @@ location:
   - kind: url
     value: https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/documentation/ACS20251YR_Table_Shells.txt
     description: the table shells, giving each column code's label and universe
+artifacts:
+  - sha256: 37dc3d81e06d9e01137f310456b33785991900e0b5e2f16ad10f6e187845f989
+    bytes: 974574
+    retrieved: 2026-11-26
+    from: 0
+  - sha256: 555911ba395d8490cdeb67e681b674b66134a5718043d60bd9948a467b2d01f3
+    bytes: 1478837
+    retrieved: 2026-11-26
+    from: 1
+  - sha256: ff33ade0dad19e66d86027604bcef5f41bbfe1a77ac494735a9f36d693491799
+    bytes: 7242343
+    media_type: text/plain
+    retrieved: 2026-11-26
+    from: 2
 ---
 
 # ACS 2025 1-year — Units in Structure
