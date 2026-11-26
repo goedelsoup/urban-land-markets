@@ -271,7 +271,7 @@ VALUES = [
     {"node": FLAT, "label": "Fort Worth apartment appraised value per flat, 2025 roll over ACS flats",
      "measure": ASSESSED, "value": 160016, "unit": "USD2025/dwelling", "year_note": ROLL_2025, "tier": "inference",
      "source": src(FLAT, "Dividing gives 1,179 square feet and $160,016 a flat.",
-                   "The division assumes the roll's BC accounts and the survey's buildings of five or more are",
+                   "the same stock. [inference]",
                    "The nine apartment classes' appraised value over ACS 2025 1-year units in buildings of five or "
                    "more less owner-occupied, vacant flats included. Inference, the node's standing: a division of "
                    "two sources that it assumes cover the same stock."),
