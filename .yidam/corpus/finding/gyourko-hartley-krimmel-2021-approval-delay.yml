@@ -1,0 +1,39 @@
+class: finding
+label: Gyourko, Hartley and Krimmel 2021 — Months from Application to Approval in US Communities, 2018
+description: |
+  In the 2018 Wharton survey, communities report how long a residential project takes from
+  application to a decision, by right and not, through to the issuance of a building permit and
+  through subdivision approval. Averaged over those questions, the review takes 3.7 months in
+  the least regulated quarter of communities in metropolitan areas, 5.0 across the middle half
+  and 8.4 in the most regulated quarter, where the standard deviation is 6.9 months and the
+  upper tail reports 18–24. [verified] These stages end where the Census clock from permit to
+  start begins, so they add to it rather than overlap it. [inference] Read against the residual
+  pro forma, winning approval adds roughly four to eight months before a permit in a typical US
+  community and up to two years in the most regulated. [inference] The figures are reported by
+  planning officials, averaged over project types, and for mostly suburban places; one in nine
+  places over a million people answered. [verified] Whether a large apartment building waits
+  longer than the average project, and whether a Dallas–Fort Worth community sits nearer the
+  low or the middle figure, are [open]; the paper gives no approval delay by metro.
+properties:
+  identification: panel-descriptive
+  effect_value: 5.0
+  effect_unit: months, mean of the Approval Delay Index across communities in the interquartile range of WRLURI2018, CBSA sample (3.7 in the bottom quartile, 8.4 in the top)
+  place: 2,233 US municipalities in CBSAs with a 2018 index value
+  conditions: |
+    ICMA member municipalities surveyed in calendar 2018. The Approval Delay Index is the
+    average of four simple averages of reported review time in months: by-right single-family
+    and multifamily projects, the same not by right, application to issuance of a building
+    permit for under 50 single-family units, 50 or more and multifamily, and subdivision
+    approval with a building permit for the same three (equation 12, Table 3, Appendix Table 1).
+    Respondents' estimates, not timed applications. [verified]
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1016-j-jue-2021-103337.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

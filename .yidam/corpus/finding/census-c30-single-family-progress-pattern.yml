@@ -1,0 +1,37 @@
+class: finding
+label: Census C30 — Monthly Progress Pattern of New Single-Family Construction Spending
+description: |
+  The Census Bureau spreads the value of new single-family houses started in a month over the
+  following twelve months by fixed patterns, one for each calendar month of start. For a
+  January start the shares are 15.8, 21.7, 21.0, 16.3, 10.6, 6.1, 3.5, 2.0, 1.2, 0.8, 0.6 and
+  0.4%. Summer starts put 23.8% into the second month. [verified] By the end of month four
+  74.8% of a January cohort's value is in place, and 91.5% by month six. The mean outlay falls
+  2.8–3.0 months after the start at mid-month timing. An even spread over the 7.4-month mean
+  construction time would put it at 3.7. [inference] So construction cost is front-loaded
+  against the even spread the appraisal tools assume. Its mean dollar sits at about two-fifths
+  of the build, not half, and is outstanding longer before completion. [inference] The pattern
+  spreads a cohort, so its tail is partly slow houses rather than late spending on a typical
+  one. When and from what it was measured is not stated. [verified] No pattern is published for
+  apartment buildings or commercial floor, whose spending the Bureau collects project by project,
+  so their profile is [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 74.8
+  effect_unit: percent of the value of new single-family houses started in January put in place by the end of the fourth month of activity, the start month counted as the first, United States
+  place: United States, privately owned new single-family houses, by calendar month of start
+  conditions: |
+    US Census Bureau, Construction Spending (C30) methodology. The patterns are fixed inputs to
+    the estimate of value put in place, applied to the estimated cost of all single-family units
+    started; the document does not date them or name their source. Construction value only, not
+    land, fees or finance. [verified]
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/census-c30-construction-spending-methodology.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

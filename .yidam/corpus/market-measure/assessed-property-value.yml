@@ -24,6 +24,14 @@ description: |
   at its 2024 level except for new construction and new improvements, so a 2025 roll states
   2024 prices. [verified] The value is held with its place, its taxing unit, its valuation
   date, the year whose prices it states, and the property type. [inference]
+  For a rented flat the three figures nearly meet. A homestead needs an owner living in the
+  home, so a rented flat has none, and in 2025 the circuit breaker reached only parcels of
+  $5.16 million or less, which most complexes exceed. So net taxable value is close to
+  appraised value, less any unit's own exemptions or abatements. [inference] Fort Worth's
+  individually metered apartments are appraised at $144.32 a square foot of gross building
+  area on the 2025 roll (../finding/tad-2025-fort-worth-apartment-floor-value.yml), and the
+  state's study puts the multifamily roll above its own estimate. [verified] The roll counts no
+  units, so a flat's value needs a gross area per unit. [verified]
 properties:
   measure_kind: price
   unit: currency per property (land and buildings together)
@@ -33,6 +41,10 @@ links:
     relationship: proxies
     claim_tag: inference
   - target: ../../catalog/tad-2025-mass-appraisal-report.md
+    relationship: cites
+  - target: ../../catalog/texas-comptroller-property-tax-rules.md
+    relationship: cites
+  - target: ../../catalog/texas-comptroller-2025-pvs-fort-worth-isd.md
     relationship: cites
   - target: ../market-measure.ont.yml
     relationship: instance-of

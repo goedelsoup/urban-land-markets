@@ -1,0 +1,40 @@
+class: finding
+label: Ahlfeldt et al. 2015 — The Own Block Leaves the Spillover Sums in Estimation and Returns in the Counterfactuals
+description: |
+  In the Berlin replication code, the estimation of the agglomeration parameters sets the own
+  block's weight to zero in both spillover sums. section7/optimis/cprod.m builds
+  dd=exp(-delta.*distvar) and then zeroes its diagonal, and optimis/cres.m does the same for
+  residences, as supplement S.4.1 says. [verified] The counterfactual code does not.
+  section7/counterfactual/cprod.m, cres.m and smodendog.m compute the same decay matrices with
+  no zeroing, so a block's own density enters at the weight its travel time to itself gives.
+  [verified] That time is never zero. In the 2006 matrix the counterfactuals read, a block's
+  time to itself runs from 0.37 to 9.6 minutes, with a median of 0.92 and a mean of 1.02,
+  against a median of 2.42 minutes to its nearest neighbour; in the 1936 public-transport
+  matrix the median is 0.65. [verified] At the pooled δ of 0.3617 and ρ of 0.7595 per minute, a
+  median own block weighs about 0.72 in the production sum and 0.50 in the residence sum.
+  [inference] So the parameters were estimated on neighbours alone and are applied with the own
+  block back in. The paper does not say which choice it intends, or how much the counterfactuals
+  move with it. [inference]
+properties:
+  identification: structural
+  effect_value: 0.916
+  effect_unit: minutes, median travel time from a block to itself, Berlin 2006 travel-time matrix in the replication data
+  place: Berlin, 12,309 blocks in 2006 and 10,782 in 1936
+  conditions: |
+    Read from the replication package's MATLAB code for Tables 5 and 7 and its two travel-time
+    matrices, ttfinal_2006_ren.csv and ttpublic_1936_div.csv, with the first (identifier)
+    column dropped as prepdata.m drops it. The diagonal statistics are computed here from
+    the files; the paper states none of them. [verified]
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../../catalog/ecta-10876-data-and-programs.md
+    relationship: cites
+  - target: ../../catalog/doi-10-3982-ecta10876.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

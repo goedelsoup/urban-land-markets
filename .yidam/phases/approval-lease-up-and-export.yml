@@ -1,0 +1,9 @@
+format_version: 1
+phase: approval-lease-up-and-export
+type: Investigation
+input:
+  commit: 43a3b9745c4f83b70b87231f937a3b2a13d0417e
+  manifest_sha256: 87752bad506c7b73f7a0c3710522aec52638dd231f0315387b6622b6f942eac8
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2

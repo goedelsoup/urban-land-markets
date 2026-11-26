@@ -31,10 +31,14 @@ description: |
   alone, leaving out land and infrastructure. [verified] For costs spread evenly over a period,
   interest on half of them for the whole period comes to the same first-order cost as on all of
   them from its midpoint. Monthly and continuous compounding differ little at single-digit
-  rates. [inference] No source held says when costs fall other than evenly, or gives the monthly
-  rate's relation to the annual one, so the cost profile beyond an even spread is [open]. The
-  tool lists the even spread among its limitations: "All Cash flows are modelled as 'linear'
-  across the specified period (though phasing can be used to approximate curves)". [verified]
+  rates. [inference] The tool lists the even spread among its limitations: "All Cash flows are
+  modelled as 'linear' across the specified period (though phasing can be used to approximate
+  curves)". [verified] The Census Bureau's progress pattern for a new single-family house puts
+  37.5% of its value in place by the end of the second month and 91.5% by the sixth. [verified]
+  Against the 7.4-month build, the mean construction dollar falls at about 0.38–0.40 of the
+  period rather than at its midpoint, so a half-cost-for-the-whole-period charge overstates a
+  house's interest. [inference] The Census publishes no pattern for multifamily, whose spending
+  it takes from monthly project reports, so a large building's profile is [open].
   The build period and finance rate are held in US measures. The Census Survey of Construction
   puts the mean time from start to completion in 2025 at 7.4 months for one-unit buildings and
   19.1 for buildings of 20 or more units, construction alone. [verified] NAHB's AD&C survey puts
@@ -45,8 +49,12 @@ description: |
   house and 2.6 for a building of 20 or more units in 2025; 58% of new houses sold only once
   finished, and the finished stock unsold had stood a median 2.8 months. [verified] From permit
   to completion is then about 7.5 months for a house built for sale and 21.7 for a large
-  apartment building. [inference] The time to win zoning or planning consent before a permit is
-  issued, and an apartment building's lease-up, are [open]. The Harman report charges finance
+  apartment building. [inference] Approval before the permit averaged 3.7 months from
+  application to decision in the least regulated quarter of US communities in 2018, 5.0 in the
+  middle half and 8.4 in the most regulated. [verified] Of apartments completed in late 2025,
+  49% were let within three months, and of an earlier cohort 90% within twelve. [verified] So a
+  large apartment building runs about 39 months from application to nine-tenths let. Its debt
+  balance differs by stage, so the build period stays permit to completion. [inference] The Harman report charges finance
   on "the debt level anticipated during the development" and sets profit "before interest and
   tax", meeting the return on capital employed through the gross margin. [verified] So the
   residual prices equity through its profit term, and its finance rate is a debt rate; a rate
@@ -56,16 +64,23 @@ description: |
   The existing-use side is held for England. The VOA's typical values for 2019 put industrial
   land outside London at a median of £600,000 a hectare and agricultural at £23,000. A
   residential residual on its hypothetical scheme is £2.13 million, which the VOA expects to
-  exceed market prices. [verified] These are benchmarks for a typical site, and none prices the
-  premium a landowner requires, which stays [open]. [inference] For a site already built on,
+  exceed market prices. [verified] These are benchmarks for a typical site, not a premium a landowner
+  requires. [inference] In the London appeals Sayce, Crosby et al. read, inspectors accepted
+  existing-use value plus 20% and appellants argued for plus 25%, and both settled on a
+  developer return of 20% of GDV. [verified] So appeals put the premium at 10–25%, decisions
+  chosen for study rather than a measure of what landowners require. [inference] For a site already built on,
   the option-value literature splits a sale price into use value, the land and existing
   structures in current use, and an option to redevelop, which in Detroit raised the price of a
   property with full option value by 18%. [verified] So a built-on site's existing-use value is
   its land and building together, the price less the option, and only at a teardown does the
   price approach the land's value, almost all of it option. [inference] The option is about 4%
   of price across US sales and 12% where one exists, as the Detroit paper restates Munneke and
-  Womack (2020); 12% of price is about 14% of use value, inside the 10–20% the GLA's quoted
-  appeals accepted as a premium, though an option is not a seller's premium. [inference]
+  Womack (2020); 12% of price is about 14% of use value, inside the appeals' 10–25%, though
+  an option is not a seller's premium. [inference] On FHFA's appraisals land was 19.6% of a
+  Tarrant County single-family property's value and 24.6% across Dallas–Fort Worth, pooled
+  over 2012–2022. [verified] In Los Angeles, land sold into an assembly fetched about 40% more
+  than comparable land redeveloped on its own lot, a premium for holding out rather than over
+  existing use (Brooks and Lutz 2016). [verified]
   English guidance bands the developer's profit and professional fees, and one held tool sets
   a point in each. The GLA's 2015 toolkit "takes a composite benchmark of 20% Developer Return
   on the market element of the scheme". That replaced its earlier 17% return plus 6% internal
@@ -91,7 +106,11 @@ description: |
   2000 (Ahlfeldt and McMillen 2018). [verified] That compares buildings standing across the
   city, not the rate at which a block adds floor once building pays. [inference] At the scale of
   a metro, metros priced at 1.5 times cost or more built under 15% of their 2000 stock over
-  2000–2013. [verified] How fast a block adds floor when its residual turns positive is [open].
+  2000–2013. [verified] Across US census tracts, floorspace grew 0.42 log points per log point
+  of price over a decade, with a standard error of 0.16, and about two-thirds of the response
+  came within six years (Baum-Snow and Han 2024). [verified] Held as the pace at which a block
+  adds floor once its residual pays, it is a tract's response to demand, not a block's to a
+  positive residual, and the redevelopment of built land responds barely at all. [inference]
 properties:
   model_family: pro-forma
   formulation: |
@@ -102,6 +121,12 @@ properties:
     landowner requires to sell. [inference]
     The residual and the existing-use-plus-premium benchmark are English viability practice's
     (PPG paragraphs 012–016; Homes England's appraisal tool in its residual mode). [verified]
+    Existing-use value = existing_use_value × the site's market value in current use, and the
+    benchmark is that times one plus landowner_premium. [inference]
+    Construction cost accrues with its mean at cost_timing of the build period, and finance on
+    it is charged from there. [inference]
+    Once RLV exceeds the benchmark, a block's floor grows at floor_supply_elasticity log points
+    per log point of price, about two-thirds of it within six years. [inference]
   standing: inference
 links:
   - target: ../../catalog/uk-ppg-viability.md
@@ -135,6 +160,20 @@ links:
   - target: ../../catalog/census-nrs-houses-sold-by-stage-of-construction.md
     relationship: cites
   - target: ../../catalog/lincoln-2024-alvayay-torrejon-skidmore-detroit-option-value.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1016-j-jue-2021-103337.md
+    relationship: cites
+  - target: ../../catalog/nahb-2026-soma-q4-2025-absorption.md
+    relationship: cites
+  - target: ../../catalog/census-c30-construction-spending-methodology.md
+    relationship: cites
+  - target: ../../catalog/sayce-crosby-2017-viability-planning-london.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1086-728110.md
+    relationship: cites
+  - target: ../../catalog/fhfa-wp-19-01-residential-land-prices.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-pol-20130399.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

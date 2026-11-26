@@ -19,6 +19,17 @@ description: |
   price of $146.94 (census-chars-2024-new-house-price-per-floor-area). That price is net of the
   lot and so ought to contain this cost, yet it falls below it, because the two describe
   different houses. [inference]
+  For a city whose values are Fort Worth's, the city's own permits give the cost it builds at.
+  New single-family units permitted there in 2025 were valued at $294,051 each, and units in
+  buildings of five or more at $166,349 (census-bps-2025-fort-worth-permit-valuation). [verified]
+  Over 2024–25 these are 0.88 and 0.92 of the national figures. The Defense Department's area
+  cost factor, built from a different basket, gives Fort Worth 0.84
+  (usace-2026-fort-worth-area-cost-factor). [verified] Permit valuation is the cost the builder
+  declares, without land, and how far it falls short of the full cost is [open]. So a Fort
+  Worth cost per dwelling is held from its own permits, and a national cost per foot carried to
+  Fort Worth is scaled by about 0.88, NAHB's $162 becoming about $143. [inference] Either
+  replaces the Fort Worth market value divided by NAHB's 1.34, which borrows a national ratio
+  to turn a value back into a cost. [inference]
 properties:
   symbol: construction_cost
   unit: unstated
@@ -33,5 +44,15 @@ links:
   - target: ../finding/nahb-2024-construction-cost-and-price-breakdown.yml
     relationship: estimated-by
     claim_tag: open
+  - target: ../finding/census-bps-2025-fort-worth-permit-valuation.yml
+    relationship: estimated-by
+    claim_tag: open
+  - target: ../finding/usace-2026-fort-worth-area-cost-factor.yml
+    relationship: estimated-by
+    claim_tag: open
+  - target: ../../catalog/census-bps-2025-annual-permits.md
+    relationship: cites
+  - target: ../../catalog/usace-acf-pax-3-2-1.md
+    relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of

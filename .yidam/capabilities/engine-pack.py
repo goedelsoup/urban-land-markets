@@ -32,14 +32,14 @@ REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 # below map to the schema's spelling of the same unit (city-engine 097b804). Only the `unit`
 # field changes; nothing is converted and the cited span stays the node's text. Any other unit,
 # including one that merely contains a listed word, is omitted with the unit as the reason; a
-# "percent of" maps to % only where it is listed below. The list is city-engine 25a78f19's.
+# "percent of" maps to % only where it is listed below. The list is city-engine bcdfe582's.
 SCHEMA_UNITS = ["1", "m", "s", "m/s", "km/h", "m/s^2", "1/m^2", "1/(m*s)", "1/s", "veh", "persons",
                 "%", "ft", "mi", "d", "yr", "degC", "ug/m^3", "dB", "dB/degC", "g/(veh*km)",
                 "min/week", "1/in", "1/ft", "1/yr", "K", "persons/veh", "ln", "index", "count",
                 "thousands", "ln/index", "1/(1000 ft^2 GFA)", "1/(1000 ft^2 GLA)", "1/dwelling",
                 "ft^2", "acre", "min", "h/d", "1/min", "1/(min/mi)", "1/(veh/worker)",
                 "1/(employees/mi^2)", "1/(cents/1000 dollars)", "1/(km/h)", "1/(1000 USD1990)", "1/m",
-                "veh/h", "1/(h*km)", "1/(km*yr)", "m^2/s^2", "deg"]
+                "veh/h", "1/(h*km)", "1/(km*yr)", "m^2/s^2", "deg", "mo", "%/yr"]
 SPELLINGS = {
     "dimensionless": "1", "percent": "%", "mile": "mi", "days": "d", "years": "yr", "°C": "degC",
     "µg/m3": "ug/m^3", "µg/m³": "ug/m^3", "dB/°C": "dB/degC", "g km-1 vehicle-1": "g/(veh*km)",
@@ -51,6 +51,9 @@ SPELLINGS = {
     # pack exports beside it, and the schema's % carries a percent as stated.
     "percent of gross development value": "%", "percent of construction cost": "%",
     "percent of existing-use value": "%",
+    # bcdfe582: a loan's rate in the schema's own words, and calendar months, which average a
+    # Julian month, so neither converts anything.
+    "percent a year": "%/yr", "months": "mo",
 }
 # The note a prescribed band carries. The schema has no kind for a band guidance sets, and its
 # observed-range is the one that gives bounds and is never sampled as if uniform.
@@ -154,6 +157,22 @@ TAD_PLACE = "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Tex
 TAD_YEAR = ("On Tarrant's 2025 certified roll, which held residential market values at their 2024 "
             "level except for new construction and improvements, so its prices are of 2024.")
 PARCEL = "An average over single-family residential parcels, each taken as one dwelling."
+COMMERCIAL = "market-measure/commercial-floor-value.yml"
+TADC = "finding/tad-2025-fort-worth-commercial-floor-value.yml"
+TADA = "finding/tad-2025-fort-worth-apartment-floor-value.yml"
+PARTNERS = "finding/partners-2026q1-dfw-office-retail-sale-price.yml"
+BPS = "finding/census-bps-2025-fort-worth-permit-valuation.yml"
+ROLL_2025 = ("Appraisals as of January 1, 2025, on Tarrant's 2025 certified roll; the freeze at 2024 levels "
+             "covered residential market values only.")
+TADC_SCOPE = src(TADC, "from every F1 record of the roll with both a gross area and an appraised value, joined to the",
+                 "district's site class; it is not a number the district publishes. [verified]",
+                 "Appraised value, as the roll carries it, over gross building area, totalled within the site class. "
+                 "Land and building together. Not a sale price: the metro's trades average about three times it, "
+                 "so do not set it beside the Partners lines as if one measure.")
+PARTNERS_SCOPE = src(PARTNERS, "They are the metro's, not Fort Worth's,",
+                     "and an average of what traded, not of the stock. [inference]",
+                     "An average over the trailing year's trades, metro-wide, with no stated weighting or floor basis. "
+                     "Not the stock's value and not Fort Worth's roll.")
 
 VALUES = [
     {"node": TAD, "label": "Fort Worth single-family average market value, 2025 roll",
@@ -219,7 +238,56 @@ VALUES = [
                   "at the metro's 5.8% cap rate, and whether the city trades at that rate is open. Not a new "
                   "flat's price, and not to be set over NAHB's single-family cost."),
      "jurisdiction": "Dallas–Fort Worth–Arlington metro, Texas (CBSA 19100), all apartment classes"},
+    {"node": TADC, "label": "Fort Worth low-rise office appraised value per square foot of gross floor, 2025 roll",
+     "measure": COMMERCIAL, "value": 115.88, "unit": "USD2025/ft^2", "year_note": ROLL_2025, "tier": "verified",
+     "source": src(TADC, "$115.88 for low-rise offices over 10.4 million square feet",
+                   "offices over 27.2 million, and $117.20 for all retail classes over 35.8 million. [verified]",
+                   "Total over total; the median over parcels is $117.43."),
+     "scope": TADC_SCOPE, "jurisdiction": TAD_PLACE},
+    {"node": TADC, "label": "Fort Worth mid- to high-rise office appraised value per square foot of gross floor, 2025 roll",
+     "measure": COMMERCIAL, "value": 69.70, "unit": "USD2025/ft^2", "year_note": ROLL_2025, "tier": "verified",
+     "source": src(TADC, "$69.70 for mid- to high-rise",
+                   "offices over 27.2 million, and $117.20 for all retail classes over 35.8 million. [verified]",
+                   "Total over total; the median over parcels is $70.61."),
+     "scope": TADC_SCOPE, "jurisdiction": TAD_PLACE},
+    {"node": TADC, "label": "Fort Worth retail appraised value per square foot of gross floor, 2025 roll",
+     "measure": COMMERCIAL, "value": 117.20, "unit": "USD2025/ft^2", "year_note": ROLL_2025, "tier": "verified",
+     "source": src(TADC, "$117.20 for all retail classes over 35.8 million. [verified]", None,
+                   "Every Retail-* site class, total over total; the median over parcels is $126.38."),
+     "scope": TADC_SCOPE, "jurisdiction": TAD_PLACE},
+    {"node": TADA, "label": "Fort Worth apartment appraised value per square foot of gross floor, 2025 roll",
+     "measure": ASSESSED, "value": 144.32, "unit": "USD2025/ft^2", "year_note": ROLL_2025, "tier": "verified",
+     "source": src(TADA, "have an appraised value of $144.32 per square foot of gross building area for the",
+                   "million square feet. [verified]",
+                   "Individually metered complexes, total over total; the median over complexes is $137.08."),
+     "scope": src(TADA, "Taxable value is close to appraised value for a rented flat.",
+                  "parcels of $5.16 million or less in 2025, and expires at the end of 2026. [inference]",
+                  "Appraised value, and for a rented flat the taxable value too, less any taxing unit's own "
+                  "exemptions or abatements: no homestead, and most complexes above the circuit breaker's threshold. "
+                  "Per square foot of gross building area; the roll counts no units, so a value per flat needs an "
+                  "assumed gross area per unit."),
+     "jurisdiction": TAD_PLACE},
+    {"node": PARTNERS, "label": "Dallas–Fort Worth office average transaction price per square foot, 12 months to Q1 2026",
+     "measure": COMMERCIAL, "value": 320, "unit": "USD2026/ft^2",
+     "year_note": "Trades in the twelve months to Q1 2026; no deflator applied.", "tier": "inference",
+     "source": src(PARTNERS, "average $320 a square foot and an average cap rate of 8.4%, over 205 deals and $1.8 billion.",
+                   "and an average of what traded, not of the stock. [inference]",
+                   "Inference, the node's standing: CoStar's figure as a brokerage restates it."),
+     "scope": PARTNERS_SCOPE, "jurisdiction": "Dallas–Fort Worth metro, all office property"},
+    {"node": PARTNERS, "label": "Dallas–Fort Worth retail average transaction price per square foot, 12 months to Q1 2026",
+     "measure": COMMERCIAL, "value": 372, "unit": "USD2026/ft^2",
+     "year_note": "Trades in the twelve months to Q1 2026; no deflator applied.", "tier": "inference",
+     "source": src(PARTNERS, "Retail sold at an average $372 a square foot at 6.9%, over 991 deals and $1.5",
+                   "and an average of what traded, not of the stock. [inference]",
+                   "Inference, the node's standing: CoStar's figure as a brokerage restates it."),
+     "scope": PARTNERS_SCOPE, "jurisdiction": "Dallas–Fort Worth metro, all retail property"},
 ]
+
+BPS_SCOPE = src(BPS, "Permit valuation is the cost of construction the builder declares when applying, without the",
+                "land. [inference]",
+                "The construction cost declared on the permit, land excluded, for the units Fort Worth actually "
+                "permitted in 2025. How far it falls short of the full cost is open. The city's own cost: set it over "
+                "the Fort Worth roll rather than dividing a Fort Worth value by NAHB's national 1.34.")
 
 COSTS = [
     {"node": NAHB, "label": "Construction cost per square foot of finished floor, typical new single-family home",
@@ -253,6 +321,19 @@ COSTS = [
                   "single-family house, not a Fort Worth dwelling and not a flat; set it over neither the Fort Worth "
                   "roll nor the Dallas–Fort Worth apartment price."),
      "jurisdiction": "United States, national average of 41 responding builders"},
+    {"node": BPS, "label": "Fort Worth permit valuation per new single-family dwelling, 2025",
+     "value": 294051, "unit": "USD2025/dwelling",
+     "price_year_note": "Valuations declared on permits issued in 2025, current dollars.", "tier": "verified",
+     "source": src(BPS, "carried a permit valuation of $294,051",
+                   "a single-family unit and $166,349 a unit in buildings of five or more. [verified]",
+                   "Valuation over units; $260,230 in 2024, $276,625 over the two years."),
+     "scope": BPS_SCOPE, "jurisdiction": "City of Fort Worth, Texas (Census place 27000)"},
+    {"node": BPS, "label": "Fort Worth permit valuation per new dwelling in buildings of five or more units, 2025",
+     "value": 166349, "unit": "USD2025/dwelling",
+     "price_year_note": "Valuations declared on permits issued in 2025, current dollars.", "tier": "verified",
+     "source": src(BPS, "a single-family unit and $166,349 a unit in buildings of five or more. [verified]", None,
+                   "Valuation over units; $143,109 in 2024, $151,543 over the two years."),
+     "scope": BPS_SCOPE, "jurisdiction": "City of Fort Worth, Texas (Census place 27000)"},
 ]
 
 # A set's context, curated per the 2026-11-10 amendment to .yidam/decisions/engine-pack.yml: what
@@ -480,7 +561,9 @@ def parameter(path, node):
     elif dist == "swept" and "value" in props:
         entry["value"] = props["value"]
         span = value_span(text, ["value"])
-    elif dist == "stated-range" and "lower" in props and "upper" in props:
+    elif dist in ("stated-range", "observed-range") and "lower" in props and "upper" in props:
+        # A range the node observed is the schema's kind as it stands; a band guidance states
+        # is carried by the same kind, and its note says which it is.
         entry["distribution"] = {"kind": "observed-range", "min": props["lower"], "max": props["upper"]}
         span = value_span(text, ["lower", "upper"])
     else:

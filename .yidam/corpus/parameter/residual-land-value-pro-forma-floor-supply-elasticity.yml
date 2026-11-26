@@ -1,0 +1,33 @@
+class: parameter
+label: Pro Forma — Floor Supply Elasticity
+description: |
+  How much floor a place adds when building pays, which the residual alone does not say. Across
+  US residential census tracts, floorspace grew over 2000–2010 by 0.42 log points per log point
+  of 2000–2006 price growth, and over 2000–2006 alone by 0.26 (Baum-Snow and Han 2024,
+  ../finding/baum-snow-han-2024-tract-housing-supply-elasticity.yml). Redevelopment's share was
+  near zero, and the response rises with distance from the centre and with undeveloped land.
+  It is a tract's decade response across tracts, applied here to a block whose residual has
+  turned positive, a transfer of scale the paper does not make. [inference] So the elasticity of
+  a tract's floorspace to its price over a decade is
+  0.42
+  with standard error
+  0.16
+  as the paper estimates it. [verified]
+properties:
+  parameter_set: Baum-Snow and Han 2024 US census tracts
+  symbol: floor_supply_elasticity
+  value: 0.42
+  spread: 0.16
+  unit: dimensionless
+  distribution: normal
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../finding/baum-snow-han-2024-tract-housing-supply-elasticity.yml
+    relationship: estimated-by
+  - target: ../../catalog/doi-10-1086-728110.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
