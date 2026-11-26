@@ -1,13 +1,556 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "ea0ecdb47f0ca28cd83b3b48b4b5985b6a78edf2",
+  "corpus_commit": "adfc721cc76a2eb4b85566d856f6a56468095822",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
-    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because the one exported model has no observed target the engine's scenarios can express. The corpus holds no source terms. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because no exported model has an observed target the engine's scenarios can express. The corpus holds no source terms. Values and costs are curated per .yidam/decisions/dwelling-value-export.yml; a construction cost is never a value, and no value line is a ratio of value to cost. A set's context is curated, and held to its model node like every other source. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
   },
   "models": [
+    {
+      "node": "model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml",
+      "label": "Ahlfeldt–Redding–Sturm–Wolf Quantitative City Model",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml",
+        "span": "Workers draw Fréchet-distributed idiosyncratic utility (shape ε) for each pair of residence i",
+        "tier_span": "minutes. Commuting flows follow a gravity equation with semi-elasticity ν = εκ in travel time. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "division-of-berlin-efficient-gmm",
+          "label": "division of Berlin, efficient GMM (doi-10-3982-ecta10876)",
+          "context": "Fitted on division alone. The authors take the pooled set, not this one, for their counterfactuals. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified])",
+          "parameters": [
+            {
+              "name": "delta",
+              "symbol": "delta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.3576,
+                "sd": 0.0945
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-division.yml",
+                "span": "value: 0.3576\n  spread: 0.0945",
+                "tier_span": "error 0.0945. [verified]"
+              }
+            },
+            {
+              "name": "epsilon",
+              "symbol": "epsilon",
+              "distribution": {
+                "kind": "normal",
+                "mean": 7.6278,
+                "sd": 0.1085
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon-division.yml",
+                "span": "value: 7.6278\n  spread: 0.1085",
+                "tier_span": "standard error 0.1085. [verified]"
+              }
+            },
+            {
+              "name": "eta",
+              "symbol": "eta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.1441,
+                "sd": 0.008
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-eta-division.yml",
+                "span": "value: 0.1441\n  spread: 0.0080",
+                "tier_span": "density is 0.1441, standard error 0.0080. [verified]"
+              }
+            },
+            {
+              "name": "lambda",
+              "symbol": "lambda",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.0738,
+                "sd": 0.0056
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-lambda-division.yml",
+                "span": "value: 0.0738\n  spread: 0.0056",
+                "tier_span": "density is 0.0738, standard error 0.0056. [verified]"
+              }
+            },
+            {
+              "name": "nu",
+              "symbol": "nu",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.0951,
+                "sd": 0.0016
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-nu-division.yml",
+                "span": "value: 0.0951\n  spread: 0.0016",
+                "tier_span": "error 0.0016. [verified]"
+              }
+            },
+            {
+              "name": "rho",
+              "symbol": "rho",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.8872,
+                "sd": 0.2774
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho-division.yml",
+                "span": "value: 0.8872\n  spread: 0.2774",
+                "tier_span": "error 0.2774. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_alpha",
+              "symbol": "1 − α",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-alpha.yml",
+                "span": "value: 0.20",
+                "tier_span": "and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_beta",
+              "symbol": "1 − β",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-beta.yml",
+                "span": "value: 0.25",
+                "tier_span": "estimated, and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_mu",
+              "symbol": "1 − µ",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml",
+                "span": "value: 0.25",
+                "tier_span": "no spread for it. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reunification-of-berlin-efficient-gmm",
+          "label": "reunification of Berlin, efficient GMM (doi-10-3982-ecta10876)",
+          "context": "Fitted on reunification alone, the smaller shock, with larger standard errors. The authors take the pooled set, not this one, for their counterfactuals. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified])",
+          "parameters": [
+            {
+              "name": "delta",
+              "symbol": "delta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.8896,
+                "sd": 0.3339
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta-reunification.yml",
+                "span": "value: 0.8896\n  spread: 0.3339",
+                "tier_span": "error 0.3339. [verified]"
+              }
+            },
+            {
+              "name": "epsilon",
+              "symbol": "epsilon",
+              "distribution": {
+                "kind": "normal",
+                "mean": 7.7926,
+                "sd": 0.1152
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon-reunification.yml",
+                "span": "value: 7.7926\n  spread: 0.1152",
+                "tier_span": "7.7926, standard error 0.1152. [verified]"
+              }
+            },
+            {
+              "name": "eta",
+              "symbol": "eta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.074,
+                "sd": 0.0287
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-eta-reunification.yml",
+                "span": "value: 0.0740\n  spread: 0.0287",
+                "tier_span": "employment density is 0.0740, standard error 0.0287. [verified]"
+              }
+            },
+            {
+              "name": "lambda",
+              "symbol": "lambda",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.0449,
+                "sd": 0.0071
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-lambda-reunification.yml",
+                "span": "value: 0.0449\n  spread: 0.0071",
+                "tier_span": "density is 0.0449, standard error 0.0071. [verified]"
+              }
+            },
+            {
+              "name": "nu",
+              "symbol": "nu",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.1011,
+                "sd": 0.0016
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-nu-reunification.yml",
+                "span": "value: 0.1011\n  spread: 0.0016",
+                "tier_span": "standard error 0.0016. [verified]"
+              }
+            },
+            {
+              "name": "rho",
+              "symbol": "rho",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.5532,
+                "sd": 0.3699
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho-reunification.yml",
+                "span": "value: 0.5532\n  spread: 0.3699",
+                "tier_span": "error 0.3699. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_alpha",
+              "symbol": "1 − α",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-alpha.yml",
+                "span": "value: 0.20",
+                "tier_span": "and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_beta",
+              "symbol": "1 − β",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-beta.yml",
+                "span": "value: 0.25",
+                "tier_span": "estimated, and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_mu",
+              "symbol": "1 − µ",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml",
+                "span": "value: 0.25",
+                "tier_span": "no spread for it. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "pooled-efficient-gmm-division-and-reunification-of-berlin",
+          "label": "pooled efficient GMM, division and reunification of Berlin (doi-10-3982-ecta10876)",
+          "context": "The set the authors use: they take the pooled estimates to exploit all the variation in division and reunification, and run their counterfactuals with agglomeration on it. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified])",
+          "parameters": [
+            {
+              "name": "delta",
+              "symbol": "delta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.3594,
+                "sd": 0.0724
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-delta.yml",
+                "span": "value: 0.3594\n  spread: 0.0724",
+                "tier_span": "reunification alone 0.8896. [verified]"
+              }
+            },
+            {
+              "name": "epsilon",
+              "symbol": "epsilon",
+              "distribution": {
+                "kind": "normal",
+                "mean": 7.7143,
+                "sd": 0.1049
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-epsilon.yml",
+                "span": "value: 7.7143\n  spread: 0.1049",
+                "tier_span": "residence and workplace pairs is 7.7143, standard error 0.1049. [verified]"
+              }
+            },
+            {
+              "name": "eta",
+              "symbol": "eta",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.1444,
+                "sd": 0.0073
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-eta.yml",
+                "span": "value: 0.1444\n  spread: 0.0073",
+                "tier_span": "alone gives 0.1441 and reunification alone 0.0740. [verified]"
+              }
+            },
+            {
+              "name": "lambda",
+              "symbol": "lambda",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.0657,
+                "sd": 0.0048
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-lambda.yml",
+                "span": "value: 0.0657\n  spread: 0.0048",
+                "tier_span": "standard error 0.0048. Division alone gives 0.0738 and reunification alone 0.0449. [verified]"
+              }
+            },
+            {
+              "name": "nu",
+              "symbol": "nu",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.0987,
+                "sd": 0.0016
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-nu.yml",
+                "span": "value: 0.0987\n  spread: 0.0016",
+                "tier_span": "travel time is 0.0987 per minute, standard error 0.0016. [verified]"
+              }
+            },
+            {
+              "name": "rho",
+              "symbol": "rho",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.7376,
+                "sd": 0.1622
+              },
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-rho.yml",
+                "span": "value: 0.7376\n  spread: 0.1622",
+                "tier_span": "reunification alone 0.5532, which is not significant. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_alpha",
+              "symbol": "1 − α",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-alpha.yml",
+                "span": "value: 0.20",
+                "tier_span": "and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_beta",
+              "symbol": "1 − β",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-beta.yml",
+                "span": "value: 0.25",
+                "tier_span": "estimated, and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_mu",
+              "symbol": "1 − µ",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml",
+                "span": "value: 0.25",
+                "tier_span": "no spread for it. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "berlin-2006-replication-matrix",
+          "label": "Berlin 2006 replication matrix (ecta-10876-data-and-programs)",
+          "parameters": [
+            {
+              "name": "own_block_travel_time",
+              "symbol": "tau_ii",
+              "value": 0.916,
+              "unit": "min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-own-block-travel-time.yml",
+                "span": "value: 0.916",
+                "tier_span": "(../finding/ahlfeldt-et-al-2015-own-block-in-counterfactuals.yml). [verified]"
+              }
+            },
+            {
+              "name": "one_minus_alpha",
+              "symbol": "1 − α",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-alpha.yml",
+                "span": "value: 0.20",
+                "tier_span": "and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_beta",
+              "symbol": "1 − β",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-beta.yml",
+                "span": "value: 0.25",
+                "tier_span": "estimated, and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_mu",
+              "symbol": "1 − µ",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml",
+                "span": "value: 0.25",
+                "tier_span": "no spread for it. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dallas-fort-worth-payroll-jobs-2024-2026",
+          "label": "Dallas–Fort Worth payroll jobs 2024–2026 (bls-ces-dfw-total-nonfarm)",
+          "parameters": [
+            {
+              "name": "regional_growth",
+              "symbol": "regional_growth",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 0.84,
+                "max": 1.1
+              },
+              "unit": "%/yr",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-regional-growth.yml",
+                "span": "lower: 0.84\n  upper: 1.1",
+                "tier_span": "to the city's total each year. [inference]"
+              }
+            },
+            {
+              "name": "one_minus_alpha",
+              "symbol": "1 − α",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-alpha.yml",
+                "span": "value: 0.20",
+                "tier_span": "and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_beta",
+              "symbol": "1 − β",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-beta.yml",
+                "span": "value: 0.25",
+                "tier_span": "estimated, and the paper reports no spread for it. [verified]"
+              }
+            },
+            {
+              "name": "one_minus_mu",
+              "symbol": "1 − µ",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ahlfeldt-redding-sturm-wolf-quantitative-city-one-minus-mu.yml",
+                "span": "value: 0.25",
+                "tier_span": "no spread for it. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
     {
       "node": "model/ciccone-hall-density-production.yml",
       "label": "Ciccone–Hall Density Production Function",
@@ -22,6 +565,7 @@
         {
           "id": "nonlinear-iv-1988-1989",
           "label": "nonlinear IV, 1988–1989 (doi-10-3386-w4313)",
+          "context": "A model that applies q/a = (n/a)^gamma zone by zone, with no capital to move, reads gamma. theta is the elasticity on the state density index with capital moving, and belongs to a state-level regression. (model/ciccone-hall-density-production.yml, [inference])",
           "parameters": [
             {
               "name": "gamma",
@@ -49,6 +593,229 @@
                 "node": "parameter/ciccone-hall-density-production-theta.yml",
                 "span": "value: 1.052\n  spread: 0.010",
                 "tier_span": "Across US states in 1988–1989, the IV estimate of θ is 1.052, standard error .010. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/residual-land-value-pro-forma.yml",
+      "label": "Residual Land Value Pro Forma",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/residual-land-value-pro-forma.yml",
+        "span": "RLV = GDV − (construction cost + professional fees + finance cost + developer profit),",
+        "tier_span": "period. [inference]"
+      },
+      "parameter_sets": [
+        {
+          "id": "us-census-2025-permit-to-start-and-start-to-completion",
+          "label": "US Census 2025 permit-to-start and start-to-completion (census-nrc-length-of-time-authorization-to-start)",
+          "parameters": [
+            {
+              "name": "build_period",
+              "symbol": "build_period",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 7.5,
+                "max": 21.7
+              },
+              "unit": "mo",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-build-period.yml",
+                "span": "lower: 7.5\n  upper: 21.7",
+                "tier_span": "timeline. The span is across structure types, not uncertainty about one. [inference]"
+              }
+            },
+            {
+              "name": "cost_timing",
+              "symbol": "cost_timing",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 0.38,
+                "max": 0.4
+              },
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-cost-timing.yml",
+                "span": "lower: 0.38\n  upper: 0.40",
+                "tier_span": "finance for longer. [inference]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "gla-2015-toolkit",
+          "label": "GLA 2015 toolkit (gla-2015-toolkit-guidance-notes)",
+          "parameters": [
+            {
+              "name": "developer_profit",
+              "symbol": "developer_profit",
+              "value": 20,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-developer-profit-gla.yml",
+                "span": "value: 20",
+                "tier_span": "percent of the market element's GDV, London's convention, not a measured return. [verified]"
+              }
+            },
+            {
+              "name": "professional_fees",
+              "symbol": "professional_fees",
+              "value": 12,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-professional-fees-gla.yml",
+                "span": "value: 12",
+                "tier_span": "percent of construction cost, the toolkit's benchmark. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "english-viability-guidance",
+          "label": "English viability guidance (uk-ppg-viability)",
+          "parameters": [
+            {
+              "name": "developer_profit",
+              "symbol": "developer_profit",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 20
+              },
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-developer-profit.yml",
+                "span": "lower: 15\n  upper: 20",
+                "tier_span": "affordable housing sold at a known value. [verified]",
+                "note": "A band guidance prescribes for appraisals, not a range observed; bounds only, with no central value and nothing saying values inside it are equally likely."
+              }
+            },
+            {
+              "name": "landowner_premium",
+              "symbol": "landowner_premium",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 10,
+                "max": 25
+              },
+              "unit": "%",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-landowner-premium.yml",
+                "span": "lower: 10\n  upper: 25",
+                "tier_span": "landowners require, with no central value. [inference]",
+                "note": "A band guidance prescribes for appraisals, not a range observed; bounds only, with no central value and nothing saying values inside it are equally likely."
+              }
+            },
+            {
+              "name": "professional_fees",
+              "symbol": "professional_fees",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 8,
+                "max": 20
+              },
+              "unit": "%",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-professional-fees.yml",
+                "span": "lower: 8\n  upper: 20",
+                "tier_span": "read here as a share of construction cost. [inference]",
+                "note": "A band guidance prescribes for appraisals, not a range observed; bounds only, with no central value and nothing saying values inside it are equally likely."
+              }
+            }
+          ]
+        },
+        {
+          "id": "redevelopment-option-us-sales-restated-in-the-detroit-paper",
+          "label": "Redevelopment option, US sales restated in the Detroit paper (uk-ppg-viability)",
+          "parameters": [
+            {
+              "name": "existing_use_value",
+              "symbol": "existing_use_value",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 0.88,
+                "max": 0.96
+              },
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-existing-use-value.yml",
+                "span": "lower: 0.88\n  upper: 0.96",
+                "tier_span": "ratio is applied to. [inference]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "nahb-ad-c-financing-survey-q2-2026",
+          "label": "NAHB AD&C financing survey Q2 2026 (nahb-adc-financing-survey-2026q2)",
+          "parameters": [
+            {
+              "name": "finance_rate",
+              "symbol": "finance_rate",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 7.01,
+                "max": 8.09
+              },
+              "unit": "%/yr",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-finance-rate.yml",
+                "span": "lower: 7.01\n  upper: 8.09",
+                "tier_span": "NAHB rates are nominal, so they go with costs and values that rise over the build. [inference]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "baum-snow-and-han-2024-us-census-tracts",
+          "label": "Baum-Snow and Han 2024 US census tracts (doi-10-1086-728110)",
+          "parameters": [
+            {
+              "name": "floor_supply_elasticity",
+              "symbol": "floor_supply_elasticity",
+              "distribution": {
+                "kind": "normal",
+                "mean": 0.42,
+                "sd": 0.16
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-floor-supply-elasticity.yml",
+                "span": "value: 0.42\n  spread: 0.16",
+                "tier_span": "as the paper estimates it. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "nahb-2024-new-home-price-breakdown",
+          "label": "NAHB 2024 new-home price breakdown (nahb-2024-cost-of-constructing-a-home)",
+          "parameters": [
+            {
+              "name": "value_over_cost",
+              "symbol": "value_over_cost",
+              "value": 1.34,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-value-over-cost.yml",
+                "span": "value: 1.34",
+                "tier_span": "is taken out: $665,298 less $91,057, over $428,215. [inference]"
               }
             }
           ]
@@ -121,5 +888,331 @@
     }
   ],
   "scenarios": [],
-  "fixtures": []
+  "fixtures": [],
+  "values": [
+    {
+      "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+      "label": "Fort Worth single-family average market value, 2025 roll",
+      "measure": "market-measure/assessed-property-value.yml",
+      "value": 305370,
+      "unit": "USD2024/dwelling",
+      "year_note": "On Tarrant's 2025 certified roll, which held residential market values at their 2024 level except for new construction and improvements, so its prices are of 2024.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+        "span": "single-family residential parcels had an average market value of $305,370 and",
+        "tier_span": "an average net taxable value, for the city, of $233,538. [verified]",
+        "note": "An average over single-family residential parcels, each taken as one dwelling."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+        "span": "USD per single-family residential parcel, average market value, City of Fort Worth taxing unit, 2025 certified roll",
+        "tier_span": "2024 levels for 2025. Net taxable is after the exemptions of the named taxing unit. [verified]",
+        "note": "Market value is the appraiser's estimate of price, land and buildings together, before any cap or exemption."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+      "label": "Fort Worth single-family average net taxable value for the city, 2025 roll",
+      "measure": "market-measure/assessed-property-value.yml",
+      "value": 233538,
+      "unit": "USD2024/dwelling",
+      "year_note": "On Tarrant's 2025 certified roll, which held residential market values at their 2024 level except for new construction and improvements, so its prices are of 2024.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+        "span": "an average net taxable value, for the city, of $233,538. [verified]",
+        "note": "An average over single-family residential parcels, each taken as one dwelling."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-single-family-value.yml",
+        "span": "2024 levels for 2025. Net taxable is after the exemptions of the named taxing unit. [verified]",
+        "note": "After the homestead cap and the City of Fort Worth's own exemptions; another taxing unit's net taxable value for the same parcels differs. Not an assessment ratio times market value."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/census-chars-2024-new-house-price-per-floor-area.yml",
+      "label": "New single-family house price per square foot of floor, census South, lot excluded",
+      "measure": "market-measure/house-sale-price.yml",
+      "value": 146.94,
+      "unit": "USD2024/ft^2",
+      "year_note": "Current dollars of the year of sale, 2024.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/census-chars-2024-new-house-price-per-floor-area.yml",
+        "span": "New single-family houses sold in 2024 in the census South fetched a median $146.94 per square",
+        "tier_span": "[verified] The South median was $146.64 in 2023 and $144.89 in 2025. [verified]",
+        "note": "Median."
+      },
+      "scope": {
+        "node": "finding/census-chars-2024-new-house-price-per-floor-area.yml",
+        "span": "USD per square foot of floor area, median, new single-family houses sold, census South region, lot value excluded",
+        "tier_span": "single-family; attached South median $162.42, detached $145.41. [verified]",
+        "note": "The value of the improved lot is excluded: structure and the builder's margin, net of land. Not GDV, which includes the land. Do not set it over the NAHB construction cost line: the two describe different houses, and the quotient (0.91) falls below what either definition allows."
+      },
+      "jurisdiction": "Census South region of the United States"
+    },
+    {
+      "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+      "label": "Sale price per square foot of finished floor, lot included, typical new single-family home",
+      "measure": "market-measure/house-sale-price.yml",
+      "value": 251.34,
+      "unit": "USD2024/ft^2",
+      "year_note": "Current dollars of homes built in 2024, from a fall 2024 survey; not adjusted for inflation.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+        "span": "Per square foot of finished floor, the same sample sold at $251.34 with its lot and $216.94",
+        "tier_span": "without it, against $161.77 of construction cost. [inference]",
+        "note": "$665,298 over 2,647 square feet. Inference: 41 builders, national, and by the report's own caveat not representative of the average new home."
+      },
+      "scope": {
+        "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+        "span": "is the land, the gross development value is the sale price with its lot: 1.55 times",
+        "tier_span": "[inference] The construction cost here includes the permit, impact and design fees that the",
+        "note": "The lot is included: the pro forma's GDV, the value with land in it. The same sample as the NAHB construction cost line, which it may be set over (1.55); a reading within one sample, not a city's ratio."
+      },
+      "jurisdiction": "United States, national average of 41 responding builders"
+    },
+    {
+      "node": "finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml",
+      "label": "Dallas–Fort Worth apartment average sale price per unit, Q1 2026",
+      "measure": "market-measure/house-sale-price.yml",
+      "value": 183000,
+      "unit": "USD2026/dwelling",
+      "year_note": "Sales in the first quarter of 2026, as the report gives them; no deflator applied.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml",
+        "span": "gives an average price of $183K a unit at a cap rate of 5.8%, with asking rent of $1.5K a",
+        "tier_span": "trades. [inference] Read as an income approach, the cap rate is net income over price. $183K at",
+        "note": "$183K as the report rounds it. Inference, the node's standing: a broker's summary credited to CoStar, with no stated method or sample, whose quarter's sales volume is below any sale it lists."
+      },
+      "scope": {
+        "node": "finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml",
+        "span": "USD per apartment unit, average sale price, Dallas–Fort Worth multifamily, Q1 2026, as reported from CoStar",
+        "tier_span": "before concessions, which the report calls widespread. [verified]",
+        "note": "A flat's price, land and building together, averaged over all classes in the metro. It is not Fort Worth's: the node infers about $188K for a Fort Worth flat from the city's contract rent at the metro's 5.8% cap rate, and whether the city trades at that rate is open. Not a new flat's price, and not to be set over NAHB's single-family cost."
+      },
+      "jurisdiction": "Dallas–Fort Worth–Arlington metro, Texas (CBSA 19100), all apartment classes"
+    },
+    {
+      "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+      "label": "Fort Worth low-rise office appraised value per square foot of gross floor, 2025 roll",
+      "measure": "market-measure/commercial-floor-value.yml",
+      "value": 115.88,
+      "unit": "USD2025/ft^2",
+      "year_note": "Appraisals as of January 1, 2025, on Tarrant's 2025 certified roll; the freeze at 2024 levels covered residential market values only.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "$115.88 for low-rise offices over 10.4 million square feet",
+        "tier_span": "offices over 27.2 million, and $117.20 for all retail classes over 35.8 million. [verified]",
+        "note": "Total over total; the median over parcels is $117.43."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "from every F1 record of the roll with both a gross area and an appraised value, joined to the",
+        "tier_span": "district's site class; it is not a number the district publishes. [verified]",
+        "note": "Appraised value, as the roll carries it, over gross building area, totalled within the site class. Land and building together. Not a sale price: the metro's trades average about three times it, so do not set it beside the Partners lines as if one measure."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+      "label": "Fort Worth mid- to high-rise office appraised value per square foot of gross floor, 2025 roll",
+      "measure": "market-measure/commercial-floor-value.yml",
+      "value": 69.7,
+      "unit": "USD2025/ft^2",
+      "year_note": "Appraisals as of January 1, 2025, on Tarrant's 2025 certified roll; the freeze at 2024 levels covered residential market values only.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "$69.70 for mid- to high-rise",
+        "tier_span": "offices over 27.2 million, and $117.20 for all retail classes over 35.8 million. [verified]",
+        "note": "Total over total; the median over parcels is $70.61."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "from every F1 record of the roll with both a gross area and an appraised value, joined to the",
+        "tier_span": "district's site class; it is not a number the district publishes. [verified]",
+        "note": "Appraised value, as the roll carries it, over gross building area, totalled within the site class. Land and building together. Not a sale price: the metro's trades average about three times it, so do not set it beside the Partners lines as if one measure."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+      "label": "Fort Worth retail appraised value per square foot of gross floor, 2025 roll",
+      "measure": "market-measure/commercial-floor-value.yml",
+      "value": 117.2,
+      "unit": "USD2025/ft^2",
+      "year_note": "Appraisals as of January 1, 2025, on Tarrant's 2025 certified roll; the freeze at 2024 levels covered residential market values only.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "$117.20 for all retail classes over 35.8 million. [verified]",
+        "note": "Every Retail-* site class, total over total; the median over parcels is $126.38."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-commercial-floor-value.yml",
+        "span": "from every F1 record of the roll with both a gross area and an appraised value, joined to the",
+        "tier_span": "district's site class; it is not a number the district publishes. [verified]",
+        "note": "Appraised value, as the roll carries it, over gross building area, totalled within the site class. Land and building together. Not a sale price: the metro's trades average about three times it, so do not set it beside the Partners lines as if one measure."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/tad-2025-fort-worth-apartment-floor-value.yml",
+      "label": "Fort Worth apartment appraised value per square foot of gross floor, 2025 roll",
+      "measure": "market-measure/assessed-property-value.yml",
+      "value": 144.32,
+      "unit": "USD2025/ft^2",
+      "year_note": "Appraisals as of January 1, 2025, on Tarrant's 2025 certified roll; the freeze at 2024 levels covered residential market values only.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/tad-2025-fort-worth-apartment-floor-value.yml",
+        "span": "have an appraised value of $144.32 per square foot of gross building area for the",
+        "tier_span": "million square feet. [verified]",
+        "note": "Individually metered complexes, total over total; the median over complexes is $137.08."
+      },
+      "scope": {
+        "node": "finding/tad-2025-fort-worth-apartment-floor-value.yml",
+        "span": "Taxable value is close to appraised value for a rented flat.",
+        "tier_span": "parcels of $5.16 million or less in 2025, and expires at the end of 2026. [inference]",
+        "note": "Appraised value, and for a rented flat the taxable value too, less any taxing unit's own exemptions or abatements: no homestead, and most complexes above the circuit breaker's threshold. Per square foot of gross building area; the roll counts no units, so a value per flat needs an assumed gross area per unit."
+      },
+      "jurisdiction": "City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas"
+    },
+    {
+      "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+      "label": "Dallas–Fort Worth office average transaction price per square foot, 12 months to Q1 2026",
+      "measure": "market-measure/commercial-floor-value.yml",
+      "value": 320,
+      "unit": "USD2026/ft^2",
+      "year_note": "Trades in the twelve months to Q1 2026; no deflator applied.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+        "span": "average $320 a square foot and an average cap rate of 8.4%, over 205 deals and $1.8 billion.",
+        "tier_span": "and an average of what traded, not of the stock. [inference]",
+        "note": "Inference, the node's standing: CoStar's figure as a brokerage restates it."
+      },
+      "scope": {
+        "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+        "span": "They are the metro's, not Fort Worth's,",
+        "tier_span": "and an average of what traded, not of the stock. [inference]",
+        "note": "An average over the trailing year's trades, metro-wide, with no stated weighting or floor basis. Not the stock's value and not Fort Worth's roll."
+      },
+      "jurisdiction": "Dallas–Fort Worth metro, all office property"
+    },
+    {
+      "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+      "label": "Dallas–Fort Worth retail average transaction price per square foot, 12 months to Q1 2026",
+      "measure": "market-measure/commercial-floor-value.yml",
+      "value": 372,
+      "unit": "USD2026/ft^2",
+      "year_note": "Trades in the twelve months to Q1 2026; no deflator applied.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+        "span": "Retail sold at an average $372 a square foot at 6.9%, over 991 deals and $1.5",
+        "tier_span": "and an average of what traded, not of the stock. [inference]",
+        "note": "Inference, the node's standing: CoStar's figure as a brokerage restates it."
+      },
+      "scope": {
+        "node": "finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+        "span": "They are the metro's, not Fort Worth's,",
+        "tier_span": "and an average of what traded, not of the stock. [inference]",
+        "note": "An average over the trailing year's trades, metro-wide, with no stated weighting or floor basis. Not the stock's value and not Fort Worth's roll."
+      },
+      "jurisdiction": "Dallas–Fort Worth metro, all retail property"
+    }
+  ],
+  "costs": [
+    {
+      "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+      "label": "Construction cost per square foot of finished floor, typical new single-family home",
+      "value": 162,
+      "unit": "USD2024/ft^2",
+      "price_year_note": "Current dollars of homes built in 2024, from a fall 2024 survey; not adjusted for inflation.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+        "span": "$162 per square foot, the highest in the series. The finished lot was $91,057 (13.7%) and",
+        "tier_span": "floor. [inference]",
+        "note": "About $162, as the report rounds it. Inference, the node's standing: 41 builders, national, and by the report's own caveat not representative of the average new home."
+      },
+      "scope": {
+        "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+        "span": "USD per square foot of finished floor area, average construction cost, typical single-family home of the surveyed builders, United States",
+        "tier_span": "are in current dollars, not adjusted for inflation. [verified]",
+        "note": "Includes permit, impact and utility fees and architecture and engineering; excludes the lot, financing, overhead, marketing, commission and profit. Set it over the NAHB sale price line only, its own sample; never over the Census South price."
+      },
+      "jurisdiction": "United States, national average of 41 responding builders"
+    },
+    {
+      "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+      "label": "Construction cost per dwelling, typical new single-family home",
+      "value": 428215,
+      "unit": "USD2024/dwelling",
+      "price_year_note": "Current dollars of homes built in 2024, from a fall 2024 survey; not adjusted for inflation.",
+      "tier": "inference",
+      "source": {
+        "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+        "span": "lot, the average sale price was $665,298. Construction cost was $428,215 (64.4%), or about",
+        "tier_span": "floor. [inference]",
+        "note": "Inference, the node's standing: 41 builders, national, and by the report's own caveat not representative of the average new home."
+      },
+      "scope": {
+        "node": "finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+        "span": "For 41 builders' typical 2024 single-family home, of 2,647 square feet on a 20,907-square-foot",
+        "tier_span": "10.8%. [verified] Construction cost includes permit, impact and utility fees and",
+        "note": "One house of 2,647 square feet: the per-square-foot cost line times that floor. Includes permit, impact and utility fees and architecture and engineering; excludes the lot, financing, overhead, marketing, commission and profit. It is the cost value_over_cost divides by. A national builder's single-family house, not a Fort Worth dwelling and not a flat; set it over neither the Fort Worth roll nor the Dallas–Fort Worth apartment price."
+      },
+      "jurisdiction": "United States, national average of 41 responding builders"
+    },
+    {
+      "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+      "label": "Fort Worth permit valuation per new single-family dwelling, 2025",
+      "value": 294051,
+      "unit": "USD2025/dwelling",
+      "price_year_note": "Valuations declared on permits issued in 2025, current dollars.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+        "span": "carried a permit valuation of $294,051",
+        "tier_span": "a single-family unit and $166,349 a unit in buildings of five or more. [verified]",
+        "note": "Valuation over units; $260,230 in 2024, $276,625 over the two years."
+      },
+      "scope": {
+        "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+        "span": "Permit valuation is the cost of construction the builder declares when applying, without the",
+        "tier_span": "land. [inference]",
+        "note": "The construction cost declared on the permit, land excluded, for the units Fort Worth actually permitted in 2025. How far it falls short of the full cost is open. The city's own cost: set it over the Fort Worth roll rather than dividing a Fort Worth value by NAHB's national 1.34."
+      },
+      "jurisdiction": "City of Fort Worth, Texas (Census place 27000)"
+    },
+    {
+      "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+      "label": "Fort Worth permit valuation per new dwelling in buildings of five or more units, 2025",
+      "value": 166349,
+      "unit": "USD2025/dwelling",
+      "price_year_note": "Valuations declared on permits issued in 2025, current dollars.",
+      "tier": "verified",
+      "source": {
+        "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+        "span": "a single-family unit and $166,349 a unit in buildings of five or more. [verified]",
+        "note": "Valuation over units; $143,109 in 2024, $151,543 over the two years."
+      },
+      "scope": {
+        "node": "finding/census-bps-2025-fort-worth-permit-valuation.yml",
+        "span": "Permit valuation is the cost of construction the builder declares when applying, without the",
+        "tier_span": "land. [inference]",
+        "note": "The construction cost declared on the permit, land excluded, for the units Fort Worth actually permitted in 2025. How far it falls short of the full cost is open. The city's own cost: set it over the Fort Worth roll rather than dividing a Fort Worth value by NAHB's national 1.34."
+      },
+      "jurisdiction": "City of Fort Worth, Texas (Census place 27000)"
+    }
+  ]
 }

@@ -108,6 +108,17 @@ pass exactly that mistake. The bytes come from this machine's vault cache, becau
 only the record of them. A runner with no cache reports every quotation unchecked, at Info:
 an unchecked quotation is not a compared one, and an empty cache is not a defect in the corpus.
 
+## list
+
+Two corpora held values that each carried their own evidence: a short-run and a long-run fare
+elasticity, one resting on 33 studies and the other on 3. One coined `type: effect`, which the
+gate left alone, so a dead `source` and a `claim_tag` of `definitely-true` both passed. The
+other left the list untyped, and the claim reader, which then walked a node at any depth, read
+an entry's `open` as the node's standing. Measured over twenty corpora before the reader was
+narrowed, every declared claim value sat at the top of `properties:`, so the narrowing moved no
+count. A record is closed because a class is: an open one lets a misspelled `claim_tg` pass as
+an entry with no standing.
+
 ## values-closed
 
 Before the field existed a class spelled its set in the description — `extant | demolished |
@@ -344,6 +355,19 @@ and a node carrying no `claim_tag` is a real state rather than a defect.
 Every corpus written before this field existed was written under a schema where the question
 could not be asked, so defaulting to `true` would gate every class in every derived repository on
 a declaration nobody made.
+
+## refusal-undeclared
+
+`derive check` proposes refusals only over paragraphs an artifact cites. No repository sets
+`[derive] paths`, so the proposer had never run. Over every paragraph of 20 corpora it flags 8,780
+of 135,200, in 3,994 nodes, and none was declared. Its precision is 0.593 against 62 human
+rulings, so perhaps four in ten of those are not refusals. That is why the check is Info and
+opt-in, and why a ruling in the other direction needs `not_refusals:` to live in: without it,
+every run re-flags the same false positives.
+
+A sentence-level claim list was measured and rejected. Only 7.7% of 48,820 `[verified]` tags have
+a catalog link in their sentence, while 78.4% have one in their field. A sentence also often holds
+two standings. The paragraph is the unit `derive check` already grades.
 
 ## schema-no-stricter
 

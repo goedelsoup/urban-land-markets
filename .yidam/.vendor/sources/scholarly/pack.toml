@@ -61,7 +61,8 @@ fixtures = { "head scanning intersections central field loss" = "crossref-search
 "pmc:PMC6753881"                = "europepmc-pmc6753881.xml"
 "arxiv:1602.03837"              = "arxiv-1602.03837.xml"
 
+# Written by yidam-vendor-update: the pin this copy satisfied, and where it came from.
 [vendored]
 pin = "scholarly@^0.1"
 from = "https://github.com/goedelsoup/yidam.git"
-commit = "960ceae29c2f1f5730c390b4bf78ed2e4fcf1c65"
+commit = "d36075cd8e1ca782c828210673f5c5dc0644795e"

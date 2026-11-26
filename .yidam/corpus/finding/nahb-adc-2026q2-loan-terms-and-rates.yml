@@ -1,0 +1,42 @@
+class: finding
+label: NAHB AD&C Financing Survey Q2 2026 — Terms and Effective Rates of Builders' Loans
+description: |
+  US builders and developers reported, for the second quarter of 2026, a typical land
+  acquisition loan of 17.87 months at a 7.77% contract rate and 1.05 points, an effective rate
+  of 10.43%. Land development loans ran 23.71 months at 8.09%, effective 12.59%. Speculative
+  single-family construction loans ran 16.53 months at 7.28%, effective 11.82%, and pre-sold
+  ones 15.57 months at 7.01%, effective 11.67%. Loan-to-value was 66–76%. [verified] The
+  effective rate is the lender's IRR on NAHB's assumed draw schedule, which for construction
+  loans puts 12% of the loan in the first month and the rest evenly over months 2–7, repaid in
+  month 8 or 9. [verified]
+  For the residual pro forma's finance cost these are the cost of debt on the part of the
+  scheme a lender funds, not of all the capital. [inference] An annual rate of 6% is below every
+  contract rate reported, before points, and the share funded by equity would cost more again
+  if equity requires a higher return. [inference] The effective rate overstates a contract-rate
+  equivalent over the reported terms, because it spreads the points over the shorter schedule
+  NAHB assumes. So a debt rate for mid-2026 sits about 7–8% plus points, and what a blended
+  rate on debt and equity is, is not held. [inference] The draw schedule is the one held
+  profile other than an even spread, but it is an assumption for computing a rate, not evidence
+  of when costs fall. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 11.82
+  effect_unit: percent a year, average effective interest rate on a typical speculative single-family construction loan, second quarter 2026, United States
+  price_year: "2026"
+  place: United States, national, 100 responding builders and developers
+  conditions: |
+    NAHB quarterly Survey on Acquisition, Development & Construction Financing, Q2 2026,
+    published August 2026, 100 responses; history tables from Q4 2024. Rates are national
+    averages of respondents' typical loans in a quarter of net tightening (net easing index
+    −12.0). How respondents were drawn is not stated in what was read. [verified]
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/nahb-adc-financing-survey-2026q2.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

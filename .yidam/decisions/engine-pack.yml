@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating parameters from the parameter class and holding every quoted span to the corpus before it writes; against city-engine 097b804 it exports one model, its two parameters and four effects, one with a magnitude
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating parameters from the parameter class and holding every quoted span to the corpus before it writes; against city-engine 25a78f19 it exports three models (the quantitative city in three Berlin sets of nine, and the residual land value pro forma with three bands from English viability guidance) and four effects, one with a magnitude; since 2026-11-10 a parameter set may carry a curated context, and since 2026-11-11 against bcdfe582 months and a rate a year are units it exports that says which set or symbol a model's own node says an engine should read, held to a span like every other source
 context: |
   city-engine lists urban-land-markets among its corpora and checks every span a pack quotes
   against the corpus at the pack's commit. traffic-design already publishes its pack through an
@@ -51,17 +51,26 @@ decision: |
   - **Generated: models and parameter sets.** This half follows traffic-design's capability.
     A parameter node is exported when all of these hold:
     - its standing is verified or inference;
-    - its unit is one of the schema's (city-engine 097b804: 1, m, s, m/s, km/h, m/s^2, 1/m^2,
-      1/(m*s), 1/s, veh, persons, %, ft, mi, d, yr, degC, ug/m^3, dB, dB/degC, g/(veh*km),
-      min/week), or a spelling city-engine names for one of them (`dimensionless` for 1,
-      `percent` for %, `years` for yr, `°C` for degC, and so on). Only the unit field changes.
-      Nothing is converted, and a unit that merely contains a listed word, such as "percent of
-      gross development value", does not map. A parameter in any other unit is omitted, with the
-      unit as the reason;
+    - its unit is one of the schema's (city-engine 25a78f19's list, which since 097b804 adds
+      1/min among others), or a spelling city-engine or a sibling's pack names for one of them
+      (`dimensionless` for 1, `percent` for %, `years` for yr, `°C` for degC, `per minute` for
+      1/min as travel-demand's pack maps it, and so on). `per minute of travel time` is mapped to
+      1/min too: the qualifier names the minute τ measures and converts nothing. Only the unit
+      field changes.
+      A percent of one of the pro forma's own terms (`percent of gross development value`, `of
+      construction cost`, `of existing-use value`) maps to %. The schema's % carries a percent as
+      stated, and its base is the formulation's, exported beside it. Nothing is converted, and a
+      unit that merely contains a listed word does not map unless it is listed. A parameter in
+      any other unit is omitted, with the unit as the reason;
     - its distribution has what the schema needs. Point gives a value, normal a mean and sd, and
-      uniform a min and max. Swept with a value gives that value. Anything else is omitted.
+      uniform a min and max. Swept with a value gives that value. A stated-range, a band a
+      source prescribes, gives a min and max as `observed-range`. That is the schema's only kind
+      that gives bounds and is never sampled as uniform. Its source carries a note that the band
+      is prescribed, not observed. Anything else is omitted.
     Its source span is its own value lines, governed by the first line carrying its tag within
-    600 bytes. Its set is its `parameter_set`, slugged. With none, the set is the cited catalog
+    600 bytes. Its name is its file stem after the model's. A last word that names its
+    `parameter_set` is cut, so `delta-division`, in the division set, is that set's `delta`.
+    Its set is its `parameter_set`, slugged. With none, the set is the cited catalog
     entry's stem cut after its year. A model is exported when one of its parameters is, and
     when a formulation line carries a tag. Fidelity follows `model_family`:
     - macro for equilibrium-analytical, spatial-equilibrium and hedonic-regression, which
@@ -91,14 +100,78 @@ decision: |
     the run, and a generated parameter that fails is omitted and listed. The models the pack
     names, and their sets, are checked to exist before it is written.
 
-  Against city-engine 097b804, the run exports 1 model (Ciccone and Hall's density production
-  function), 1 parameter set, 2 parameters, 0 scenarios, 0 fixtures, 0 source terms and 4
-  effects, 1 with a magnitude. It omits 12 of the 14 parameter nodes:
-  - standing is open: 10;
-  - unit 'log house price per point of 4th-grade MEAP reading-plus-mathematics score': 1;
-  - unit 'percent of gross development value': 1.
-  It omits 3 models (alonso-muth-mills-bid-rent, hedonic-price-function,
-  residual-land-value-pro-forma), each because no parameter of it is exported.
+  Against city-engine 25a78f19, the run exports 3 models, 5 parameter sets, 32 parameters,
+  0 scenarios, 0 fixtures, 0 source terms and 4 effects, 1 with a magnitude. The models are
+  Ciccone and Hall's density production function, one set of 2, and Ahlfeldt, Redding, Sturm
+  and Wolf's quantitative city, three sets of 9. Its sets are the pooled, division and
+  reunification fits of Table 5. Each holds ν, ε, λ, δ, η and ρ as normal distributions, ν, δ
+  and ρ in 1/min, and the three chosen shares 1 − α, 1 − β and 1 − µ. The shares carry no
+  parameter_set and so join every set. The residual land value pro forma has one set,
+  English viability guidance. It holds developer profit at 15–20% of GDV, professional fees at
+  8–20% of construction cost and the landowner's premium at 10–20% of existing-use value, each
+  as an observed-range of bounds. GDV, construction cost, finance rate, build period and
+  existing-use value stay open and out. It omits 12 of the 43 parameter nodes:
+  - standing is open: 11;
+  - unit 'log house price per point of 4th-grade MEAP reading-plus-mathematics score': 1.
+  It omits 4 models. heblich-redding-sturm-commuting-gravity-city is left out because no
+  formulation line carries a tag. alonso-muth-mills-bid-rent, hedonic-price-function and
+  rosen-roback-spatial-equilibrium are left out because no parameter of theirs is
+  exported.
+  **Amended 2026-11-10: a set's context.** city-engine asked twice for the pack to name what the
+  model nodes already say. The pack exports division, reunification and pooled for the
+  quantitative city and names none for an engine's use (`arsw-set`). It exports γ and θ for
+  Ciccone and Hall and names neither (`ciccone-hall-elasticity`). Its ParameterSet has an
+  optional `context`, a string, and nothing else could carry it. The elector chose to write it.
+  - The context is curated in the capability, one entry per model and set, like an effect.
+    Each is a sentence that restates the model node and is held to a span of that node and a
+    tagged text within 600 bytes. The pack writes the sentence, then the node and tier in
+    brackets. A span that does not hold stops the run, as a curated effect's does.
+  - The pooled set's context says the authors take it and run their counterfactuals with
+    agglomeration on it. [verified] The division and reunification sets say each is fitted on
+    one shock, and reunification's errors are larger. [verified]
+  - The Ciccone–Hall set's context says a model that applies the county relation zone by zone,
+    with no capital to move, reads gamma. theta belongs to a state-level regression in which
+    capital moves. [inference]
+  A context names no set as the corpus's own preference over the authors'. It reports what the
+  model node holds, at that node's tag. [inference]
+  **Amended 2026-11-11: months and a rate a year.** city-engine bcdfe582 adds two units to the
+  schema's list: `mo`, "the Julian month, a twelfth of yr", and `%/yr`, "a rate in percent a
+  year, as a loan's interest". [verified] The pro forma's build period is in `months` and its
+  finance rate in `percent a year`, and both were omitted for having no engine unit. The list is
+  now bcdfe582's, and two spellings join it:
+  - `percent a year` maps to %/yr. It is the schema's own phrase for that unit. [verified]
+  - `months` maps to mo. The Census reports average calendar months, which average a Julian
+    month (30.44 days), so nothing is converted. [inference]
+  The values are exported as the nodes state them: the build period as the range from a house
+  built for sale to a large apartment building, permit to completion, and the finance rate as
+  builders' debt. Neither prices what the node says it leaves out, the stages before the permit
+  and after completion, or the equity that profit prices. [inference]
+  The capability exported the schema's observed-range only for a band stated as stated-range.
+  It now also exports a node whose own distribution is observed-range, as that kind. At
+  9f57c52 the run exports 3 models, 8 parameter sets and 35 parameters. The pro forma's sets
+  are the Census 2025 build period, English viability guidance, NAHB's AD&C survey for the
+  finance rate and NAHB's 2024 price breakdown. It omits 10 parameter nodes: 9 whose standing
+  is open, among them the pro forma's GDV, construction cost and existing-use value, and the
+  MEAP coefficient for its unit. The counts above are this run's, and they supersede the count
+  paragraph written against 25a78f19.
+  At 3cab468 the run exports 3 models, 11 parameter sets and 40 parameters, with no change to
+  the capability. The pro forma gains three sets: the GLA 2015 toolkit, with developer profit
+  at 20% of GDV and professional fees at 12% of construction cost as points beside the
+  guidance's bands; Baum-Snow and Han's US census tracts, with the floor supply elasticity as
+  a normal of 0.42 and 0.16; and the US redevelopment option, with existing-use value as 0.88–0.96
+  of market value in current use. The Census set gains the cost timing, 0.38–0.40 of the build
+  period. The landowner premium's band widens to 10–25%. It omits 9 parameter nodes, the
+  existing-use value no longer among them. [verified] Where two sets give one symbol, both are
+  exported and the model node says which is a band and which a point; choosing between them is
+  the engine's. [inference]
+  At fd7da56 the run exports 3 models, 13 parameter sets and 48 parameters, with no change to
+  the capability. The quantitative city gains two sets: Berlin's 2006 replication matrix, with
+  a block's travel time to itself, tau_ii, as a point of 0.916 minutes, the median of the
+  matrix's diagonal; and Dallas–Fort Worth payroll jobs 2024–2026, with regional_growth as
+  0.84–1.10% a year. Each set carries the model's three set-less shares beside its own. It
+  omits 9 parameter nodes, as before. [verified] tau_ii is the counterfactuals' own term, not
+  the estimation's, and regional_growth is one metro's recent rate, not a forecast; the model
+  node says both. [inference]
 rationale: |
   A pack the engine can check is worth more small than large. Each entry it carries is a
   sentence in the corpus at a named commit, so when the text moves, the run fails rather than

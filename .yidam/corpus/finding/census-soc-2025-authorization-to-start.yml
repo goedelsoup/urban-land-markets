@@ -1,0 +1,34 @@
+class: finding
+label: Census Survey of Construction 2025 — Months from Permit to Start of New Residential Buildings
+description: |
+  New privately owned residential buildings started in the United States in 2025 broke ground an
+  average of 1.4 months after their permit if of one unit, 2.4 if of two or more, and 2.6 if of
+  20 or more. In the South the figures were 1.5, 2.8 and 3.4. [verified] Authorization is the
+  issue of a building or zoning permit and a start is excavation for the footings, so this is
+  the wait between permission granted and construction begun. [verified] Read against the
+  residual pro forma, it adds a few weeks to a quarter-year before the construction stage, and
+  it is small beside construction itself: 7.4 months for a house and 19.1 for a large apartment
+  building. [inference] The time to win zoning or planning consent and obtain the permit is
+  before the clock starts, and no source held measures it, so that stage of the build period is
+  [open].
+properties:
+  identification: panel-descriptive
+  effect_value: 1.4
+  effect_unit: months, average from building or zoning permit to start of construction, new privately owned one-unit residential buildings started in 2025, United States
+  place: United States and its four census regions, all new privately owned residential buildings started in the year
+  conditions: |
+    US Census Bureau and HUD, Survey of Construction, annual averages, by units in the building,
+    by purpose of construction for single-family, and by census region. Means only, with
+    relative standard errors of 7–25%; the one-unit total includes houses built for rent.
+    [verified]
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/census-nrc-length-of-time-authorization-to-start.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

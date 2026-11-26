@@ -1,0 +1,38 @@
+class: finding
+label: Heblich, Redding and Sturm 2020 — London's Production and Residential Agglomeration Elasticities, 1831–1921
+description: |
+  Across Greater London's boroughs from 1831 to 1921, productivity rises with a borough's own
+  workplace employment density at an elasticity of 0.086, and amenities with its own residence
+  employment density at 0.172, by 2SLS instrumenting with distance from the Guildhall; OLS gives
+  0.148 and 0.248. [verified] The authors specify spillovers in own density "because of the
+  relatively large area of the boroughs in our data, and the typical high rates of spatial
+  decay of agglomeration economies". [verified] They calibrate the Fréchet shape at ε = 5.25,
+  "in between the estimate of around 6 in Ahlfeldt et al. (2015)" and about 3 from migration
+  flows. [verified] So London re-estimates the strength of both spillovers and the commuting
+  shape, and puts both elasticities above Berlin's pooled 0.071 and 0.155, with no decay
+  estimated. [inference]
+properties:
+  identification: instrumental-variables
+  effect_value: 0.086
+  effect_unit: elasticity of borough productivity to own workplace employment density
+  place: Greater London, 1921 boroughs
+  conditions: |
+    The published QJE article, section on agglomeration: changes from 1831 to 1921 in
+    productivity and amenities recovered from the model, regressed on changes in density and
+    instrumented with grid-cell distance from the Guildhall; first-stage F above 10,
+    overidentifying restrictions not rejected. ε is calibrated to the City of London's day
+    population in 1881, 1891 and 1911. [verified]
+  standing: verified
+links:
+  - target: ../model/heblich-redding-sturm-commuting-gravity-city.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1093-qje-qjaa014.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

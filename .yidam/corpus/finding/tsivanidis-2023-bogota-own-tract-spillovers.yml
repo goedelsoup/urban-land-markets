@@ -1,0 +1,38 @@
+class: finding
+label: Tsivanidis 2023 — Bogotá's Productivity Spillover from Own-Tract Density
+description: |
+  In Bogotá, a tract's productivity rises with its own workplace employment density at an
+  elasticity of 0.242 (standard error 0.128), estimated by GMM on the changes TransMilenio
+  brought. The author calls it "slightly larger than existing estimates" and "one of
+  the first estimates outside of a developed country setting". [verified] Spillovers stay
+  within the tract. "Since Ahlfeldt et. al. (2015) find amenity and productivity spillovers
+  decay rapidly across a few blocks, and the median tract contains 14 blocks, I omit
+  cross-tract effects." [verified] Amenities depend on a tract's college share, not its
+  density, with elasticities of 0.730 for low-skilled and 1.002 for high-skilled workers.
+  [verified] The commuting parameter θ is 3.398 by PPML on commute flows, and the mode-choice
+  weight on travel time 0.011, "very close to the 0.01 reported in Ahlfeldt et. al. (2015)".
+  [verified] So Bogotá re-estimates the strength of production spillovers, not their decay, and
+  its λ of 0.242 against Berlin's 0.071 is a tract's own density at full weight, not a
+  decayed sum over blocks. The two are not the same parameter. [inference]
+properties:
+  identification: structural
+  effect_value: 0.242
+  effect_unit: elasticity of tract productivity to own-tract workplace employment density
+  place: Bogotá, 2,799 census tracts
+  conditions: |
+    Joint GMM with block-bootstrap standard errors, with locality fixed effects and tract, land-market and
+    historical controls (Table 8, Panel A); p-value 0.058. Commute times by car, bus,
+    TransMilenio and walking from each mode's network in ArcGIS, combined as a nested-logit
+    inclusive value. Held through the August 2023 working paper, not the published AER article.
+    [verified]
+  standing: verified
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/bogota.yml
+    relationship: observed-in
+  - target: ../../catalog/doi-10-1257-aer-20190874.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

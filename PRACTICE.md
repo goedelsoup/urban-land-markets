@@ -14,15 +14,12 @@ Reads: the git history (authored commits only — merges and `regen:` commits ar
 | commit | date | commits | phase share | off-vocabulary | reading |
 |---|---|---|---|---|---|
 | `892026c` | 2026-10-18 | 1 | 0.0% | 0.0% | kuten `inquiry` declared, no profile vendored |
-| `7b04d81` | 2026-10-18 | 103 | 6.8% | 0.0% | phases diverges · vocabulary ok |
-| `bdb7253` | 2026-10-19 | 205 | 10.7% | 0.0% | phases diverges · vocabulary ok |
-| `dcdfad5` | 2026-10-19 | 307 | 11.7% | 0.0% | phases diverges · vocabulary ok |
-| `43fbd6c` | 2026-10-20 | 409 | 11.5% | 0.0% | phases diverges · vocabulary ok |
-| `3ce53b5` | 2026-10-20 | 511 | 11.7% | 0.0% | phases diverges · vocabulary ok |
-| `b2a7ffb` | 2026-10-21 | 613 | 11.9% | 0.0% | phases diverges · vocabulary ok |
-| `a5256f5` | 2026-10-21 | 716 | 11.9% | 0.0% | phases diverges · vocabulary ok |
+| `1200646` | 2026-10-19 | 143 | 9.1% | 0.0% | phases diverges · vocabulary ok |
+| `296b8dd` | 2026-10-19 | 292 | 11.6% | 0.0% | phases diverges · vocabulary ok |
+| `dbc5655` | 2026-10-20 | 437 | 11.7% | 0.0% | phases diverges · vocabulary ok |
+| `b205ac9` | 2026-10-20 | 583 | 11.8% | 0.0% | phases diverges · vocabulary ok |
 
-The population is authored commits: merges and `regen:` commits are outside it, so the commit that carries this document is never counted by it. A `diverges` reading is a question for a person, not a defect — a kuten binds nobody. `yidam kuten check` reads today's corpus in full, including the corpus-state metrics no historical point can reconstruct.
+The population is authored commits: a merge git named and `regen:` commits are outside it, so the commit that carries this document is never counted by it. A merge a person wrote, such as the `phase:` merge that settles a phase, is counted. Points sit at fixed checkpoints among the population's single-parent commits — every first, second, fourth…, whichever keeps the series short — so the newest commit is usually not a point. An authored commit moves this document only when it reaches the next checkpoint, and a merge never does. A `diverges` reading is a question for a person, not a defect — a kuten binds nobody. `yidam kuten check` reads today's corpus in full, including the corpus-state metrics no historical point can reconstruct.
 <!-- /REGEN -->
 
 A corpus's practice is in its history and is never derived from it by hand: this document

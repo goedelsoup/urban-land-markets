@@ -1,0 +1,46 @@
+class: market-measure
+label: Commercial Floor Value
+description: |
+  Commercial floor value is within this corpus's scope. The corpus covers firms' location
+  choices and floor-space supply as well as households', and a commercial rent or capital value
+  per m² of floor is the price that clears that market. [inference] No figure is held: no
+  sale price, appraised value or rent per m² of office, retail or industrial floor, for any
+  place or year. [verified] The Tarrant Appraisal District values commercial property in a
+  separate division, chiefly by the income and cost approaches, and its 2025 mass appraisal
+  report publishes no value per unit of floor. [verified] So the question is open. What would
+  answer it is a source giving value or rent per m² of office and of shop floor, with place,
+  year and building class. Ideally that is a Dallas–Fort Worth or Tarrant County figure near
+  2025, read from an appraisal roll that carries floor area or from a market report. [inference]
+  It is held as a measure because an answer would be a value of one: currency per square metre
+  of commercial floor, indexed by place, price-year and use. [inference]
+  Since November 2026 one reading measures it, and only half answers. Transwestern's H1 2026
+  review gives Dallas–Fort Worth offices an average asking rent of $37.61 a square foot a year
+  and an average cap rate of 6.8%, so the capitalized rent is at most about $553 a foot, or
+  $5,950 a square metre. [inference] It is a ceiling, because the rent basis is unstated and a
+  full-service rent still carries the operating costs that net income leaves out. [inference]
+  The metro is not the city, and no retail or industrial figure was held. [verified]
+  Since 2026-11-11 the question is answered for Fort Worth and for shop floor. Tarrant's 2025
+  certified roll carries each commercial account's gross building area, and over the City of
+  Fort Worth taxing unit the appraised value per square foot is $115.88 for low-rise offices,
+  $69.70 for mid- to high-rise offices and $117.20 for retail, about $1,247, $750 and $1,262 a
+  square metre (tad-2025-fort-worth-commercial-floor-value). [verified] Those are appraised
+  values, the ones a tax roll carries. What trades sells for more: across the metro an average
+  $320 a foot for offices at an 8.4% cap rate and $372 for retail at 6.9%
+  (partners-2026q1-dfw-office-retail-sale-price). [verified] So the measure is held twice, as
+  appraisal and as transaction price, and the two are not to be mixed. [inference] Why they
+  differ by a factor of about three, and industrial floor, remain [open].
+properties:
+  measure_kind: price
+  unit: currency per square metre of commercial floor space
+  indexing: Place, price-year, use (office, retail, industrial) and building class, and whether the figure is a sale price, an appraised value or a capitalised rent.
+links:
+  - target: ../../catalog/tad-2025-mass-appraisal-report.md
+    relationship: cites
+  - target: ../../catalog/transwestern-2026h1-dfw-office-market.md
+    relationship: cites
+  - target: ../../catalog/tad-2025-certified-roll-commercial.md
+    relationship: cites
+  - target: ../../catalog/partners-2026q1-dfw-office-retail.md
+    relationship: cites
+  - target: ../market-measure.ont.yml
+    relationship: instance-of

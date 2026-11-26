@@ -1,0 +1,44 @@
+class: parameter
+label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — Regional Growth in Workers
+description: |
+  How fast the wider economy adds workers to the city from one period to the next. The model
+  fixes neither: each counterfactual sets the reservation utility or the city's total
+  population (../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml). [verified] For
+  Dallas–Fort Worth, payroll jobs grew 1.10% from 2024 to 2025 on annual averages, and 0.98%
+  and 0.84% in the years to September 2025 and September 2026, seasonally adjusted
+  (../finding/bls-ces-2026-dfw-payroll-growth.yml). [verified] Residents grew faster, 2.3–2.5%
+  a year to 2024 and 1.48% to July 2025, almost all of the change in migration
+  (../finding/census-v2025-dfw-population-change.yml). [verified] So workers are held to grow
+  from
+  0.84
+  to
+  1.10
+  percent a year, the metro's measured job growth over 2024–2026, as the inflow an engine adds
+  to the city's total each year. [inference] It is a recent range for one metro and slowing, not
+  a forecast; jobs count a second job twice; and residents outgrew jobs, so a city closed on
+  population would grow faster. Whether the inflow should respond to the city's own utility, as
+  an open city's does, is the model's choice and not this parameter's. [inference]
+properties:
+  parameter_set: Dallas–Fort Worth payroll jobs 2024–2026
+  symbol: regional_growth
+  lower: 0.84
+  upper: 1.1
+  unit: percent a year
+  distribution: observed-range
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    relationship: parameter-of
+  - target: ../finding/bls-ces-2026-dfw-payroll-growth.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../finding/census-v2025-dfw-population-change.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../../catalog/bls-ces-dfw-total-nonfarm.md
+    relationship: cites
+  - target: ../../catalog/census-popest-v2025-metro-totals.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

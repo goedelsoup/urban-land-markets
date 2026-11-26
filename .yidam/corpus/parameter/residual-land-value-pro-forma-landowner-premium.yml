@@ -1,0 +1,57 @@
+class: parameter
+label: Pro Forma — Landowner Premium
+description: |
+  The premium over existing-use value at which a landowner will sell. English guidance gives no
+  figure. PPG sets the benchmark as existing-use value plus a premium, and the Harman report
+  says the premium "should be determined locally"
+  (../../catalog/uk-ppg-viability.md, ../../catalog/lhdg-2012-viability-testing-local-plans.md).
+  [verified] The GLA's toolkit notes quote two planning appeals. In one, a 10% premium was "not
+  unreasonable". In the other, a scheme yielding "less than 12% above the existing use value"
+  was "8% below the generally accepted margin" (../../catalog/gla-2015-toolkit-guidance-notes.md,
+  pages 11–12). [verified] In the London appeals Sayce, Crosby et al. read, Crystal Palace Road's
+  inspector accepted EUV plus "the 20% suggested by the appellants", and at Hampton Hill the
+  appellant argued for EUV plus 25%
+  (../finding/sayce-crosby-2017-london-appeal-returns.yml). [verified] Where a US property
+  carries a redevelopment option, the option is about 12% of price, about 14% of the remaining
+  use value (../finding/alvayay-torrejon-skidmore-anderson-2024-detroit-option-value.yml). It is
+  not a seller's premium, and Los Angeles land sold into assembly fetches 35–40% over land
+  redeveloped on its own lot, a premium for holding out
+  (../finding/brooks-lutz-2016-los-angeles-assembly-premium.yml). So appeals have accepted or
+  argued premiums from
+  10
+  to
+  25
+  percent of existing-use value, site decisions chosen for study rather than a measure of what
+  landowners require, with no central value. [inference]
+properties:
+  parameter_set: English viability guidance
+  symbol: landowner_premium
+  lower: 10
+  upper: 25
+  unit: percent of existing-use value
+  distribution: stated-range
+  basis: standard
+  standing: inference
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../finding/sayce-crosby-2017-london-appeal-returns.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../finding/brooks-lutz-2016-los-angeles-assembly-premium.yml
+    relationship: estimated-by
+    claim_tag: open
+  - target: ../../catalog/gla-2015-toolkit-guidance-notes.md
+    relationship: cites
+  - target: ../../catalog/lhdg-2012-viability-testing-local-plans.md
+    relationship: cites
+  - target: ../../catalog/uk-ppg-viability.md
+    relationship: cites
+  - target: ../../catalog/lincoln-2024-alvayay-torrejon-skidmore-detroit-option-value.md
+    relationship: cites
+  - target: ../../catalog/sayce-crosby-2017-viability-planning-london.md
+    relationship: cites
+  - target: ../../catalog/doi-10-1257-pol-20130399.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

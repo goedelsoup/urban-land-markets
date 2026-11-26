@@ -93,7 +93,8 @@ fixtures = { "title:(history of allen county ohio)" = "ia-search.json" }
 "github:rust-lang/rust@1.80.0/README.md"          = "github-rust-lang-rust-1.80.0.json"
 "wikipedia:en/Allen_County,_Ohio"                 = "wikipedia-allen-county-ohio.json"
 
+# Written by yidam-vendor-update: the pin this copy satisfied, and where it came from.
 [vendored]
 pin = "archive@^0.2"
 from = "https://github.com/goedelsoup/yidam.git"
-commit = "960ceae29c2f1f5730c390b4bf78ed2e4fcf1c65"
+commit = "d36075cd8e1ca782c828210673f5c5dc0644795e"

@@ -1,0 +1,17 @@
+class: jurisdiction
+label: Bogotá
+description: |
+  The city of Bogotá, Colombia, whose TransMilenio bus rapid transit system Tsivanidis studies
+  across 2,799 census tracts of about 133,000 square metres each, with a mean population of
+  2,429 in 2005. [verified] In 1995 most work commutes there were by bus (73%), then car (17%)
+  and walking (9%). [verified] It is held as a city because the tracts, the transit network and
+  the land records are the city's; it lies within Colombia, and the corpus has no edge for
+  nesting jurisdictions, so the containment is held in prose. [inference]
+properties:
+  level: municipal
+  currency: COP
+links:
+  - target: ../../catalog/doi-10-1257-aer-20190874.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

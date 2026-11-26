@@ -1,18 +1,54 @@
 class: parameter
 label: Pro Forma — Finance Rate
 description: |
-  No source gives a value for the finance rate at which outflows and inflows are discounted
-  over the build period; its value is [open]. The formulation names finance cost in words and
-  gives no symbol. The old parameter list wrote its dimension as an annual interest rate. No
-  catalog entry is cited; none is held.
+  In English viability practice the finance rate is a debt rate and equity is priced through
+  profit. The Harman report says finance costs "should be applied to the debt level anticipated
+  during the development" and "can be modelled using a typical interest rate based on average
+  cashﬂows". It sets developer return "before interest and tax", having regard to the profit
+  requirements of the providers of development finance
+  (../../catalog/lhdg-2012-viability-testing-local-plans.md). [verified] The cost of the capital
+  a developer ties up is met through that margin: "Schemes with high upfront capital costs
+  generally require a higher gross margin in order to improve the return on capital employed."
+  [verified] So the residual
+  charges interest at a borrowing rate on the funding the scheme needs, land included, and the
+  return to the developer's own capital and risk is the profit term, not a blended rate.
+  [inference] Read that way, the rate is the cost of builders' debt. US builders' typical loans
+  in the second quarter of 2026 carried contract rates of
+  7.01
+  to
+  8.09
+  percent a year, pre-sold construction to land development, plus about one point in fees
+  (../finding/nahb-adc-2026q2-loan-terms-and-rates.yml). [inference] A pro forma that both
+  prices equity in its finance rate and takes a profit counts equity's return twice.
+  [inference] Homes England's appraisal tool leaves the rate to the user and, where costs and
+  values are current, cites RICS for a rate net of inflation, "much lower than a bank rate"
+  (../../catalog/homes-england-2023-dat-user-manual.md, section 4.12). [verified] The GLA's
+  toolkit discounts its cash flow at about 3%, the rate of inflation, and leaves the interest
+  rate to the user (../../catalog/gla-2015-toolkit-guidance-notes.md, AN7). [verified] The
+  NAHB rates are nominal, so they go with costs and values that rise over the build. [inference]
+  How either tool charges interest over the build period is on the model node.
 properties:
+  parameter_set: NAHB AD&C financing survey Q2 2026
   symbol: finance_rate
-  unit: unstated
-  distribution: unset
-  basis: unset
-  standing: open
+  lower: 7.01
+  upper: 8.09
+  unit: percent a year
+  distribution: observed-range
+  basis: derived
+  standing: inference
 links:
   - target: ../model/residual-land-value-pro-forma.yml
     relationship: parameter-of
+  - target: ../finding/nahb-adc-2026q2-loan-terms-and-rates.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../../catalog/nahb-adc-financing-survey-2026q2.md
+    relationship: cites
+  - target: ../../catalog/lhdg-2012-viability-testing-local-plans.md
+    relationship: cites
+  - target: ../../catalog/homes-england-2023-dat-user-manual.md
+    relationship: cites
+  - target: ../../catalog/gla-2015-toolkit-guidance-notes.md
+    relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of

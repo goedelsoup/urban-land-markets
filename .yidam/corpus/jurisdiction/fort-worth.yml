@@ -1,0 +1,18 @@
+class: jurisdiction
+label: Fort Worth
+description: |
+  The City of Fort Worth, Texas, in Tarrant County. Its single-family residential parcels are
+  appraised for property tax by the Tarrant Appraisal District, which certified the 2025 roll
+  on July 25, 2025. [verified] It is promoted because a price is observed here: city-engine
+  asked for a dwelling value near its starter city, and civic-infrastructure holds Fort Worth's
+  fiscal 2025 tax rate. [inference] It lies within Tarrant County and the United States. This
+  corpus has no edge for nesting jurisdictions, so the containment is stated here in prose, as
+  for San Francisco.
+properties:
+  level: municipal
+  currency: USD
+links:
+  - target: ../../catalog/tad-2025-average-residential-value.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

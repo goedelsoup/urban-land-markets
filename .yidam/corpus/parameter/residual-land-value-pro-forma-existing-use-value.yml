@@ -1,0 +1,66 @@
+class: parameter
+label: Pro Forma — Existing-Use Value
+description: |
+  The value of the site in its current use, disregarding its development potential, against
+  which the residual is compared (../../catalog/uk-ppg-viability.md,
+  ../../catalog/gla-2015-toolkit-guidance-notes.md). [verified] For a site already built on,
+  the option-value literature splits a sale price the same way: use value, "the value of the
+  land and existing structures in current use", plus the value of the option to redevelop
+  (../finding/alvayay-torrejon-skidmore-anderson-2024-detroit-option-value.yml). [verified] So
+  a built-on site's existing-use value is its land and its building together, the sale price
+  less the option, not the land's value alone. On FHFA's appraisals land is about a fifth of a
+  Tarrant County house's value in current use and a quarter across Dallas–Fort Worth
+  (../finding/fhfa-2024-tarrant-single-family-land-share.yml). The option is about 4% of price
+  across all US sales in Munneke and Womack (2020), and about 12% for the 38% of properties
+  with any, and 2–6% in the typical Connecticut town, as the Detroit paper
+  restates them. So existing-use value is held as a share of the
+  site's market value in its current state, from
+  0.88
+  where an option exists to
+  0.96
+  across all sales, one less the option. [inference] It falls as the building wears out and the
+  site's best use moves away from it, until at a teardown the price is mostly option and land.
+  The figures are restated second-hand and for US residential sales; in England the VOA's
+  typical values per hectare by use are on the model node. How far the ratio holds for
+  commercial or multifamily sites is [open].
+  The market value it is a share of is held for Fort Worth's commercial and apartment blocks
+  per square foot of floor. On the 2025 roll offices are appraised at $115.88 a foot low-rise
+  and $69.70 in towers, retail at $117.20
+  (../finding/tad-2025-fort-worth-commercial-floor-value.yml), and individually metered
+  apartments at $144.32 (../finding/tad-2025-fort-worth-apartment-floor-value.yml). [verified]
+  A block's floor times its class's figure is the market value in its current state that the
+  ratio is applied to. [inference]
+properties:
+  parameter_set: Redevelopment option, US sales restated in the Detroit paper
+  symbol: existing_use_value
+  lower: 0.88
+  upper: 0.96
+  unit: dimensionless
+  distribution: observed-range
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../finding/alvayay-torrejon-skidmore-anderson-2024-detroit-option-value.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../finding/fhfa-2024-tarrant-single-family-land-share.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../finding/tad-2025-fort-worth-commercial-floor-value.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../finding/tad-2025-fort-worth-apartment-floor-value.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../../catalog/uk-ppg-viability.md
+    relationship: cites
+  - target: ../../catalog/gla-2015-toolkit-guidance-notes.md
+    relationship: cites
+  - target: ../../catalog/lincoln-2024-alvayay-torrejon-skidmore-detroit-option-value.md
+    relationship: cites
+  - target: ../../catalog/fhfa-wp-19-01-residential-land-prices.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

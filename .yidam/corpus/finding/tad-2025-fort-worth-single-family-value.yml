@@ -1,0 +1,39 @@
+class: finding
+label: Tarrant Appraisal District 2025 — Fort Worth Single-Family Value
+description: |
+  On the 2025 roll the Tarrant Appraisal District certified on July 25, 2025, the City of Fort
+  Worth's 250,004 single-family residential parcels had an average market value of $305,370 and
+  an average net taxable value, for the city, of $233,538. [verified] Over Tarrant County's
+  589,314 single-family parcels the averages were $357,388 and $276,966. Over Fort Worth ISD's
+  135,290 parcels they were $287,212 and $182,921. [verified] The district held 2025
+  residential market values at their 2024 level except for new construction and improvements,
+  so these are 2024 prices. [verified] Net taxable value is 76.5% of market value for the city
+  and 63.7% for the school district. The gap comes from homestead caps and exemptions, each
+  taxing unit granting its own, and is not an assessment ratio. [inference] The figure is an
+  average over parcels, not over sales, of an appraiser's estimate. It covers single-family
+  property only, gives no floor area and does not split land from building. [verified] Whether
+  Fort Worth's ratio of appraised market value to sale price is near one is [open]: the report
+  says ratio studies are run but publishes none for the city.
+properties:
+  identification: panel-descriptive
+  effect_value: 305370
+  effect_unit: USD per single-family residential parcel, average market value, City of Fort Worth taxing unit, 2025 certified roll
+  price_year: "2024"
+  place: City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas
+  conditions: |
+    TAD's table of average value of single-family residential property by taxing unit, at
+    certification on July 25, 2025, read whole. The method is from the district's 2025 mass
+    appraisal report: market value as of January 1, with residential market values held at
+    2024 levels for 2025. Net taxable is after the exemptions of the named taxing unit. [verified]
+  standing: verified
+links:
+  - target: ../market-measure/assessed-property-value.yml
+    relationship: measures
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: observed-in
+  - target: ../../catalog/tad-2025-average-residential-value.md
+    relationship: cites
+  - target: ../../catalog/tad-2025-mass-appraisal-report.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

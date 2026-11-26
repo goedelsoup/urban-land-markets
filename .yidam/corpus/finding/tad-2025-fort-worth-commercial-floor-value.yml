@@ -1,0 +1,49 @@
+class: finding
+label: Tarrant Appraisal District 2025 — Fort Worth Office and Shop Floor Value
+description: |
+  On Tarrant's 2025 certified roll, commercial parcels in the City of Fort Worth taxing unit
+  carry an appraised value per square foot of gross building area, total value over total floor,
+  of $115.88 for low-rise offices over 10.4 million square feet, $69.70 for mid- to high-rise
+  offices over 27.2 million, and $117.20 for all retail classes over 35.8 million. [verified]
+  The medians over parcels are $117.43, $70.61 and $126.38. Neighbourhood shopping centres
+  come to $143.58 and general or specialty retail $140.08. [verified] Over Fort Worth ISD the
+  same classes give $113.33, $73.92 and $102.71. [verified] Land is 27% of the value of
+  low-rise offices, 14% of towers and 30% of retail. [verified] Each figure is computed here
+  from every F1 record of the roll with both a gross area and an appraised value, joined to the
+  district's site class; it is not a number the district publishes. [verified]
+  The district held only residential market values at 2024 levels, so these are taken as
+  appraisals at January 1, 2025. [inference] Appraised value is market value less any
+  circuit-breaker limit, which in 2025 reached only parcels of $5.16 million or less, so for most towers
+  it is market value. [inference] The Comptroller's 2025 study puts Fort Worth ISD's commercial
+  roll at 1.0592 of its own estimate, and Tarrant's at a median of 1.01 against sales. [verified]
+  Brokers' averages of what trades in the metro are far higher: $320 a foot for offices and
+  $372 for retail (../finding/partners-2026q1-dfw-office-retail-sale-price.yml). How much of
+  that gap is the newer, larger and better buildings that trade, and how much is the roll
+  lagging, is [open]. Per square metre the low-rise office figure is about $1,247. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 115.88
+  effect_unit: USD per square foot of gross building area, appraised value, Office-Low Rise, City of Fort Worth taxing unit, 2025 certified roll
+  price_year: "2025"
+  place: City of Fort Worth (TAD jurisdiction code 026), Tarrant County, Texas
+  conditions: |
+    TAD's 2025 certified commercial roll, state use code F1, read whole by script. Appraised
+    value over Living_Area, which for commercial accounts is total gross building area, summed
+    within each site class; records with no area are left out, about one office in six.
+    Values as of January 1, 2025. [verified]
+  standing: verified
+links:
+  - target: ../market-measure/commercial-floor-value.yml
+    relationship: measures
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: observed-in
+  - target: ../../catalog/tad-2025-certified-roll-commercial.md
+    relationship: cites
+  - target: ../../catalog/tad-2025-mass-appraisal-report.md
+    relationship: cites
+  - target: ../../catalog/texas-comptroller-2025-pvs-fort-worth-isd.md
+    relationship: cites
+  - target: ../../catalog/texas-comptroller-property-tax-rules.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

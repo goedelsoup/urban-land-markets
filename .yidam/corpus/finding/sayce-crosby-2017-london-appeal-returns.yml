@@ -1,0 +1,38 @@
+class: finding
+label: Sayce, Crosby et al. 2017 — Developer Returns and Landowner Premiums in London Viability Appeals
+description: |
+  In twenty London planning appeals read for thirteen boroughs (Sayce, Crosby, Garside, Harris
+  and Parsa 2017), developer returns were allowed "at a variety of levels ranging between 16.67%
+  and 25% of either GDV or costs", with "little variation scheme by scheme apart from reduced
+  levels of profit for the affordable housing element". [verified] The Parkhurst Road inspector
+  quoted "norms of 20% on cost and 16.67% on values". At Crystal Palace Road the inspector
+  accepted a 20% return on GDV and a 12% costs allowance. [verified] The appeals tabulated put
+  the return on affordable housing at 6–10% of its value. [verified] 20% on cost is 16.67% on
+  value, so the two norms are one margin, and 20% of GDV is the figure that recurs. [inference]
+  It is a convention inspectors accept, not a return measured from what developers earn, which
+  the authors leave outside their scope. [inference] Two landowner premiums are quoted. Crystal
+  Palace Road's benchmark was EUV plus "the 20% suggested by the appellants", and at Hampton Hill
+  in 2007 the appellant argued for EUV plus 25%. [verified] With the GLA notes' 10% and implied
+  20%, appeals have accepted or argued premiums of 10–25% of EUV. They are cases chosen for
+  study, not a sample, so a distribution of the premium is [open]. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 20
+  effect_unit: percent of gross development value, the developer's return that recurs in London viability appeals, 2007–2016
+  place: London boroughs, planning appeals decided 2007–2016
+  conditions: |
+    Twenty appeal case studies, fifteen from earlier work and five new, plus interviews and the
+    literature, in a report commissioned by thirteen London boroughs. The return is the one
+    allowed in appraisals at appeal; the premiums are those argued or accepted for particular
+    sites. [verified]
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+  - target: ../../catalog/sayce-crosby-2017-viability-planning-london.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

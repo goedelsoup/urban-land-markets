@@ -16,7 +16,7 @@ and it is not part of the recurring read.
 | File | Knowledge node — a concept, document, artifact, or relation |
 | Commit | Knowledge event — an addition, revision, or synthesis |
 | Commit message | Event description — what changed and why |
-| Link (`[label](path)`) | Edge — an explicit relationship from one node to another |
+| A `links:` entry | Edge — a typed relationship from one node to another |
 | Branch | Parallel inquiry thread — speculative or in-progress |
 | Merge commit | Synthesis — two threads of knowledge joined |
 | Tag | Stable checkpoint — a named state of the graph |
@@ -44,10 +44,10 @@ Node types are distinguished by directory, not by filename:
 
 | Directory | Node type | What it represents |
 |---|---|---|
-| `corpus/` | Knowledge node | A concept, relation, artifact, or open question in the domain |
-| `catalog/` | Source node | A data source — dataset, paper, API, external knowledge base |
+| `.yidam/corpus/<class>/` | Knowledge node | A concept, relation, artifact, or open question in the domain |
+| `.yidam/catalog/` | Source node | A data source — dataset, paper, API, external knowledge base |
 
-Corpus nodes represent derived knowledge; catalog nodes represent its provenance. An edge
+Corpus nodes represent derived knowledge; catalog nodes represent its provenance. A link
 from a corpus node to a catalog node reads as "this concept draws on this source." Catalog
 nodes do not contain derived knowledge — only enough to locate and characterize the source.
 
@@ -75,13 +75,18 @@ this sentence is unsettled — and it says nothing about what the node is. The t
 is unsettled; the `?` says the node **is** the question.
 [why](GRAPH.evidence.md#question-node-versus-open-claim)
 
+**An open claim the record cannot answer says why.** Write
+`[open — unanswerable: superseded]`, with one of three reasons: `not in the public record`,
+`out of scope` or `superseded`. The claim stays open and listed. The questions clock stops
+counting a node once every open claim on it is marked.
+
 ## Edges
 
-Edges are explicit markdown references: `[label](path)`. An agent reading the graph can
-follow edges to traverse related knowledge.
+An edge is a `links:` entry: a `target:` relative to the node's file, and a
+`relationship:` its class declares. A link in prose cites; it is not an edge.
 
-Edges are **directional** — the file containing the reference is the source node, the
-referenced file is the target. Bidirectional relationships require a reference in both files.
+Edges are **directional**, written once, read from both ends: `query` walks one backwards
+as `<-rel-`.
 
 ## The class contract
 
@@ -99,6 +104,7 @@ against it:
 | `interval-gap` | a span inside a finished line of holders that fewer hold than it seats | no, and only on a target marking its line finished |
 | `missing-property` | a declared property the instance omits | only where the class says `required: true` |
 | `claim-property-undeclared` | a value spelling a standing in a property the class did not declare `type: claim` | no |
+| `property-type-unknown` | a declared `type` no check reads, so its values pass unchecked | no |
 
 A standing in an undeclared property is counted by nothing. `claim-property-undeclared` never
 gates, because the repair is sometimes to rename the property rather than declare it.
@@ -134,6 +140,11 @@ that fewer hold than it seats. Before the first holder and after the last are no
 the words, and `sha256:` names the artifact when the entry holds more than one.
 `quotation-span-drift` fails when the fetched bytes lack the words; where they are not
 fetched, `quotation-unchecked` says so. [why](GRAPH.evidence.md#quotation-bytes)
+
+**A `list` holds several values**: `items: number` makes each item a number, and `fields:`
+declares the record each item is, closed to keys it does not name. A record's `claim` field is
+that entry's standing, not the node's. Beside one, `source` must resolve as a link's does.
+[why](GRAPH.evidence.md#list)
 
 **Silence is not a contract**, read one field at a time. A class with no `properties:` has
 said nothing about properties and none are checked; a class with no `edges:` has said nothing
@@ -248,8 +259,8 @@ corpus, and one must not arrive as a side effect of the other.
 [why](GRAPH.evidence.md#edge-claims-two-keys)
 
 `edge-standing-unheld` reads an edge's standing against the ones its **own endpoints** declare.
-A node's standing here is a property its class declared `type: claim` — the node's own grade,
-not the weakest marker in its prose. A node that declares no such property has no standing and
+A node's standing here is a top-level property its class declared `type: claim` — the node's
+own grade, not the weakest marker in its prose. A node that declares no such property has no standing and
 is compared to nothing. The end an edge is measured against is the **weaker** of the two that
 declare one, and the edge's own standing is the **strongest** it spells. It never gates.
 [why](GRAPH.evidence.md#edge-standing-unheld)
@@ -345,6 +356,7 @@ existed — nothing changes for them.
 | Reads the declared set | What changes |
 |---|---|
 | `node-too-long` | counts every declared prose field; the finding says `lines of prose`, not of `description` |
+| `node-too-many-passages` | measures the text `yidam embed` composes, so a flagged field adds to a node's passage count |
 | `missing-description` | reports a node with prose in **no** declared field. A node carrying a `summary` and no `description` has said something |
 | `yidam embed` | embeds all the prose. A node whose substance is in `summary` was retrievable by its title and by nothing it says |
 
@@ -446,8 +458,22 @@ refuses:
 prose no longer holds. An argument citing that paragraph must answer the refusal
 ([`agent-conduct.md`](guidelines/agent-conduct.md#when-claims-leave-the-repository)).
 
-**Neither field is prose.** A span found only in `refuses:` is the node's declaration, not its
-words.
+**A paragraph ruled not to refuse says so under `not_refusals:`:**
+
+```yaml
+not_refusals:
+  - span: The publisher does not label the motions; the Journal does.
+```
+
+**A ruling is per paragraph.** `refusal-span-drift` fails a span on either list that crosses a
+blank line, and a paragraph holding a span from each.
+
+**Opt in to be asked.** With `refusals: propose: true` in `universal.yml`, `refusal-undeclared`
+names, at Info, each paragraph that reads like a refusal and that neither list rules on.
+[why](GRAPH.evidence.md#refusal-undeclared)
+
+**Neither list is prose.** A span found only in `refuses:` or `not_refusals:` is the node's
+declaration, not its words.
 
 ### Published, not only enforced
 

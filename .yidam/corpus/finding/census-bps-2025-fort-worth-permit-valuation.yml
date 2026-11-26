@@ -1,0 +1,42 @@
+class: finding
+label: Census Building Permits 2025 — Fort Worth Construction Valuation per Dwelling
+description: |
+  New homes permitted in the City of Fort Worth in 2025 carried a permit valuation of $294,051
+  a single-family unit and $166,349 a unit in buildings of five or more. [verified] In 2024 the
+  figures were $260,230 and $143,109. [verified] Over the two years together they are $276,625
+  and $151,543, against $315,060 and $163,958 for the nation, so Fort Worth builds at 0.88 and
+  0.92 of the national figure. [verified] Each is valuation over units, computed here from the
+  Census Bureau's annual place, metro and state files. [verified]
+  Permit valuation is the cost of construction the builder declares when applying, without the
+  land. [inference] How far it falls short of the full cost is [open]. NAHB's builders put the
+  typical 2024 house at $428,215 of construction cost, while the nation's permits valued a
+  single-family unit at $309,716 that year; the houses differ, so the gap is not the shortfall.
+  [inference] The Defense Department's area cost factor gives Fort Worth 0.84 of the national
+  cost (../finding/usace-2026-fort-worth-area-cost-factor.yml). [verified] Two measures
+  built differently both put Fort Worth's cost at 0.84–0.92 of the nation's. [inference] So
+  a national cost carried to Fort Worth may be scaled by about 0.88: NAHB's $162 a foot becomes
+  about $143. [inference] The valuation per dwelling is the city's own cost, the house and the
+  flat it actually builds, and is the one to set over its own roll. [inference]
+properties:
+  identification: panel-descriptive
+  effect_value: 294051
+  effect_unit: USD per housing unit, permit valuation, new privately owned single-family units, City of Fort Worth, 2025
+  price_year: "2025"
+  place: City of Fort Worth, Texas (Census place 27000), within Dallas–Fort Worth–Arlington (CBSA 19100)
+  conditions: |
+    Census Bureau Building Permits Survey annual files for 2024 and 2025, imputed for places
+    that did not report every month; the place file in dollars, the metro and state files in
+    thousands of dollars. Units authorized, not started or completed; no floor area. [verified]
+  standing: verified
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: estimates
+    claim_tag: inference
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: observed-in
+  - target: ../finding/nahb-2024-construction-cost-and-price-breakdown.yml
+    relationship: related-to
+  - target: ../../catalog/census-bps-2025-annual-permits.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,10 +1,29 @@
 class: parameter
 label: Pro Forma — Gross Development Value (GDV)
 description: |
-  No source gives a value for GDV, the value of the completed scheme; its value is [open]. It
-  would be read from sale prices of comparable new homes in the place, and no such market is
-  held. [inference] The old parameter list wrote its dimension as currency per square metre of
-  saleable floor space. No catalog entry is cited; none is held.
+  GDV is the value of the completed scheme, and the corpus holds no value for it in any place
+  where the pro forma's bands apply. Its value is [open]. It would be read from sale prices of
+  comparable new homes in the place. [inference] The old parameter list wrote its dimension as
+  currency per square metre of saleable floor space. One US figure in that dimension is now held
+  (census-chars-2024-new-house-price-per-floor-area). New single-family houses sold in the census
+  South in 2024 at a median $146.94 per square foot of floor, about $1,582 per m², with the lot
+  excluded. [verified] Excluding the lot makes it GDV less land, per m² of floor. It is for one
+  region and one dwelling type, while the parameter set here is England's. So it estimates the
+  dimension and not this set's value, and the standing stays open. [inference]
+  In the formulation the residual is the land, so GDV is the completed scheme's value with its
+  land in it: a sale price including the lot. The Census line is GDV less land and not GDV.
+  [inference] The one held source that gives GDV per foot is NAHB's 2024 breakdown
+  (nahb-2024-construction-cost-and-price-breakdown). Its 41 builders' typical home sold at
+  $251.34 per square foot of finished floor with the lot, 1.55 times its own construction cost,
+  and at 1.34 times that cost without the lot. [inference] That ratio is read within one sample
+  and one price. The Census price over NAHB's cost is not that ratio: the two are different
+  samples of houses, and the quotient, 0.91, falls below what either source's own definitions
+  allow. [inference] The NAHB sample is national, of houses that were built, and by its own
+  caveat not representative, so the standing stays open here too. [inference]
+  For a commercial scheme in Dallas–Fort Worth, what trades sells at an average $320 a square
+  foot for offices and $372 for retail, over the year to Q1 2026
+  (partners-2026q1-dfw-office-retail-sale-price). [verified] That is an average of the
+  buildings that traded, metro-wide, and not a new scheme's price. [inference]
 properties:
   symbol: GDV
   unit: unstated
@@ -14,5 +33,16 @@ properties:
 links:
   - target: ../model/residual-land-value-pro-forma.yml
     relationship: parameter-of
+  - target: ../finding/census-chars-2024-new-house-price-per-floor-area.yml
+    relationship: estimated-by
+    claim_tag: open
+  - target: ../finding/nahb-2024-construction-cost-and-price-breakdown.yml
+    relationship: estimated-by
+    claim_tag: open
+  - target: ../finding/partners-2026q1-dfw-office-retail-sale-price.yml
+    relationship: estimated-by
+    claim_tag: open
+  - target: ../../catalog/partners-2026q1-dfw-office-retail.md
+    relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of

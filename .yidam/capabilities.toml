@@ -50,7 +50,8 @@ verb   = "compute"
 
 # The corpus's models, parameter sets and effects as city-engine's pack format (pack_format 1),
 # every quoted span checked against the corpus before it is written → engine-pack.json, and the
-# parameters and models left out, with reasons. Method in .yidam/decisions/engine-pack.yml.
+# parameters and models left out, with reasons. Method in .yidam/decisions/engine-pack.yml; values
+# and costs in .yidam/decisions/dwelling-value-export.yml.
 [capability.engine-pack]
 kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/engine-pack.py"]
@@ -68,6 +69,16 @@ reads  = [
   ".yidam/corpus/supply-response/new-construction.yml",
   ".yidam/corpus/finding/black-1999-school-boundary-premium.yml",
   ".yidam/corpus/finding/asquith-mast-reed-2023-new-buildings-nearby-rents.yml",
+  ".yidam/corpus/finding/tad-2025-fort-worth-single-family-value.yml",
+  ".yidam/corpus/finding/census-chars-2024-new-house-price-per-floor-area.yml",
+  ".yidam/corpus/finding/nahb-2024-construction-cost-and-price-breakdown.yml",
+  ".yidam/corpus/finding/matthews-2026q1-dfw-apartment-price-and-cap-rate.yml",
+  ".yidam/corpus/market-measure/assessed-property-value.yml",
+  ".yidam/corpus/market-measure/commercial-floor-value.yml",
+  ".yidam/corpus/finding/tad-2025-fort-worth-commercial-floor-value.yml",
+  ".yidam/corpus/finding/tad-2025-fort-worth-apartment-floor-value.yml",
+  ".yidam/corpus/finding/partners-2026q1-dfw-office-retail-sale-price.yml",
+  ".yidam/corpus/finding/census-bps-2025-fort-worth-permit-valuation.yml",
 ]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"

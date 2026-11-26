@@ -1,24 +1,32 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: ea0ecdb47f0ca28cd83b3b48b4b5985b6a78edf2
+input_commit: adfc721cc76a2eb4b85566d856f6a56468095822
 exported:
-  models: 1
-  parameter_sets: 1
-  parameters: 2
+  models: 3
+  parameter_sets: 13
+  parameters: 48
   scenarios: 0
   fixtures: 0
   effects: 4
   effect_magnitudes: 1
+  values: 11
+  costs: 4
   source_terms: 0
 models:
+  - model: model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml
+    sets: [division-of-berlin-efficient-gmm, reunification-of-berlin-efficient-gmm, pooled-efficient-gmm-division-and-reunification-of-berlin, berlin-2006-replication-matrix, dallas-fort-worth-payroll-jobs-2024-2026]
   - model: model/ciccone-hall-density-production.yml
     sets: [nonlinear-iv-1988-1989]
+  - model: model/residual-land-value-pro-forma.yml
+    sets: [us-census-2025-permit-to-start-and-start-to-completion, gla-2015-toolkit, english-viability-guidance, redevelopment-option-us-sales-restated-in-the-detroit-paper, nahb-ad-c-financing-survey-q2-2026, baum-snow-and-han-2024-us-census-tracts, nahb-2024-new-home-price-breakdown]
 omitted_models:
   - node: model/alonso-muth-mills-bid-rent.yml
     reason: "no parameter of it is exported"
+  - node: model/heblich-redding-sturm-commuting-gravity-city.yml
+    reason: "no formulation line carries [verified] or [inference]"
   - node: model/hedonic-price-function.yml
     reason: "no parameter of it is exported"
-  - node: model/residual-land-value-pro-forma.yml
+  - node: model/rosen-roback-spatial-equilibrium.yml
     reason: "no parameter of it is exported"
 omitted_parameters:
   - node: parameter/alonso-muth-mills-bid-rent-agricultural-rent.yml
@@ -35,13 +43,7 @@ omitted_parameters:
     reason: "standing is open"
   - node: parameter/hedonic-price-function-beta-test-score.yml
     reason: "unit 'log house price per point of 4th-grade MEAP reading-plus-mathematics score' has no engine unit"
-  - node: parameter/residual-land-value-pro-forma-build-period.yml
-    reason: "standing is open"
   - node: parameter/residual-land-value-pro-forma-construction-cost.yml
-    reason: "standing is open"
-  - node: parameter/residual-land-value-pro-forma-developer-profit.yml
-    reason: "unit 'percent of gross development value' has no engine unit"
-  - node: parameter/residual-land-value-pro-forma-finance-rate.yml
     reason: "standing is open"
   - node: parameter/residual-land-value-pro-forma-gdv.yml
     reason: "standing is open"
