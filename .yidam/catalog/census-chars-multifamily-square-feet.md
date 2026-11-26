@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://www.census.gov/construction/chars/xls/mfu_squarefeet_cust.xls
     description: the spreadsheet on census.gov's Characteristics of New Housing pages
+artifacts:
+  - sha256: 403be17c65f6b55767b145aa10025312cb6dab636d5911a0b759e927889e1d17
+    bytes: 104448
+    media_type: application/vnd.ms-excel
+    retrieved: 2026-11-26
+    from: 0
 ---
 
 # Census Characteristics of New Housing — Multifamily Square Feet
