@@ -2,7 +2,7 @@
 name: census-acs-2025-1yr-units-in-structure
 description: US Census Bureau, American Community Survey 2025 1-year estimates, table-based summary file — B25024 units in structure for all housing units and B25032 tenure by units in structure for occupied ones, every published geography, with the table shells that label their columns.
 type: dataset
-obtained: false
+obtained: true
 ttl_days: 365
 location:
   - kind: url
@@ -34,5 +34,41 @@ artifacts:
 
 ## What it is
 
-The survey's count of housing units by the number of units in their building. Fetched for the
-number of flats in Fort Worth's apartment buildings, to divide the appraisal roll's floor area by.
+Two tables from the American Community Survey's 2025 1-year table-based summary file, with the
+shells. B25024 counts all housing units, occupied and vacant, by the number of units in their
+structure: one detached or attached, 2, 3 or 4, 5 to 9, 10 to 19, 20 to 49, 50 or more, mobile
+home, and boat, RV or van. B25032 counts occupied units by the same classes for owners and for
+renters. Each row is one geography, estimates followed by their margins of error at 90%.
+[verified]
+
+## What was read
+
+The row for the City of Fort Worth (place 4827000) in each table, labelled by the shells'
+B25024 and B25032 lines (artifact 2, held already for the rent tables). [verified]
+
+## What it establishes
+
+For the City of Fort Worth, 2025: [verified]
+
+| Units in structure | All housing units (B25024) | Owner-occupied | Renter-occupied |
+|---|---|---|---|
+| All | 402,216 ± 7,493 | 201,349 | 161,940 |
+| 5 to 9 | 20,965 ± 3,334 | 360 | 15,310 |
+| 10 to 19 | 22,018 ± 3,102 | 265 | 16,130 |
+| 20 to 49 | 21,548 ± 3,631 | 413 | 16,755 |
+| 50 or more | 38,832 ± 4,509 | 760 | 32,619 |
+| 5 or more | 103,363 | 1,798 | 80,814 |
+
+So 20,751 of the 103,363 units in buildings of five or more were vacant when surveyed, one in
+five. [verified] The owner-occupied counts in these classes carry margins as large as
+themselves. [verified]
+
+## What it does not establish
+
+- **Tarrant's part of the city.** The place is the whole City of Fort Worth, which extends into
+  Denton, Parker, Johnson and Wise counties; the appraisal district rolls only Tarrant's part.
+  [verified] How many of these units lie outside Tarrant is [open].
+- **Complexes.** A structure is one building, so a garden complex of twelve-unit buildings is
+  counted under 10 to 19, not as one property. [verified]
+- **Why vacant.** B25024 does not say whether a vacant unit is for rent, newly finished or held
+  off the market. [verified]
