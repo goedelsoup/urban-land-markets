@@ -65,7 +65,13 @@ description: |
   reservation utility. For division and reunification the authors choose it so that the
   city's population equals its observed total, which makes the total an input. For the
   transport counterfactual they hold it constant and let population move (subsection 7.8).
-  [verified] How many workers the wider economy sends a city from one period to the next is
+  [verified] With the reservation utility held, the city's total is no longer an input: the
+  seven equilibrium conditions fix it with the city's prices, wages and shares, and with the
+  fundamentals alone the equilibrium is unique, while agglomeration can give more than one
+  (section 3.4). [verified] So what bounds the city's draw on the wider economy is the city's
+  own dispersion, floor prices rising on fixed land and commuting costs rising with distance,
+  against the wider economy's utility. The model is static and says where the total ends, not
+  how fast it arrives. [inference] How many workers the wider economy sends a city from one period to the next is
   outside the model. For Dallas–Fort Worth, payroll jobs grew 1.10% from 2024 to 2025 on annual
   averages, and 0.84% in the year to September 2026
   (../finding/bls-ces-2026-dfw-payroll-growth.yml).
