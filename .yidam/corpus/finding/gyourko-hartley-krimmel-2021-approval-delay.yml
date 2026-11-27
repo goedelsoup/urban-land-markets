@@ -11,9 +11,21 @@ description: |
   pro forma, winning approval adds roughly four to eight months before a permit in a typical US
   community and up to two years in the most regulated. [inference] The figures are reported by
   planning officials, averaged over project types, and for mostly suburban places; one in nine
-  places over a million people answered. [verified] Whether a large apartment building waits
-  longer than the average project, and whether a Dallas–Fort Worth community sits nearer the
-  low or the middle figure, are [open]; the paper gives no approval delay by metro.
+  places over a million people answered. [verified] By project type the paper reports little
+  difference. For projects that need rezoning but are not part of a subdivision, under 50
+  single-family units, 50 or more, and multifamily, it writes that "average review times of
+  4-5 months hold in both surveys" for "the typical single- or multi-family project", while
+  subdivision projects' times rose 10–15% (Figure 2, panel 9). [verified] So a large apartment
+  building that needs rezoning but no subdivision waits about as long as a house does, near the
+  middle-half 5.0. [inference] The multifamily figure alone is plotted, not stated, and was not
+  read off the figure. [open] The paper gives no approval delay by metro.
+  Dallas–Fort Worth–Arlington's 49 communities average a WRLURI2018 of 0.17, on an index
+  standardised to mean 0 and standard deviation 1, 23rd of the 44 metros with ten or more
+  observations; 31% of its places sit in the most regulated quarter, against 25% across the
+  sample by construction (Tables 5 and 6). [verified] So a Dallas–Fort Worth community sits
+  near the middle figure, 5.0 months, with somewhat more than a quarter of its places in the
+  8.4-month quarter. [inference] A delay in months measured for Dallas–Fort Worth
+  communities is [open].
 properties:
   identification: panel-descriptive
   effect_value: 5.0

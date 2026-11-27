@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating parameters from the parameter class and holding every quoted span to the corpus before it writes; against city-engine 25a78f19 it exports three models (the quantitative city in three Berlin sets of nine, and the residual land value pro forma with three bands from English viability guidance) and four effects, one with a magnitude; since 2026-11-10 a parameter set may carry a curated context, and since 2026-11-11 against bcdfe582 months and a rate a year are units it exports that says which set or symbol a model's own node says an engine should read, held to a span like every other source
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating parameters from the parameter class and holding every quoted span to the corpus before it writes; against city-engine 25a78f19 it exports three models (the quantitative city in three Berlin sets of nine, and the residual land value pro forma with three bands from English viability guidance) and four effects, one with a magnitude; since 2026-11-10 a parameter set may carry a curated context, and since 2026-11-11 against bcdfe582 months and a rate a year are units it exports that says which set or symbol a model's own node says an engine should read, held to a span like every other source; since 2026-11-27 a set may carry several contexts, held to its model or parameter node
 context: |
   city-engine lists urban-land-markets among its corpora and checks every span a pack quotes
   against the corpus at the pack's commit. traffic-design already publishes its pack through an
@@ -172,6 +172,22 @@ decision: |
   omits 9 parameter nodes, as before. [verified] tau_ii is the counterfactuals' own term, not
   the estimation's, and regional_growth is one metro's recent rate, not a forecast; the model
   node says both. [inference]
+  On 2026-11-27, answering city-engine's outstanding draft at ccd4949, a parameter set may
+  carry several contexts, joined in order, and a context may be held to a parameter node of
+  the set as well as to its model node. The three estimated Berlin sets carry the model node's
+  reading that a city without transit may use driving times by the fastest route, with
+  traffic; the 2006 matrix that the published counterfactuals keep the own block and that which
+  way to follow is the engine's choice; the Dallas–Fort Worth set what bounds a city's draw on
+  the wider economy, and that the model is static. Baum-Snow and Han's set names the span its
+  elasticity was measured over, a decade's floorspace against six years' price, since pack
+  format 1 has no field for a span; NAHB's AD&C set says it holds no apartment loan. [verified]
+  At 5848c00 the run exports 3 models, 15 parameter sets and 51 parameters. The pro forma gains
+  two sets: Wharton 2018 approval delay, with approval_period as 3.7–8.4 months observed; and
+  Census SOMA via NAHB Q4 2025, with lease_up_to_half at 3 months and lease_up_to_nine_tenths
+  at 12. It omits 9 parameter nodes, as before. [verified] The apartment building's finance
+  rate, an apartment building's cost timing, Dallas–Fort Worth's approval and lease-up in
+  months, a block's pace, and a permit valuation's shortfall from full cost stay open in their
+  nodes, and nothing the engine found about itself enters the pack. [inference]
 rationale: |
   A pack the engine can check is worth more small than large. Each entry it carries is a
   sentence in the corpus at a named commit, so when the text moves, the run fails rather than

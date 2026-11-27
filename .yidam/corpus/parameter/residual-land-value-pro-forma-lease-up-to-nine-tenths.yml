@@ -1,0 +1,31 @@
+class: parameter
+label: Pro Forma — Lease-Up to Nine-Tenths Let
+description: |
+  The months after completion until nine-tenths of a new apartment building's units are let. Of
+  earlier cohorts of new US apartments in buildings of five or more units, 68% were let at six
+  months, 80% at nine and 90% at twelve, as NAHB restates the Census Bureau's Survey of Market
+  Absorption (../finding/nahb-soma-2025q4-apartment-absorption.yml). [verified] So a quarter's
+  new apartments are nine-tenths let about
+  12
+  months after completion. [inference] The cohorts are earlier and undated, the shares count
+  units across buildings, not one building's path, and 90% is short of the occupancy a lender
+  may treat as stabilised. [inference] Lease-up in Dallas–Fort Worth, and the concessions that
+  buy it, are [open]; the survey's figures here are national.
+properties:
+  parameter_set: Census SOMA via NAHB Q4 2025
+  symbol: lease_up_to_nine_tenths
+  value: 12
+  unit: months
+  distribution: point
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../finding/nahb-soma-2025q4-apartment-absorption.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../../catalog/nahb-2026-soma-q4-2025-absorption.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

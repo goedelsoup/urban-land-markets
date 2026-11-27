@@ -3,8 +3,11 @@ label: Ahlfeldt–Redding–Sturm–Wolf Quantitative City — A Block's Travel 
 description: |
   The travel time the spillover sums give a block to itself, and so the weight its own density
   carries in Υ and Ω. A time of zero, full weight, is neither the estimated specification nor
-  the counterfactuals'. Whether an engine should leave the own block out, to match estimation,
-  or keep it, to match the counterfactuals, the paper does not say, and it is [open]. At the
+  the counterfactuals'. Which reproduces the published results is not in doubt: the
+  counterfactuals keep the own block at this time (see below). [verified] The paper does not
+  say which an engine should follow, estimation's leaving it out or the counterfactuals'
+  keeping it, and that is the engine's choice, not a fact about cities. [open — unanswerable:
+  out of scope] At the
   pooled δ and ρ the median time below weights a block's own density at about 0.72 in
   production and 0.50 in residence. [inference] In estimation the authors give the own block
   no weight at all, and in the counterfactuals the replication code keeps the diagonal of the

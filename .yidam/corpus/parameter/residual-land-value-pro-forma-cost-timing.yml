@@ -13,8 +13,19 @@ description: |
   0.40
   of the period from start to completion, front-loaded against an even spread, so it bears
   finance for longer. [inference] The pattern spreads a cohort and not one house, and the two
-  figures come from different tables. It is the US house-building pattern; no pattern is
-  published for apartment buildings, so for them the timing is [open].
+  figures come from different tables. It is the US house-building pattern. [verified]
+  The build period it sits beside counts from the permit, and the months from permit to start,
+  a mean 1.4 for a house in 2025, carry no construction outlay
+  (../finding/census-soc-2025-authorization-to-start.yml). [verified] Counted from the permit,
+  the mean dollar falls 1.4 + 2.84 to 1.4 + 2.98 months into 1.4 + 7.4, at about 0.48 to 0.50
+  of the period. So read against a permit-counted period a house's cost is spread about
+  evenly, and the front-loading belongs to the time from start. [inference] For apartment
+  buildings the Census Bureau asks each sampled project its value put in place month by month,
+  and applies and publishes no fixed pattern
+  (../../catalog/census-c30-construction-spending-methodology.md). [verified] No other source
+  the corpus holds gives one, so an apartment building's timing, from start or from permit, is
+  [open]. Its 2.6 months from permit to start would push the mean dollar later in a
+  permit-counted period, by an amount the missing pattern decides. [inference]
 properties:
   parameter_set: US Census 2025 permit-to-start and start-to-completion
   symbol: cost_timing

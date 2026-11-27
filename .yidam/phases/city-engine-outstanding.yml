@@ -1,0 +1,9 @@
+format_version: 1
+phase: city-engine-outstanding
+type: Investigation
+input:
+  commit: ccd4949f15f5840f70f3bcb7ccdfb96b516a87f4
+  manifest_sha256: 279b0ae6c9b233e1fde5f209acf29ab1982c08f38b0de973998c4438d2343287
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2

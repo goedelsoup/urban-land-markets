@@ -4,10 +4,16 @@ description: |
   How much floor a place adds when building pays, which the residual alone does not say. Across
   US residential census tracts, floorspace grew over 2000–2010 by 0.42 log points per log point
   of 2000–2006 price growth, and over 2000–2006 alone by 0.26 (Baum-Snow and Han 2024,
-  ../finding/baum-snow-han-2024-tract-housing-supply-elasticity.yml). Redevelopment's share was
-  near zero, and the response rises with distance from the centre and with undeveloped land.
-  It is a tract's decade response across tracts, applied here to a block whose residual has
-  turned positive, a transfer of scale the paper does not make. [inference] So the elasticity of
+  ../finding/baum-snow-han-2024-tract-housing-supply-elasticity.yml). [verified]
+  So the span it was measured over is a decade of floorspace growth against six years of price
+  growth, and about two-thirds of the decade's response came within the six. [inference]
+  Redevelopment's share was near zero, and the response rises with distance from the centre
+  and with undeveloped land. It is a tract's decade response across tracts, applied here to a
+  block whose residual has turned positive, a transfer of scale the paper does not make.
+  [inference] Where a site does build, the paper's calibration puts the median tract's
+  new-construction floorspace elasticity at 1.9, so a block that builds answers more than the
+  tract's stock and a block that does not answers nothing; when a block builds is not in the
+  paper. [inference] So the elasticity of
   a tract's floorspace to its price over a decade is
   0.42
   with standard error

@@ -1,11 +1,11 @@
 {
   "pack_format": 1,
   "corpus": "urban-land-markets",
-  "corpus_commit": "eb5da7a7f5a88cf002a6f4e3c9b027aea4d2a047",
+  "corpus_commit": "5848c0095049b131bebf06236db0e8ca70520662",
   "produced_by": {
     "kind": "capability",
     "name": "urban-land-markets/.yidam/capabilities/engine-pack.py",
-    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because no exported model has an observed target the engine's scenarios can express. The corpus holds no source terms. Values and costs are curated per .yidam/decisions/dwelling-value-export.yml; a construction cost is never a value, and no value line is a ratio of value to cost. A set's context is curated, and held to its model node like every other source. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability. No scenario or fixture is curated, because no exported model has an observed target the engine's scenarios can express. The corpus holds no source terms. Values and costs are curated per .yidam/decisions/dwelling-value-export.yml; a construction cost is never a value, and no value line is a ratio of value to cost. A set's context is curated, and held to its model or parameter node like every other source. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
   },
   "models": [
     {
@@ -23,7 +23,7 @@
         {
           "id": "division-of-berlin-efficient-gmm",
           "label": "division of Berlin, efficient GMM (doi-10-3982-ecta10876)",
-          "context": "Fitted on division alone. The authors take the pooled set, not this one, for their counterfactuals. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified])",
+          "context": "Fitted on division alone. The authors take the pooled set, not this one, for their counterfactuals. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified]) A city without transit may read tau as driving times by the fastest route, with traffic, in minutes, as car-dependent US applications do; a block's own time is its own, not zero. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [inference])",
           "parameters": [
             {
               "name": "delta",
@@ -162,7 +162,7 @@
         {
           "id": "reunification-of-berlin-efficient-gmm",
           "label": "reunification of Berlin, efficient GMM (doi-10-3982-ecta10876)",
-          "context": "Fitted on reunification alone, the smaller shock, with larger standard errors. The authors take the pooled set, not this one, for their counterfactuals. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified])",
+          "context": "Fitted on reunification alone, the smaller shock, with larger standard errors. The authors take the pooled set, not this one, for their counterfactuals. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified]) A city without transit may read tau as driving times by the fastest route, with traffic, in minutes, as car-dependent US applications do; a block's own time is its own, not zero. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [inference])",
           "parameters": [
             {
               "name": "delta",
@@ -301,7 +301,7 @@
         {
           "id": "pooled-efficient-gmm-division-and-reunification-of-berlin",
           "label": "pooled efficient GMM, division and reunification of Berlin (doi-10-3982-ecta10876)",
-          "context": "The set the authors use: they take the pooled estimates to exploit all the variation in division and reunification, and run their counterfactuals with agglomeration on it. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified])",
+          "context": "The set the authors use: they take the pooled estimates to exploit all the variation in division and reunification, and run their counterfactuals with agglomeration on it. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [verified]) A city without transit may read tau as driving times by the fastest route, with traffic, in minutes, as car-dependent US applications do; a block's own time is its own, not zero. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [inference])",
           "parameters": [
             {
               "name": "delta",
@@ -440,6 +440,7 @@
         {
           "id": "berlin-2006-replication-matrix",
           "label": "Berlin 2006 replication matrix (ecta-10876-data-and-programs)",
+          "context": "The published counterfactuals keep a block's own density at the weight of its travel time to itself, and estimation leaves it out. Which an engine follows is its choice; the counterfactuals' is the one the published results were run on. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [inference])",
           "parameters": [
             {
               "name": "own_block_travel_time",
@@ -494,6 +495,7 @@
         {
           "id": "dallas-fort-worth-payroll-jobs-2024-2026",
           "label": "Dallas–Fort Worth payroll jobs 2024–2026 (bls-ces-dfw-total-nonfarm)",
+          "context": "An inflow set outside the model. Given the reservation utility the model fixes the city's total with its prices, and only the city's own dispersion, floor prices on fixed land and commuting cost, bounds its draw on the wider economy. The model is static: it says where the total ends, not how fast it arrives. (model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml, [inference])",
           "parameters": [
             {
               "name": "regional_growth",
@@ -612,6 +614,28 @@
       },
       "parameter_sets": [
         {
+          "id": "wharton-2018-approval-delay",
+          "label": "Wharton 2018 approval delay (doi-10-1016-j-jue-2021-103337)",
+          "parameters": [
+            {
+              "name": "approval_period",
+              "symbol": "approval_period",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 3.7,
+                "max": 8.4
+              },
+              "unit": "mo",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-approval-period.yml",
+                "span": "lower: 3.7\n  upper: 8.4",
+                "tier_span": "regulated quarter's tail. [inference]"
+              }
+            }
+          ]
+        },
+        {
           "id": "us-census-2025-permit-to-start-and-start-to-completion",
           "label": "US Census 2025 permit-to-start and start-to-completion (census-nrc-length-of-time-authorization-to-start)",
           "parameters": [
@@ -644,7 +668,7 @@
               "source": {
                 "node": "parameter/residual-land-value-pro-forma-cost-timing.yml",
                 "span": "lower: 0.38\n  upper: 0.40",
-                "tier_span": "finance for longer. [inference]"
+                "tier_span": "permit-counted period, by an amount the missing pattern decides. [inference]"
               }
             }
           ]
@@ -761,6 +785,7 @@
         {
           "id": "nahb-ad-c-financing-survey-q2-2026",
           "label": "NAHB AD&C financing survey Q2 2026 (nahb-adc-financing-survey-2026q2)",
+          "context": "The survey's construction loans are single-family, speculative and pre-sold; it reports none for an apartment building. Nearest in kind is the speculative loan, a reading of kind and not of rate. (parameter/residual-land-value-pro-forma-finance-rate.yml, [inference])",
           "parameters": [
             {
               "name": "finance_rate",
@@ -783,6 +808,7 @@
         {
           "id": "baum-snow-and-han-2024-us-census-tracts",
           "label": "Baum-Snow and Han 2024 US census tracts (doi-10-1086-728110)",
+          "context": "Measured as a census tract's floorspace growth over 2000-2010 against its house price growth over 2000-2006, a decade's response to six years' price; over 2000-2006 alone it is 0.26. (parameter/residual-land-value-pro-forma-floor-supply-elasticity.yml, [verified]) A tract's response across tracts, not a block's. Where a site does build, the paper's calibration puts the median tract's new-construction floorspace elasticity at 1.9; when a block builds is not in the paper. (parameter/residual-land-value-pro-forma-floor-supply-elasticity.yml, [inference])",
           "parameters": [
             {
               "name": "floor_supply_elasticity",
@@ -798,6 +824,36 @@
                 "node": "parameter/residual-land-value-pro-forma-floor-supply-elasticity.yml",
                 "span": "value: 0.42\n  spread: 0.16",
                 "tier_span": "as the paper estimates it. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "census-soma-via-nahb-q4-2025",
+          "label": "Census SOMA via NAHB Q4 2025 (nahb-2026-soma-q4-2025-absorption)",
+          "parameters": [
+            {
+              "name": "lease_up_to_half",
+              "symbol": "lease_up_to_half",
+              "value": 3,
+              "unit": "mo",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-lease-up-to-half.yml",
+                "span": "value: 3",
+                "tier_span": "months after completion. [inference]"
+              }
+            },
+            {
+              "name": "lease_up_to_nine_tenths",
+              "symbol": "lease_up_to_nine_tenths",
+              "value": 12,
+              "unit": "mo",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/residual-land-value-pro-forma-lease-up-to-nine-tenths.yml",
+                "span": "value: 12",
+                "tier_span": "months after completion. [inference]"
               }
             }
           ]
