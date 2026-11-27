@@ -358,24 +358,64 @@ ARSW = "model/ahlfeldt-redding-sturm-wolf-quantitative-city.yml"
 CICCONE_HALL = "model/ciccone-hall-density-production.yml"
 ARSW_SETS = src(ARSW, "Of the three estimated sets, division, reunification and pooled, the authors take the pooled",
                 "pooled one (subsection 7.8, Table 7). [verified]")
+PRO_FORMA = "model/residual-land-value-pro-forma.yml"
+FLOOR_ELASTICITY = "parameter/residual-land-value-pro-forma-floor-supply-elasticity.yml"
+FINANCE_RATE = "parameter/residual-land-value-pro-forma-finance-rate.yml"
+# Without transit, per the 2026-11-27 amendment: what the model node says a city may read for τ.
+ARSW_DRIVING = (
+    "A city without transit may read tau as driving times by the fastest route, with traffic, in minutes, as "
+    "car-dependent US applications do; a block's own time is its own, not zero.", "inference",
+    src(ARSW, "So a city without transit can use driving times by the fastest route, with",
+        "traffic, in minutes. A block's own time is its own, not zero. [inference]"))
+# A set may carry several contexts since the 2026-11-27 amendment; they are joined in order.
 CONTEXTS = {
-    (ARSW, "pooled-efficient-gmm-division-and-reunification-of-berlin"): (
+    (ARSW, "pooled-efficient-gmm-division-and-reunification-of-berlin"): [(
         "The set the authors use: they take the pooled estimates to exploit all the variation in division "
         "and reunification, and run their counterfactuals with agglomeration on it.", "verified", ARSW_SETS),
-    (ARSW, "division-of-berlin-efficient-gmm"): (
+        ARSW_DRIVING],
+    (ARSW, "division-of-berlin-efficient-gmm"): [(
         "Fitted on division alone. The authors take the pooled set, not this one, for their counterfactuals.",
-        "verified", ARSW_SETS),
-    (ARSW, "reunification-of-berlin-efficient-gmm"): (
+        "verified", ARSW_SETS), ARSW_DRIVING],
+    (ARSW, "reunification-of-berlin-efficient-gmm"): [(
         "Fitted on reunification alone, the smaller shock, with larger standard errors. The authors take the "
         "pooled set, not this one, for their counterfactuals.", "verified",
         src(ARSW, "one. Reunification is the smaller shock and gives larger standard errors, so \"to exploit all",
-            "pooled one (subsection 7.8, Table 7). [verified]")),
-    (CICCONE_HALL, "nonlinear-iv-1988-1989"): (
+            "pooled one (subsection 7.8, Table 7). [verified]")), ARSW_DRIVING],
+    (ARSW, "berlin-2006-replication-matrix"): [(
+        "The published counterfactuals keep a block's own density at the weight of its travel time to itself, "
+        "and estimation leaves it out. Which an engine follows is its choice; the counterfactuals' is the one "
+        "the published results were run on.", "inference",
+        src(ARSW, "specification estimated. [inference] The counterfactuals put it back. The replication code",
+            "counterfactuals' is the one the published results were run on. [inference]"))],
+    (ARSW, "dallas-fort-worth-payroll-jobs-2024-2026"): [(
+        "An inflow set outside the model. Given the reservation utility the model fixes the city's total with "
+        "its prices, and only the city's own dispersion, floor prices on fixed land and commuting cost, bounds "
+        "its draw on the wider economy. The model is static: it says where the total ends, not how fast it "
+        "arrives.", "inference",
+        src(ARSW, "(section 3.4). [verified] So what bounds the city's draw on the wider economy is the city's",
+            "how fast it arrives. [inference]"))],
+    (PRO_FORMA, "baum-snow-and-han-2024-us-census-tracts"): [(
+        "Measured as a census tract's floorspace growth over 2000-2010 against its house price growth over "
+        "2000-2006, a decade's response to six years' price; over 2000-2006 alone it is 0.26.", "verified",
+        src(FLOOR_ELASTICITY, "US residential census tracts, floorspace grew over 2000–2010 by 0.42 log points per log point",
+            "../finding/baum-snow-han-2024-tract-housing-supply-elasticity.yml). [verified]")), (
+        "A tract's response across tracts, not a block's. Where a site does build, the paper's calibration puts "
+        "the median tract's new-construction floorspace elasticity at 1.9; when a block builds is not in the "
+        "paper.", "inference",
+        src(FLOOR_ELASTICITY, "new-construction floorspace elasticity at 1.9, so a block that builds answers more than the",
+            "paper. [inference] So the elasticity of"))],
+    (PRO_FORMA, "nahb-ad-c-financing-survey-q2-2026"): [(
+        "The survey's construction loans are single-family, speculative and pre-sold; it reports none for an "
+        "apartment building. Nearest in kind is the speculative loan, a reading of kind and not of rate.",
+        "inference",
+        src(FINANCE_RATE, "construction loans are single-family ones, speculative and pre-sold, and it reports none for",
+            "rents to come, so that is a reading of kind and not of rate. [inference]"))],
+    (CICCONE_HALL, "nonlinear-iv-1988-1989"): [(
         "A model that applies q/a = (n/a)^gamma zone by zone, with no capital to move, reads gamma. theta is the "
         "elasticity on the state density index with capital moving, and belongs to a state-level regression.",
         "inference",
         src(CICCONE_HALL, "capital to move reads γ, and θ belongs to a state-level regression in which capital moves.",
-            "[inference] The gap of 0.016 is about one and a half of θ's standard errors, 0.010.")),
+            "[inference] The gap of 0.016 is about one and a half of θ's standard errors, 0.010."))],
 }
 
 # ── the graph ─────────────────────────────────────────────────────────────────
@@ -464,8 +504,9 @@ def cited(pack):
     for s in pack["scenarios"]:
         for p in s["parameters"]:
             yield from cited_param(f"scenario/{s['id']}/{p['name']}", p)
-    for (model, key), (_, tier, source) in CONTEXTS.items():
-        yield f"{model}#{key} context", source, tier
+    for (model, key), entries in CONTEXTS.items():
+        for n, (_, tier, source) in enumerate(entries, 1):
+            yield f"{model}#{key} context {n}", source, tier
     for e in pack["effects"]:
         yield f"effect/{e['id']}", e["source"], e["tier"]
     for kind in ("values", "costs"):
@@ -687,8 +728,8 @@ def models(graph, omitted):
         for key, s in sets[model].items():
             entry = {"id": key, "label": s["label"]}
             if (model, key) in CONTEXTS:
-                text, tier, source = CONTEXTS[(model, key)]
-                entry["context"] = f"{text} ({source['node']}, [{tier}])"
+                entry["context"] = " ".join(f"{text} ({source['node']}, [{tier}])"
+                                            for text, tier, source in CONTEXTS[(model, key)])
             entry["parameters"] = [e for _, e in s["params"].values()]
             parameter_sets.append(entry)
         out.append({"node": model, "label": node["label"], "fidelity": fidelity, "formulation": form,
@@ -791,7 +832,7 @@ def main():
                 "observed target the engine's scenarios can express. The corpus holds no source terms. Values and "
                 "costs are curated per .yidam/decisions/dwelling-value-export.yml; a construction cost is never "
                 "a value, and no value line is a ratio of value to cost. A set's context is curated, and held to "
-                "its model node like every other source. Every span is checked against the corpus at corpus_commit before the pack "
+                "its model or parameter node like every other source. Every span is checked against the corpus at corpus_commit before the pack "
                 "is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
             ),
         },
