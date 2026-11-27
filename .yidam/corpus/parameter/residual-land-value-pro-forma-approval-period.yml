@@ -1,0 +1,42 @@
+class: parameter
+label: Pro Forma — Approval Period
+description: |
+  The months from a planning application to a decision, the stage before the permit that the
+  build period counts from. US communities reported in the 2018 Wharton survey, averaged over
+  project types, 3.7 months in the least regulated quarter of metropolitan communities, 5.0 in
+  the middle half and 8.4 in the most regulated, where the upper tail reports 18–24 months
+  (Gyourko, Hartley and Krimmel 2021,
+  ../finding/gyourko-hartley-krimmel-2021-approval-delay.yml). [verified] A multifamily project
+  that needs rezoning but no subdivision waits about as long as a house, and a Dallas–Fort Worth
+  community sits near the middle figure: its metro is 23rd of 44 on the index, with somewhat
+  more than a quarter of its places in the most regulated quarter. [inference] So the time to
+  win approval is
+  3.7
+  to
+  8.4
+  months, the means of the least and the most regulated quarters of communities. The span is
+  across communities, not uncertainty about one application, and it leaves out the most
+  regulated quarter's tail. [inference] The stage ends where the Census clock from permit to
+  start begins, so it adds to the build period rather than overlapping it, and before the
+  permit a developer carries at most the land. [inference] The figures are planning officials'
+  estimates, not timed applications. [verified] A delay measured in months for Dallas–Fort
+  Worth, or for a large apartment building alone, is [open].
+properties:
+  parameter_set: Wharton 2018 approval delay
+  symbol: approval_period
+  lower: 3.7
+  upper: 8.4
+  unit: months
+  distribution: observed-range
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../finding/gyourko-hartley-krimmel-2021-approval-delay.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../../catalog/doi-10-1016-j-jue-2021-103337.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

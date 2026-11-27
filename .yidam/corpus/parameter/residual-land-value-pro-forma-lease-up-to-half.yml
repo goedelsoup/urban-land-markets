@@ -1,0 +1,32 @@
+class: parameter
+label: Pro Forma — Lease-Up to Half Let
+description: |
+  The months after completion until half of a new apartment building's units are let. Of new US
+  apartments in buildings of five or more units completed in the fourth quarter of 2025, 49%
+  were let within three months, as NAHB restates the Census Bureau's Survey of Market
+  Absorption (../finding/nahb-soma-2025q4-apartment-absorption.yml). [verified] So the median
+  new apartment is let about
+  3
+  months after completion. [inference] The share counts units across a quarter's new
+  buildings, not one building's path, in a market where absorption has been slow since 2024,
+  and the Census tables behind it were not read. [inference] While letting, a developer carries
+  the whole cost as rents begin to arrive. [inference] Lease-up in Dallas–Fort Worth is [open];
+  the survey's figures here are national.
+properties:
+  parameter_set: Census SOMA via NAHB Q4 2025
+  symbol: lease_up_to_half
+  value: 3
+  unit: months
+  distribution: point
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/residual-land-value-pro-forma.yml
+    relationship: parameter-of
+  - target: ../finding/nahb-soma-2025q4-apartment-absorption.yml
+    relationship: estimated-by
+    claim_tag: inference
+  - target: ../../catalog/nahb-2026-soma-q4-2025-absorption.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
