@@ -11,8 +11,15 @@ description: |
   in the middle half and 8.4 in the most regulated, with 18–24 months in that quarter's upper
   tail (Gyourko, Hartley and Krimmel 2021). [verified] After completion, 49% of apartments
   completed in the fourth quarter of 2025 were let within three months, and 90% of an earlier
-  cohort within twelve, as NAHB restates Census SOMA. [inference] Approval for a large apartment
-  building in particular, and either stage in Dallas–Fort Worth, are [open]. The value stays
+  cohort within twelve, as NAHB restates Census SOMA. [inference] A large apartment building
+  that needs rezoning but no subdivision waits about as long as a house, and a Dallas–Fort
+  Worth community sits near the middle figure, its metro 23rd of 44 on the Wharton index.
+  [inference] Neither stage is measured in months in Dallas–Fort Worth: the Wharton paper gives
+  no delay by metro and the absorption shares are national, so both are [open]. The two stages
+  are held as parameters of their own,
+  ../parameter/residual-land-value-pro-forma-approval-period.yml,
+  ../parameter/residual-land-value-pro-forma-lease-up-to-half.yml and
+  ../parameter/residual-land-value-pro-forma-lease-up-to-nine-tenths.yml. The value stays
   permit to completion, because the stages carry different balances. Before the permit a
   developer finances at most the land, and while letting it carries the whole cost as rents
   begin to arrive. A pro forma that charges the full build's interest across all three stages
