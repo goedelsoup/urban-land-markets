@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: eb5da7a7f5a88cf002a6f4e3c9b027aea4d2a047
+input_commit: 5848c0095049b131bebf06236db0e8ca70520662
 exported:
   models: 3
-  parameter_sets: 13
-  parameters: 48
+  parameter_sets: 15
+  parameters: 51
   scenarios: 0
   fixtures: 0
   effects: 4
@@ -18,7 +18,7 @@ models:
   - model: model/ciccone-hall-density-production.yml
     sets: [nonlinear-iv-1988-1989]
   - model: model/residual-land-value-pro-forma.yml
-    sets: [us-census-2025-permit-to-start-and-start-to-completion, gla-2015-toolkit, english-viability-guidance, redevelopment-option-us-sales-restated-in-the-detroit-paper, nahb-ad-c-financing-survey-q2-2026, baum-snow-and-han-2024-us-census-tracts, nahb-2024-new-home-price-breakdown]
+    sets: [wharton-2018-approval-delay, us-census-2025-permit-to-start-and-start-to-completion, gla-2015-toolkit, english-viability-guidance, redevelopment-option-us-sales-restated-in-the-detroit-paper, nahb-ad-c-financing-survey-q2-2026, baum-snow-and-han-2024-us-census-tracts, census-soma-via-nahb-q4-2025, nahb-2024-new-home-price-breakdown]
 omitted_models:
   - node: model/alonso-muth-mills-bid-rent.yml
     reason: "no parameter of it is exported"
