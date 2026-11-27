@@ -13,7 +13,18 @@ description: |
   lighter regulation. [verified] So floor answers price within a tract, slowly, about
   two-thirds of a decade's response within six years. Where land must be cleared first it
   hardly answers at all. [inference] It is a tract's response to price across tracts, not one
-  block's pace once its residual turns positive. How fast a single block builds out is [open].
+  block's pace once its residual turns positive. [inference] Finer than the tract, the paper
+  has its model and a calibration, not an estimate. Its model gives a parcel's floorspace in
+  new construction an elasticity of (1 − α)/α, at least 1.86 for a land share α of at most
+  0.35. Read as new-construction flows over 2000–2010 against 2000 stocks, its estimates put
+  the median tract's new-construction floorspace and unit elasticities at 1.9, and on
+  undeveloped land 3.2 and 2.8, with new land development at 0.2. Floorspace on undeveloped
+  land relative to land development gives 3.0, a land share of 0.26 (section 5.5). The authors
+  say their setting is not the most appropriate for elasticities of new construction alone,
+  which here rest on cross-sectional comparisons. [verified] So where a site does build, its
+  floor answers price several times more than the tract's stock does, and the tract's 0.42 is
+  mostly how few sites build, not how little each builds. [inference] When a single block
+  builds, and how fast it builds out, is [open].
 properties:
   identification: instrumental-variables
   effect_value: 0.42
