@@ -7,6 +7,10 @@
 # answer names nothing further.
 #
 # `min_interval` is arXiv's: its API terms ask for one request every three seconds.
+#
+# No `[licence]` table (#1802). The licence is each paper's, and it varies by paper: CC BY,
+# CC BY-NC, all rights reserved. Crossref's `license` field names it, and the full text says it
+# again, so it belongs on the entry and not the pack.
 [pack]
 name        = "scholarly"
 version     = "0.1.0"
@@ -65,4 +69,4 @@ fixtures = { "head scanning intersections central field loss" = "crossref-search
 [vendored]
 pin = "scholarly@^0.1"
 from = "https://github.com/goedelsoup/yidam.git"
-commit = "d36075cd8e1ca782c828210673f5c5dc0644795e"
+commit = "b47e80976b837a525a6d37f50683cafc49480c1f"
