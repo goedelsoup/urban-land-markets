@@ -21,6 +21,11 @@
 # meaning nobody has decided — but it is also not a decision, and `[due.declined]` below is
 # where a decision goes.
 
+# Where this corpus is published. Copied into the bundle's manifest, so a corpus that installs
+# this one can cite a node at `<base>/node/<class>/<name>`. Top-level, so it goes above the
+# first section header.
+public_base = "https://tonpa.rigp.ai/goedelsoup/urban-land-markets"
+
 [due]
 # Corpus-touching commits an open question may stand before it is due a look. Commits rather
 # than days: how long a question has gone unanswered is a fact about the repository, and the
