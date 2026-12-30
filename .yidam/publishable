@@ -1,0 +1,16 @@
+Who may read this corpus: anyone.
+
+It is published to be read at https://tonpa.rigp.ai/goedelsoup/urban-land-markets, and as a bundle that other corpora can install.
+The bundle is attached to a release here when a `v*` tag is pushed.
+
+Why that is acceptable:
+
+- This repository is already public, so publishing shows nothing that was not already readable.
+- It is about how rents, land values and choices of location respond to access, amenity and policy. The people it names
+  are the authors of work it cites.
+- The papers and datasets it studies are not included, beyond a small price-index table. What is published is notes on
+  them: figures, page references and short quotations. Some are paywalled, and some reserve all rights.
+
+The repository's MIT licence covers what was written here. It does not cover the sources studied.
+
+Published copies cannot be recalled.
